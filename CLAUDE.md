@@ -177,6 +177,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   napake prepoznave (npr. »2.13« → »2013«, »2000. 25« → CR2025), nobeden
   ni premaknjen. **Skupaj 135 epizod, 5901 popravek, vsi uporabljeni.
   Ostane 78 epizod** (4 serije). Lastnik nadaljuje s »naslednjih 20«.
+- **28. 11.: osma serija 20 epizod** (7 18 28 39 50 63 75 85 96 107
+  110 121 131 142 153 166 176 187 197 208). Sredi serije je poteklo
+  5-urno okno; podagenti so po ponastavitvi nadaljevali (SendMessage).
+  Povprečno 119 tisoč žetonov (97–140 tisoč), skupaj 2,4 milijona. Med
+  negotove premaknjen: 7 »iBook Strip iKnič« → »iBooks 3.0« (ugibanje).
+  **Skupaj 155 epizod, 6774 popravkov, vsi uporabljeni. Ostane 58
+  epizod** (3 serije). Pri `--preveri` oznake podaj kot ločene argumente
+  (`xargs`); v zsh se `$O` ne razbije in poročilo pokaže 0.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
