@@ -185,6 +185,11 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   **Skupaj 155 epizod, 6774 popravkov, vsi uporabljeni. Ostane 58
   epizod** (3 serije). Pri `--preveri` oznake podaj kot ločene argumente
   (`xargs`); v zsh se `$O` ne razbije in poročilo pokaže 0.
+- **28. 11.: deveta serija 20 epizod** (10 21 32 42 53 56 66 78 88 99
+  117 128 139 149 160 162 173 183 194 204). Povprečno 120 tisoč žetonov
+  (105–136 tisoč), skupaj 2,4 milijona. Med negotove premaknjen: 88
+  »PTSD« → »5S« (ugibanje). **Skupaj 175 epizod, 7830 popravkov, vsi
+  uporabljeni. Ostane 38 epizod** (2 seriji).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
