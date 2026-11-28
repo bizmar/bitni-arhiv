@@ -170,8 +170,13 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   (100–126 tisoč), skupaj 2,3 milijona, 20 vzporedno v okoli 3 min. Med
   negotove premaknjena: 40 »preenacija 3 GHz« → »pri 1,3 GHz« (dejstvo)
   in 122 »SP3« → »Shopi« (ugibanje). **Skupaj 115 epizod, 5032 popravkov,
-  vsi uporabljeni. Ostane 98 epizod** (okoli 5 serij). Lastnik nadaljuje
-  s »naslednjih 20«.
+  vsi uporabljeni. Ostane 98 epizod** (okoli 5 serij).
+- **28. 11.: sedma serija 20 epizod** (9 20 31 41 52 61 73 83 89 101
+  116 127 133 144 155 163 174 184 195 206). Povprečno 114 tisoč žetonov
+  (93–141 tisoč), skupaj 2,3 milijona. Popravki številk so bili vsi prave
+  napake prepoznave (npr. »2.13« → »2013«, »2000. 25« → CR2025), nobeden
+  ni premaknjen. **Skupaj 135 epizod, 5901 popravek, vsi uporabljeni.
+  Ostane 78 epizod** (4 serije). Lastnik nadaljuje s »naslednjih 20«.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
