@@ -196,6 +196,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   »118 giga« → »128 giga« (dejstvo). **Skupaj 195 epizod, 8650
   popravkov, vsi uporabljeni. Ostane 18 epizod** (zadnja serija).
   Ena 5-urna omejitev zadošča za okoli dve seriji po 20.
+- **29. 11.: enajsta, zadnja serija 18 epizod** (11 22 33 43 55 65 77
+  87 98 118 129 140 151 161 172 182 193 203). Povprečno 113 tisoč
+  žetonov (97–121 tisoč), skupaj 2,0 milijona. Med negotove
+  premaknjeni: 129 »iPhone 6/7«, »4S« → »SE« (5×, dejstvo po opombah)
+  in 77 »ASO« → »iOS 8« (ugibanje). **Popravki s podagenti so končani
+  za vseh 213 epizod (brez cryptoparty): 9300 popravkov, vsi
+  uporabljeni.** Ostane lastnikov pregled na `localhost:8001/popravki`
+  in negotova mesta po sluhu (`popravki-negotovo.json`).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
