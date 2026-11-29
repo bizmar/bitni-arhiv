@@ -190,6 +190,12 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   (105–136 tisoč), skupaj 2,4 milijona. Med negotove premaknjen: 88
   »PTSD« → »5S« (ugibanje). **Skupaj 175 epizod, 7830 popravkov, vsi
   uporabljeni. Ostane 38 epizod** (2 seriji).
+- **29. 11.: deseta serija 20 epizod** (6 16 27 34 44 64 76 86 97 108
+  109 119 130 141 152 171 181 188 198 209). Povprečno 116 tisoč žetonov
+  (94–160 tisoč), skupaj 2,3 milijona. Med negotove premaknjen: 76
+  »118 giga« → »128 giga« (dejstvo). **Skupaj 195 epizod, 8650
+  popravkov, vsi uporabljeni. Ostane 18 epizod** (zadnja serija).
+  Ena 5-urna omejitev zadošča za okoli dve seriji po 20.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
