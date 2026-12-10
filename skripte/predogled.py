@@ -78,6 +78,11 @@ class Streznik(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
+        # Zapisuje samo stran s tega strežnika: tuja spletna stran v istem
+        # brskalniku ne sme prepisati lastnikovih odločitev (CSRF).
+        izvor = self.headers.get("Origin") or ""
+        if not re.fullmatch(r"http://(localhost|127\.0\.0\.1)(:\d+)?", izvor):
+            return self._poslji(403)
         pot = self._odgovori()
         if not pot:
             return self._poslji(404)
