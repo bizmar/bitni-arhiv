@@ -234,8 +234,17 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   izmišljeno angleščino, velike dele izpustil (267 stavkov za celo
   epizodo). Avtor slovenske dodelave navaja za osnovni model 50 % WER v
   slovenščini (Common Voice). Dodelava `yuriyvnv/parakeet-tdt-0.6b-slovenian`
-  (11,6 % WER na branem govoru) potrebuje NeMo; ni preizkušena. Cohere
+  (11,6 % WER na branem govoru) je bila pretvorjena v MLX in preizkušena
+  na epizodah 7 in 100 (okoli 45× hitreje od realnega časa): piše
+  slovensko, a je večinoma bolj popačena od Whisperja in izpusti več
+  govora (epizoda 100: 13,7 tisoč besed proti 16,6 tisoč); le redko
+  ujame izraz bolje (»Air« namesto »R«). Kot drugo mnenje ni vredna
+  truda. Modeli, okolje in testni prepisi so pobrisani. Cohere
   Transcribe slovenščine ne podpira (14 jezikov).
+- **10. 12.: čiščenje.** Pobrisani arhivi modelov RSDO (`pc`,
+  `protoverb`; po potrebi so na CLARIN.SI), začasni `zvok.wav`,
+  predpomnilnik pip, vse od Parakeeta. Ostanejo Whisper large-v3, ECAPA
+  in glasovni vzorci.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -275,9 +284,8 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   sekund ne ujemata, ker je posnetek tak; od začetka teče usklajeno).
   Epizode: 55 57 59 63 64 66 68a 68b 70 72 74 76 78 79 81 83 85 87 88 90 93 95 97 99 100 102 104 107 109 110 112 114 115 117 119 121 123 125 127 129 131 133 135 137 139 140 (oznake datotek;
   zaznano s preverjanjem okvirjev MP3, 18. 11.).
-- Neuporabljeno, a shranjeno: arhiva modelov RSDO v
-  `~/.cache/bitni-prepisi/modeli/*.tar.zst` (možen dodaten »glasovalec« pri
-  `--dvomljivi`).
+- Arhiva modelov RSDO (prej `~/.cache/bitni-prepisi/modeli/*.tar.zst`)
+  sta bila 10. 12. pobrisana; po potrebi sta na CLARIN.SI.
 
 ## Sprejete odločitve
 
