@@ -453,9 +453,14 @@ YouTubovi dokumentaciji; niso bila preverjena.
    varno doda v aplikacijo, z zvokom prek R2 in brez `itunes:new-feed-url`
    na domeno; preveriti tudi v validatorju.
 2. Objava prepisov na stran: čaka na lastnika in Nejca (obveščanje gostov
-   verjetno ne). Prepisi se medtem izboljšujejo v seji na Macu (popravki s
-   podagenti, govorci po stavkih). Ko bo odobreno: odstraniti zaporo v
-   `zgradi_stran.py` (`--prepisi` brez `--izhod`), prepise dodati v git.
+   verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
+   epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
+   ponavljajočih se napak). Ročni pregled vseh je za lastnika preobsežen;
+   samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
+   Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
+   `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
+   Ko bo objava odobrena: odstraniti zaporo v `zgradi_stran.py`
+   (`--prepisi` brez `--izhod`), prepise dodati v git.
 3. December z Nejcem: koraki 7–9 (navodila v načrtu selitve). Pred
    preklopom domene vprašati Fireside podporo o preusmeritvi po odpovedi.
 4. Po selitvi: predavanji CryptoParty lahko v `izpusti_v_feedu`; nova
