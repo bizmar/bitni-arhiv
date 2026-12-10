@@ -219,7 +219,15 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   le svojo epizodo (npr. »za ston« 120×, »nec« 96×, »mac os« 51×,
   »vzdelkom« 48×). Nekatere so odvisne od obdobja (»mac os« → »macOS«
   šele od 2016, »OS 10« je lahko iOS 10), zato vsako pojavitev potrdi
-  podagent v sobesedilu.
+  podagent v sobesedilu. **Narejeno:** `skripte/prepisi_slovar.py`
+  (`--pripravi` → 2069 mest v 12 kosih, `prepisi-preizkus/slovar/`;
+  podagenti Sonnet high po `skripte/slovar_navodila.md`, okoli 107 tisoč
+  žetonov na kos; `--uporabi` doda potrjene na konec `popravki.json` z
+  `"vir": "slovar"`, ponovni zagon jih najprej odstrani). Potrjenih 1575,
+  zavrnjenih 494 (npr. »kino« je večinoma pravi kino, »koda« beseda,
+  »serija« TV-serija, »Marko« voditelj, »Mac OS« pred 2016), uporabljenih
+  1563 (12 prekrivajočih se mest preskočenih) + 2 ročna (`"vir":
+  "pregled"`). Skupaj 10865 popravkov, vsi uporabljeni.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
