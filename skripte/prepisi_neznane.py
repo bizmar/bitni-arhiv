@@ -18,6 +18,13 @@ kandidati za napake (npr. »vzdelkom«). Večina pa je pogovornih besed
   --stran    stran za lastnikov pregled predlogov (/neznane v predogledu,
              prepisi-preizkus/splet/neznane.html; odločitve shrani
              predogled.py v prepisi-preizkus/neznane/lastnik.json).
+  --uporabi  potrjene zamenjave doda na konec delo/<oznaka>/popravki.json
+             (»vir«: »neznane«; prej dodane najprej odstrani). Upošteva
+             lastnik.json (po mestih) in rocno.json (po besedah:
+             {"beseda": {"novo": "…"}} ali {"beseda": {"ne": true}}).
+             Srednje gotove zamenjave, ki besedo le odrežejo (»fulni« →
+             »ful«), izpusti. Ker se išče po končnih prepisih, mora teči
+             po prepisi_slovar.py --uporabi (ob ponovnem slovarju znova).
 
 Slovarji (niso v gitu): ~/.cache/bitni-prepisi/slovarji/ (sl_SI iz
 ~/Library/Spelling oz. LibreOffice, en_US in en_GB iz LibreOffice
@@ -140,7 +147,8 @@ def pripravi(od, do, vzorec, kos):
     vhod = [{"beseda": x["beseda"], "epizod": x["epizod"], "mesta": mesta[x["beseda"]]}
             for x in sorted(izbor, key=lambda x: x["beseda"])]
     for f in glob.glob(os.path.join(MAPA, predpona + "*.json")):
-        os.remove(f)
+        if vzorec or re.fullmatch(r"vhod-\d+\.json", os.path.basename(f)):
+            os.remove(f)
     kosi = [vhod[i:i + kos] for i in range(0, len(vhod), kos)]
     for i, k in enumerate(kosi, 1):
         P.pisi_json(os.path.join(MAPA, f"{predpona}{i:02d}.json"), k)
@@ -204,6 +212,79 @@ def stran(predpona):
     with open(pot, "w", encoding="utf-8") as f:
         f.write(STRAN.replace("{vsebina}", vsebina).replace("{st}", str(len(pred))).replace("{besed}", str(len(skupine))))
     print(f"{len(pred)} predlogov ({len(skupine)} besed) → {pot}")
+
+
+def uporabi():
+    from prepisi_slovar import razsiri
+    lastnik = P.beri_json(os.path.join(MAPA, "lastnik.json")) if os.path.exists(os.path.join(MAPA, "lastnik.json")) else {}
+    rocno = P.beri_json(os.path.join(MAPA, "rocno.json")) if os.path.exists(os.path.join(MAPA, "rocno.json")) else {}
+    vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, "vhod-*.json"))) for x in P.beri_json(f)}
+    odgovori = {}
+    for f in sorted(glob.glob(os.path.join(MAPA, "odgovor-*.json"))):
+        odgovori.update(P.beri_json(f))
+    print(f"besed z odgovorom {len(odgovori)} od {len(vhod)}")
+    # (oznaka, z, začetek, najdeno, novo, gotovost, razlog)
+    zamenjave, izpuscenih = [], Counter()
+    for b, x in vhod.items():
+        r = odgovori.get(b, {})
+        for m in x["mesta"]:
+            novo = got = None
+            raz = r.get("razlog", "")
+            if r.get("odlocitev") == "napaka" and r.get("novo"):
+                novo, got = r["novo"], r.get("gotovost", "srednja")
+            elif r.get("odlocitev") == "odvisno":
+                y = (r.get("mesta") or {}).get(m["id"], {})
+                if y.get("ok") and y.get("novo"):
+                    novo, got, raz = y["novo"], y.get("gotovost", r.get("gotovost", "srednja")), y.get("razlog") or raz
+            if b in rocno:
+                novo, got, raz = (None, None, raz) if rocno[b].get("ne") else (rocno[b]["novo"], "visoka", "lastnik")
+            if m["id"] in lastnik:
+                novo, got, raz = (None, None, raz) if lastnik[m["id"]].get("ne") else (lastnik[m["id"]]["novo"], "visoka", "lastnik")
+            if not novo:
+                continue
+            novo = s_veliko(m["najdeno"], novo)
+            if novo == m["najdeno"]:
+                continue
+            if got != "visoka" and raz != "lastnik" and len(novo) < len(m["najdeno"]) \
+                    and m["najdeno"].lower().startswith(novo.lower()) and " " not in novo:
+                izpuscenih["odrezano"] += 1
+                continue
+            o, z, zac = m["id"].split("@")
+            zamenjave.append((o, z, int(zac), m["najdeno"], novo, got, raz or "neznana beseda"))
+    po_epizodah = defaultdict(list)
+    for zm in zamenjave:
+        po_epizodah[zm[0]].append(zm)
+    dodanih = 0
+    for o in sorted({os.path.basename(f)[:-5] for f in glob.glob(os.path.join(P.KOREN, "prepisi", "*.json"))}):
+        pot = os.path.join(P.DELO, o, "popravki.json")
+        if not os.path.exists(pot) and o not in po_epizodah:
+            continue
+        popravki = [p for p in (P.beri_json(pot) if os.path.exists(pot) else []) if p.get("vir") != "neznane"]
+        odstavki = {str(od_["z"]): od_ for od_ in P.beri_json(os.path.join(P.KOREN, "prepisi", f"{o}.json"))["odstavki"]}
+        nova = []
+        po_odstavkih = defaultdict(list)
+        for zm in po_epizodah.get(o, []):
+            po_odstavkih[zm[1]].append(zm)
+        for z, sez in po_odstavkih.items():
+            t, zamik = odstavki[z]["t"], 0
+            for _, _, zac, najdeno, novo, got, raz in sorted(sez, key=lambda x: x[2]):
+                a = zac + zamik
+                if t[a:a + len(najdeno)] != najdeno:
+                    izpuscenih["neujemanje"] += 1
+                    continue
+                rz = razsiri(t, a, najdeno, novo)
+                if not rz:
+                    izpuscenih["ni enolično"] += 1
+                    continue
+                staro, novo_ = rz
+                t = t.replace(staro, novo_, 1)
+                zamik += len(novo) - len(najdeno)
+                nova.append({"z": odstavki[z]["z"], "staro": staro, "novo": novo_, "razlog": raz,
+                             "gotovost": got, "vir": "neznane"})
+        if nova or os.path.exists(pot):
+            P.pisi_json(pot, popravki + nova)
+        dodanih += len(nova)
+    print(f"dodanih {dodanih} popravkov (vir neznane); izpuščenih {dict(izpuscenih)}")
 
 
 STRAN = """<!doctype html><html lang=sl><meta charset=utf-8>
@@ -316,7 +397,10 @@ def main():
     ap.add_argument("--kos", type=int, default=100)
     ap.add_argument("--stran", nargs="?", const="00-", metavar="PREDPONA",
                     help="stran za pregled predlogov (privzeto preizkus 00-, za vse: '')")
+    ap.add_argument("--uporabi", action="store_true")
     a = ap.parse_args()
+    if a.uporabi:
+        uporabi()
     if a.stran is not None:
         stran(a.stran)
     if a.seznam:

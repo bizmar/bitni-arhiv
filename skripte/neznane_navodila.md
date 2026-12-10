@@ -67,6 +67,9 @@ where SUFFIX is the input name without `vhod-` (e.g. `vhod-00-01` →
 `gotovost`: "visoka" or "srednja". `razlog`: a few words (for napaka,
 odvisno, nejasno).
 
+Helper scripts or temporary files: put them in a folder named after your
+input (e.g. `/tmp/<NAME>/`); other agents run in parallel.
+
 Check before finishing with a short Python script: the output parses as JSON,
 has one entry per input word, and every `odvisno` lists all ids of that word.
 Reply in Slovenian with counts per decision and the 10 most notable
