@@ -15,6 +15,9 @@ kandidati za napake (npr. »vzdelkom«). Večina pa je pogovornih besed
              (prepisi-preizkus/neznane/vhod-NN.json; z --vzorec N preizkusni
              vhod-00-NN.json). Podagenti po skripte/neznane_navodila.md
              zapišejo odgovor-<isto ime>.json.
+  --stran    stran za lastnikov pregled predlogov (/neznane v predogledu,
+             prepisi-preizkus/splet/neznane.html; odločitve shrani
+             predogled.py v prepisi-preizkus/neznane/lastnik.json).
 
 Slovarji (niso v gitu): ~/.cache/bitni-prepisi/slovarji/ (sl_SI iz
 ~/Library/Spelling oz. LibreOffice, en_US in en_GB iz LibreOffice
@@ -144,6 +147,165 @@ def pripravi(od, do, vzorec, kos):
     print(f"{len(vhod)} besed, {sum(len(x['mesta']) for x in vhod)} mest, {len(kosi)} kosov ({predpona}NN.json)")
 
 
+def predlogi(predpona):
+    """Predlagane zamenjave iz odgovorov: [(beseda, odgovor, mesto, novo, gotovost, razlog)]."""
+    vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, f"vhod-{predpona}*.json")))
+            for x in P.beri_json(f)}
+    izhod = []
+    for f in sorted(glob.glob(os.path.join(MAPA, f"odgovor-{predpona}*.json"))):
+        for b, r in P.beri_json(f).items():
+            mesta = {m["id"]: m for m in vhod[b]["mesta"]}
+            if r.get("odlocitev") == "napaka" and r.get("novo"):
+                for m in mesta.values():
+                    izhod.append((b, r, m, r["novo"], r.get("gotovost", "srednja"), r.get("razlog", "")))
+            elif r.get("odlocitev") == "odvisno":
+                for i, x in (r.get("mesta") or {}).items():
+                    if x.get("ok") and x.get("novo") and i in mesta:
+                        izhod.append((b, r, mesta[i], x["novo"], x.get("gotovost", r.get("gotovost", "srednja")),
+                                      x.get("razlog") or r.get("razlog", "")))
+    return izhod
+
+
+def s_veliko(najdeno, novo):
+    """Velika začetnica kot v najdenem."""
+    return novo[:1].upper() + novo[1:] if najdeno[:1].isupper() and novo[:1].islower() else novo
+
+
+def stran(predpona):
+    """Stran za lastnikov pregled predlogov: prepisi-preizkus/splet/neznane.html."""
+    esc = html.escape
+    pred = predlogi(predpona)
+    odstavki = {}
+    for o in {m["id"].split("@")[0] for _, _, m, *_ in pred}:
+        odstavki[o] = {str(od_["z"]): od_ for od_ in P.beri_json(os.path.join(P.KOREN, "prepisi", f"{o}.json"))["odstavki"]}
+    skupine = defaultdict(list)
+    for b, r, m, novo, got, raz in pred:
+        skupine[b].append((m, novo, got, raz))
+    vrstice = {"srednja": [], "visoka": []}
+    for b in sorted(skupine, key=lambda b: (not any(g != "visoka" for _, _, g, _ in skupine[b]), b)):
+        sk = skupine[b]
+        kam = "srednja" if any(g != "visoka" for _, _, g, _ in sk) else "visoka"
+        vr = [f'<tr class=beseda><th colspan=3>{esc(b)} <span class=raz>{esc(sk[0][3])}</span>'
+              f' <button type=button class=vse title="Zavrni vse pri tej besedi">✗ vse</button></th></tr>']
+        for m, novo, got, raz in sk:
+            o, z, zac = m["id"].split("@")
+            od_ = odstavki[o][z]
+            cas_ = float(z) + (float(od_["k"]) - float(z)) * int(zac) / max(1, len(od_["t"]))
+            pred_, _, po = m["sobesedilo"].partition("⟦" + m["najdeno"] + "⟧")
+            vr.append(f'<tr class="{"srednja" if got != "visoka" else ""}" data-k="{esc(m["id"])}" data-zvok="/audio/{esc(o)}.mp3">'
+                      f'<td><button type=button class=igraj data-t="{cas_:.1f}" title="Poslušaj">▶</button> {esc(o)}</td>'
+                      f'<td>{esc(pred_)}<del>{esc(m["najdeno"])}</del> → <ins>{esc(s_veliko(m["najdeno"], novo))}</ins>{esc(po)}</td>'
+                      f'<td class=odl><button type=button class=ne title="Napačen popravek, pusti izvirnik">✗</button>'
+                      f' <input class=drugo placeholder="pravilno je …"></td></tr>')
+        vrstice[kam] += vr
+    vsebina = "".join(f'<h2>{naslov} ({sum(1 for v in vrstice[k] if "data-k" in v)} mest)</h2><table>{"".join(vrstice[k])}</table>'
+                      for k, naslov in (("srednja", "Srednje gotovi"), ("visoka", "Visoko gotovi")) if vrstice[k])
+    pot = os.path.join(P.PREIZKUS, "splet", "neznane.html")
+    with open(pot, "w", encoding="utf-8") as f:
+        f.write(STRAN.replace("{vsebina}", vsebina).replace("{st}", str(len(pred))).replace("{besed}", str(len(skupine))))
+    print(f"{len(pred)} predlogov ({len(skupine)} besed) → {pot}")
+
+
+STRAN = """<!doctype html><html lang=sl><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Neznane besede: pregled</title>
+<style>
+body{font:16px/1.5 -apple-system,system-ui,sans-serif;max-width:68rem;margin:2rem auto;padding:0 1rem;color:#222;background:#fff}
+h1{color:#0e8ef0} h2{border-top:1px solid #ddd;padding-top:1rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem} td,th{padding:.3rem .4rem;border-bottom:1px solid #eee;vertical-align:top;text-align:left}
+td:first-child{white-space:nowrap} del{color:#b33} ins{color:#171;text-decoration:none;font-weight:600}
+tr.beseda th{padding-top:1rem;font-size:1rem} .raz{color:#777;font-size:.8rem;font-weight:normal} td.odl{white-space:nowrap;width:14rem}
+tr.srednja{background:#fff6d6} tr.zavrnjen ins,tr.drugace ins{text-decoration:line-through;color:#999}
+tr.zavrnjen button.ne{background:#c33;color:#fff;border-color:#c33}
+button{font:inherit;border:1px solid #bbb;background:#f4f4f4;border-radius:4px;padding:0 .5rem;cursor:pointer}
+button.vse{font-size:.75rem} input{font:inherit;font-size:.85rem;padding:.1rem .3rem;border:1px solid #ccc;border-radius:3px;width:10rem}
+#stanje{font-size:.85rem;color:#171}
+button.igraj{padding:0 .35rem;font-size:.75rem;color:#0e8ef0} button.igraj.zdaj{background:#0e8ef0;color:#fff;border-color:#0e8ef0}
+#predvajalnik{position:sticky;top:0;z-index:5;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+  background:#f4f9ff;border:1px solid #cfe3fb;border-radius:6px;padding:.4rem .6rem;margin:1rem 0;font-size:.85rem}
+#predvajalnik audio{flex:1;min-width:14rem;height:2rem}
+@media (prefers-color-scheme:dark){body{background:#14171c;color:#ddd} td,th{border-color:#2a2f37}
+tr.srednja{background:#3a3418} del{color:#f88} ins{color:#7d7} #stanje{color:#7d7}
+button{background:#252a31;color:#ddd;border-color:#444} input{background:#1c2026;color:#ddd;border-color:#444}
+#predvajalnik{background:#18222e;border-color:#2b4460} button.igraj{color:#6bb6ff}}
+</style>
+<h1>Neznane besede: preizkus</h1>
+<p>Podagenti so v vzorcu 300 besed, ki jih ni v slovarju, predlagali {st} popravkov ({besed} besed).
+Pogovorne besede so pustili. Prepisi se še niso spremenili. <span id=stanje></span></p>
+<ul>
+<li>Nič ne naredi, če je prav. <b>✗</b> = napačen, ostane izvirnik (<b>✗ vse</b> za celo besedo).
+Če je pravilno nekaj tretjega, vpiši v polje »pravilno je …«.</li>
+<li><b>▶</b> predvaja okoli 3 s pred mestom (čas je ocenjen, lahko je nekaj sekund zamika). Esc ustavi, ⟲ ponovi.</li>
+<li>Rumeno = srednje gotovo. Vse se shrani samo od sebe (<code>prepisi-preizkus/neznane/lastnik.json</code>).</li>
+</ul>
+<div id=predvajalnik><span class=kje>Klikni ▶ ob mestu.</span>
+<button type=button id=znova title="Še enkrat od istega mesta">⟲</button>
+<button type=button id=nazaj title="5 s nazaj">−5 s</button>
+<audio id=zvok controls preload=none></audio></div>
+{vsebina}
+<script>
+(function () {
+  var zvok = document.getElementById("zvok"), kje = document.querySelector("#predvajalnik .kje"), zadnji = null, gumb = null;
+  var stanje = document.getElementById("stanje"), cakam = null;
+  function skoci(t) {
+    var naprej = function () { zvok.currentTime = t; zvok.play(); };
+    if (zvok.readyState >= 1) naprej(); else zvok.addEventListener("loadedmetadata", naprej, {once: true});
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("button.igraj");
+    if (!b) return;
+    var tr = b.closest("tr"), src = tr.dataset.zvok, t = Math.max(0, parseFloat(b.dataset.t) - 3);
+    if (gumb) gumb.classList.remove("zdaj");
+    gumb = b; b.classList.add("zdaj"); zadnji = t;
+    kje.textContent = tr.querySelector("td").textContent.replace("▶", "").trim();
+    if (zvok.getAttribute("src") !== src) { zvok.setAttribute("src", src); zvok.load(); }
+    skoci(t);
+  });
+  document.getElementById("znova").onclick = function () { if (zadnji !== null) skoci(zadnji); };
+  document.getElementById("nazaj").onclick = function () { zvok.currentTime = Math.max(0, zvok.currentTime - 5); };
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") zvok.pause(); });
+  function zberi() {
+    var s = {};
+    document.querySelectorAll("tr[data-k]").forEach(function (tr) {
+      var ne = tr.classList.contains("zavrnjen"), dr = tr.querySelector(".drugo").value.trim();
+      tr.classList.toggle("drugace", !!dr && !ne);
+      if (ne) s[tr.dataset.k] = {ne: true}; else if (dr) s[tr.dataset.k] = {novo: dr};
+    });
+    return s;
+  }
+  function shrani() {
+    clearTimeout(cakam); stanje.textContent = "…";
+    cakam = setTimeout(function () {
+      fetch("/odgovori/_neznane", {method: "POST", body: JSON.stringify(zberi())})
+        .then(function (r) { stanje.textContent = r.ok ? "shranjeno" : "napaka pri shranjevanju"; })
+        .catch(function () { stanje.textContent = "napaka: strežnik predogleda ne teče"; });
+    }, 500);
+  }
+  document.querySelectorAll("button.ne").forEach(function (b) { b.onclick = function () { b.closest("tr").classList.toggle("zavrnjen"); shrani(); }; });
+  document.querySelectorAll("button.vse").forEach(function (b) {
+    b.onclick = function () {
+      var tr = b.closest("tr").nextElementSibling, vrste = [];
+      while (tr && tr.dataset.k) { vrste.push(tr); tr = tr.nextElementSibling; }
+      var vse = vrste.every(function (t) { return t.classList.contains("zavrnjen"); });
+      vrste.forEach(function (t) { t.classList.toggle("zavrnjen", !vse); });
+      shrani();
+    };
+  });
+  document.addEventListener("input", shrani);
+  fetch("/odgovori/_neznane").then(function (r) { return r.json(); }).then(function (s) {
+    document.querySelectorAll("tr[data-k]").forEach(function (tr) {
+      var x = s[tr.dataset.k];
+      if (!x) return;
+      if (x.ne) tr.classList.add("zavrnjen");
+      if (x.novo) { tr.querySelector(".drugo").value = x.novo; tr.classList.add("drugace"); }
+    });
+  }).catch(function () {});
+})();
+</script>
+</html>
+"""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seznam", action="store_true")
@@ -152,7 +314,11 @@ def main():
     ap.add_argument("--do", type=int, default=19)
     ap.add_argument("--vzorec", type=int, default=0)
     ap.add_argument("--kos", type=int, default=100)
+    ap.add_argument("--stran", nargs="?", const="00-", metavar="PREDPONA",
+                    help="stran za pregled predlogov (privzeto preizkus 00-, za vse: '')")
     a = ap.parse_args()
+    if a.stran is not None:
+        stran(a.stran)
     if a.seznam:
         seznam()
     if a.pripravi:

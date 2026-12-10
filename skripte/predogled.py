@@ -55,8 +55,12 @@ class Streznik(http.server.SimpleHTTPRequestHandler):
     # Odgovori lastnika na poročilo o popravkih prepisov (/popravki):
     # GET in POST /odgovori/<oznaka> bere in piše
     # prepisi-preizkus/delo/<oznaka>/popravki-lastnik.json. Samo lokalno.
+    # /odgovori/_neznane: pregled neznanih besed (/neznane) v
+    # prepisi-preizkus/neznane/lastnik.json.
     def _odgovori(self):
         m = re.fullmatch(r"/odgovori/([\w-]+)", self.path)
+        if m and m.group(1) == "_neznane":
+            return os.path.join(KOREN, "prepisi-preizkus", "neznane", "lastnik.json")
         delo = os.path.join(KOREN, "prepisi-preizkus", "delo")
         if not m or not os.path.isdir(os.path.join(delo, m.group(1))):
             return None
