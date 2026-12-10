@@ -36,7 +36,7 @@
 .prepis p.g1 b { color: var(--oranzna); }
 .prepis p.g2 b { color: #FFFFFF; }
 .prepis p.g3 b { color: var(--lebdenje); }
-.prepis p.zdaj { background: var(--kartica); box-shadow: inset 3px 0 0 var(--oranzna); }
+.prepis p.zdaj { background: var(--kartica); }
 .prepis p.dvom .t { color: var(--tiho); }
 .prepis mark, .prepisi-zadetki mark { background: var(--lebdenje); color: var(--ozadje); border-radius: 2px; }
 @media (max-width: 600px) {
@@ -48,7 +48,7 @@
 .prepisi-zadetki h2 { font-size: 22px; margin-bottom: 4px; }
 .prepisi-zadetki > ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 14px; }
 .prepisi-zadetki .naslov { font-weight: 600; }
-.prepisi-zadetki ul { list-style: none; padding: 0 0 0 12px; margin: 4px 0 0; border-left: 2px solid var(--crta); }
+.prepisi-zadetki ul { list-style: none; padding: 6px 12px; margin: 6px 0 0; background: var(--kartica); border-radius: 10px; }
 .prepisi-zadetki ul li { margin: 4px 0; font-size: 15px; }
 .prepisi-zadetki ul a { color: var(--besedilo); text-decoration: none; }
 .prepisi-zadetki ul a:hover { color: var(--lebdenje); }
