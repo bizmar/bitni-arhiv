@@ -228,6 +228,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   »serija« TV-serija, »Marko« voditelj, »Mac OS« pred 2016), uporabljenih
   1563 (12 prekrivajočih se mest preskočenih) + 2 ročna (`"vir":
   "pregled"`). Skupaj 10865 popravkov, vsi uporabljeni.
+- **10. 12.: preizkus Parakeet (NVIDIA parakeet-tdt-0.6b-v3, parakeet-mlx,
+  okolje `~/.cache/bitni-prepisi/.venv-parakeet`) ni uporaben.** Jezik
+  ugiba sam in je na epizodi 7 slovenski govor večinoma spremenil v
+  izmišljeno angleščino, velike dele izpustil (267 stavkov za celo
+  epizodo). Avtor slovenske dodelave navaja za osnovni model 50 % WER v
+  slovenščini (Common Voice). Dodelava `yuriyvnv/parakeet-tdt-0.6b-slovenian`
+  (11,6 % WER na branem govoru) potrebuje NeMo; ni preizkušena. Cohere
+  Transcribe slovenščine ne podpira (14 jezikov).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
