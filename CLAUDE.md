@@ -204,6 +204,22 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   za vseh 213 epizod (brez cryptoparty): 9300 popravkov, vsi
   uporabljeni.** Ostane lastnikov pregled na `localhost:8001/popravki`
   in negotova mesta po sluhu (`popravki-negotovo.json`).
+- **10. 12.: preizkus samodejnega »ušesa« ni uspel.** Ideja: Whisper na
+  zvoku presodi, ali je popravek bolj verjeten od izvirnika (prisiljeno
+  dekodiranje, tudi z namigom obeh različic) ali ga ob namigu sam zapiše.
+  Na 5 epizodah (205 popravkov) ne loči pravih popravkov od napačnih:
+  Whisper vztraja pri svojem zapisu (»Feedly«, »Reader«, »iOS 7« ocenjeni
+  kot slabši), časi stavkov so ponekod zamaknjeni za stavek. Vabe
+  (namerno napačni popravki) je sicer zavrnil vse. Skripta je
+  odstranjena; ne ponavljati. Lastnik v 3 pregledanih epizodah (205
+  popravkov) ni zavrnil nobenega, zato je natančnost popravkov visoka.
+- **10. 12.: ponavljajoče se napake med epizodami.** 317 preslikav
+  (staro → novo) se pojavi v vsaj 2 epizodah; stari zapisi so v končnih
+  prepisih ostali še 2119-krat (159 preslikav), ker je podagent popravil
+  le svojo epizodo (npr. »za ston« 120×, »nec« 96×, »mac os« 51×,
+  »vzdelkom« 48×). Nekatere so odvisne od obdobja (»mac os« → »macOS«
+  šele od 2016, »OS 10« je lahko iOS 10), zato vsako pojavitev potrdi
+  podagent v sobesedilu.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
