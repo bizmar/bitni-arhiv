@@ -447,6 +447,28 @@ na YouTubu s preneseno vsebino opisov, poglavij (časi v opisu) in prepisov
 Dejstva o uvozu iz RSS in omejitvah API-ja pred izvedbo preveriti v
 YouTubovi dokumentaciji; niso bila preverjena.
 
+## Seja, ki dela stran: stanje 10. 12. 2026
+
+- Prepis na strani: oranžen gumb »Strojni prepis« (vsi vogali kot gumb
+  Prenesi), opozorilo »Lahko vsebuje napake, za točen citat poslušaj.« izhaja
+  iz gumba, vrstica »Klik na čas …« pod njim, privzeto odprt. Odstavek, ki
+  se predvaja: samo svetlejše ozadje (lastnik izbral predlog A; brez proge na
+  levi, ki deluje »AI-generirano«; nikjer ne uporabljati levih prog).
+- Seznami: številka epizode je povezava; epizode brez številke imajo tri
+  črtice po meri števk (`.st.brez`).
+- Varnostni pregled 10. 12.: ključev in zasebnih e-naslovov ni v drevesu ne
+  v zgodovini. Popravljeno: `predogled.py` zapis sprejme samo z Origin
+  localhost (CSRF). Priporočeno lastniku: deaktivirati povabilo v Slack (v
+  zgodovini gita), preveriti, da je tabela Google »WWDC 2017« samo za ogled;
+  ob preklopu domene zvok streči prek domene, vklopiti opozorilo o stroških.
+- Stop hook oblačnega okolja (`~/.claude/stop-hook-git-check.sh`, ustvari se
+  ob vsakem zagonu) javlja lažne alarme: lastnikove podpisane commite s Maca
+  označi kot »Unverified«, ker naslov ni Claudov. Ne prepisovati zgodovine;
+  preveriti `gh api repos/bizmar/bitni-arhiv/commits/<sha>` (verification)
+  in odgovoriti z eno vrstico. Tudi »unpushed commit« je pogosto zastarel:
+  primerjaj `git rev-parse HEAD` z `git ls-remote origin main`. Lastnik je
+  dobil besedilo za /feedback.
+
 ## Naslednji koraki (stanje 19. 11. 2026)
 
 1. Preizkusni feed za aplikacije (korak 6): feed, ki ga lastnik lahko
