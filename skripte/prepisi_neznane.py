@@ -25,6 +25,11 @@ kandidati za napake (npr. »vzdelkom«). Večina pa je pogovornih besed
              Srednje gotove zamenjave, ki besedo le odrežejo (»fulni« →
              »ful«), izpusti. Ker se išče po končnih prepisih, mora teči
              po prepisi_slovar.py --uporabi (ob ponovnem slovarju znova).
+             Mesta so odmiki v prepisih BREZ teh popravkov: za ponovni zagon
+             (npr. po lastnikovem pregledu) najprej odstrani »vir«: »neznane«
+             iz popravki.json, izvozi, nato --uporabi in znova izvozi.
+  --zavrnjene stran /neznane-zavrnjene: moje zavrnitve predlogov (rocno.json)
+             z gumbom »podagent ima prav« (lastnik-zavrnjene.json).
 
 Slovarji (niso v gitu): ~/.cache/bitni-prepisi/slovarji/ (sl_SI iz
 ~/Library/Spelling oz. LibreOffice, en_US in en_GB iz LibreOffice
@@ -179,10 +184,15 @@ def s_veliko(najdeno, novo):
     return novo[:1].upper() + novo[1:] if najdeno[:1].isupper() and novo[:1].islower() else novo
 
 
-def stran(predpona):
-    """Stran za lastnikov pregled predlogov: prepisi-preizkus/splet/neznane.html."""
+def stran(predpona, vzorec=0):
+    """Stran za lastnikov pregled predlogov: prepisi-preizkus/splet/neznane.html
+    (z vzorec > 0 naključni vzorec toliko mest)."""
+    import random
     esc = html.escape
     pred = predlogi(predpona)
+    if vzorec and len(pred) > vzorec:
+        random.seed(11)
+        pred = random.sample(pred, vzorec)
     odstavki = {}
     for o in {m["id"].split("@")[0] for _, _, m, *_ in pred}:
         odstavki[o] = {str(od_["z"]): od_ for od_ in P.beri_json(os.path.join(P.KOREN, "prepisi", f"{o}.json"))["odstavki"]}
@@ -350,7 +360,7 @@ def stran_zavrnjene():
             st += 1
     stran_ = (STRAN.replace("Neznane besede: preizkus", "Neznane besede: moje zavrnitve")
               .replace("/odgovori/_neznane", "/odgovori/_neznane_zavrnjene"))
-    a = stran_.index("<p>Podagenti"); b_ = stran_.index("<div id=predvajalnik>")
+    a = stran_.index("<p>", stran_.index("</h1>")); b_ = stran_.index("<div id=predvajalnik>")
     uvod = ("<p>Tu so mesta, kjer sem predlog podagenta zavrnil ali spremenil (" + str(st) + " mest). "
             "Zdaj ostanejo po moji odločitvi. Če ima podagent prav, klikni ✓; shrani se samo "
             "(<code>prepisi-preizkus/neznane/lastnik-zavrnjene.json</code>). <span id=stanje></span></p>"
@@ -406,7 +416,7 @@ button{background:#252a31;color:#ddd;border-color:#444} input{background:#1c2026
 #predvajalnik{background:#18222e;border-color:#2b4460} button.igraj{color:#6bb6ff}}
 </style>
 <h1>Neznane besede: preizkus</h1>
-<p>Podagenti so v vzorcu 300 besed, ki jih ni v slovarju, predlagali {st} popravkov ({besed} besed).
+<p>Naključni vzorec {st} popravkov ({besed} besed) besed, ki jih ni v slovarju.
 Pogovorne besede so pustili. Prepisi se še niso spremenili. <span id=stanje></span></p>
 <ul>
 <li>Nič ne naredi, če je prav. <b>✗</b> = napačen, ostane izvirnik (<b>✗ vse</b> za celo besedo).
@@ -500,7 +510,7 @@ def main():
     if a.zavrnjene:
         stran_zavrnjene()
     if a.stran is not None:
-        stran(a.stran)
+        stran(a.stran, a.vzorec)
     if a.seznam:
         seznam()
     if a.pripravi:

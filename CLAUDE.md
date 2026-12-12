@@ -245,6 +245,28 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   `protoverb`; po potrebi so na CLARIN.SI), začasni `zvok.wav`,
   predpomnilnik pip, vse od Parakeeta. Ostanejo Whisper large-v3, ECAPA
   in glasovni vzorci.
+- **10.–12. 12.: neznane besede** (`skripte/prepisi_neznane.py`, navodila
+  `skripte/neznane_navodila.md`). Besede, ki jih ni v nobenem slovarju
+  (hunspell: sl_SI, en_US, en_GB v `~/.cache/bitni-prepisi/slovarji/`, ni v
+  gitu) in niso pravilni zapisi iz popravkov ali opomb: 51.630 besed. Obdelane
+  besede, ki se pojavijo v 2–19 epizodah (10.752 besed, 47 tisoč mest);
+  podagent Sonnet high odloči po besedi (domača / pravilna / napaka → X /
+  odvisno od mesta / nejasno), 108 kosov po 100 besed, okoli 140 tisoč
+  žetonov na kos (skupaj okoli 15 milijonov, 5 oken, okoli 30 % tedenske
+  porabe na Pro). Preizkus na 300 besedah: lastnik ni zavrnil nobenega od 225
+  predlogov (3 drugače). Pogovorne besede (glih, zihar, tazga, narjen …)
+  ostanejo, kot so izgovorjene. **Uporabljenih 8064 popravkov** (`"vir":
+  "neznane"`); srednje gotove zamenjave, ki besedo le odrežejo, izpuščene
+  (137). Moje zavrnitve in prepisi predlogov so v
+  `prepisi-preizkus/neznane/rocno.json` (npr. »rečimo«, »čimprej« sta prava
+  besede; »stavitve« → »nastavitve« bi dal »na nastavitve«; Alanov vzdevek je
+  »areneran«). Za lastnika: `localhost:8001/neznane` (naključni vzorec 200
+  popravkov, ✗ zavrne) in `localhost:8001/neznane-zavrnjene` (143 mest mojih
+  zavrnitev, ✓ »podagent ima prav«). Po pregledu: odstrani `"vir": "neznane"`,
+  izvozi, `--uporabi`, izvozi (mesta so odmiki v prepisih brez teh popravkov).
+  Skupaj zdaj 18.929 popravkov, vsi uporabljeni. Ostane: enkratne neznane
+  besede (40 tisoč, večinoma popačene) in napake čez dve besedi
+  (»samo dejno« → samodejno), ki jih ta postopek ne zna.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -477,7 +499,8 @@ YouTubovi dokumentaciji; niso bila preverjena.
 2. Objava prepisov na stran: čaka na lastnika in Nejca (obveščanje gostov
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
-   ponavljajočih se napak). Ročni pregled vseh je za lastnika preobsežen;
+   ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
+   (skupaj 18.929), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
