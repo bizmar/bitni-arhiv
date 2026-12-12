@@ -264,6 +264,13 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   popravkov, ✗ zavrne) in `localhost:8001/neznane-zavrnjene` (143 mest mojih
   zavrnitev, ✓ »podagent ima prav«). Po pregledu: odstrani `"vir": "neznane"`,
   izvozi, `--uporabi`, izvozi (mesta so odmiki v prepisih brez teh popravkov).
+  **12. 12. lastnik pregledal `/neznane-zavrnjene`:** potrdil predloge
+  podagentov (`lastnik-zavrnjene.json`), razen dveh, kjer sta narobe oba:
+  »ena z medboljših« → »ena izmed najboljših« in »po ševnica 118« →
+  »poševnica 118« (vse pojavitve; popravek čez dve besedi, opombe v
+  `prepisi-preizkus/neznane/lastnik-opombe.md`). Še ni uporabljeno:
+  nadaljevanje naslednji teden (odstrani `vir` neznane, izvozi, `--uporabi`
+  z obema ročnima popravkoma, izvozi, `--preveri`).
   Skupaj zdaj 18.929 popravkov, vsi uporabljeni. Ostane: enkratne neznane
   besede (40 tisoč, večinoma popačene) in napake čez dve besedi
   (»samo dejno« → samodejno), ki jih ta postopek ne zna.
