@@ -266,8 +266,8 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   izvozi, `--uporabi`, izvozi (mesta so odmiki v prepisih brez teh popravkov).
   **12. 12. lastnik pregledal `/neznane-zavrnjene`:** potrdil predloge
   podagentov (`lastnik-zavrnjene.json`), razen dveh, kjer sta narobe oba:
-  »ena z medboljših« → »ena izmed najboljših« in »po ševnica 118« →
-  »poševnica 118« (vse pojavitve; popravek čez dve besedi, opombe v
+  »ena z medboljših« → »ena izmed najboljših« in »po ševnica <številka epizode>« →
+  »poševnica <številka epizode>« (vse pojavitve; popravek čez dve besedi, opombe v
   `prepisi-preizkus/neznane/lastnik-opombe.md`). Še ni uporabljeno:
   nadaljevanje naslednji teden (odstrani `vir` neznane, izvozi, `--uporabi`
   z obema ročnima popravkoma, izvozi, `--preveri`).
