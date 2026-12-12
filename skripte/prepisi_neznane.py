@@ -216,7 +216,10 @@ def stran(predpona):
 
 def uporabi():
     from prepisi_slovar import razsiri
-    lastnik = P.beri_json(os.path.join(MAPA, "lastnik.json")) if os.path.exists(os.path.join(MAPA, "lastnik.json")) else {}
+    lastnik = {}
+    for ime in ("lastnik.json", "lastnik-zavrnjene.json"):
+        if os.path.exists(os.path.join(MAPA, ime)):
+            lastnik.update(P.beri_json(os.path.join(MAPA, ime)))
     rocno = P.beri_json(os.path.join(MAPA, "rocno.json")) if os.path.exists(os.path.join(MAPA, "rocno.json")) else {}
     vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, "vhod-*.json"))) for x in P.beri_json(f)}
     odgovori = {}
@@ -285,6 +288,98 @@ def uporabi():
             P.pisi_json(pot, popravki + nova)
         dodanih += len(nova)
     print(f"dodanih {dodanih} popravkov (vir neznane); izpuščenih {dict(izpuscenih)}")
+
+
+def predlog_podagenta(r, m):
+    """(novo, gotovost, razlog) iz odgovora podagenta za mesto m ali None."""
+    if r.get("odlocitev") == "napaka" and r.get("novo"):
+        return r["novo"], r.get("gotovost", "srednja"), r.get("razlog", "")
+    if r.get("odlocitev") == "odvisno":
+        y = (r.get("mesta") or {}).get(m["id"], {})
+        if y.get("ok") and y.get("novo"):
+            return y["novo"], y.get("gotovost", "srednja"), y.get("razlog") or r.get("razlog", "")
+    return None
+
+
+def stran_zavrnjene():
+    """Stran /neznane-zavrnjene: mesta, kjer sem predlog podagenta zavrnil ali
+    spremenil (rocno.json; »narjen« namesto »narejen« v odgovor-36). Lastnik z
+    gumbom potrdi predlog podagenta (lastnik-zavrnjene.json)."""
+    esc = html.escape
+    rocno = P.beri_json(os.path.join(MAPA, "rocno.json"))
+    vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, "vhod-*.json"))) for x in P.beri_json(f)}
+    odgovori = {}
+    for f in sorted(glob.glob(os.path.join(MAPA, "odgovor-*.json"))):
+        odgovori.update(P.beri_json(f))
+    besede = sorted(set(rocno) | {b for b in vhod if b.startswith(("nalijen", "naljen"))})
+    odstavki, vrstice, st = {}, [], 0
+    for b in besede:
+        if b not in vhod:
+            continue
+        r = odgovori.get(b, {})
+        mesta = []
+        for m in vhod[b]["mesta"]:
+            pp = predlog_podagenta(r, m)
+            if b in rocno:
+                moje = "ostane" if rocno[b].get("ne") else rocno[b]["novo"]
+                if not pp and rocno[b].get("ne"):
+                    continue
+            elif pp:
+                moje, pp = pp[0], (re.sub(r"^([Nn])arjen", r"\1arejen", pp[0]), pp[1], pp[2])
+            else:
+                continue
+            mesta.append((m, pp, moje))
+        if not mesta:
+            continue
+        vrstice.append(f'<tr class=beseda><th colspan=3>{esc(b)} <span class=raz>moja odločitev: '
+                       f'{esc(mesta[0][2])}</span></th></tr>')
+        for m, pp, moje in mesta:
+            o, z, zac = m["id"].split("@")
+            if o not in odstavki:
+                odstavki[o] = {str(x["z"]): x for x in P.beri_json(os.path.join(P.KOREN, "prepisi", f"{o}.json"))["odstavki"]}
+            od_ = odstavki[o][z]
+            cas_ = float(z) + (float(od_["k"]) - float(z)) * int(zac) / max(1, len(od_["t"]))
+            pred_, _, po = m["sobesedilo"].partition("⟦" + m["najdeno"] + "⟧")
+            novo_p = s_veliko(m["najdeno"], pp[0]) if pp else ""
+            gumb = (f'<button type=button class=da data-novo="{esc(novo_p)}" title="Uporabi predlog podagenta">'
+                    f'✓ podagent ima prav: {esc(novo_p)}</button>') if pp else "(podagent ni predlagal)"
+            vrstice.append(f'<tr data-k="{esc(m["id"])}" data-zvok="/audio/{esc(o)}.mp3">'
+                           f'<td><button type=button class=igraj data-t="{cas_:.1f}">▶</button> {esc(o)}</td>'
+                           f'<td>{esc(pred_)}<b>{esc(m["najdeno"])}</b>{esc(po)}'
+                           f'<div class=raz>{esc(pp[2]) if pp else ""}</div></td><td class=odl>{gumb}</td></tr>')
+            st += 1
+    stran_ = (STRAN.replace("Neznane besede: preizkus", "Neznane besede: moje zavrnitve")
+              .replace("/odgovori/_neznane", "/odgovori/_neznane_zavrnjene"))
+    a = stran_.index("<p>Podagenti"); b_ = stran_.index("<div id=predvajalnik>")
+    uvod = ("<p>Tu so mesta, kjer sem predlog podagenta zavrnil ali spremenil (" + str(st) + " mest). "
+            "Zdaj ostanejo po moji odločitvi. Če ima podagent prav, klikni ✓; shrani se samo "
+            "(<code>prepisi-preizkus/neznane/lastnik-zavrnjene.json</code>). <span id=stanje></span></p>"
+            "<ul><li><b>▶</b> predvaja okoli 3 s pred mestom (čas je ocenjen).</li></ul>")
+    stran_ = stran_[:a] + uvod + stran_[b_:]
+    stran_ = stran_.replace("{vsebina}", f"<table>{''.join(vrstice)}</table>")
+    stran_ = stran_.replace("tr.zavrnjen ins", "tr.potrjen td{background:#e6f6e6} tr.zavrnjen ins")
+    js_staro = stran_[stran_.index("  function zberi()"):stran_.index("})();\n</script>")]
+    js_novo = """  function zberi() {
+    var s = {};
+    document.querySelectorAll("tr.potrjen").forEach(function (tr) { s[tr.dataset.k] = {novo: tr.querySelector("button.da").dataset.novo}; });
+    return s;
+  }
+  function shrani() {
+    stanje.textContent = "…";
+    fetch("/odgovori/_neznane_zavrnjene", {method: "POST", body: JSON.stringify(zberi())})
+      .then(function (r) { stanje.textContent = r.ok ? "shranjeno" : "napaka pri shranjevanju"; })
+      .catch(function () { stanje.textContent = "napaka: strežnik predogleda ne teče"; });
+  }
+  document.querySelectorAll("button.da").forEach(function (b) { b.onclick = function () { b.closest("tr").classList.toggle("potrjen"); shrani(); }; });
+  fetch("/odgovori/_neznane_zavrnjene").then(function (r) { return r.json(); }).then(function (s) {
+    document.querySelectorAll("tr[data-k]").forEach(function (tr) { if (s[tr.dataset.k]) tr.classList.add("potrjen"); });
+  }).catch(function () {});
+"""
+    stran_ = stran_.replace(js_staro, js_novo)
+    pot = os.path.join(P.PREIZKUS, "splet", "neznane-zavrnjene.html")
+    with open(pot, "w", encoding="utf-8") as f:
+        f.write(stran_)
+    print(f"{st} mest ({len(besede)} besed) → {pot}")
 
 
 STRAN = """<!doctype html><html lang=sl><meta charset=utf-8>
@@ -398,9 +493,12 @@ def main():
     ap.add_argument("--stran", nargs="?", const="00-", metavar="PREDPONA",
                     help="stran za pregled predlogov (privzeto preizkus 00-, za vse: '')")
     ap.add_argument("--uporabi", action="store_true")
+    ap.add_argument("--zavrnjene", action="store_true", help="stran /neznane-zavrnjene")
     a = ap.parse_args()
     if a.uporabi:
         uporabi()
+    if a.zavrnjene:
+        stran_zavrnjene()
     if a.stran is not None:
         stran(a.stran)
     if a.seznam:
