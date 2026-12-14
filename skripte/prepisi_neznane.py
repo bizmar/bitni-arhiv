@@ -119,7 +119,7 @@ def pripravi(od, do, vzorec, kos, ime="00"):
     """Vhod za podagente: besede iz seznama v od–do epizodah z vsemi pojavitvami.
 
     Z --vzorec N naključnih N besed (vhod-<ime>-*.json, preizkus; --ime,
-    privzeto 00); sicer vse,
+    privzeto 00); sicer vse (z --ime v vhod-<ime>-NNN.json),
     razen besed, ki že imajo odgovor."""
     import random
     seznam_ = [x for x in P.beri_json(os.path.join(MAPA, "seznam.json")) if od <= x["epizod"] <= do]
@@ -132,7 +132,7 @@ def pripravi(od, do, vzorec, kos, ime="00"):
         predpona = f"vhod-{ime}-"
     else:
         izbor = [x for x in seznam_ if x["beseda"] not in ze]
-        predpona = "vhod-"
+        predpona = "vhod-" if ime == "00" else f"vhod-{ime}-"
     oblike = {o: x["beseda"] for x in izbor for o in x["oblike"]}
     vzorec_re = re.compile(r"(?<!\w)(" + "|".join(re.escape(o) for o in sorted(oblike, key=len, reverse=True)) + r")(?!\w)")
     mesta = defaultdict(list)
@@ -154,11 +154,11 @@ def pripravi(od, do, vzorec, kos, ime="00"):
     vhod = [{"beseda": x["beseda"], "epizod": x["epizod"], "mesta": mesta[x["beseda"]]}
             for x in sorted(izbor, key=lambda x: x["beseda"])]
     for f in glob.glob(os.path.join(MAPA, predpona + "*.json")):
-        if vzorec or re.fullmatch(r"vhod-\d+\.json", os.path.basename(f)):
+        if predpona != "vhod-" or re.fullmatch(r"vhod-\d+\.json", os.path.basename(f)):
             os.remove(f)
     kosi = [vhod[i:i + kos] for i in range(0, len(vhod), kos)]
     for i, k in enumerate(kosi, 1):
-        P.pisi_json(os.path.join(MAPA, f"{predpona}{i:02d}.json"), k)
+        P.pisi_json(os.path.join(MAPA, f"{predpona}{i:03d}.json" if len(kosi) > 99 else f"{predpona}{i:02d}.json"), k)
     print(f"{len(vhod)} besed, {sum(len(x['mesta']) for x in vhod)} mest, {len(kosi)} kosov ({predpona}NN.json)")
 
 
@@ -234,8 +234,8 @@ def uporabi():
             lastnik.update(P.beri_json(os.path.join(MAPA, ime)))
     rocno = P.beri_json(os.path.join(MAPA, "rocno.json")) if os.path.exists(os.path.join(MAPA, "rocno.json")) else {}
     fraze = rocno.pop("_fraze", [])
-    # Samo glavni kosi (vhod-NN) in preizkus 00; drugi preizkusi (npr. e1) se ne uporabijo.
-    glavni = lambda f: re.fullmatch(r"(vhod|odgovor)-(00-)?\d+\.json", os.path.basename(f))
+    # Glavni kosi (vhod-NN), preizkus 00, enkratne besede (1-NNN) in njihov preizkus e1.
+    glavni = lambda f: re.fullmatch(r"(vhod|odgovor)-((00|1|e1)-)?\d+\.json", os.path.basename(f))
     vhod = {x["beseda"]: x for f in sorted(filter(glavni, glob.glob(os.path.join(MAPA, "vhod-*.json")))) for x in P.beri_json(f)}
     odgovori = {}
     for f in sorted(filter(glavni, glob.glob(os.path.join(MAPA, "odgovor-*.json")))):
