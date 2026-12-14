@@ -273,6 +273,12 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   zdaj 8111 popravkov. Skupaj 18.976 popravkov, vsi uporabljeni. Ostane: enkratne neznane
   besede (40 tisoč, večinoma popačene) in napake čez dve besedi
   (»samo dejno« → samodejno), ki jih ta postopek ne zna.
+  **14. 12. preizkus enkratnih besed** (`--pripravi --od 1 --do 1 --vzorec
+  300 --ime e1`, 3 podagenti, okoli 98 tisoč žetonov na kos): 49 napak
+  (16 %), okoli 60 % nejasnih (preveč popačene), ostalo domače ali pravilne.
+  Ni uporabljeno (`--uporabi` bere samo glavne kose in `00`); za lastnika
+  `localhost:8001/neznane-enkratne` (51 mest). Ali obdelati vseh 40 tisoč
+  (okoli 400 kosov), odloči lastnik po pregledu.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
