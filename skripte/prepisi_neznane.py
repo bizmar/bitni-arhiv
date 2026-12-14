@@ -115,10 +115,11 @@ def seznam():
               f"{sum(x['pojavitev'] for x in izb)} pojavitev")
 
 
-def pripravi(od, do, vzorec, kos):
+def pripravi(od, do, vzorec, kos, ime="00"):
     """Vhod za podagente: besede iz seznama v od–do epizodah z vsemi pojavitvami.
 
-    Z --vzorec N naključnih N besed (vhod-00-*.json, preizkus); sicer vse,
+    Z --vzorec N naključnih N besed (vhod-<ime>-*.json, preizkus; --ime,
+    privzeto 00); sicer vse,
     razen besed, ki že imajo odgovor."""
     import random
     seznam_ = [x for x in P.beri_json(os.path.join(MAPA, "seznam.json")) if od <= x["epizod"] <= do]
@@ -128,7 +129,7 @@ def pripravi(od, do, vzorec, kos):
     if vzorec:
         random.seed(7)
         izbor = random.sample(seznam_, vzorec)
-        predpona = "vhod-00-"
+        predpona = f"vhod-{ime}-"
     else:
         izbor = [x for x in seznam_ if x["beseda"] not in ze]
         predpona = "vhod-"
@@ -233,9 +234,11 @@ def uporabi():
             lastnik.update(P.beri_json(os.path.join(MAPA, ime)))
     rocno = P.beri_json(os.path.join(MAPA, "rocno.json")) if os.path.exists(os.path.join(MAPA, "rocno.json")) else {}
     fraze = rocno.pop("_fraze", [])
-    vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, "vhod-*.json"))) for x in P.beri_json(f)}
+    # Samo glavni kosi (vhod-NN) in preizkus 00; drugi preizkusi (npr. e1) se ne uporabijo.
+    glavni = lambda f: re.fullmatch(r"(vhod|odgovor)-(00-)?\d+\.json", os.path.basename(f))
+    vhod = {x["beseda"]: x for f in sorted(filter(glavni, glob.glob(os.path.join(MAPA, "vhod-*.json")))) for x in P.beri_json(f)}
     odgovori = {}
-    for f in sorted(glob.glob(os.path.join(MAPA, "odgovor-*.json"))):
+    for f in sorted(filter(glavni, glob.glob(os.path.join(MAPA, "odgovor-*.json")))):
         odgovori.update(P.beri_json(f))
     print(f"besed z odgovorom {len(odgovori)} od {len(vhod)}")
     # (oznaka, z, začetek, najdeno, novo, gotovost, razlog)
@@ -518,6 +521,7 @@ def main():
     ap.add_argument("--do", type=int, default=19)
     ap.add_argument("--vzorec", type=int, default=0)
     ap.add_argument("--kos", type=int, default=100)
+    ap.add_argument("--ime", default="00", help="ime preizkusa z --vzorec (vhod-<ime>-NN)")
     ap.add_argument("--stran", nargs="?", const="00-", metavar="PREDPONA",
                     help="stran za pregled predlogov (privzeto preizkus 00-, za vse: '')")
     ap.add_argument("--uporabi", action="store_true")
@@ -532,7 +536,7 @@ def main():
     if a.seznam:
         seznam()
     if a.pripravi:
-        pripravi(a.od, a.do, a.vzorec, a.kos)
+        pripravi(a.od, a.do, a.vzorec, a.kos, a.ime)
 
 
 if __name__ == "__main__":
