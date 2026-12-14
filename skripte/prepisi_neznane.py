@@ -471,8 +471,10 @@ Pogovorne besede so pustili. Prepisi se še niso spremenili. <span id=stanje></s
   document.getElementById("znova").onclick = function () { if (zadnji !== null) skoci(zadnji); };
   document.getElementById("nazaj").onclick = function () { zvok.currentTime = Math.max(0, zvok.currentTime - 5); };
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") zvok.pause(); });
+  // Odločitve za mesta, ki niso na tej strani (drug vzorec), ostanejo.
+  var ostali = {};
   function zberi() {
-    var s = {};
+    var s = Object.assign({}, ostali);
     document.querySelectorAll("tr[data-k]").forEach(function (tr) {
       var ne = tr.classList.contains("zavrnjen"), dr = tr.querySelector(".drugo").value.trim();
       tr.classList.toggle("drugace", !!dr && !ne);
@@ -500,7 +502,9 @@ Pogovorne besede so pustili. Prepisi se še niso spremenili. <span id=stanje></s
   });
   document.addEventListener("input", shrani);
   fetch("/odgovori/_neznane").then(function (r) { return r.json(); }).then(function (s) {
+    ostali = Object.assign({}, s);
     document.querySelectorAll("tr[data-k]").forEach(function (tr) {
+      delete ostali[tr.dataset.k];
       var x = s[tr.dataset.k];
       if (!x) return;
       if (x.ne) tr.classList.add("zavrnjen");
