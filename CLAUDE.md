@@ -268,10 +268,9 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   podagentov (`lastnik-zavrnjene.json`), razen dveh, kjer sta narobe oba:
   »ena z medboljših« → »ena izmed najboljših« in »po ševnica <številka epizode>« →
   »poševnica <številka epizode>« (vse pojavitve; popravek čez dve besedi, opombe v
-  `prepisi-preizkus/neznane/lastnik-opombe.md`). Še ni uporabljeno:
-  nadaljevanje naslednji teden (odstrani `vir` neznane, izvozi, `--uporabi`
-  z obema ročnima popravkoma, izvozi, `--preveri`).
-  Skupaj zdaj 18.929 popravkov, vsi uporabljeni. Ostane: enkratne neznane
+  `prepisi-preizkus/neznane/lastnik-opombe.md`). **14. 12. uporabljeno:**
+  fraze čez več besed so v `rocno.json` pod `"_fraze"` (9 mest); neznanih
+  zdaj 8111 popravkov. Skupaj 18.976 popravkov, vsi uporabljeni. Ostane: enkratne neznane
   besede (40 tisoč, večinoma popačene) in napake čez dve besedi
   (»samo dejno« → samodejno), ki jih ta postopek ne zna.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
@@ -507,7 +506,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (skupaj 18.929), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (14. 12. po lastnikovem pregledu 8111, skupaj 18.976), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).

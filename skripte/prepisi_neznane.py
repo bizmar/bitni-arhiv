@@ -21,7 +21,8 @@ kandidati za napake (npr. »vzdelkom«). Večina pa je pogovornih besed
   --uporabi  potrjene zamenjave doda na konec delo/<oznaka>/popravki.json
              (»vir«: »neznane«; prej dodane najprej odstrani). Upošteva
              lastnik.json (po mestih) in rocno.json (po besedah:
-             {"beseda": {"novo": "…"}} ali {"beseda": {"ne": true}}).
+             {"beseda": {"novo": "…"}} ali {"beseda": {"ne": true}};
+             fraze čez več besed: "_fraze": [["z medboljših", "izmed najboljših"]]).
              Srednje gotove zamenjave, ki besedo le odrežejo (»fulni« →
              »ful«), izpusti. Ker se išče po končnih prepisih, mora teči
              po prepisi_slovar.py --uporabi (ob ponovnem slovarju znova).
@@ -231,6 +232,7 @@ def uporabi():
         if os.path.exists(os.path.join(MAPA, ime)):
             lastnik.update(P.beri_json(os.path.join(MAPA, ime)))
     rocno = P.beri_json(os.path.join(MAPA, "rocno.json")) if os.path.exists(os.path.join(MAPA, "rocno.json")) else {}
+    fraze = rocno.pop("_fraze", [])
     vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, "vhod-*.json"))) for x in P.beri_json(f)}
     odgovori = {}
     for f in sorted(glob.glob(os.path.join(MAPA, "odgovor-*.json"))):
@@ -294,6 +296,22 @@ def uporabi():
                 zamik += len(novo) - len(najdeno)
                 nova.append({"z": odstavki[z]["z"], "staro": staro, "novo": novo_, "razlog": raz,
                              "gotovost": got, "vir": "neznane"})
+        # Lastnikove fraze čez več besed (rocno.json, ključ "_fraze": [[staro, novo], …]).
+        for z, od_ in odstavki.items():
+            t = od_["t"]
+            for staro_f, novo_f in fraze:
+                for z_ in [x for x in nova if str(x["z"]) == z]:
+                    t = t.replace(z_["staro"], z_["novo"], 1)
+                while staro_f in t:
+                    a = t.index(staro_f)
+                    rz = razsiri(t, a, staro_f, novo_f)
+                    if not rz:
+                        izpuscenih["fraza ni enolična"] += 1
+                        break
+                    t = t.replace(rz[0], rz[1], 1)
+                    nova.append({"z": od_["z"], "staro": rz[0], "novo": rz[1], "razlog": "lastnik (fraza)",
+                                 "gotovost": "visoka", "vir": "neznane"})
+                t = od_["t"]
         if nova or os.path.exists(pot):
             P.pisi_json(pot, popravki + nova)
         dodanih += len(nova)
