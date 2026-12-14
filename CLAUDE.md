@@ -277,8 +277,20 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   300 --ime e1`, 3 podagenti, okoli 98 tisoč žetonov na kos): 49 napak
   (16 %), okoli 60 % nejasnih (preveč popačene), ostalo domače ali pravilne.
   Ni uporabljeno (`--uporabi` bere samo glavne kose in `00`); za lastnika
-  `localhost:8001/neznane-enkratne` (51 mest). Ali obdelati vseh 40 tisoč
-  (okoli 400 kosov), odloči lastnik po pregledu.
+  `localhost:8001/neznane-enkratne` (51 mest). Lastnik je pregledal: 1
+  zavrnjen, 2 drugače (okoli 94 % pravilnih), in rekel »nadaljuj«.
+  **14. 12. enkratne besede, vse:** `--pripravi --od 1 --do 1 --ime 1 --kos
+  150` → `vhod-1-001` … `vhod-1-268` (40.144 besed, 42.587 mest; mesta so
+  odmiki v prepisih brez »neznane«, enako kot glavni kosi). Narejeni kosi
+  001–011 (okoli 110 tisoč žetonov na kos, okoli 0,5 % tedenske in 3 %
+  5-urne porabe na Pro); preizkus e1 je zdaj uporabljen. Neznanih skupaj
+  8513 popravkov, vseh 19.378, vsi uporabljeni. Nadaljevanje: kosi 012–268
+  (podagent s pozivom »… neznane_navodila.md for input NAME = vhod-1-NNN.
+  Note: words appear in only ONE episode, 150 words …«), nato odstrani
+  »neznane«, izvozi, `--uporabi`, izvozi, gradnja, `--preveri`, strani
+  `--stran 1- --vzorec 150` (→ `neznane-enkratne.html`), `--stran ''
+  --vzorec 200`, `--zavrnjene`. Stran `/neznane` zdaj ob shranjevanju
+  ohrani odločitve z drugih strani (prej jih je prepisala; 4 obnovljene).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -512,7 +524,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (14. 12. po lastnikovem pregledu 8111, skupaj 18.976), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (14. 12. z enkratnimi 001–011 8513, skupaj 19.378), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
