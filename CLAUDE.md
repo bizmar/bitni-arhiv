@@ -288,7 +288,11 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   **21. 12.: kosi 012–035** (24 vzporedno v okoli 3 min, povprečno 112
   tisoč žetonov; skupaj okoli 9 % tedenske in 68 % 5-urne porabe, torej
   okoli 0,4 % in 3 % na kos): 630 napak, 52 % nejasnih. Neznanih skupaj
-  9169, vseh 20.034 popravkov, vsi uporabljeni. Nadaljevanje: kosi 036–268
+  9169, vseh 20.034 popravkov, vsi uporabljeni.
+  **21. 12. zvečer: kosi 036–071** (celo 5-urno okno: 36 kosov, 93 %
+  okna in 13 % tedna). Neznanih skupaj 10.226, vseh 21.091 popravkov, vsi
+  uporabljeni. Ostane 197 kosov (okoli 6 oken, okoli 70 % tedna).
+  Nadaljevanje: kosi 072–268
   (podagent s pozivom »… neznane_navodila.md for input NAME = vhod-1-NNN.
   Note: words appear in only ONE episode, 150 words …«), nato odstrani
   »neznane«, izvozi, `--uporabi`, izvozi, gradnja, `--preveri`, strani
@@ -528,7 +532,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (21. 12. z enkratnimi 001–035 9169, skupaj 20.034), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (21. 12. z enkratnimi 001–071 10.226, skupaj 21.091), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
