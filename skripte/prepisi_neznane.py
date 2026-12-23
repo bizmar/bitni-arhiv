@@ -162,10 +162,9 @@ def pripravi(od, do, vzorec, kos, ime="00"):
     print(f"{len(vhod)} besed, {sum(len(x['mesta']) for x in vhod)} mest, {len(kosi)} kosov ({predpona}NN.json)")
 
 
-# Od kosa vhod-1-072 naprej (nov, pogumnejši model podagentov, 23. 12.) se
-# srednje gotovi popravki ne uporabijo, dokler lastnik ne pregleda vzorca
-# (stran --zadrzani). Ko jih potrdi, nastavi na 999.
-SREDNJE_DO_KOSA = 71
+# Srednje gotovi popravki iz kosov vhod-1-NNN nad to mejo se ne uporabijo
+# (za pregled: stran --zadrzani). Lastnik je 23. 12. vzorec potrdil, zato 999.
+SREDNJE_DO_KOSA = 999
 
 
 def zadrzane_besede():
