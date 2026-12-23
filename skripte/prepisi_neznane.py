@@ -162,6 +162,21 @@ def pripravi(od, do, vzorec, kos, ime="00"):
     print(f"{len(vhod)} besed, {sum(len(x['mesta']) for x in vhod)} mest, {len(kosi)} kosov ({predpona}NN.json)")
 
 
+# Od kosa vhod-1-072 naprej (nov, pogumnejši model podagentov, 23. 12.) se
+# srednje gotovi popravki ne uporabijo, dokler lastnik ne pregleda vzorca
+# (stran --zadrzani). Ko jih potrdi, nastavi na 999.
+SREDNJE_DO_KOSA = 71
+
+
+def zadrzane_besede():
+    """Besede iz kosov enkratnih besed nad mejo SREDNJE_DO_KOSA."""
+    b = set()
+    for f in glob.glob(os.path.join(MAPA, "odgovor-1-*.json")):
+        if int(re.search(r"(\d+)\.json$", f).group(1)) > SREDNJE_DO_KOSA:
+            b.update(P.beri_json(f))
+    return b
+
+
 def predlogi(predpona):
     """Predlagane zamenjave iz odgovorov: [(beseda, odgovor, mesto, novo, gotovost, razlog)]."""
     vhod = {x["beseda"]: x for f in sorted(glob.glob(os.path.join(MAPA, f"vhod-{predpona}*.json")))
@@ -186,12 +201,15 @@ def s_veliko(najdeno, novo):
     return novo[:1].upper() + novo[1:] if najdeno[:1].isupper() and novo[:1].islower() else novo
 
 
-def stran(predpona, vzorec=0):
+def stran(predpona, vzorec=0, zadrzani=False):
     """Stran za lastnikov pregled predlogov: prepisi-preizkus/splet/neznane.html
     (z vzorec > 0 naključni vzorec toliko mest)."""
     import random
     esc = html.escape
     pred = predlogi(predpona)
+    if zadrzani:
+        zadrz = zadrzane_besede()
+        pred = [x for x in pred if x[0] in zadrz and x[4] != "visoka"]
     if vzorec and len(pred) > vzorec:
         random.seed(11)
         pred = random.sample(pred, vzorec)
@@ -241,6 +259,7 @@ def uporabi():
     for f in sorted(filter(glavni, glob.glob(os.path.join(MAPA, "odgovor-*.json")))):
         odgovori.update(P.beri_json(f))
     print(f"besed z odgovorom {len(odgovori)} od {len(vhod)}")
+    zadrz = zadrzane_besede()
     # (oznaka, z, začetek, najdeno, novo, gotovost, razlog)
     zamenjave, izpuscenih = [], Counter()
     for b, x in vhod.items():
@@ -262,6 +281,9 @@ def uporabi():
                 continue
             novo = s_veliko(m["najdeno"], novo)
             if novo == m["najdeno"]:
+                continue
+            if got != "visoka" and raz != "lastnik" and b in zadrz:
+                izpuscenih["zadržano (srednje gotovo)"] += 1
                 continue
             if got != "visoka" and raz != "lastnik" and len(novo) < len(m["najdeno"]) \
                     and m["najdeno"].lower().startswith(novo.lower()) and " " not in novo:
@@ -528,6 +550,8 @@ def main():
     ap.add_argument("--ime", default="00", help="ime preizkusa z --vzorec (vhod-<ime>-NN)")
     ap.add_argument("--stran", nargs="?", const="00-", metavar="PREDPONA",
                     help="stran za pregled predlogov (privzeto preizkus 00-, za vse: '')")
+    ap.add_argument("--zadrzani", action="store_true",
+                    help="s --stran: samo zadržani srednje gotovi (SREDNJE_DO_KOSA)")
     ap.add_argument("--uporabi", action="store_true")
     ap.add_argument("--zavrnjene", action="store_true", help="stran /neznane-zavrnjene")
     a = ap.parse_args()
@@ -536,7 +560,7 @@ def main():
     if a.zavrnjene:
         stran_zavrnjene()
     if a.stran is not None:
-        stran(a.stran, a.vzorec)
+        stran(a.stran, a.vzorec, a.zadrzani)
     if a.seznam:
         seznam()
     if a.pripravi:

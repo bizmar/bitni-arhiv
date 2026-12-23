@@ -291,12 +291,23 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   9169, vseh 20.034 popravkov, vsi uporabljeni.
   **21. 12. zvečer: kosi 036–071** (celo 5-urno okno: 36 kosov, 93 %
   okna in 13 % tedna). Neznanih skupaj 10.226, vseh 21.091 popravkov, vsi
-  uporabljeni. Ostane 197 kosov (okoli 6 oken, okoli 70 % tedna).
-  Nadaljevanje: kosi 072–268
+  uporabljeni.
+  **23. 12.: kosi 072–135** (64 kosov; do 3. 1. dvojno 5-urno okno: okoli
+  1,2 % okna in 0,16 % tedna na kos). Novi model podagentov predlaga
+  dvakrat več popravkov (okoli 40 na 100 besed, prej 19): visoko gotovi so v
+  vzorcu dobri in uporabljeni; **srednje gotovi iz kosov 072+ (1811) so
+  zadržani**, dokler lastnik ne pregleda vzorca 150 na
+  `/neznane-enkratne`. Ko jih potrdi: `SREDNJE_DO_KOSA = 999` v
+  `prepisi_neznane.py` in ponovna uporaba. Neznanih skupaj 12.449, vseh
+  23.314 popravkov, vsi uporabljeni. Ostane 133 kosov (okoli 2 dvojni
+  okni). Pozivu od kosa 102 dodano: »Be conservative: propose a correction
+  only if the context clearly supports that exact word …; a mere guess is
+  nejasno, a plausible spoken form (mareš, najpr, narest) is domaca«.
+  Nadaljevanje: kosi 136–268
   (podagent s pozivom »… neznane_navodila.md for input NAME = vhod-1-NNN.
   Note: words appear in only ONE episode, 150 words …«), nato odstrani
   »neznane«, izvozi, `--uporabi`, izvozi, gradnja, `--preveri`, strani
-  `--stran 1- --vzorec 150` (→ `neznane-enkratne.html`), `--stran ''
+  `--stran 1- --zadrzani --vzorec 150` (→ `neznane-enkratne.html`), `--stran ''
   --vzorec 200`, `--zavrnjene`. Stran `/neznane` zdaj ob shranjevanju
   ohrani odločitve z drugih strani (prej jih je prepisala; 4 obnovljene).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
@@ -532,7 +543,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (21. 12. z enkratnimi 001–071 10.226, skupaj 21.091), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (23. 12. z enkratnimi 001–135 12.449, skupaj 23.314), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
