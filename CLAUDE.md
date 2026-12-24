@@ -315,6 +315,16 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   `lastnik.json` upošteva `--uporabi`. Ostanejo le napake čez dve
   besedi in nejasne besede (okoli polovica enkratnih); naslednji korak še ni
   odobren.
+- **24. 12.: napake čez dve besedi, preizkus** (`skripte/prepisi_dvobesedne.py`,
+  navodila `skripte/dvobesedne_navodila.md`, podatki v
+  `prepisi-preizkus/dvobesedne/`, ni v gitu). Kandidati so pari sosednjih
+  besed, ki skupaj ali s premaknjeno mejo dajo znano besedo (»za slona« →
+  »zaslona«): 1739 parov, 3099 mest, 18 kosov po 100 parov; `vhod-00-01/02`
+  je naključni preizkus. Podagenti: Sonnet high, poziv »NAME = vhod-NN. Read
+  and follow exactly <repo>/skripte/dvobesedne_navodila.md«. `--stanje`
+  preveri odgovore, `--stran` naredi `/dvobesedne`. Popravki se NE uporabijo
+  pred lastnikovim pregledom; `--uporabi` še ni napisan. Mesta veljajo za
+  prepise s 33.127 popravki: vmes ne poganjati izvoza s spremenjenimi popravki.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
