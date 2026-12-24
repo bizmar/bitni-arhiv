@@ -302,27 +302,19 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   tedna). Neznanih skupaj 17.698, vseh **28.563 popravkov, vsi
   uporabljeni**. Popravljeno: `uporabi_popravke` (prepisi.py) za vir
   »neznane« išče do 400 s naprej, ker je »z« začetek združenega odstavka.
-  **Nadaljevanje: kosi 190–268 (79 kosov, okoli 1,2 dvojnega okna).**
-  1. Poraba: `get_usage`; lastnik običajno dovoli do 80 % 5-urnega okna
-     (dvojno okno do 3. 1., brezplačna ponastavitev 25. 12.). Okoli 1,2 %
-     okna na kos pri kratkem pogovoru, 1,5 % pri dolgem; valovi po 30.
-  2. Za vsak kos podagent (general-purpose, Sonnet, high, v ozadju):
-     »Read and follow exactly the instructions in
-     <repo>/skripte/neznane_navodila.md for input NAME = vhod-1-NNN. Note:
-     here the words each appear in only ONE episode (not several), and there
-     are 150 words; otherwise the instructions apply unchanged. Be
-     conservative: propose a correction only if the context clearly supports
-     that exact word and the sentence reads right with it; a mere guess is
-     "nejasno", and a plausible spoken/colloquial form (e.g. mareš, najpr,
-     narest) is "domaca". Write the output file odgovor-1-NNN.json. Final
-     report: ONE short line with the counts per decision only, no examples.«
-  3. `sh skripte/neznane_uporabi.sh` (preveri odgovore, zamenja popravke,
-     izvozi, zgradi predogled in strani za pregled; na koncu mora biti 213
-     epizod z »neuporabljenih 0«). Nato zapiski, commit, push.
+  **24. 12.: kosi 190–268** (79 kosov, okoli 113 tisoč žetonov na kos; 86 %
+  dvojnega okna, 11 % tedna): 4329 napak, 44 % nejasnih. **Enkratne besede so
+  končane (268/268).** Neznanih skupaj 22.262 (340 srednje gotovih, ki besedo
+  le odrežejo, izpuščenih), vseh **33.127 popravkov, vsi uporabljeni** (213
+  epizod z »neuporabljenih 0«). Novi kosi (190–268) so pregledani le na
+  vzorcu besed, ne po sluhu. Ponovna uporaba po lastnikovih odločitvah:
+  `sh skripte/neznane_uporabi.sh`. Poziv podagentom je v
+  `prepisi-preizkus/neznane/poziv-enkratne.md`.
   Strani za pregled: `/neznane-enkratne` (vzorec 150 enkratnih), `/neznane`
   (vzorec 200 vseh), `/neznane-zavrnjene`; lastnikove odločitve v
-  `lastnik.json` upošteva `--uporabi`. Po koncu ostanejo le napake čez dve
-  besedi in nejasne besede (okoli polovica enkratnih).
+  `lastnik.json` upošteva `--uporabi`. Ostanejo le napake čez dve
+  besedi in nejasne besede (okoli polovica enkratnih); naslednji korak še ni
+  odobren.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -556,7 +548,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (23. 12. z enkratnimi 001–189 17.698, skupaj 28.563), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262, skupaj 33.127), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
