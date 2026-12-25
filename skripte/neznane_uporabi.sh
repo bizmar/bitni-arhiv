@@ -1,7 +1,8 @@
 #!/bin/sh
-# Uporabi odgovore podagentov o neznanih besedah (prepisi_neznane.py) v prepisih:
-# preveri odgovore, odstrani stare popravke z virom "neznane", izvozi, --uporabi,
-# znova izvozi, zgradi predogled, vrne strani govorcev, zgradi strani za pregled
+# Uporabi odgovore podagentov o neznanih besedah (prepisi_neznane.py) in napakah
+# čez dve besedi (prepisi_dvobesedne.py) v prepisih: preveri odgovore, odstrani
+# stare popravke z virom "neznane" in "dvobesedne", izvozi, doda neznane, izvozi,
+# doda dvobesedne, znova izvozi, zgradi predogled, vrne strani govorcev, zgradi strani za pregled
 # in preveri, da so uporabljeni vsi popravki. Ustavi se ob prvi napaki.
 #   sh skripte/neznane_uporabi.sh
 set -e
@@ -18,7 +19,7 @@ assert not slabi, f"nepopolni odgovori: {slabi}"
 n = 0
 for p in glob.glob("prepisi-preizkus/delo/*/popravki.json"):
     s = json.load(open(p))
-    t = [x for x in s if x.get("vir") != "neznane"]
+    t = [x for x in s if x.get("vir") not in ("neznane", "dvobesedne")]
     n += len(s) - len(t)
     with open(p + ".tmp", "w") as f:
         json.dump(t, f, ensure_ascii=False, indent=1)
@@ -27,6 +28,8 @@ print("odgovori popolni; odstranjenih", n)
 E
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 $PY skripte/prepisi_neznane.py --uporabi | tail -2
+$PY skripte/prepisi.py --izvozi 2>&1 | tail -1
+$PY skripte/prepisi_dvobesedne.py --uporabi
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 mkdir -p prepisi-preizkus/govorci-strani
 cp $S/govorci*.html prepisi-preizkus/govorci-strani/
@@ -39,6 +42,7 @@ $PY skripte/prepisi_neznane.py --zavrnjene | tail -1 &
 $PY skripte/prepisi_neznane.py --stran 1- --vzorec 150 | tail -1
 mv $S/neznane.html $S/neznane-enkratne.html
 $PY skripte/prepisi_neznane.py --stran '' --vzorec 200 | tail -1
+$PY skripte/prepisi_dvobesedne.py --stran --predpona '' --vzorec 200 | tail -1
 wait
 echo "epizod z neuporabljenih 0: $(grep -o 'neuporabljenih 0' prepisi-preizkus/popravki-porocilo.md | wc -l) (mora biti 213)"
 grep -o "Uporabljenih popravkov skupaj: [0-9]*" prepisi-preizkus/popravki-porocilo.md

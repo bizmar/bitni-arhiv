@@ -929,7 +929,7 @@ def uporabi_popravke(oznaka, odstavki, izpis=True):
         z = float(p["z"])
         kandidati = sorted((o for o in odstavki if abs(o["z"] - z) <= (150 if p.get("lastnik") else 90) or o["z"] <= z <= o["k"]),
                            key=lambda o: abs(o["z"] - z))
-        if p.get("vir") == "neznane" and not any(staro in o["t"] for o in kandidati):
+        if p.get("vir") in ("neznane", "dvobesedne") and not any(staro in o["t"] for o in kandidati):
             # »z« je začetek združenega odstavka iz prepisi/; beseda je lahko
             # v njegovem poznejšem delu, več kot 90 s naprej.
             kandidati += sorted((o for o in odstavki if z + 90 < o["z"] <= z + 400), key=lambda o: o["z"])

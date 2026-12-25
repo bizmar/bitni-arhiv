@@ -312,9 +312,8 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   `prepisi-preizkus/neznane/poziv-enkratne.md`.
   Strani za pregled: `/neznane-enkratne` (vzorec 150 enkratnih), `/neznane`
   (vzorec 200 vseh), `/neznane-zavrnjene`; lastnikove odločitve v
-  `lastnik.json` upošteva `--uporabi`. Ostanejo le napake čez dve
-  besedi in nejasne besede (okoli polovica enkratnih); naslednji korak še ni
-  odobren.
+  `lastnik.json` upošteva `--uporabi`. Ostanejo nejasne besede
+  (okoli polovica enkratnih).
 - **24. 12.: napake čez dve besedi, preizkus** (`skripte/prepisi_dvobesedne.py`,
   navodila `skripte/dvobesedne_navodila.md`, podatki v
   `prepisi-preizkus/dvobesedne/`, ni v gitu). Kandidati so pari sosednjih
@@ -322,20 +321,17 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   »zaslona«): 1739 parov, 3099 mest, 18 kosov po 100 parov; `vhod-00-01/02`
   je naključni preizkus. Podagenti: Sonnet high, poziv »NAME = vhod-NN. Read
   and follow exactly <repo>/skripte/dvobesedne_navodila.md«. `--stanje`
-  preveri odgovore, `--stran` naredi `/dvobesedne`. Popravki se NE uporabijo
-  pred lastnikovim pregledom; `--uporabi` še ni napisan. Mesta veljajo za
-  prepise s 33.127 popravki: vmes ne poganjati izvoza s spremenjenimi popravki.
+  preveri odgovore, `--stran` naredi `/dvobesedne`, `--uporabi` doda popravke.
   **25. 12. ponoči: vseh 18 kosov narejenih** (okoli 125 tisoč žetonov na kos,
   30 % dvojnega okna, 4 % tedna): 664 parov napaka, 92 odvisno, 558 ok, 425
   nejasno → 1433 predlaganih popravkov (980 visoko, 453 srednje gotovih), brez
-  prekrivanj. NIČ še ni uporabljeno. Lastnik pregleda `/dvobesedne` (vzorec 200;
-  po gradnji predogleda znova `--stran --predpona '' --vzorec 200`), odločitve
-  v `prepisi-preizkus/dvobesedne/lastnik.json`. Preveriti pred uporabo:
-  »ti ste« (→ tiste / tist je), »prez da« → »brez da« (morda namerno
-  pogovorno), »ko benem« → »k obenem«. Nato napisati `--uporabi` (vir
-  »dvobesedne«, za vsemi drugimi popravki; `neznane_uporabi.sh` mora vir
-  »dvobesedne« prej odstraniti in na koncu znova dodati, ker so njegova mesta
-  odmiki v prepisih z že uporabljenimi »neznane«).
+  prekrivanj. **Lastnik (25. 12. zjutraj): »uporabi vse«**; »ko benem« → »ob
+  enem« (v `prepisi-preizkus/dvobesedne/lastnik.json`), »prez da« in »ti ste«
+  po predlogih. Uporabljenih vseh 1433 (vir »dvobesedne«; preverjeno, da se je
+  spremenilo točno teh 1433 mest), skupaj **34.560 popravkov, vsi uporabljeni**.
+  Ponovna uporaba vsega: `sh skripte/neznane_uporabi.sh` (okoli 90 s; pravi
+  vrstni red neznane → dvobesedne). Ostanejo nejasne besede (okoli polovica
+  enkratnih) in 425 nejasnih parov; ti brez poslušanja niso rešljivi.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -569,7 +565,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262, skupaj 33.127), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi, skupaj 34.560), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).

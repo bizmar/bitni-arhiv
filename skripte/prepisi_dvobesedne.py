@@ -17,8 +17,13 @@ gleda le posamezne besede. Kandidati so pari sosednjih besed, kjer:
               odločitve v prepisi-preizkus/dvobesedne/lastnik.json).
               S --predpona '' --vzorec N vzorec iz vseh kosov.
 
-Mesta so odmiki v prepisih Z VSEMI dosedanjimi popravki (tudi »neznane«):
-po novem izvozu jih je treba pripraviti znova ali pa uporabiti pred tem.
+  --uporabi   predloge doda na konec delo/<oznaka>/popravki.json (»vir«:
+              »dvobesedne«; prej dodane najprej odstrani). Upošteva
+              lastnik.json.
+
+Mesta so odmiki v prepisih Z VSEMI drugimi popravki (tudi »neznane«), a brez
+teh. Zato --uporabi teče šele po izvozu brez vira »dvobesedne«; vse v pravem
+vrstnem redu naredi skripte/neznane_uporabi.sh.
 Zagon: ~/.cache/bitni-prepisi/.venv/bin/python skripte/prepisi_dvobesedne.py …
 """
 import argparse
@@ -137,6 +142,65 @@ def stanje():
     print(f"predlaganih popravkov (mest): {len(pred)}", dict(Counter(x[4] for x in pred)))
 
 
+def uporabi():
+    from prepisi_slovar import razsiri
+    N.MAPA = MAPA
+    pot_l = os.path.join(MAPA, "lastnik.json")
+    lastnik = P.beri_json(pot_l) if os.path.exists(pot_l) else {}
+    po_epizodah, izpusceni = defaultdict(lambda: defaultdict(list)), Counter()
+    for b, _, m, novo, got, raz in N.predlogi(""):
+        odl = lastnik.get(m["id"], {})
+        if odl.get("ne"):
+            izpusceni["zavrnil lastnik"] += 1
+            continue
+        if odl.get("novo"):
+            novo, got, raz = odl["novo"], "visoka", "lastnik"
+        novo = N.s_veliko(m["najdeno"], novo)
+        if novo == m["najdeno"]:
+            izpusceni["enako"] += 1
+            continue
+        o, z, zac = m["id"].split("@")
+        po_epizodah[o][z].append((int(zac), m["najdeno"], novo, got, raz or "napačna meja besed"))
+    dodanih = 0
+    for pot in sorted(glob.glob(os.path.join(P.DELO, "*", "popravki.json"))):
+        o = os.path.basename(os.path.dirname(pot))
+        popravki = P.beri_json(pot)
+        if any(p.get("vir") == "dvobesedne" for p in popravki):
+            sys.exit(f"{o}: popravki »dvobesedne« so že dodani; uporabi skripte/neznane_uporabi.sh")
+        if o not in po_epizodah:
+            continue
+        odstavki = {str(x["z"]): x for x in P.beri_json(os.path.join(P.KOREN, "prepisi", f"{o}.json"))["odstavki"]}
+        nova = []
+        for z, sez in po_epizodah.pop(o).items():
+            if z not in odstavki:
+                izpusceni["ni odstavka"] += len(sez)
+                continue
+            t, zamik = odstavki[z]["t"], 0
+            for zac, najdeno, novo, got, raz in sorted(sez):
+                a = zac + zamik
+                if t[a:a + len(najdeno)] != najdeno:
+                    # Drugi popravki so se vmes spremenili: najbližja enaka pojavitev.
+                    blizu = [m.start() for m in re.finditer(r"(?<!\w)" + re.escape(najdeno) + r"(?!\w)", t)
+                             if abs(m.start() - a) <= 60]
+                    if not blizu:
+                        izpusceni["neujemanje"] += 1
+                        continue
+                    a = min(blizu, key=lambda i: abs(i - zac - zamik))
+                rz = razsiri(t, a, najdeno, novo)
+                if not rz:
+                    izpusceni["ni enolično"] += 1
+                    continue
+                t = t.replace(rz[0], rz[1], 1)
+                zamik += len(novo) - len(najdeno)
+                nova.append({"z": odstavki[z]["z"], "staro": rz[0], "novo": rz[1], "razlog": raz,
+                             "gotovost": got, "vir": "dvobesedne"})
+        P.pisi_json(pot, popravki + nova)
+        dodanih += len(nova)
+    if po_epizodah:
+        izpusceni["epizoda brez popravki.json"] = sum(len(s) for e in po_epizodah.values() for s in e.values())
+    print(f"dodanih {dodanih} popravkov (vir dvobesedne); izpuščenih {dict(izpusceni)}")
+
+
 def stran(predpona, vzorec):
     N.MAPA = MAPA
     N.STRAN = (N.STRAN.replace("Neznane besede", "Napake čez dve besedi").replace("/odgovori/_neznane", "/odgovori/_dvobesedne")
@@ -159,6 +223,7 @@ def main():
     ap.add_argument("--pripravi", action="store_true")
     ap.add_argument("--stanje", action="store_true")
     ap.add_argument("--stran", action="store_true")
+    ap.add_argument("--uporabi", action="store_true")
     ap.add_argument("--kos", type=int, default=100)
     ap.add_argument("--preizkus", type=int, default=2, help="število preizkusnih kosov")
     ap.add_argument("--predpona", default="00-")
@@ -168,6 +233,8 @@ def main():
         pripravi(a.kos, a.preizkus)
     if a.stanje:
         stanje()
+    if a.uporabi:
+        uporabi()
     if a.stran:
         stran(a.predpona, a.vzorec)
 
