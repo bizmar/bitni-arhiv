@@ -61,6 +61,8 @@ class Streznik(http.server.SimpleHTTPRequestHandler):
         m = re.fullmatch(r"/odgovori/([\w-]+)", self.path)
         if m and m.group(1) == "_neznane":
             return os.path.join(KOREN, "prepisi-preizkus", "neznane", "lastnik.json")
+        if m and m.group(1) == "_branje":
+            return os.path.join(KOREN, "prepisi-preizkus", "branje", "lastnik.json")
         if m and m.group(1) == "_dvobesedne":
             return os.path.join(KOREN, "prepisi-preizkus", "dvobesedne", "lastnik.json")
         if m and m.group(1) == "_neznane_zavrnjene":
