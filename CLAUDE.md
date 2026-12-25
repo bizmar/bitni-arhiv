@@ -332,6 +332,19 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   Ponovna uporaba vsega: `sh skripte/neznane_uporabi.sh` (okoli 90 s; pravi
   vrstni red neznane → dvobesedne). Ostanejo nejasne besede (okoli polovica
   enkratnih) in 425 nejasnih parov; ti brez poslušanja niso rešljivi.
+- **25. 12. dopoldne: drugo branje celih epizod** (`skripte/prepisi_branje.py`,
+  navodila `skripte/branje_navodila.md`, podatki `prepisi-preizkus/branje/`, ni
+  v gitu). Podagent (Sonnet high, poziv »<O> = N. Read and follow exactly
+  <repo>/skripte/branje_navodila.md«) prebere cel že popravljen prepis in najde
+  prave besede na napačnem mestu in popačene izraze, ki jih razjasni pogovor
+  (»naredil dobro račun« → »naredil Adobe račun«). Narejenih 65 od 213 epizod
+  (vsaka tretja; 90–210 tisoč žetonov, okoli 1,4 % dvojnega okna na epizodo),
+  okoli 11 tisoč predlogov (57 % visoko gotovih). NIČ še ni uporabljeno; za
+  lastnika `localhost:8001/branje` (vzorec 200, po gradnji predogleda znova
+  `--stran --vzorec 200`). Nadaljevanje samo na lastnikov znak: `--izbor N` da
+  naslednje epizode, največ 64 podagentov hkrati, nato `--preveri`. Predlogi
+  veljajo za `branje/osnova/`; `--uporabi` (vir »branje«, za »dvobesedne«) še
+  ni napisan.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
