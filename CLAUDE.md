@@ -353,8 +353,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   vseh 48.719 odstavkov je natanko enakih »prej + predlogi«. Izločenih 29
   neveljavnih predlogov (`branje/izloceno/`) in 10 takih, ki popravljajo
   dejstvo ali ugibajo (cene, »PTSD« → »5S« …, `branje/negotovo.json`).
-  **Nadaljevanje (samo na lastnikov znak):** ostane okoli 82 epizod (tudi
-  138), približno eno dvojno okno (do 3. 1.). `--izbor N`, podagenti (največ
+  **25.–26. 12. ponoči: tretji del, 60 epizod** (44 v enem oknu, 16
+  prekinjenih nadaljevanih po ponastavitvi). Uporabljeno in enako preverjeno:
+  **191 epizod, 35.270 popravkov (vir »branje«), skupaj 69.830, vsi
+  uporabljeni.** Poraba je bila višja kot prej: okoli 2 % dvojnega okna na
+  epizodo, pri nadaljevanih prekinjenih okoli 2,6 %; v eno okno gre okoli 40.
+  **Nadaljevanje (samo na lastnikov znak):** ostane 22 epizod: 10 20 31 43 53
+  64 76 86 98 110 119 130 140 151 162 172 183 195 202 207 68a
+  resnicno-preprosta (okoli 45 % dvojnega okna). `--izbor N`, podagenti (največ
   64 hkrati), `--preveri`, izloči neveljavne, preglej predloge, ki
   spreminjajo števke, kopija `prepisi/` v scratchpad, `sh
   skripte/neznane_uporabi.sh` (okoli 2 min), primerjava, zapiski, commit.
@@ -593,7 +599,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi in 23.560 iz drugega branja, skupaj 58.120), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi in 35.270 iz drugega branja, skupaj 69.830), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
