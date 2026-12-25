@@ -339,12 +339,26 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   prave besede na napačnem mestu in popačene izraze, ki jih razjasni pogovor
   (»naredil dobro račun« → »naredil Adobe račun«). Narejenih 65 od 213 epizod
   (vsaka tretja; 90–210 tisoč žetonov, okoli 1,4 % dvojnega okna na epizodo),
-  okoli 11 tisoč predlogov (57 % visoko gotovih). NIČ še ni uporabljeno; za
-  lastnika `localhost:8001/branje` (vzorec 200, po gradnji predogleda znova
+  okoli 11 tisoč predlogov (57 % visoko gotovih). Pregled za
+  lastnika: `localhost:8001/branje` (vzorec 200, po gradnji predogleda znova
   `--stran --vzorec 200`). Nadaljevanje samo na lastnikov znak: `--izbor N` da
   naslednje epizode, največ 64 podagentov hkrati, nato `--preveri`. Predlogi
-  veljajo za `branje/osnova/`; `--uporabi` (vir »branje«, za »dvobesedne«) še
-  ni napisan.
+  veljajo za `branje/osnova/`; `--uporabi` jih doda z virom »branje«, za
+  »dvobesedne«.
+  **25. 12. ob 14:17: drugi del, 66 epizod** (2 5 8 … 210 68b) teče: en
+  podagent koordinator zažene vse podagente in se javi samo enkrat na koncu
+  (glavna seja tako porabi manj). Lastnik je dovolil celo 5-urno okno (do
+  18:40) in o vzorcu prvih 65 epizod rekel, da je bilo to, kar je pogledal,
+  v redu, zato se predlogi uporabijo. **Ko koordinator konča:**
+  1. `python3 skripte/prepisi_branje.py --preveri`; neveljavne predloge
+     prekinjenih podagentov izloči (»staro« se ne pojavi natanko enkrat);
+     epizode brez odgovora ostanejo za naslednje okno (`--izbor N`; tudi 138).
+  2. `sh skripte/neznane_uporabi.sh` (zdaj doda tudi vir »branje«; korak
+     `--uporabi` je napisan, a še ni bil pognan). Na koncu mora biti 213
+     epizod z »neuporabljenih 0«; primerjaj prepise pred in po njem (kopija
+     `prepisi/` v scratchpad), da se je spremenilo samo pričakovano.
+  3. Zapiski (število epizod in popravkov), commit, push. Ostane okoli 82
+     epizod (eno dvojno okno, do 3. 1.), samo na lastnikov znak.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako

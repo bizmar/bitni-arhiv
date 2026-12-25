@@ -10,6 +10,10 @@ napačnem mestu, popačen izraz, ki ga razjasni pogovor).
   --preveri [oznake]    preveri odgovore (brez oznak: vse; koda 1 ob napaki).
   --stran [--vzorec N]  stran za lastnikov pregled (/branje; odločitve v
                         branje/lastnik.json). Zaženi z venv Pythonom.
+  --uporabi             predloge doda na konec delo/<oznaka>/popravki.json
+                        (»vir«: »branje«), z upoštevanjem lastnik.json. Teče po
+                        izvozu brez teh popravkov; vse v pravem vrstnem redu
+                        naredi skripte/neznane_uporabi.sh.
 
 Predlogi veljajo za prepise, iz katerih so nastali vhodi (branje/osnova/).
 """
@@ -109,6 +113,63 @@ def preveri(oznake):
     return 1 if slabih else 0
 
 
+def uporabi():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import prepisi as P
+    from prepisi_slovar import razsiri
+    pot_l = os.path.join(MAPA, "lastnik.json")
+    lastnik = beri(pot_l) if os.path.exists(pot_l) else {}
+    st, epizod, dodanih = Counter(), 0, 0
+    for o in oznake_vse():
+        nap, s = napake(o)
+        if nap:
+            if nap != ["ni odgovora"]:
+                print(o, "ima napake, izpuščeno:", nap[0])
+            continue
+        epizod += 1
+        pot = os.path.join(P.DELO, o, "popravki.json")
+        popravki = beri(pot)
+        if any(p.get("vir") == "branje" for p in popravki):
+            sys.exit(f"{o}: popravki »branje« so že dodani; uporabi skripte/neznane_uporabi.sh")
+        osnova = {float(x["z"]): x["t"] for x in beri(os.path.join(MAPA, "osnova", f"{o}.json"))["odstavki"]}
+        zdaj = {float(x["z"]): x for x in beri(os.path.join(KOREN, "prepisi", f"{o}.json"))["odstavki"]}
+        po_z, nova = {}, []
+        for p in s:
+            po_z.setdefault(float(p["z"]), []).append((osnova[float(p["z"])].index(p["staro"]), p))
+        for z, sez in po_z.items():
+            if z not in zdaj:
+                st["ni odstavka"] += len(sez)
+                continue
+            t, zamik = zdaj[z]["t"], 0
+            for zac, p in sorted(sez, key=lambda x: x[0]):
+                staro, novo, got, raz = p["staro"], p["novo"], p["gotovost"], p.get("razlog", "")
+                odl = lastnik.get(f"{o}@{zdaj[z]['z']}@{zac}", {})
+                if odl.get("ne"):
+                    st["zavrnil lastnik"] += 1
+                    continue
+                if odl.get("novo"):
+                    novo, got, raz = odl["novo"], "visoka", "lastnik"
+                a = zac + zamik
+                if t[a:a + len(staro)] != staro:
+                    # Prejšnji popravki so se vmes spremenili: najbližja enaka pojavitev.
+                    blizu = [i for i in range(max(0, a - 60), min(len(t), a + 60)) if t.startswith(staro, i)]
+                    if not blizu:
+                        st["neujemanje"] += 1
+                        continue
+                    a = min(blizu, key=lambda i: abs(i - zac - zamik))
+                rz = razsiri(t, a, staro, novo)
+                if not rz:
+                    st["ni enolično"] += 1
+                    continue
+                t = t.replace(rz[0], rz[1], 1)
+                zamik += len(novo) - len(staro)
+                nova.append({"z": zdaj[z]["z"], "staro": rz[0], "novo": rz[1], "razlog": raz,
+                             "gotovost": got, "vir": "branje"})
+        P.pisi_json(pot, popravki + nova)
+        dodanih += len(nova)
+    print(f"dodanih {dodanih} popravkov v {epizod} epizodah (vir branje); izpuščenih {dict(st)}")
+
+
 def stran(vzorec):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import prepisi_neznane as N
@@ -152,6 +213,7 @@ def main():
     ap.add_argument("--pripravi", action="store_true")
     ap.add_argument("--izbor", type=int)
     ap.add_argument("--preveri", action="store_true")
+    ap.add_argument("--uporabi", action="store_true")
     ap.add_argument("--stran", action="store_true")
     ap.add_argument("--vzorec", type=int, default=0)
     a = ap.parse_args()
@@ -159,6 +221,8 @@ def main():
         pripravi()
     if a.izbor:
         izbor(a.izbor)
+    if a.uporabi:
+        uporabi()
     if a.stran:
         stran(a.vzorec)
     if a.preveri:
