@@ -16,7 +16,6 @@ Vse ostane lokalno (prepisi-preizkus/ je v .gitignore).
 """
 
 import argparse
-import copy
 import html
 import os
 import re
@@ -74,9 +73,11 @@ def preveri(oznake):
             vrstice += [f"## {oznaka}", "", "Ni popravkov.", ""]
             continue
         popravki = P.beri_json(pot)
-        odstavki = copy.deepcopy(P.beri_json(os.path.join(VHOD, f"{oznaka}.json"))["odstavki"])
-        neuporabljeni = P.uporabi_popravke(oznaka, odstavki, izpis=False)
         e = P.podatki_epizode(oznaka)
+        # Enaka podlaga kot pri izvozu (vhod podagentov je lahko starejši).
+        gl = P.beri_json(os.path.join(P.DELO, oznaka, "glasovi.json"))
+        odstavki = P.z_imeni(P.prerazdeljeni(oznaka, P.ocisceni(oznaka, e)), P.imena(oznaka, e, gl))
+        neuporabljeni = P.uporabi_popravke(oznaka, odstavki, izpis=False)
         vrstice += [f"## {e.get('stevilka') or oznaka}: {e['naslov']}", "",
                     f"{len(popravki)} popravkov, neuporabljenih {len(neuporabljeni)}.", ""]
         for p in sorted(popravki, key=lambda p: float(p["z"])):
