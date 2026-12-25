@@ -325,6 +325,17 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   preveri odgovore, `--stran` naredi `/dvobesedne`. Popravki se NE uporabijo
   pred lastnikovim pregledom; `--uporabi` še ni napisan. Mesta veljajo za
   prepise s 33.127 popravki: vmes ne poganjati izvoza s spremenjenimi popravki.
+  **25. 12. ponoči: vseh 18 kosov narejenih** (okoli 125 tisoč žetonov na kos,
+  30 % dvojnega okna, 4 % tedna): 664 parov napaka, 92 odvisno, 558 ok, 425
+  nejasno → 1433 predlaganih popravkov (980 visoko, 453 srednje gotovih), brez
+  prekrivanj. NIČ še ni uporabljeno. Lastnik pregleda `/dvobesedne` (vzorec 200;
+  po gradnji predogleda znova `--stran --predpona '' --vzorec 200`), odločitve
+  v `prepisi-preizkus/dvobesedne/lastnik.json`. Preveriti pred uporabo:
+  »ti ste« (→ tiste / tist je), »prez da« → »brez da« (morda namerno
+  pogovorno), »ko benem« → »k obenem«. Nato napisati `--uporabi` (vir
+  »dvobesedne«, za vsemi drugimi popravki; `neznane_uporabi.sh` mora vir
+  »dvobesedne« prej odstraniti in na koncu znova dodati, ker so njegova mesta
+  odmiki v prepisih z že uporabljenimi »neznane«).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
