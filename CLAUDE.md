@@ -345,11 +345,11 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   naslednje epizode, največ 64 podagentov hkrati, nato `--preveri`. Predlogi
   veljajo za `branje/osnova/`; `--uporabi` jih doda z virom »branje«, za
   »dvobesedne«.
-  **25. 12.: drugi del, 65 epizod narejenih** (zagnal jih je en podagent
+  **25. 12.: drugi del, 66 epizod narejenih** (zagnal jih je en podagent
   koordinator, da glavna seja porabi manj; okno se je izteklo tik pred koncem,
-  manjkala je samo 134, zagnana 25. 12. zvečer posebej). Lastnik je o vzorcu
-  rekel, da je v redu, zato so predlogi uporabljeni: **130 epizod, 23.351
-  popravkov (vir »branje«), skupaj 57.911, vsi uporabljeni.** Preverjeno:
+  samo 134 je bila narejena zvečer posebej). Lastnik je o vzorcu
+  rekel, da je v redu, zato so predlogi uporabljeni: **131 epizod, 23.560
+  popravkov (vir »branje«), skupaj 58.120, vsi uporabljeni.** Preverjeno:
   vseh 48.719 odstavkov je natanko enakih »prej + predlogi«. Izločenih 29
   neveljavnih predlogov (`branje/izloceno/`) in 10 takih, ki popravljajo
   dejstvo ali ugibajo (cene, »PTSD« → »5S« …, `branje/negotovo.json`).
@@ -593,7 +593,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi in 23.351 iz drugega branja, skupaj 57.911), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi in 23.560 iz drugega branja, skupaj 58.120), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
