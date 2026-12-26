@@ -38,9 +38,8 @@ Na domeni in na Fireside se še ni nič spremenilo; preklop čaka na december.
 - [ ] 8. Preusmeritev feeda v Fireside, Apple Podcasts in Spotify (december 2026)
 - [ ] 9. Odpoved Fireside po 3 mesecih
 
-**Prepisi (dodatno):** strojni prepisi vseh epizod so narejeni lokalno in so
-samodejno popravljeni. Na stran še niso objavljeni; objava čaka na odločitev
-obeh voditeljev. Navodila za objavo: `PREPISI-OBJAVA.md`.
+**Prepisi (dodatno):** strojni, samodejno popravljeni prepisi 213 epizod so v
+`viri/prepisi/`. Na strani še niso; navodila za objavo: `PREPISI-OBJAVA.md`.
 
 ## Kaj je kje
 
@@ -55,6 +54,7 @@ obeh voditeljev. Navodila za objavo: `PREPISI-OBJAVA.md`.
 | `wrangler.jsonc` | Nastavitve objave na Cloudflare |
 | `logotipi/` | Izvirne naslovnice po različicah (1.0, iOS 7, 1.5, 1.6, notch) |
 | `viri/` | Slog, JavaScript, slike in pisava strani |
+| `viri/prepisi/` | Strojni prepisi epizod (JSON). Niso za učenje umetne inteligence, glej tamkajšnji README. |
 | `splet/` | Zgrajena stran, pripravljena za objavo. Ne urejaj ročno, zgradi jo skripta. |
 | `skripte/` | Skripte za preverjanje, prenos in gradnjo |
 
@@ -126,12 +126,14 @@ zgraditi na novo, tudi če naju ni zraven.
 Javno, v repozitoriju:
 
 - originalni feed, slike, poglavja, opisi epizod,
+- strojni prepisi epizod,
 - koda strani in skripte,
 - načrt in stanje selitve.
 
-Epizode so na voljo pod licenco CC BY-NC-SA 4.0. Uporaba posnetkov za učenje
-sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja
-govorcev.
+Epizode so na voljo pod licenco CC BY-NC-SA 4.0. Uporaba posnetkov in
+prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje
+glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in
+podatkovnega rudarjenja so pridržane.
 
 Nikoli v repozitoriju:
 

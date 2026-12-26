@@ -381,6 +381,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   spremenilo se je točno teh 3489 mest. **Skupaj 77.431 popravkov, vsi
   uporabljeni. Samodejno izboljševanje prepisov je s tem zaključeno**
   (lastnik, 26. 12.); naprej samo še lastnikovi popravki in objava.
+- **26. 12.: prepisi javni na GitHubu** (lastnik: »prepisi bodo javni, lahko
+  tudi na githubu«, z izjavo, da niso za učenje modelov). `prepisi/` ostane
+  delovni izvoz (ni v gitu; odmiki popravkov veljajo zanj), javna kopija je
+  `viri/prepisi/` (`skripte/prepisi_objavi.py`, zažene jo tudi
+  `neznane_uporabi.sh`); iz nje se gradi stran. Zakriti so osebni e-naslovi in
+  naslov Slacka; izgovorjeni naslov podcasta ostane (izrecna odločitev
+  lastnika, izjema od pravila o e-naslovih). Cryptoparty ni vključen. Na strani
+  prepisov še ni (oblačna seja, `PREPISI-OBJAVA.md`).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -453,7 +461,8 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
 ## Odprta vprašanja
 
 - **Objava prepisov:** soglasje gostov, pregled kakovosti, ali tudi v feed
-  (`podcast:transcript`). Do odobritve ostanejo prepisi samo lokalno.
+  (`podcast:transcript`). Na GitHubu so javni od
+  26. 12. (`viri/prepisi/`), na strani po lastnikovem da.
   Lastnik (18. 11.): gostov verjetno ne bodo obveščali, vpraša še Nejca.
   Pojasnjeno: obvestilo ni nujno, je vljudnost (iskalniki najdejo besedilo,
   strojne napake lahko gostu pripišejo napačne besede).
@@ -632,19 +641,18 @@ YouTubovi dokumentaciji; niso bila preverjena.
 
 ## Objava prepisov: priprava (seja, ki dela stran, 26. 12. 2026)
 
-Velja namesto korakov 1–2 v `PREPISI-OBJAVA.md`:
-
-- `prepisi/` (surovi izvoz na Macu) ostane za vedno v `.gitignore`. Javna,
-  očiščena kopija bo v `viri/prepisi/`; naredi jo
-  `python3 skripte/prepisi_objavi.py [mapa]` (brez cryptoparty, e-naslovi →
-  »(e-naslov)«, naslovi Slacka → »(Slack)«, izpiše zamenjave in sumljiva
-  mesta).
+- `prepisi/` (surovi izvoz na Macu) ostane za vedno v `.gitignore`. Javna
+  kopija je v `viri/prepisi/`; naredi jo `python3 skripte/prepisi_objavi.py
+  [mapa]` (brez cryptoparty, osebni e-naslovi → »(e-naslov)«, naslovi Slacka →
+  »(Slack)«, naslov podcasta ostane, vsaka datoteka nosi izjavo o pravicah).
+- **Pravi prepisi so od 26. 12. v `viri/prepisi/`** (pushala seja na Macu, z
+  lastnikovim dovoljenjem za GitHub; zip ni več potreben).
 - Stikalo `prepisi_na_strani` v `nastavitve.json` je še `false`. Pri `true`
-  se gradnja ustavi, če kateri od 213 prepisov manjka ali vsebuje e-naslov.
-- `--prepisi --izhod <mapa>` ostane predogled s surovim izvozom.
-- Preizkušeno samo z umetnimi prepisi. Čaka: zip pravih prepisov od lastnika,
-  pregled zamenjav, predogled, nato izrecen da za objavo (lastnik in Nejc).
-  Prepisov do takrat ne pushati na nobeno vejo, ker je repozitorij javen.
+  se gradnja ustavi, če kateri od 213 prepisov manjka ali vsebuje osebni
+  e-naslov.
+- `--prepisi --izhod <mapa>` ostane predogled s surovim izvozom (samo Mac).
+- Čaka: predogled, besedilo izjave v nogi, nato lastnikov izrecen da za objavo
+  na strani. Koraki so v `PREPISI-OBJAVA.md`.
 
 ## Dokumenta zunaj repozitorija
 

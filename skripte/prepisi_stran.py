@@ -63,7 +63,7 @@ def preveri(oznake):
 
 def vtt(prepis):
     """WebVTT z oznakami govorcev; podcast aplikacije ga prikažejo ob predvajanju."""
-    vrstice = ["WEBVTT", ""]
+    vrstice = ["WEBVTT", ""] + (["NOTE " + prepis["pravice"], ""] if prepis.get("pravice") else [])
     for o in prepis["odstavki"]:
         # Dolge odstavke razdeli na stavke s približnimi časi (sorazmerno z dolžino).
         stavki = [s for s in re.split(r"(?<=[.!?…])\s+", o["t"]) if s]

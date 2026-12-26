@@ -36,6 +36,7 @@ $PY skripte/prepisi_branje.py --uporabi
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 $PY skripte/prepisi_slovar.py --krog 2 --uporabi
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
+$PY skripte/prepisi_objavi.py | tail -1
 mkdir -p prepisi-preizkus/govorci-strani
 cp $S/govorci*.html prepisi-preizkus/govorci-strani/
 $PY skripte/zgradi_stran.py --prepisi --izhod $S 2>&1 | tail -1

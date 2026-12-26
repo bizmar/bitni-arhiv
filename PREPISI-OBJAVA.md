@@ -1,57 +1,52 @@
 # Navodila: prepisi na gostovano stran
 
-Za sejo, ki dela stran. Napisano 26. 12. 2026 v seji, ki dela prepise.
-Najprej preberi `CLAUDE.md` (pravila dela, podpisani commiti, odgovori v
-slovenščini, vprašanja eno po eno).
+Za sejo, ki dela stran (oblačna: vse, kar potrebuješ, je v repozitoriju).
+Napisano 26. 12. 2026 v seji, ki dela prepise. Najprej `git pull` in preberi
+`CLAUDE.md` (pravila dela, podpisani commiti, odgovori v slovenščini, vprašanja
+eno po eno).
 
 ## Cilj
 
-Prepisi, ki so zdaj samo v lokalnem predogledu, so na gostovani strani
-(`https://bitni-arhiv.bizmar.workers.dev`): razdelek na strani vsake epizode,
-iskanje po vseh prepisih na `/epizode`, datoteke VTT.
+Prepisi so že javni v repozitoriju (`viri/prepisi/`, odobril lastnik 26. 12.).
+Zdaj naj pridejo na gostovano stran (`https://bitni-arhiv.bizmar.workers.dev`):
+razdelek na strani vsake epizode, iskanje po vseh prepisih na `/epizode`,
+datoteke VTT.
 
-## Pozor: push na `main` je objava
+## Pozor: push `splet/` na `main` je objava
 
-Cloudflare po vsakem pushu na `main` sam objavi mapo `splet/`, repozitorij pa
-je javen. Zato:
-
-1. Vse pripravi in preveri lokalno, brez pusha prepisov ali nove `splet/`.
-2. Pokaži lastniku predogled in ga vprašaj za **izrecen da za objavo**.
-   Vprašaj tudi, ali se s tem strinja Nejc (v `CLAUDE.md`, »Odprta vprašanja«,
-   je to še odprto; gostov po lastnikovem mnenju verjetno ne bodo obveščali).
-3. Šele nato push. Prepisi v zgodovini gita ostanejo za vedno.
+Cloudflare po vsakem pushu na `main` sam objavi mapo `splet/`. Novo `splet/` s
+prepisi zato pushni šele, ko lastniku pokažeš rezultat (npr. posnetke zaslona)
+in dobiš njegov da. Kodo brez nove `splet/` lahko pushaš prej.
 
 ## Kaj je pripravljeno
 
-- `prepisi/<oznaka>.json`: 215 končnih prepisov (14 MB), zdaj v `.gitignore`.
-  Polja odstavka: `z` in `k` (začetek, konec v sekundah), `ime`, `t`
-  (besedilo), `p` (zanesljivost), `j` (jezik, če ni slovenščina).
+- `viri/prepisi/<oznaka>.json`: 213 prepisov (13 MB), oblika je opisana v
+  `viri/prepisi/README.md`. Osebni e-naslovi in naslov Slacka so že zakriti;
+  naslov podcasta ostane (odločil lastnik). Datotek ne popravljaj ročno.
 - `skripte/prepisi_stran.py`: razdelek, VTT, JSON in iskalno kazalo;
   `viri/prepis.js`, `viri/prepis.css`. Videz je lastnik že potrdil, ne
   spreminjaj ga.
-- `zgradi_stran.py --prepisi --izhod <mapa>` zgradi celo stran s prepisi.
-  Preizkušeno 26. 12.: 213 epizod, 1422 datotek, 55 MB, največja stran 208 KB
-  (55 KB stisnjena), največji kos kazala 290 KB.
+- S stikalom na `true` in `--izhod <mapa>` se zgradi cela stran s prepisi.
+  Preizkušeno 26. 12.: 213 epizod, okoli 1420 datotek, 55 MB, največja stran
+  208 KB (55 KB stisnjena), največji kos kazala 290 KB. Možnost `--prepisi`
+  vzame surovi izvoz, ki je samo na lastnikovem Macu; v oblaku je ne rabiš.
 
 ## Koraki
 
-1. **Stikalo namesto zapore.** `zgradi_stran.py --prepisi` brez `--izhod` se
-   zdaj namenoma ustavi. Dodaj v `nastavitve.json` npr. `"prepisi_na_strani":
-   true` in naj ga gradnja upošteva sama. Če bi prepisi ostali odvisni od
-   možnosti v ukazni vrstici, bi jih prva navadna gradnja tiho pobrisala s
-   strani. Gradnja naj se tudi ustavi, če je stikalo vklopljeno, a kateri od
-   213 epizod prepis manjka (npr. v oblačni seji brez mape `prepisi/`).
-2. **Prepisi v git.** Iz `.gitignore` odstrani `prepisi/`, da jih ima vsaka
-   seja. Izpusti `cryptoparty001.json` in `cryptoparty002.json`: nista na
-   strani, pri 002 se posnetek ne ujema s feedom. `prepisi-preizkus/` ostane
-   v `.gitignore`.
-3. **Preizkusna gradnja** v svojo mapo, npr. `--izhod
-   prepisi-preizkus/splet-objava`. Ne gradi v `prepisi-preizkus/splet`: tam so
-   strani za lastnikov pregled popravkov, gradnja jih pobriše.
+1. **Stikalo je narejeno** (oblačna seja, 26. 12.): `prepisi_na_strani` v
+   `nastavitve.json`. Prepisi so že v `viri/prepisi/`. Na `true` ga za stalno
+   prestavi šele ob objavi; do takrat gradi s `true` samo v začasno mapo.
+2. **Izjava v nogi.** Zdaj govori samo o posnetkih in glasovih. Dopolni jo, da
+   zajame tudi prepise in učenje modelov umetne inteligence (besedilo v
+   `viri/prepisi/README.md`), enako komentar v `robots.txt`. Končno besedilo
+   naj potrdi lastnik.
+3. **Preizkusna gradnja** v začasno mapo zunaj repozitorija (`--izhod
+   <mapa>`), nikoli v `prepisi-preizkus/splet`: tam so na lastnikovem Macu
+   strani za pregled popravkov, gradnja jih pobriše.
 4. **Preveri** (spodaj), pokaži lastniku, počakaj na da.
 5. **Gradnja v `splet/`, commit, push**, nato preverjanje na gostovani strani.
 6. **Besedila:** `README.md` (stanje prepisov, »Ideje za naprej«, tabela map),
-   komentar v glavi `prepisi_stran.py` in `.gitignore`, `CLAUDE.md`.
+   komentar v glavi `prepisi_stran.py`, `CLAUDE.md`.
 
 ## Preverjanje
 
@@ -68,22 +63,19 @@ je javen. Zato:
 
 ## Odločitve za lastnika (vprašaj eno po eno)
 
-1. **Da za objavo** in soglasje Nejca.
-2. **E-naslov in Slack v govoru.** Voditelji v najmanj 68 epizodah na koncu
-   povedo e-naslov podcasta, v treh tudi naslov Slacka. Dogovor je, da
-   e-naslova v novem feedu ni in povezave na Slack ni nikjer na strani.
-   Predlog: ob gradnji strani e-naslov zamenjaj z »(e-naslov)« in naslov
-   Slacka z »(Slack)«, tako da `prepisi/` ostane nespremenjen; ker gre mapa
-   v javni repozitorij, je treba enako odločiti tudi zanjo.
-3. **`podcast:transcript` v feedu** ni del te naloge. Novi feed naj bo do
-   preklopa enak staremu.
+1. **Besedilo izjave v nogi** (korak 2).
+2. **Da za objavo** na strani, ko vidi rezultat. Ob tem ga spomni na Nejca:
+   v `CLAUDE.md` ni zapisano, da bi se o objavi že dogovorila.
+
+`podcast:transcript` v feedu ni del te naloge. Novi feed naj bo do preklopa
+enak staremu.
 
 ## Kasnejši popravki prepisov
 
 Samodejno izboljševanje je zaključeno (26. 12. 2026), mogoči so le še
 lastnikovi popravki (seja, ki dela prepise, popravi
-`prepisi-preizkus/delo/` in požene `prepisi.py --izvozi`). `prepisi/*.json`
-ne popravljaj ročno, naslednji izvoz bi spremembe povozil. Po novem izvozu je
+jih na lastnikovem Macu, požene `prepisi.py --izvozi` in
+`prepisi_objavi.py` ter pushne `viri/prepisi/`). Po tem je
 treba samo znova zgraditi stran in objaviti. Vsaka taka objava poveča
 repozitorij za nekaj MB do okoli 15 MB, zato popravke objavljaj združeno.
 
