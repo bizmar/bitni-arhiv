@@ -428,6 +428,12 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   sekund ne ujemata, ker je posnetek tak; od začetka teče usklajeno).
   Epizode: 55 57 59 63 64 66 68a 68b 70 72 74 76 78 79 81 83 85 87 88 90 93 95 97 99 100 102 104 107 109 110 112 114 115 117 119 121 123 125 127 129 131 133 135 137 139 140 (oznake datotek;
   zaznano s preverjanjem okvirjev MP3, 18. 11.).
+- **26. 12.: preskakanje izmerjeno v Chromiumu** (57 85 100 119 140,
+  primerjava 210; posnet zvok po skoku proti pravemu mestu). Zgreši za do okoli
+  19 s (100: −19 s pri 21:45, +4 s pri 1:37:53), na 210 ne. Napaka je na istem
+  mestu vedno enaka in **se ne popravi, ko je datoteka v celoti naložena**,
+  niti po ogledu več mest (za ta brskalnik ovrže zgornjo opombo). Opozorilo
+  »dokler se ne naloži« bi bilo zato v Chromu napačno. Safari preveri lastnik.
 - Arhiva modelov RSDO (prej `~/.cache/bitni-prepisi/modeli/*.tar.zst`)
   sta bila 10. 12. pobrisana; po potrebi sta na CLARIN.SI.
 
