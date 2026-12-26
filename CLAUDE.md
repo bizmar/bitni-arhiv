@@ -570,11 +570,13 @@ YouTubovi dokumentaciji; niso bila preverjena.
   vrstice, brez velikega gumba (lastnik izbral predlog B, 26. 12.). GitHub je
   na vrhu (`prenos_vrstni_red`), ker datoteko res prenese; kopije brez
   `"shrani": true` jo odprejo v brskalniku in imajo znak za predvajanje.
-- Cloudflare R2, odprto: lastnik na Macu požene `nalozi_zvok.py r2-prenos
-  --samo 150`, preveri prenos in predvajalnik (tudi Safari), nato brez `--samo`.
-  Potem pri `r2` v `nastavitve.json` dodaj `"shrani": true`, zgradi in objavi.
-  Preveri glavo: `curl -sI <r2>/150.mp3`. Skripta na strani, ki bi prenesla z
-  `fetch`, je zavrnjena: cela datoteka v pomnilniku, brez prikaza napredka.
+- Cloudflare R2 prenos: urejeno 26. 12. (`nalozi_zvok.py r2-prenos`), glava
+  `Content-Disposition: attachment` preverjena na 215/215; predvajalnik jo
+  prezre. Skripta na strani s `fetch` je zavrnjena (cela datoteka v pomnilniku).
+- Internet Archive: prenosa se s povezavo ne da vsiliti (parametri v naslovu ne
+  delujejo). Stran `archive.org/details/bitni-pogovori/<oznaka>.mp3` odpre pravo
+  epizodo, a ima prenos le za vseh 215 datotek, zato ostane neposredna povezava
+  z znakom za predvajanje.
 - Seznami: številka epizode je povezava; epizode brez številke imajo tri
   črtice po meri števk (`.st.brez`).
 - Varnostni pregled 10. 12.: ključev in zasebnih e-naslovov ni v drevesu ne

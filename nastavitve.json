@@ -8,6 +8,7 @@
     "r2": {
       "ime": "Cloudflare R2",
       "ime_kratko": "Cloudflare",
+      "shrani": true,
       "zvok": "https://pub-b2c25dd3ebfc45c1881bc21b9000b3ec.r2.dev/{oznaka}.mp3"
     },
     "ia": {
