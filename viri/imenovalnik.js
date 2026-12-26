@@ -67,10 +67,15 @@
 		if (!paket.length) paket = premesaj([0, 0, 1, 1]);
 		return paket.pop();
 	}
-	// Ime se ponovi šele, ko so bila na vrsti vsa iz njegove skupine.
+	// Ime se ponovi šele, ko so bila na vrsti vsa iz njegove skupine. Ime, ki je
+	// bilo izrečeno v več epizodah (Urška, Hedvika), velja za eno; epizodo izbere žreb.
+	function enkratna(a) {
+		var bilo = {};
+		return a.filter(function (x) { return bilo[x[0]] ? false : (bilo[x[0]] = true); });
+	}
 	function naslednje() {
 		var kup = kupa[skupina()];
-		if (!kup.vrsta.length) kup.vrsta = premesaj(kup.vir);
+		if (!kup.vrsta.length) kup.vrsta = enkratna(premesaj(kup.vir));
 		return kup.vrsta.pop();
 	}
 	function sprozi(e, razred) {

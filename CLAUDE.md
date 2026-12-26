@@ -551,7 +551,7 @@ strani, GitHub Pages kot rezerva. Lastnik: najprej MP3, to je za pozneje.
 Pri prepisih so odprti kakovost slovenščine, pregled pred objavo in soglasje
 gostov.
 
-Easter egg »imenovalnik«: narejen, glej razdelek »Imenovalnik«.
+Easter egg »imenovalnik«: objavljen, glej razdelek »Imenovalnik«.
 
 YouTube (lastnik želi v načrtu, 15. 11. 2026): vseh 215 epizod kot podcast
 na YouTubu s preneseno vsebino opisov, poglavij (časi v opisu) in prepisov
@@ -586,15 +586,15 @@ YouTubovi dokumentaciji; niso bila preverjena.
 1. Preizkusni feed za aplikacije (korak 6): feed, ki ga lastnik lahko
    varno doda v aplikacijo, z zvokom prek R2 in brez `itunes:new-feed-url`
    na domeno; preveriti tudi v validatorju.
-2. Prepisi so objavljeni (26. 12.), glej »Objava prepisov«. Imenovalnik čaka
-   na čase imen iz seje za prepise, objava je že odobrena, glej »Imenovalnik«.
+2. Prepisi so objavljeni (26. 12.), glej »Objava prepisov«. Tudi
+   imenovalnik je objavljen, glej »Imenovalnik«.
 3. December z Nejcem: koraki 7–9 (navodila v načrtu selitve). Pred
    preklopom domene vprašati Fireside podporo o preusmeritvi po odpovedi.
 4. Po selitvi: predavanji CryptoParty lahko v `izpusti_v_feedu`; nova
    podpisana oznaka ob mejniku (prva: `pred-selitvijo-2026-11`, 19. 11.,
    podpisal lastnik na Macu; iz oblačne seje push oznak ni dovoljen, 403).
 5. Za pozneje (README »Ideje za naprej«): opozorilo ob odpovedi kopije,
-   GitHub Pages kot rezerva, YouTube, imenovalnik, rezervni dostop za Nejca.
+   GitHub Pages kot rezerva, YouTube, rezervni dostop za Nejca.
 6. Lastnik želi vprašanja eno po eno. Oblikovanje: majhni, natančni koraki;
    ob »preveč« vrniti na prejšnjo različico in spremeniti samo omenjeno.
 
@@ -626,14 +626,10 @@ YouTubovi dokumentaciji; niso bila preverjena.
 
 ## Imenovalnik (seja, ki dela stran, 26. 12. 2026)
 
-**Stanje: koda je v gitu, stikalo `imenovalnik` v `nastavitve.json` je `false`,
-na strani ga ni.** Lastnik je prototip potrdil in **objavo vnaprej odobril**
-(26. 12.): ko seja, ki dela prepise, doda čase (`IMENOVALNIK-CASI.md`), imenovalnik
-vgradi in objavi brez dodatnega vprašanja. Koraki: `git pull`, pregled `casi` v
-`viri/imenovalnik.json`, stikalo na `true`, `python3 skripte/zgradi_stran.py`,
-`splet/rss*` morajo ostati nespremenjeni, commit, push, preizkus na gostovani
-strani, izbris `IMENOVALNIK-CASI.md`. Vnosi brez `casi` ne ovirajo objave (samo
-poudarka v prepisu nimajo); lastniku povej, kateri so.
+**Stanje: objavljen na začasnem naslovu 26. 12.** (stikalo `imenovalnik` v
+`nastavitve.json` je `true`; `false` ga ob naslednji gradnji odstrani). Čase imajo
+vsa izžrebana imena razen Julije (45, ni razločna); Sanja in Robi (49) ter Jasna
+(131) so v žrebu, v prepisu pa ne zasijejo (označi se eno ime na epizodo).
 
 Potrjen videz in obnašanje (zasebni prototip »Imenovalnik, prototip« na
 claude.ai):
@@ -647,14 +643,14 @@ claude.ai):
   40 % za neizrečeno, od 6. klika paketi po štiri (dve in dve). V obisku se ime
   ne ponovi, dokler skupina ni izčrpana.
 - V prepisu ime ob izgovorjavi poskoči v oranžni kapsuli, nato ostane nežno
-  označeno. Čase imajo le 83, 97 in 100.
+  označeno.
 
-Datoteke: `viri/imenovalnik.js`, `viri/imenovalnik.json` (81 izrečenih, z
-epizodo in sekundo), `viri/imena.json` (322 neizrečenih, iz lastnikovega
+Datoteke: `viri/imenovalnik.js`, `viri/imenovalnik.json` (83 izrečenih, z
+epizodo in sekundo), `viri/imena.json` (320 neizrečenih, iz lastnikovega
 seznama 400 imen), slogi v `slog.css` in `prepis.css`, `imenovalnik_js()` in
 `z_imenom()` v `prepisi_stran.py`. Izrečena imena ostanejo vsa, tudi če niso na
 seznamu (odločil lastnik; prva imena je izbiral ročno s spletne strani).
-Odprto: 118 Jožka (spol; morda pravi poslušalec), ime v 42. Manjkajoče čase
-naredi seja, ki dela prepise, po `IMENOVALNIK-CASI.md`; po njenem pushu znova
-zgraditi stran. Zamisel, ne potrjena: skriti zaključek iz epizode 143 (»zdaj si
+Urška in Hedvika sta bili izrečeni v dveh epizodah;
+v enem krogu žreba veljata za eno ime. Ko se izrečenim doda ime, ga odstrani iz
+`viri/imena.json`. Zamisel, ne potrjena: skriti zaključek iz epizode 143 (»zdaj si
 bil imenovalnik, Mark«), ko nekdo izžreba vsa imena.
