@@ -630,6 +630,22 @@ YouTubovi dokumentaciji; niso bila preverjena.
 6. Lastnik želi vprašanja eno po eno. Oblikovanje: majhni, natančni koraki;
    ob »preveč« vrniti na prejšnjo različico in spremeniti samo omenjeno.
 
+## Objava prepisov: priprava (seja, ki dela stran, 26. 12. 2026)
+
+Velja namesto korakov 1–2 v `PREPISI-OBJAVA.md`:
+
+- `prepisi/` (surovi izvoz na Macu) ostane za vedno v `.gitignore`. Javna,
+  očiščena kopija bo v `viri/prepisi/`; naredi jo
+  `python3 skripte/prepisi_objavi.py [mapa]` (brez cryptoparty, e-naslovi →
+  »(e-naslov)«, naslovi Slacka → »(Slack)«, izpiše zamenjave in sumljiva
+  mesta).
+- Stikalo `prepisi_na_strani` v `nastavitve.json` je še `false`. Pri `true`
+  se gradnja ustavi, če kateri od 213 prepisov manjka ali vsebuje e-naslov.
+- `--prepisi --izhod <mapa>` ostane predogled s surovim izvozom.
+- Preizkušeno samo z umetnimi prepisi. Čaka: zip pravih prepisov od lastnika,
+  pregled zamenjav, predogled, nato izrecen da za objavo (lastnik in Nejc).
+  Prepisov do takrat ne pushati na nobeno vejo, ker je repozitorij javen.
+
 ## Dokumenta zunaj repozitorija
 
 Načrt selitve in osnutek oblikovanja sta zasebna artefakta na claude.ai v

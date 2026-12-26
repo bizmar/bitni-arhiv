@@ -1,10 +1,10 @@
 """Prepisi na strani: razdelek na strani epizode, datoteke za podcast
 aplikacije (VTT) in statično iskalno kazalo po vseh prepisih.
 
-Končni prepisi so v prepisi/<oznaka>.json (nastanejo z
-`prepisi.py --izvozi`). Na stran gredo samo, če gradnjo poženemo z
-`zgradi_stran.py --prepisi`. Dokler objava ni odobrena, se tako gradi
-samo predogled v drugo mapo (--izhod), nikoli v splet/.
+Stran se gradi iz javne kopije viri/prepisi/<oznaka>.json (naredi jo
+`prepisi_objavi.py`), če je v nastavitve.json `prepisi_na_strani: true`.
+`zgradi_stran.py --prepisi --izhod <mapa>` namesto tega vzame surovi
+lokalni izvoz prepisi/ (`prepisi.py --izvozi`), samo za predogled.
 
 Kazalo: prepisi/kazalo/<prvi dve črki>.json, v vsaki datoteki
 {beseda: "epizoda:odstavek,odstavek;epizoda:…"}; besede so brez strešic
@@ -18,6 +18,7 @@ import shutil
 import unicodedata
 from html import escape
 
+from prepisi_objavi import zakrij
 from skupno import KOREN
 
 PREPISI = os.path.join(KOREN, "prepisi")
@@ -47,6 +48,17 @@ def nalozi(oznaka):
         return None
     with open(pot, encoding="utf-8") as f:
         return json.load(f)
+
+
+def preveri(oznake):
+    """Ustavi gradnjo, če prepis manjka ali vsebuje e-naslov oziroma naslov Slacka."""
+    manjka = [o for o in oznake if not nalozi(o)]
+    if manjka:
+        raise SystemExit(f"V {PREPISI} manjka {len(manjka)} prepisov: {' '.join(manjka)}")
+    for o in oznake:
+        for od in nalozi(o)["odstavki"]:
+            if zakrij(od["t"]) != od["t"]:
+                raise SystemExit(f"Prepis {o} pri {od['z']} s vsebuje e-naslov ali Slack: poženi prepisi_objavi.py")
 
 
 def vtt(prepis):

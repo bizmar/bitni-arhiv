@@ -17,6 +17,7 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from html import escape
 
+import prepisi_objavi
 import prepisi_stran
 import zgradi_feede
 from skupno import FEED, KOREN
@@ -25,7 +26,7 @@ ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 PODCAST = "{https://podcastindex.org/namespace/1.0}"
 SPLET = os.path.join(KOREN, "splet")
-PREPISI = False  # prepisi na strani samo z --prepisi (dokler objava ni odobrena)
+PREPISI = False  # vklopi jih `prepisi_na_strani` v nastavitve.json ali --prepisi (predogled)
 OPIS = "Podcast o Applu, tehnologijah, gadgetih, produktivnosti in sploh vsem."
 
 
@@ -391,19 +392,23 @@ def main():
     import argparse
     global SPLET, PREPISI
     ap = argparse.ArgumentParser()
-    ap.add_argument("--prepisi", action="store_true", help="dodaj prepise iz prepisi/")
+    ap.add_argument("--prepisi", action="store_true", help="predogled s surovim izvozom iz prepisi/ (samo z --izhod)")
     ap.add_argument("--izhod", help="mapa za predogled namesto splet/")
     a = ap.parse_args()
-    PREPISI = a.prepisi
     if a.izhod:
         SPLET = os.path.abspath(a.izhod)
-    elif PREPISI:
-        raise SystemExit("Prepisi še niso odobreni za objavo: uporabi --izhod za predogled.")
+    elif a.prepisi:
+        raise SystemExit("--prepisi vzame surovi izvoz, zato je samo za predogled: dodaj --izhod.")
     with open(os.path.join(KOREN, "nastavitve.json"), encoding="utf-8") as f:
         n = json.load(f)
     epizode = [e for e in preberi_epizode() if e["oznaka"] not in n.get("izpusti_na_strani", [])]
     oznake = [e["oznaka"] for e in epizode]
     assert len(set(oznake)) == len(oznake) == 215 - len(n.get("izpusti_na_strani", []))
+    PREPISI = a.prepisi or n.get("prepisi_na_strani", False)
+    if PREPISI and not a.prepisi:
+        # Javna kopija. Ustavi se, preden se splet/ pobriše, če kateri prepis manjka.
+        prepisi_stran.PREPISI = prepisi_objavi.JAVNI
+        prepisi_stran.preveri(oznake)
 
     shutil.rmtree(SPLET, ignore_errors=True)
     os.makedirs(SPLET)
@@ -446,6 +451,8 @@ def main():
     preusmeritve += [f"/{o} /epizode 302" for o in n.get("izpusti_na_strani", [])]
     zapisi("_redirects", "\n".join(preusmeritve) + "\n")
     zapisi("_headers", "/rss\n  Content-Type: application/rss+xml; charset=utf-8\n\n/*\n  tdm-reservation: 1\n\n"
+           # Isto besedilo je na strani epizode; iskalniki naj kažejo tja, ne na VTT in JSON.
+           + ("/prepisi/*\n  X-Robots-Tag: noindex\n\n" if PREPISI else "")
            # Začasni naslov naj ne pride v iskalnike; prava domena lahko.
            + (f"{n['zacasni_naslov']}/*\n  X-Robots-Tag: noindex\n" if n.get("zacasni_naslov") else ""))
     # Pajki za učenje modelov niso dobrodošli; iskalniki in podcast aplikacije so.
