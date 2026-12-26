@@ -356,6 +356,14 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   naslov Slacka; izgovorjeni naslov podcasta ostane (izrecna odločitev
   lastnika, izjema od pravila o e-naslovih). Cryptoparty ni vključen. Na strani
   so od istega dne (oblačna seja).
+- **26. 12.: ročni popravki po posnetku** so v `viri/prepisi-rocno.json`
+  (nadomestijo cele odstavke, tudi manjkajoče, z govorcem in časom);
+  `prepisi_objavi.py` jih uporabi zadnje, zato jih ponovni izvoz ne povozi in
+  odmiki drugih popravkov v `prepisi/` ostanejo. Popravljeni uvodi 42, 48, 49,
+  118 (izgubljeni ali izmišljeni ob glasbi). »Hevdika« v 49 je tako izgovorjena
+  in ostane. Časi za imenovalnik: vse razen 45 (ime ni razločno, 19,5 s);
+  izžrebana imena v 48, 49, 118 so Alojzija, Hedvika, Urška. Stran je treba po
+  tem znova zgraditi; Eva in Alojzija ne sodita več v `viri/imena.json`.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka), brez
   cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako oznako

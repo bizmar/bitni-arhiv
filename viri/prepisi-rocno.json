@@ -1,0 +1,34 @@
+{
+ "opomba": "Odstavki, popravljeni ročno po posnetku (26. 12. 2026). prepisi_objavi.py jih uporabi zadnje: odstavke s časi iz »zamenja« nadomesti z »odstavki«.",
+ "42": [
+  {"zamenja": [], "odstavki": [
+   {"z": 3.6, "k": 16.4, "t": "Dobar dan in lepo pozdravljeni v epizodi, ki odgovori na smisel življenja, vesolja in sploh vsega. Danes je 13. oktober 2013, moje ime je Nejc Žorga Dulmin, z mano pa sta še Alan Pepelko.", "p": 0.9, "ime": "Nejc Žorga Dulmin"},
+   {"z": 16.8, "k": 17.7, "t": "Pozdravljeni, ljudje.", "p": 0.9, "ime": "Alan Rener"},
+   {"z": 17.8, "k": 19.6, "t": "In Mark Bizilj.", "p": 0.9, "ime": "Nejc Žorga Dulmin"},
+   {"z": 20.4, "k": 21.4, "t": "Živjo, Eva.", "p": 0.9, "ime": "Mark Bizilj"},
+   {"z": 22.0, "k": 23.6, "t": "A to ti je ven vrgel?", "p": 0.9, "ime": "Nejc Žorga Dulmin"}
+  ]}
+ ],
+ "48": [
+  {"zamenja": [19.26, 26.2], "odstavki": [
+   {"z": 19.26, "k": 26.4, "t": "Živjo in živjo tudi Alojzijo. Alojzu? Alojzu.", "p": 0.9, "ime": "Mark Bizilj"},
+   {"z": 27.0, "k": 29.0, "t": "Če je Alojzija, pol je Alojzijo.", "p": 0.9, "ime": "Nejc Žorga Dulmin"}
+  ]}
+ ],
+ "49": [
+  {"zamenja": [23.58, 53.2], "odstavki": [
+   {"z": 23.58, "k": 25.2, "t": "In Mark Bizilj.", "p": 0.9, "ime": "Nejc Žorga Dulmin"},
+   {"z": 25.3, "k": 34.74, "t": "Živjo. In pozdravljamo tudi Sanja in Robi, pa tudi Hevdika. Kdo? Hevdika.", "p": 0.9, "ime": "Mark Bizilj"},
+   {"z": 53.2, "k": 56.44, "t": "Jaz še nisem slišal v življenju tega imena. Ja, seveda.", "p": 0.9, "ime": "Nejc Žorga Dulmin"}
+  ]}
+ ],
+ "118": [
+  {"zamenja": [10.32], "odstavki": [
+   {"z": 3.6, "k": 15.9, "t": "Dobro dan in dobrodošli v 118. epizodi Bitnih pogovorov. Danes je 14. november 2015. Moje ime je Nejc Žorga Dulmin, z mano pa sta danes Alan Rener.", "p": 0.9, "ime": "Nejc Žorga Dulmin"},
+   {"z": 16.0, "k": 17.0, "t": "Živjo.", "p": 0.9, "ime": "Alan Rener"},
+   {"z": 17.2, "k": 18.6, "t": "In Mark Bizilj.", "p": 0.9, "ime": "Nejc Žorga Dulmin"},
+   {"z": 18.9, "k": 24.1, "t": "Živjo. In pozdravljena je tudi naša potencialna navidezna poslušalka Urška.", "p": 0.9, "ime": "Mark Bizilj"},
+   {"z": 25.0, "k": 80.52, "t": "Živjo, Urška. In nadaljevanje. Poslušalec Matic sprašuje, v bistvu, moj frend mi je poslal message, pa sem rekel, da imamo to kar v Bitne. Eno vprašanje za Bitne. Na primer, da imaš zakupljen en giga podatkov za tujino na mesec, a obstaja kaj podobnega Trip Mode za iPhone, oziroma a je Low Power Mode uporabljen tudi za to? Oziroma uporaben tudi za to? Hm, v bistvu jaz ne poznam, da bi kaj tazga obstajal, tako kaj trip mode, o katerem smo že govorili, kaj sem ga jaz uporabljal na MacBooku, kaj ti, takrat, ko imaš tether na telefon, ti v bistvu omeji dostop do interneta, razen za določena aplikacija, ne, tako, da imaš lahko sam Safari, na primer. Za iPhone, ne vem, razen ročnega izklaplanja, kdo ima dostop do cellular data. Ne vem, obstaja kakšni profili ali kaj, Mark, Alan?", "p": 0.9, "ime": "Nejc Žorga Dulmin"}
+  ]}
+ ]
+}

@@ -6,6 +6,7 @@ kopija v viri/prepisi/ gre v git in iz nje se gradi stran. Razlika:
   - epizod iz `izpusti_na_strani` ni,
   - izgovorjeni osebni e-naslovi in naslovi Slacka so zamenjani z
     »(e-naslov)« in »(Slack)«; naslov podcasta ostane (lastnik, 26. 12. 2026),
+  - odstavki, popravljeni ročno po posnetku (viri/prepisi-rocno.json),
   - vsaka datoteka nosi izjavo o pravicah (ni za učenje modelov),
   - vsak odstavek je v svoji vrstici, da git ob popravkih shrani malo.
 
@@ -21,6 +22,7 @@ import sys
 from skupno import KOREN, epizode
 
 JAVNI = os.path.join(KOREN, "viri", "prepisi")
+ROCNO = os.path.join(KOREN, "viri", "prepisi-rocno.json")
 
 PRAVICE = ("CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, "
            "sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. "
@@ -51,6 +53,20 @@ def zakrij(besedilo):
     return SLACK.sub("(Slack)", besedilo)
 
 
+def rocno_popravljeni(oznaka, odstavki, popravki):
+    """Odstavke s časi iz »zamenja« nadomesti z ročno popravljenimi."""
+    for blok in popravki:
+        manjka = set(blok["zamenja"]) - {o["z"] for o in odstavki}
+        if manjka:
+            raise SystemExit(f"{ROCNO}: v epizodi {oznaka} ni odstavkov {sorted(manjka)}; izvoz se je spremenil")
+        odstavki = [o for o in odstavki if o["z"] not in blok["zamenja"]]
+        for nov in blok["odstavki"]:
+            # Brez razvrščanja celote: ponekod se odstavka prekrivata in je vrstni red namenoma drugačen.
+            mesto = next((i for i, o in enumerate(odstavki) if o["z"] > nov["z"]), len(odstavki))
+            odstavki.insert(mesto, dict(nov))
+    return odstavki
+
+
 def main():
     vir = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(KOREN, "prepisi")
     with open(os.path.join(KOREN, "nastavitve.json"), encoding="utf-8") as f:
@@ -60,10 +76,13 @@ def main():
     if manjka:
         raise SystemExit(f"V {vir} manjka {len(manjka)} prepisov: {' '.join(manjka)}")
     os.makedirs(JAVNI, exist_ok=True)
+    with open(ROCNO, encoding="utf-8") as f:
+        rocno = json.load(f)
     zamenjav = 0
     for o in oznake:
         with open(os.path.join(vir, f"{o}.json"), encoding="utf-8") as f:
             p = json.load(f)
+        p["odstavki"] = rocno_popravljeni(o, p["odstavki"], rocno.get(o, []))
         for od in p["odstavki"]:
             od.pop("izb", None)
             zakrito = zakrij(od["t"])

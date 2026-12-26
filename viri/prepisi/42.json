@@ -1,4 +1,9 @@
 {"oznaka": "42", "pravice": "CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.", "opomba": "Strojni prepis, lahko vsebuje napake.", "model": "whisper-large-v3 (MLX), ločevanje govorcev ECAPA", "nastalo": "2026-11-15", "odstavki": [
+{"z":3.6,"k":16.4,"t":"Dobar dan in lepo pozdravljeni v epizodi, ki odgovori na smisel življenja, vesolja in sploh vsega. Danes je 13. oktober 2013, moje ime je Nejc Žorga Dulmin, z mano pa sta še Alan Pepelko.","p":0.9,"ime":"Nejc Žorga Dulmin"},
+{"z":16.8,"k":17.7,"t":"Pozdravljeni, ljudje.","p":0.9,"ime":"Alan Rener"},
+{"z":17.8,"k":19.6,"t":"In Mark Bizilj.","p":0.9,"ime":"Nejc Žorga Dulmin"},
+{"z":20.4,"k":21.4,"t":"Živjo, Eva.","p":0.9,"ime":"Mark Bizilj"},
+{"z":22.0,"k":23.6,"t":"A to ti je ven vrgel?","p":0.9,"ime":"Nejc Žorga Dulmin"},
 {"z":23.7,"k":43.74,"t":"To mi je ven vrgel. Ja, zato, da sem lahko bolj nepristranski, sem si naredil skripto, ki mi vrže ven eno naključno ime izmed 400 tih najbolj popularnih imen Slovencev, torej 200 moških in 200 ženskih.","p":0.9,"ime":"Mark Bizilj"},
 {"z":43.74,"k":49.64,"t":"Jaz mislim, da bi mogo kar pogosto zadeta.","p":0.85,"ime":"Nejc Žorga Dulmin"},
 {"z":50.7,"k":86.74,"t":"Kako to misliš? Ja, čeprav problem je v tem, da se dost, kako bi temu rekel, pač gre bolj na starejše, zato ker pač veliko več ljudi v Sloveniji je starejših kot mlajših, bom tako rekel, ne? Ja, to je res. In naše poslušalstvo v mlado smer gre malo. To pa tudi možnost je še zmeram, da bom kdaj rekel dvakrat isto ime, zato ker pač ne briše iz liste, potem kaj enkrat uporabljeno, ampak samo zbere enega naključnega, tako da.","p":0.92,"ime":"Mark Bizilj"},
