@@ -433,7 +433,9 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   19 s (100: −19 s pri 21:45, +4 s pri 1:37:53), na 210 ne. Napaka je na istem
   mestu vedno enaka in **se ne popravi, ko je datoteka v celoti naložena**,
   niti po ogledu več mest (za ta brskalnik ovrže zgornjo opombo). Opozorilo
-  »dokler se ne naloži« bi bilo zato v Chromu napačno. Safari preveri lastnik.
+  »dokler se ne naloži« bi bilo zato v Chromu napačno. Lastnik je
+  preveril Safari: tudi po naložitvi zgreši za nekaj sekund (prej). Opozorilo
+  ob prepisu zato pove, da skoki niso točni, brez omembe nalaganja.
 - Arhiva modelov RSDO (prej `~/.cache/bitni-prepisi/modeli/*.tar.zst`)
   sta bila 10. 12. pobrisana; po potrebi sta na CLARIN.SI.
 
