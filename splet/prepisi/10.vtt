@@ -1,0 +1,1572 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:06.600 --> 00:00:22.381
+<v Nejc Žorga Dulmin>Danes si bomo v jubilejni deseti epizodi pogledali naše izkušnje s tehnično pomočjo, neke zgodbe bomo pogledali, tudi ene par gostov bo povedali svojo zgodbo.
+
+00:00:22.381 --> 00:00:32.669
+<v Nejc Žorga Dulmin>In pa zraven omenil programe in različne namige, ki jih imamo pri reševanju tehničnih težav na daljavo.
+
+00:00:32.669 --> 00:00:35.466
+<v Nejc Žorga Dulmin>Še preden pa se tega lotimo.
+
+00:00:35.466 --> 00:00:56.840
+<v Nejc Žorga Dulmin>Mark, ti imaš eno posodobitev, oziroma zdaj je že en teden, odkar uporabljaš app, ki smo ga prejšnjič omenili, Onavo Count, ki ti šteje porabo mobilnih podatkov na iPhone-u in kaj še so zdaj izkušnje po enem tednu?
+
+00:00:57.200 --> 00:01:03.420
+<v Mark Bizilj>Ja, Nejc, nažalost, ni preživel celega tedna na mojem telefonu.
+
+00:01:03.660 --> 00:01:05.040
+<v Nejc Žorga Dulmin>A kaj to pomeni?
+
+00:01:05.040 --> 00:01:16.470
+<v Mark Bizilj>To pomeni, da, ok, odkriv sem, kako ta stvar funkcionira, ker sicer v sami aplikaciji nekjer ne piše, če pol malo globe pogledaš, ugotoviš, da je res.
+
+00:01:16.470 --> 00:01:23.480
+<v Mark Bizilj>In sicer, najprej se je bil tako čudno stvar, da ne vem, recimo, ni mi hotel loadati mailov.
+
+00:01:25.200 --> 00:01:26.141
+<v Nejc Žorga Dulmin>Kaj je to pomenilo?
+
+00:01:26.141 --> 00:01:28.220
+<v Nejc Žorga Dulmin>Ti si mail odprl, pa ti ni nalagal mailov.
+
+00:01:28.220 --> 00:01:30.049
+<v Mark Bizilj>Ja, pa take stvari.
+
+00:01:30.049 --> 00:01:43.619
+<v Mark Bizilj>Pa recimo, pač na enem Wi-Fi-ju, ki je, a veš, una stvar, ki je tako odpreš spletno stran, pa moraš gesel, a to pisati in potem spusti noter.
+
+00:01:43.619 --> 00:01:44.292
+<v Mark Bizilj>Ja, ja.
+
+00:01:44.292 --> 00:01:46.891
+<v Mark Bizilj>Ti si se ni hotel prižgati.
+
+00:01:46.891 --> 00:01:48.431
+<v Mark Bizilj>Take stvari, ne?
+
+00:01:48.431 --> 00:02:02.386
+<v Mark Bizilj>In, ko sem šel na Gmail, mi je rekel, mi je poslal poseben mail, da je bil intruder in da je nekomu blokiral aplikacijo, ki je prišel iz Amazona.
+
+00:02:02.386 --> 00:02:09.123
+<v Mark Bizilj>In gre potem na internet, torej v bistvu nekaj vrste VPN ali pa nekaj.
+
+00:02:09.123 --> 00:02:11.625
+<v Mark Bizilj>Zdaj, proksi strežnik, no?
+
+00:02:11.625 --> 00:02:14.320
+<v Mark Bizilj>V bistvu je proksi strežnik.
+
+00:02:14.320 --> 00:02:25.869
+<v Mark Bizilj>In zdaj eno, jaz nisem zelo vesel, ker to ni nekaj eksplicitno povedano, da pošlo vse tvoje podatke čez njihov strežnik.
+
+00:02:25.869 --> 00:02:31.740
+<v Mark Bizilj>In drugo, tudi, pa če Google tega ne mara in tako naprej, ne?
+
+00:02:32.200 --> 00:02:34.160
+<v Nejc Žorga Dulmin>Ful da, berde.
+
+00:02:39.700 --> 00:03:07.857
+<v Mark Bizilj>Resetirati svoje network nastavitve in tudi tako, da greš v preferences, general, reset in potem imaš tam reset network settings in potem si resetira vse ganslovce v Wi-Fi-u tudi.
+
+00:03:07.857 --> 00:03:23.116
+<v Mark Bizilj>Pa če imaš odkljen telefon, ti se resetira tudi APN, pa ti se pa zajme MMS, pa tiste vse podatke.
+
+00:03:23.116 --> 00:03:29.880
+<v Mark Bizilj>Tako da to je edini način, da se ga znebiš.
+
+00:03:30.000 --> 00:03:33.320
+<v Nejc Žorga Dulmin>No, torej narediš reset, pa pa še app zbrišeš.
+
+00:03:33.200 --> 00:03:34.786
+<v Mark Bizilj>Ja, pa certificate zbrišeš.
+
+00:03:34.786 --> 00:03:38.252
+<v Mark Bizilj>Najprej zbrišeš certificate, app in potem še narediš reset.
+
+00:03:38.252 --> 00:03:39.780
+<v Mark Bizilj>Pa telefon se ti resetera.
+
+00:03:40.940 --> 00:03:50.861
+<v Nejc Žorga Dulmin>Ful škoda, ampak mislim, da si mi tudi, ko si razlagal, sem se spomnil, da se je meni zgodilo isto z gmailom in verjetno glih zaradi tega appa.
+
+00:03:50.861 --> 00:03:56.966
+<v Nejc Žorga Dulmin>Ker sem dobil od gmaila sporočilo, da se je nekdo iz Amerike probal logirati v moj mail.
+
+00:03:56.966 --> 00:04:04.043
+<v Nejc Žorga Dulmin>Mi je bilo blazno čudno, sicer v tomatot nekaj VPN-e uporabljam, ampak nikoli nisem bil takrat upisan.
+
+00:04:04.043 --> 00:04:11.674
+<v Nejc Žorga Dulmin>Tako da, pol sem še geslo spremenil, z vsak slučaj nisem vedel kaj je, ampak verjetno je bil glih Onavo Count.
+
+00:04:11.674 --> 00:04:12.174
+<v Nejc Žorga Dulmin>Zdravo.
+
+00:04:11.890 --> 00:04:15.550
+<v Mark Bizilj>Ja, če je pisal Amazon vs, kaj je tukaj en pisal?
+
+00:04:15.550 --> 00:04:17.695
+<v Nejc Žorga Dulmin>Ja, ja, čisto možen, ja.
+
+00:04:17.695 --> 00:04:22.610
+<v Nejc Žorga Dulmin>Ok, torej, posodobitev je, da ne priporočamo tega appa.
+
+00:04:22.200 --> 00:04:30.101
+<v Mark Bizilj>Bisem oziroma z zadevo, da morate biti osveščeni, da pošiljate vse vaše podatke preko njihovih strežnikov.
+
+00:04:30.101 --> 00:04:40.761
+<v Mark Bizilj>Če bi bilo to malo transparentno, kar se mogoče piše v descriptionu, popraviti se ne spomnim, da bi pisal, ampak mogoče sem ga površno prebral.
+
+00:04:40.761 --> 00:04:50.600
+<v Mark Bizilj>Vem, da v začetku v njih navodilih aplikacijah nikjer ne piše, mogoče če gre na spletno stran piše kje, ampak ni transparentno zelo.
+
+00:04:50.600 --> 00:04:52.240
+<v Mark Bizilj>Ampak dobro, to je to.
+
+00:04:52.140 --> 00:05:06.740
+<v Nejc Žorga Dulmin>Ok, evo, ta prva.
+
+00:05:06.740 --> 00:05:08.413
+<v Mark Bizilj>Ta je hecna.
+
+00:05:08.413 --> 00:05:17.616
+<v Mark Bizilj>In tudi kar nekaj časa sem rabil, da pogruntam, kaj se je zgodilo.
+
+00:05:17.616 --> 00:05:21.380
+<v Mark Bizilj>In govor je bil tako dober.
+
+00:05:21.380 --> 00:05:33.232
+<v Mark Bizilj>In sicer je bil en računalnik, ki je antivirus trdil, da je vse mogoče narobe z njim.
+
+00:05:33.232 --> 00:05:46.199
+<v Mark Bizilj>Ko si šel na kjerokoli spletno stran in rekel, da je nekaj narobe, zdaj se se je certifikati.
+
+00:05:46.199 --> 00:05:49.127
+<v Mark Bizilj>Programi niso delali.
+
+00:05:49.127 --> 00:06:08.787
+<v Mark Bizilj>A te bo pač In potem po ne vem kakšnem času ugotavljanja in gledanja nastavitev, gledanja antivirusa vsega mogočega, sem ugotovil kaj narobe.
+
+00:06:08.787 --> 00:06:12.830
+<v Mark Bizilj>Ura je bila narobe naštimana.
+
+00:06:13.230 --> 00:06:14.963
+<v Nejc Žorga Dulmin>Na računalniku?
+
+00:06:14.963 --> 00:06:15.463
+<v Nejc Žorga Dulmin>Ja.
+
+00:06:15.600 --> 00:06:16.440
+<v Mark Bizilj>Ura?
+
+00:06:16.440 --> 00:06:17.280
+<v Mark Bizilj>Ura.
+
+00:06:17.090 --> 00:06:20.970
+<v Nejc Žorga Dulmin>In zakaj se vse to zgodilo zaradi napačne ure?
+
+00:06:20.700 --> 00:06:25.600
+<v Mark Bizilj>Vsi certifikati in varnost na internetu temelji na to na uri.
+
+00:06:25.600 --> 00:06:28.251
+<v Mark Bizilj>Mislim, en velik del tega je ura.
+
+00:06:28.251 --> 00:06:40.460
+<v Mark Bizilj>In kako je bil ta računalnik izklopljen iz tega, da se je avtomatsko ura posodabljala in ura je bila naštimena, ne vem, na leto 1970 ali nekaj takšnega.
+
+00:06:40.540 --> 00:06:42.380
+<v Nejc Žorga Dulmin>Aha, tako, 30 let.
+
+00:06:42.200 --> 00:06:48.679
+<v Mark Bizilj>Njegovih certifikati, ki so v vseh softwareju, deluje od tega do tega datuma.
+
+00:06:48.679 --> 00:06:53.560
+<v Mark Bizilj>Zato kar pač noben certifikat ni delal, je bil vse narobe.
+
+00:06:53.940 --> 00:07:05.266
+<v Nejc Žorga Dulmin>Ampak niti ena spletna stran ni delala.
+
+00:07:05.266 --> 00:07:08.460
+<v Nejc Žorga Dulmin>Huda, huda.
+
+00:07:08.460 --> 00:07:26.466
+<v Nejc Žorga Dulmin>Ne, res, misliš, kaj vse bi lahko narobe, pa bi bila samo ura.
+
+00:07:26.466 --> 00:07:28.789
+<v Nejc Žorga Dulmin>Ja, sej.
+
+00:07:28.789 --> 00:07:29.660
+<v Nejc Žorga Dulmin>Ja.
+
+00:07:30.840 --> 00:07:40.087
+<v Mark Bizilj>Torej, ta druga zgodba, ta je malo taka, kaj naredi, do česa so me pripeljali, ker ni hotel noben popravit tega ruterja.
+
+00:07:40.087 --> 00:07:42.321
+<v Mark Bizilj>In sicer v šoli imamo, pač...
+
+00:07:42.321 --> 00:07:48.486
+<v Mark Bizilj>Je nek glaven, zelo na prejšnji šoli, mislim na prejšnji lokaciji šole, korkoli.
+
+00:07:48.486 --> 00:08:00.891
+<v Mark Bizilj>Je bil nek, pa čitam, kaj internet je bila neka glavna razdeljivca, switch al, korkoli, Ruter se sen, ki je bil žičen in vsi računalniki so šli pač ven iz tizga.
+
+00:08:00.891 --> 00:08:07.749
+<v Mark Bizilj>In potem vn sta šla tudi dva kabla za dva rečna routerja, ki sta v dveh različnih krajih.
+
+00:08:07.749 --> 00:08:12.835
+<v Mark Bizilj>Ene je pokriva zgornji del šole in ene je pokriva spodne del šole.
+
+00:08:12.835 --> 00:08:20.463
+<v Mark Bizilj>Ampak zdaj spodne del šole je bilo tam, kje je bila računalnica in so bili vsi vsi vsi računalniki.
+
+00:08:20.463 --> 00:08:43.117
+<v Mark Bizilj>In pač tako da tam je itak tako večino ljudi delali na ta velikih računalnikih in enkrat je tisti router nehal delat, če je pridnesec prišel na šolo in so ga pač pustili, ker nobeni raboči, kdo je prišel z laptopom, je pač izštekl kabel z računalnika, vštekl svoj laptop, pač v router ni delal.
+
+00:08:43.117 --> 00:08:51.208
+<v Mark Bizilj>Če je prvi bil pržgan, potripil pa vse, gledal vesev, ampak pač delal ni, ni ga bilo videti, nič ni bilo.
+
+00:08:51.208 --> 00:08:59.607
+<v Mark Bizilj>In jaz pa seveda, ker imam MacBook Aira, ki nima lan kabla oziroma lan vtiča, korkoli, sem rabil nujno Wi-Fi.
+
+00:08:59.607 --> 00:09:09.470
+<v Mark Bizilj>Zato, če sem se lihpro obrnil in šel lihpro pod eno steno, sem mogoče dobil Wi-Fi iz višjega nadstropja, ampak zelo, zelo slabo.
+
+00:09:09.470 --> 00:09:12.090
+<v Mark Bizilj>Tako da, in potem sem se pa čez...
+
+00:10:03.900 --> 00:10:12.838
+<v Mark Bizilj>Pogledal najprej po Google KDIP, upisano tremeri v Google, pa default, bla bla bla.
+
+00:10:12.838 --> 00:10:23.607
+<v Mark Bizilj>In potem sem ugotovil, da v bistvu ti vsi računalniki niso povezani v router, ampak so povezani v...
+
+00:10:23.607 --> 00:10:36.637
+<v Mark Bizilj>Čeprav tistot router, ampak v Switch, torej eni glaven velik router, v katerega sta pa še dva brežična routerja povezana.
+
+00:10:36.637 --> 00:10:45.360
+<v Mark Bizilj>In z tega računalnika, ki je bil žičen, sem prišel samo do tega žičnega routerja.
+
+00:10:45.360 --> 00:10:59.682
+<v Mark Bizilj>Potem gledam številko za eno stvar, za ta velik router, vidim neki, aha, ok, to je normalna ta, vpišem v browser tist in vidim login.
+
+00:10:59.682 --> 00:11:09.051
+<v Mark Bizilj>Ja, so no, ha, to je ta glavna router v šoli, bi pomislil, da je verjetno in ful varen.
+
+00:11:09.051 --> 00:11:12.820
+<v Mark Bizilj>Admin, admin, ok, dobro, smo noter.
+
+00:11:13.530 --> 00:11:16.330
+<v Nejc Žorga Dulmin>Pustil so privzeto geslo.
+
+00:11:16.170 --> 00:11:18.977
+<v Mark Bizilj>Vse je bilo default.
+
+00:11:18.977 --> 00:11:31.610
+<v Mark Bizilj>Se mi zdi, da v oknu je pisal celo v samem login gumbu defaults are admin, password 12345.
+
+00:11:31.200 --> 00:11:38.500
+<v Nejc Žorga Dulmin>Ja, to ti kakšni ruterji povejo, zato da če se prvič vpisuješ, da ti že piše, kaj je privzeto geslo.
+
+00:11:38.280 --> 00:11:43.316
+<v Mark Bizilj>Kaj sem videl, da dela, sem videl, da je pač gan.
+
+00:11:43.316 --> 00:11:51.641
+<v Mark Bizilj>Sem ga tudi z Factory, šel pogledat navodila in videl, ko se ga Factory resetera.
+
+00:11:51.641 --> 00:12:04.487
+<v Mark Bizilj>In sem ga čisto reseteril, pač tako, da so vse nastavitve šle, pač 10 sekund ponavad z nekim svinčnikom držiš en mali gumbek.
+
+00:12:04.487 --> 00:12:05.823
+<v Mark Bizilj>In ga ni tam.
+
+00:12:05.823 --> 00:12:06.323
+<v Mark Bizilj>Ne?
+
+00:12:06.132 --> 00:12:14.353
+<v Mark Bizilj>Gledam vse mogoče, gledam, če je neki statični pojena štima, nekako, vse mogoče.
+
+00:12:14.353 --> 00:12:18.773
+<v Mark Bizilj>Pa spet, ne vem, dve ure zato porabim, t.s.
+
+00:12:18.773 --> 00:12:23.911
+<v Mark Bizilj>ki bi mogel iti pred poukom, vsem med poukom, t.s.
+
+00:12:23.911 --> 00:12:27.200
+<v Mark Bizilj>ki bi mogel iti boljšega delati.
+
+00:12:27.140 --> 00:12:33.880
+<v Nejc Žorga Dulmin>Am, torej, zdaj ti si konektan na ta ta glavni svič in gledaš, zakaj unita drug brezžični del.
+
+00:12:33.700 --> 00:12:39.104
+<v Mark Bizilj>Ja, ker jaz vidim vse računalnike, ki so povezani in unga pa ni.
+
+00:12:39.104 --> 00:12:42.566
+<v Mark Bizilj>Ne spomniš, kako sem ugotovil ukaj ruter.
+
+00:12:42.566 --> 00:12:47.041
+<v Mark Bizilj>Se mi zdi, da sem gledal vsi, sko manj 100 ali nekaj.
+
+00:12:47.041 --> 00:13:14.061
+<v Mark Bizilj>Potem sem gledal, a moram jaz narediti nek statičen IP, da bo zmeram na isti poziciji in po nekakšnem času grem spet tja nazaj in ugotovim, da je lan kabel od routerja, ima on pildek, ki ga drži notri zlomljen in je bil kabel čist malo ven iz routerja, mislim iz ta velikega žičnega routerja iztaknen in zato ga ni bilo.
+
+00:13:14.061 --> 00:13:16.425
+<v Mark Bizilj>Torej je tako 60 kablov, ne?
+
+00:13:16.425 --> 00:13:20.140
+<v Mark Bizilj>In tist en kabel je bil čisto malo iztaknen.
+
+00:13:20.140 --> 00:13:22.400
+<v Nejc Žorga Dulmin>In to je glih ta od unga brežič.
+
+00:13:32.700 --> 00:13:40.048
+<v Mark Bizilj>Pač, lih to, kdaj je neka varnost, recimo, mogoče.
+
+00:13:40.048 --> 00:13:55.331
+<v Mark Bizilj>Ampak dobro, pač, mislim, jaz sem, ker velik pristaš v varnosti Wi-Fi, ampak, mislim, si, bo kar v redu.
+
+00:13:55.331 --> 00:14:06.058
+<v Mark Bizilj>V glavnem, to in potem druga stvar, ne, potem še zmeram ni delal, valjda.
+
+00:14:06.058 --> 00:14:06.646
+<v Mark Bizilj>Aha.
+
+00:14:06.646 --> 00:14:10.908
+<v Mark Bizilj>Zato, ker so tri ruterji, ne?
+
+00:14:10.908 --> 00:14:31.481
+<v Mark Bizilj>In v bistvu, kar je treba pol narediti, je, da vsak dodeli, ti imaš, notri mu moraš reči, da DHCP vsakega ruterja dodeli en del IP naslovov.
+
+00:14:31.481 --> 00:14:45.883
+<v Mark Bizilj>Torej, te prvi ruter deli od nič do 50, drugi od 50 do 100 in te tretji od 100 do 150, recimo, ne?
+
+00:14:45.883 --> 00:14:47.646
+<v Mark Bizilj>Hvala, Mark.
+
+00:14:47.646 --> 00:15:20.417
+<v Mark Bizilj>Ker pač mi je šlo na živce, da sem mogel sedeti v enem kotu sobe, čisto najdlje od vseh drugih ljudi, da men vleku, da zgolj internet, pa še to sem tako čakal pol minute, da se karkoli zloadal, da je bilo to počas po stran.
+
+00:15:20.417 --> 00:15:22.180
+<v Mark Bizilj>Ja, no, evo.
+
+00:15:22.300 --> 00:15:24.020
+<v Nejc Žorga Dulmin>To so te dve tvoji.
+
+00:15:24.000 --> 00:15:24.940
+<v Mark Bizilj>Recimo, ja.
+
+00:15:25.700 --> 00:15:26.743
+<v Nejc Žorga Dulmin>Ok, the best.
+
+00:15:26.743 --> 00:15:33.560
+<v Nejc Žorga Dulmin>Alan, tudi ti imaš neke dogodivščine s tehnično pomočjo, tako da kar beseda je tvoja.
+
+00:15:33.100 --> 00:15:39.406
+<v Alan Rener>Imam nekaj, ja, ne sicer tako zanimive kot Markove.
+
+00:15:39.406 --> 00:15:49.420
+<v Alan Rener>Moje so v večinoma ne toliko tehnične, kot se je skazalo potem, da so v bistvu...
+
+00:15:49.420 --> 00:15:56.715
+<v Alan Rener>lastnost, da je rečem, ki jo nismo nikoli uspeli popraviti.
+
+00:15:56.715 --> 00:16:04.999
+<v Alan Rener>Ne jaz, ne moji prijatelji, ki so bolj vešči računalništvo kot jaz.
+
+00:16:04.999 --> 00:16:11.552
+<v Alan Rener>Smo rabili nekaj časa, da smo odkrili zdaj to napako.
+
+00:16:11.552 --> 00:16:15.632
+<v Alan Rener>Torej, bila je neka stara 486-ka.
+
+00:16:15.632 --> 00:16:24.039
+<v Alan Rener>Jaz sem to kupil od druge ali tretje ali četrte roke, ne vem katere.
+
+00:16:24.039 --> 00:16:30.592
+<v Alan Rener>Prinesem mu to mašino domov, je bil prijatelj z mano.
+
+00:16:30.592 --> 00:16:39.370
+<v Alan Rener>Šraufam mu, dajem mu noter, neke druge komponente, ki mi je on jih dal.
+
+00:16:39.370 --> 00:16:44.563
+<v Alan Rener>En modem, 28800, ali je bil malo hitrejši?
+
+00:16:44.563 --> 00:16:51.858
+<v Alan Rener>Ne, mislim, da je bil kar 28800, en tak fajn počasen modem.
+
+00:16:51.858 --> 00:16:54.578
+<v Alan Rener>Zmontiramo vse skupaj.
+
+00:16:54.578 --> 00:16:59.400
+<v Alan Rener>In ta reč ne gre, pač ne more poklicat.
+
+00:16:59.970 --> 00:17:01.590
+<v Nejc Žorga Dulmin>Aha, modem ne dela.
+
+00:17:01.590 --> 00:17:03.096
+<v Alan Rener>Ja, ne dela modem.
+
+00:17:03.096 --> 00:17:08.031
+<v Alan Rener>Sicer začne klicat, preverimo to številko, da so bile šune.
+
+00:17:08.031 --> 00:17:15.643
+<v Alan Rener>Številke, ko je bilo treba klicat, po sedmi uri, da je bila cenejša linija in podobne fore.
+
+00:17:15.643 --> 00:17:18.068
+<v Alan Rener>Se pravi, modem začne klicat.
+
+00:17:18.068 --> 00:17:31.034
+<v Alan Rener>Ko slišimo, ko dela tisti značilni zvok, ko si poznamo, ko kliče in potem se se stvar ustavi in ne gre nikamor in ne sprejema podatke, niti jih ne pošilja.
+
+00:17:31.034 --> 00:17:40.653
+<v Alan Rener>Potem odnese, če se prav spomnim, celo domov, ta modem, odnese prijatelj domov, ga testira doma in njemu doma dela.
+
+00:17:40.653 --> 00:17:53.869
+<v Alan Rener>Meni linija tudi doma dela, ker telefon normalno sem lahko poklical, sem lahko sprejemal klice, ampak z modemom pri meni doma na tistem računalniku ni delalo.
+
+00:17:53.869 --> 00:18:01.230
+<v Alan Rener>In zdaj, točno tistega trenutka, kako se je zgodilo, da smo odkrili, kaj je bilo narobe.
+
+00:18:17.200 --> 00:18:25.439
+<v Alan Rener>In potem smo testirali in dejansko ugotovili, da je tisti modem delal samo, ko se je premikala miška.
+
+00:18:25.439 --> 00:18:31.720
+<v Alan Rener>Se pravi, ko je ono koleščko notri premikalo one valje, ki so obleje v miški.
+
+00:18:32.200 --> 00:18:32.700
+<v Nejc Žorga Dulmin>Kva?
+
+00:18:32.538 --> 00:18:38.360
+<v Nejc Žorga Dulmin>A si ziher, da to boš zdaj še nadaljeval, ker to je blazno nenavadno?
+
+00:18:38.200 --> 00:18:45.301
+<v Alan Rener>Sicer nismo takoj vedeli, da gre za miško, ker smo opažali najprej malček delalo, pa ne.
+
+00:18:45.301 --> 00:18:51.353
+<v Alan Rener>Potem smo nekako čisto slučajno ugotovili, da če premaknemo miško, to dela.
+
+00:18:51.353 --> 00:18:52.725
+<v Alan Rener>In smo testirali.
+
+00:18:52.725 --> 00:18:57.163
+<v Alan Rener>Kličemo, jaz tako lepo premikam miško in dela normalno.
+
+00:18:57.163 --> 00:19:01.601
+<v Alan Rener>In res, smo jo pustili pri miru, ni več delal internet.
+
+00:19:01.601 --> 00:19:07.491
+<v Alan Rener>Sicer linijo je ohranil, ni pa sprejemal in niti pošiljal podatkov modem.
+
+00:19:07.491 --> 00:19:11.768
+<v Alan Rener>Samo, izključno takrat, ko se je pač premikala miška.
+
+00:19:11.768 --> 00:19:29.520
+<v Alan Rener>Smo probali potem, da tudi nek software, ki je premikal kurzor po ekranu, mislim, da bo to pomagalo, da mi ne bo meni treba non stop premikat tisto miško, ampak ne, sem moral prav fizično jo premikat, da je stvar delala.
+
+00:19:29.520 --> 00:19:34.157
+<v Nejc Žorga Dulmin>In do danes ne veš, zakaj je to tako delal?
+
+00:19:34.157 --> 00:19:34.657
+<v Nejc Žorga Dulmin>Ne.
+
+00:19:34.200 --> 00:19:34.735
+<v Alan Rener>Ne vem.
+
+00:19:34.735 --> 00:19:40.080
+<v Alan Rener>Ampak v tisti kombinaciji, v tistem računalniku to je moglo biti tako.
+
+00:19:40.780 --> 00:19:44.880
+<v Nejc Žorga Dulmin>Wow, ker ta je pa ena na milijona, ali pa še več.
+
+00:19:44.700 --> 00:19:54.063
+<v Alan Rener>Ja, in kako je izgledalo, takrat itak nekih spletnih stranike, dosti, ki so obiskoval, bolj sem ga uporabljal za IRC.
+
+00:19:54.063 --> 00:20:10.789
+<v Alan Rener>In seveda je izgledalo tako, da sem poklical, premikal miško, da je vse to izmenjal podatke, se prijavil na IRC in potem sem lepo mirno napisal odgovor, poslal, prejel in se vzel čas, da sem vsem odpisal lepo.
+
+00:20:10.789 --> 00:20:14.950
+<v Alan Rener>Za vsak prejemek oziroma pošiljac se mora premikati.
+
+00:20:14.950 --> 00:20:16.090
+<v Nejc Žorga Dulmin>Kdo?
+
+00:20:16.470 --> 00:20:18.129
+<v Alan Rener>Ja, se moram biti prav.
+
+00:20:18.129 --> 00:20:22.890
+<v Alan Rener>Čudno je spast z onem Miško skozi levo desno, tak tak tak po mizi.
+
+00:20:24.770 --> 00:20:27.190
+<v Nejc Žorga Dulmin>Ok, je pol še kakšna?
+
+00:20:27.700 --> 00:20:32.245
+<v Alan Rener>Potem pa ena bolj zanimiva anegdota se je zgodilo.
+
+00:20:32.245 --> 00:20:43.155
+<v Alan Rener>Sem v moji prejšnji službi, sem izmed tistih rednih nalog sem tudi uspel narediti novo spletno stran od knjižnice Koper.
+
+00:20:43.155 --> 00:20:45.246
+<v Alan Rener>Že stara spletna stran.
+
+00:20:45.246 --> 00:20:59.609
+<v Alan Rener>In ko sem jo spremenil, ko sem tisto novo takrat spletno stran poslal v internet, mi je en od sodelavk pride povedati v pisarno, da pri njej ni več interneta.
+
+00:20:59.609 --> 00:21:02.428
+<v Alan Rener>To smo bili v istem nadstropju.
+
+00:21:02.428 --> 00:21:05.882
+<v Alan Rener>Jaz preverim pri sebi, vidim, da dela.
+
+00:21:05.882 --> 00:21:10.428
+<v Alan Rener>Preverim pri drugi sodelavki, vidim, da tudi dela.
+
+00:21:10.428 --> 00:21:29.882
+<v Alan Rener>In rečem, dobro, gremo pogledati do njenega računalnika, stopim do računalnika, preverim kable, vsi so notri pravilno vtaknjeni, prižgem brskalnik, odprejo vse strani, karkoli sem probal in normalno delal internet.
+
+00:21:29.882 --> 00:21:34.246
+<v Alan Rener>Ampak ona še vedno pravi, da ona nima interneta.
+
+00:21:34.246 --> 00:21:38.610
+<v Alan Rener>In jaz ji še enkrat pokažem, kako internet dela.
+
+00:21:38.610 --> 00:21:41.428
+<v Alan Rener>Kako je internet tudi pri njej?
+
+00:21:41.428 --> 00:21:43.792
+<v Alan Rener>Ampak ne, no, ona ga nima.
+
+00:21:43.792 --> 00:21:53.701
+<v Alan Rener>In potem mi ni ostalo drugega, ko sem rekel, no, pa prosim pa mi pokaži, kaj to zate pomeni, da ni interneta.
+
+00:21:53.701 --> 00:22:04.610
+<v Alan Rener>In dejansko odpre spletno stran in mi pokaže v menijih, ker v tisti stari spletni strani je med meniji bil ena povezava.
+
+00:22:04.610 --> 00:22:07.070
+<v Nejc Žorga Dulmin>Meni na spletni strani in meni v brskalniku.
+
+00:22:06.700 --> 00:22:08.369
+<v Alan Rener>Meni na spletni strani.
+
+00:22:08.369 --> 00:22:14.684
+<v Alan Rener>In eden od opcij zaklikniti je bil internet, ker so bili zbrani nekateri tej iskalniki.
+
+00:22:14.684 --> 00:22:20.346
+<v Alan Rener>In ona je vedno šla tja na tisti internet in potem naprej v dejanski internet.
+
+00:22:20.346 --> 00:22:30.000
+<v Alan Rener>Tako da pa smo odkrili, zakaj ga ni več, ker jaz sem pa tisto odstranil, ker sem se delal brez veze, da je tam v novi verziji strani.
+
+00:22:30.560 --> 00:22:33.072
+<v Nejc Žorga Dulmin>Ja, dobesedno ni imela interneta.
+
+00:22:33.072 --> 00:22:33.572
+<v Nejc Žorga Dulmin>Ja.
+
+00:22:33.200 --> 00:22:35.480
+<v Alan Rener>In v bistvu je bila prav, ga ni imela.
+
+00:22:39.280 --> 00:22:41.640
+<v Nejc Žorga Dulmin>Jaz imam pa tri, pa bom kar hiter.
+
+00:22:41.640 --> 00:22:45.874
+<v Nejc Žorga Dulmin>Torej, me je klicil dedek, da je nekaj narobe s televizorjem.
+
+00:22:45.874 --> 00:22:48.997
+<v Nejc Žorga Dulmin>Sem rekel, daj opiš mi, kaj zdaj, kaj dogaja.
+
+00:22:48.997 --> 00:22:50.177
+<v Nejc Žorga Dulmin>Je rekel, samo...
+
+00:22:50.177 --> 00:22:52.745
+<v Nejc Žorga Dulmin>Radio vrti, črna slika je radio vrti.
+
+00:22:52.745 --> 00:23:07.182
+<v Nejc Žorga Dulmin>In se spomne pač, on ima to digitalno, ki ima STB zraven, tisto škatljico pod televizorjem in jasno nekako se izmotu in na dalince pritisne tist gumb, ki ti preklaplja med TV-jem in radijem, timi digitalnimi.
+
+00:23:07.182 --> 00:23:14.400
+<v Nejc Žorga Dulmin>In zdaj bi bil problem, jaz nisem poznal dalince na pameti, nisem imel pojma, katero tipko nej pritisne.
+
+00:23:14.400 --> 00:23:23.214
+<v Nejc Žorga Dulmin>On mi pa tudi ni znal opisati, tako da pač vedel sem, ok, jaz moram nekako priti do neke slike tega dalince, da mu lahko povem.
+
+00:23:23.214 --> 00:23:28.351
+<v Nejc Žorga Dulmin>In sem vedel, da ima pri Telemachu, torej televizor, tam je pač naročnina.
+
+00:23:28.351 --> 00:23:37.096
+<v Nejc Žorga Dulmin>Sem šel na njihovo stran, iskal dalinci, gledal po navodilih za uporabo, ki jih imajo in najdel ene pet, šest dalincov in nač.
+
+00:23:37.096 --> 00:23:42.926
+<v Nejc Žorga Dulmin>Noben ni bil ta prav, ker vedel sem približno, kako zgleda, tako da bi ga prepoznal.
+
+00:23:42.926 --> 00:23:43.898
+<v Nejc Žorga Dulmin>Samo ga nisem.
+
+00:23:43.898 --> 00:23:50.283
+<v Nejc Žorga Dulmin>In napišem na Twitter, ej, a ma kdo Telemach, sva teba doma, dej ne, mi prosim slika dalinc.
+
+00:23:50.283 --> 00:24:01.527
+<v Nejc Žorga Dulmin>In sem dobil ene par slik, pa še par linkov na Telemachovo stran, do tistih navodil in ene pet, šest, sedem dalincov sem okolo vrnil, pa noben ni bil ta prav, ne.
+
+00:24:01.527 --> 00:24:10.758
+<v Nejc Žorga Dulmin>Pol pa se je ena punca oglasila, ne vem kdaj je bilo to, recimo ob ene dveh in je rekla, ja, imam jaz doma, bom slikala pol popovden.
+
+00:24:10.758 --> 00:24:12.216
+<v Nejc Žorga Dulmin>Okej, super, ne, sej.
+
+00:24:12.216 --> 00:24:14.367
+<v Nejc Žorga Dulmin>Sem mislil, saj spet ne bo, ne.
+
+00:24:14.367 --> 00:24:22.280
+<v Nejc Žorga Dulmin>In pol res, ne vem, šestih zvečer, dobim slikco in je bil točen ta prav dalenc in sem najdel, da je bil rdeč gumb.
+
+00:24:22.280 --> 00:24:28.318
+<v Nejc Žorga Dulmin>Kličem dedka, sem rekel, ej, daj, prim dalenc za ono škatljico, pa rdeč gumb pritisnem.
+
+00:24:28.318 --> 00:24:29.914
+<v Nejc Žorga Dulmin>In bum, je bilo rešeno.
+
+00:24:29.914 --> 00:24:38.243
+<v Nejc Žorga Dulmin>Tako da je bilo odlično, ker mi ni bilo treba tja fizično jeti, enga gumba pritisn, ampak sem lahko to na daljavo rešil.
+
+00:24:38.243 --> 00:24:39.701
+<v Nejc Žorga Dulmin>Tako da jej, Twitter.
+
+00:24:39.701 --> 00:24:40.201
+<v Nejc Žorga Dulmin>Super.
+
+00:24:40.117 --> 00:24:42.130
+<v Nejc Žorga Dulmin>Pol pa ena druga, pa kliče...
+
+00:24:42.450 --> 00:24:50.180
+<v Nejc Žorga Dulmin>Moja draga mati, da isto nekaj s televizorjem, da ne dela, pač TV ne dela je bila prva stvar.
+
+00:24:50.180 --> 00:24:53.255
+<v Nejc Žorga Dulmin>Zdaj pa kaj pa pomeni, da TV ne dela?
+
+00:24:53.255 --> 00:24:55.083
+<v Nejc Žorga Dulmin>Daj mi malo več povej.
+
+00:24:55.083 --> 00:24:59.322
+<v Nejc Žorga Dulmin>No in potem nekako ugotoviva, da daljinec ne prime.
+
+00:24:59.322 --> 00:25:08.216
+<v Nejc Žorga Dulmin>Ok, sem rekel, daj, paj do televizorja, pa pritisni tipke ob strani, oziroma na tisti škatljci, ki jo imaš.
+
+00:25:08.216 --> 00:25:10.044
+<v Nejc Žorga Dulmin>Lahko premikaš kanale.
+
+00:25:10.044 --> 00:25:13.203
+<v Nejc Žorga Dulmin>In je lahko premikala kanale, torej...
+
+00:25:13.203 --> 00:25:18.605
+<v Nejc Žorga Dulmin>In sem rekel, pokaž mi sliko televizora, da vidim, kaj se dogaja.
+
+00:25:18.605 --> 00:25:26.002
+<v Nejc Žorga Dulmin>In sem videl, da dejansko pač premika loh kanale na tistem STB-ju, na more pa z dalincem.
+
+00:25:26.002 --> 00:25:29.493
+<v Nejc Žorga Dulmin>In trdila je, da je baterija že zamenjala.
+
+00:25:29.493 --> 00:25:48.859
+<v Nejc Žorga Dulmin>Vse en, pa sem rekel, da nej, zdaj pa tle je ena ful dobra finta, če ne veš, baterije delajo ali ne v dalincu, lahko ti dalinc, z dalincem, v njo ustreliš, pa pač pritiskaš tipke, pa dalinc obrneš tako, da strela not v kakšno kamero.
+
+00:25:48.859 --> 00:26:00.412
+<v Nejc Žorga Dulmin>In če gledaš tisto skozi kamero, kjer je tist IR senzor oziroma IR oddajnik, lahko videš, da se oddajnik pržiga, če gledaš to skozi kamero.
+
+00:26:00.412 --> 00:26:04.983
+<v Nejc Žorga Dulmin>Prostim očesom tega ne moreš videti, tako belo zasveti.
+
+00:26:04.983 --> 00:26:11.715
+<v Nejc Žorga Dulmin>In sem rekel, daj usmeri v iPhone, pa pritisni, pa daj svi, da ima to dela al ne.
+
+00:26:11.715 --> 00:26:13.128
+<v Nejc Žorga Dulmin>In ni gorel in...
+
+00:26:13.128 --> 00:26:26.011
+<v Nejc Žorga Dulmin>Jasno, napačne baterije, dala not, oziroma so bile obrnjene in pač smo hitro rešili, da so problem baterije in da jih mora zamenati in je bilo spet rešeno.
+
+00:26:26.011 --> 00:26:38.728
+<v Nejc Žorga Dulmin>Tako da to je ful dober namig, se vedno lahko spomneš, da s Dalincem ustreliš v fotič ali pa v telefon in videš, a Dalince dejansko pošila signal ali ne.
+
+00:26:38.728 --> 00:26:40.390
+<v Nejc Žorga Dulmin>To smo na to rešili.
+
+00:26:40.390 --> 00:26:42.120
+<v Alan Rener>To bom šel takoj probati zdaj.
+
+00:26:42.200 --> 00:26:44.253
+<v Nejc Žorga Dulmin>To je res, to je res.
+
+00:26:44.253 --> 00:26:47.479
+<v Nejc Žorga Dulmin>To je bolj praktično vedeti, res.
+
+00:26:47.479 --> 00:26:58.720
+<v Nejc Žorga Dulmin>Zdaj pa še ena, treta, je bila pa v službi in kliče stranka, da ji ne dela geslo tam za en naš spletni učni portal.
+
+00:26:58.720 --> 00:27:12.405
+<v Nejc Žorga Dulmin>In jaz rečem, ok, povejte mi podatke in sem šel v sistem in spremenil geslo na neko novo, ne, tako, ne vem, a ga je zgubila ali kaj je bilo.
+
+00:27:12.405 --> 00:27:14.262
+<v Nejc Žorga Dulmin>In jaz povem geslo.
+
+00:27:14.262 --> 00:27:16.608
+<v Nejc Žorga Dulmin>In reče, še kar ne dela.
+
+00:27:16.608 --> 00:27:34.692
+<v Nejc Žorga Dulmin>In gremem na spletno stran, pa se jaz vpišem, pa rečem, gospa to dela, pač bodte pazljivi na, kako vpisujete znake, da so majhne črke, pa vse tista klasična opozorila in še kar ne dela.
+
+00:27:34.692 --> 00:27:45.249
+<v Nejc Žorga Dulmin>In pol, čez nekaj minut, meni kapne, pa jaz sprašam, dajte mi bi prebrati spletno stran, na kateri ste zdaj.
+
+00:27:45.249 --> 00:27:48.866
+<v Nejc Žorga Dulmin>In je bila čisto druga spletna stran.
+
+00:27:48.866 --> 00:28:01.964
+<v Nejc Žorga Dulmin>Ker je pa ona, veliko ljudi pač, tako smo že rekli, žal niso ful vešči z računalniki in upisujojo imena spletnih stran noter v Google.
+
+00:28:01.964 --> 00:28:07.927
+<v Nejc Žorga Dulmin>In ker smo mi imeli nek učni portal, ki je tako dosti širjen.
+
+00:28:07.927 --> 00:28:23.078
+<v Nejc Žorga Dulmin>In hitro preverjamo, je na pravi spletni strani, ker se lahko dolg časa obadaš z nekim problemom, rešitev je pa čisto simpel, pa čisto drugi, kot ti iščeš.
+
+00:28:23.078 --> 00:28:33.733
+<v Nejc Žorga Dulmin>Takole, naše tri, naših nekaj zgodb smo preverjali, zdaj le bo pa še z nami Domen Savić delil svojo izkušnjo.
+
+00:28:33.733 --> 00:28:49.080
+<v Nejc Žorga Dulmin>Enkrat se spomnim, da sem na Tech Support prijel klic neke stranke, ki je bila nezadovoljna z delovanjem neke aplikacije oziroma z delovanjem nekega sistema.
+
+00:28:49.070 --> 00:28:56.196
+<v Nejc Žorga Dulmin>In potem smo šli čez standardne korake oziroma postopke, kaj ne dela, kaj kliknete, uno in tretje.
+
+00:28:56.196 --> 00:29:07.539
+<v Nejc Žorga Dulmin>In smo šele potem, in stranka je bila zelo nezadovoljna, oziroma neč od tizja, kar sem ji govoril, nej naredil, oziroma predlagal, da nej naredi, ni delval.
+
+00:29:07.539 --> 00:29:12.774
+<v Nejc Žorga Dulmin>In potem sem šele po ne vem kolikih, po parih minutah pogovorja vprašal.
+
+00:29:12.774 --> 00:29:35.388
+<v Nejc Žorga Dulmin>Če ona sploh je naša stranka oziroma če sploh uporablja sistem, ki ga mi proizvajamo oziroma ki ga proizvaja naša firma in je šele pol pogruntala oziroma so šele pol pogruntala, da sploh ne uporablja tega sistema in da bi mogli lahko konkurencij poklicati, ker tam skrbijo za vzdrževanje sistema, ki ga ima naš.
+
+00:29:35.388 --> 00:29:38.442
+<v Nejc Žorga Dulmin>Tako da je to bila ena tako zelo zanimiva.
+
+00:29:38.442 --> 00:29:57.420
+<v Nejc Žorga Dulmin>Prigodek, ki me je vzpodbudil k razmišljanju, kakšen odnos ima tech support do svojih strank, oziroma kakšen odnos imajo slovenske firme do svojih strank, če se takrat, ko se nekaj zalom, ljudje sploh ne vejo kam poklicati oziroma kličejo čisto na napačen konc.
+
+00:29:57.420 --> 00:29:59.020
+<v Nejc Žorga Dulmin>To je ta dogodivščina.
+
+00:29:59.020 --> 00:30:07.018
+<v Nejc Žorga Dulmin>Drgač sem bil kot vodja, oziroma kot nekdo, ki se je z tech supportom ukvarjal par let znotraj enega podjetja.
+
+00:30:07.018 --> 00:30:13.853
+<v Nejc Žorga Dulmin>Mi je bilo zelo zanimivo gledati oziroma pač ugotavljati, koliko si ti omenil, kakšen pristop.
+
+00:30:13.853 --> 00:30:19.888
+<v Nejc Žorga Dulmin>Pri določenih strankah najbolj užge oziroma kakšen pristop funkcionira pri suportu.
+
+00:30:19.888 --> 00:30:27.741
+<v Nejc Žorga Dulmin>Zelo zanimivo je, da se ljudje še zmeri, čeprav je pač internet oziroma neke mobilne komunikacije oziroma...
+
+00:30:27.741 --> 00:30:42.938
+<v Nejc Žorga Dulmin>Internetne komunikacije, da so zelo vsakdanje oziroma da jih uporabljamo že povsod, se ljudje še zmeri zelo bojijo teh računalnikov oziroma še zmeri mislijo, da bodo kaj pokvarili, če bodo kaj preveč kliknili.
+
+00:30:42.938 --> 00:30:50.428
+<v Nejc Žorga Dulmin>Noben ne bere tega, kar mu računalnik sporoča oziroma noben ne bere teh statusnih okenj in tako naprej.
+
+00:30:50.428 --> 00:30:57.990
+<v Nejc Žorga Dulmin>Je v bistvu zelo zanimivo, da je najboljši način oziroma da je najboljša varijanta, ki jo lahko narediš.
+
+00:30:58.100 --> 00:31:07.635
+<v Nejc Žorga Dulmin>Poslušaš oziroma jemlješ, da so vsi zelo nevešči oziroma da jih moraš zelo spodbujati, da nekaj naredijo oziroma da nekaj probajo.
+
+00:31:07.635 --> 00:31:09.322
+<v Nejc Žorga Dulmin>Mislim, da je glavna...
+
+00:31:09.322 --> 00:31:20.544
+<v Nejc Žorga Dulmin>Glavna fora tech supporta je, da bi mogli, oziroma da bi ta pravi tech supportari, da bi mogli v bistvu spodbujati ljudi, da nekaj probajo kajšno zadevo.
+
+00:31:20.544 --> 00:31:31.839
+<v Nejc Žorga Dulmin>Ker se mi zdi, da bi bilo veliko problemov, oziroma da bi bilo veliko težav rešenih že s tem, če bi uporabniki, oziroma če bi pač naročniki dobili en tak.
+
+00:31:31.839 --> 00:31:56.629
+<v Nejc Žorga Dulmin>...en tak adventur spirit, oziroma nek pustolovski duh pri testiranju oziroma pri uporabi računalnikov oziroma programov in da bi potem iz tega veliko lažje vse skupaj rešili oziroma da bi se zadeve sami od sebe rešvali, zato ker bi probali, pa bi videli, da ne dela, pa bi probali nekaj drugega, pa bi videli, da tisto dela, pa je to to.
+
+00:31:56.629 --> 00:32:00.297
+<v Nejc Žorga Dulmin>Pri tech supportu je najslabši se mi zdi to, da...
+
+00:32:00.297 --> 00:32:14.085
+<v Nejc Žorga Dulmin>Da v uporabniku v bistvu tako po korakih oziroma po nekem seznamu razlagaš, kaj mora narediti, zato ker boš s tem rešil samo točno tist problem, ki ga bo imel uporabnik, ki ga bo poklicil.
+
+00:32:14.085 --> 00:32:22.153
+<v Nejc Žorga Dulmin>Ne boš mu pa neč stavljati, ne boš mu pa povedal, ne boš mu dal neke celostne slike o tem, kako sistem deluje.
+
+00:32:22.153 --> 00:32:27.434
+<v Nejc Žorga Dulmin>In bo v bistvu, takoj, ko bo imel nasleden problem, te bo spet poklical.
+
+00:32:27.434 --> 00:32:49.071
+<v Nejc Žorga Dulmin>Če mu pa zadevo bolj tako razložiš kot nek koncept oziroma kot nek sistem, ki je sestavljen iz večjih delov in ti deli vplivajo drug na drugega, se mi pa zdi, da dobiš boljše rezultate oziroma, da te tudi juzeri potem manj kliče oziroma tega, ker si mu v bistvu v enem klicu razložil več stvari.
+
+00:32:49.071 --> 00:32:50.244
+<v Nejc Žorga Dulmin>Vem, kaj misliš.
+
+00:32:50.244 --> 00:32:56.405
+<v Nejc Žorga Dulmin>Jaz mislim, da dostkrat to delam, če me seveda družinski člani kliče, predvsem mati.
+
+00:32:56.405 --> 00:33:04.400
+<v Nejc Žorga Dulmin>Tudi vedno poskušam razložiti, kaj se je zgodil, zakaj se je zgodil in kako naj naslednjič pomisli in ukrepa.
+
+00:33:04.110 --> 00:33:05.743
+<v Nejc Žorga Dulmin>Ne samo to pa to klikam.
+
+00:33:05.743 --> 00:33:10.507
+<v Nejc Žorga Dulmin>Tako, da mu daš en občutek oziroma, da jim razložiš v bistvu to, da...
+
+00:33:10.507 --> 00:33:19.627
+<v Nejc Žorga Dulmin>Da programi so, basically, kolikor grozen zgledajo, vse namenjeni, da jih uporabljajo zelo neumni ljudje oziroma zelo poprečni ljudje.
+
+00:33:19.627 --> 00:33:27.998
+<v Nejc Žorga Dulmin>Do tle ni treba diplomirati, razen če uporabljaš, ne bom se zdaj na pamet spomnil, enega programa, ki je grozen za uporabo.
+
+00:33:27.998 --> 00:33:45.080
+<v Nejc Žorga Dulmin>Načeloma se tudi programeri oziroma se ljudje, ki delajo to, trudijo zato, da jih bodo ljudje čim manj klicali oziroma da potem, ko bodo dali software ven, da se jim ne bo treba z vsakim userjem ukvarjati, ker bo tam neka ruska podmornica za internet.
+
+00:33:45.080 --> 00:34:11.078
+<v Nejc Žorga Dulmin>In je fino tudi to, ker se mi zdi, da potem, če mu tako razlagaš celostno oziroma Tako, ko smo ugotovili kot nek sistem, je fino tudi to, ko se mi zdi, da se tudi uporabnik lažje to nauči, oziroma, da nimaš tako, kaj enkrat, ne vem, kje sem že bil, kaj imela neka tajnica, oziroma, kaj imel nek uporabnik, tako po celem monitorju, oziroma, po robu monitorja napisane neke protokole.
+
+00:34:11.078 --> 00:34:20.470
+<v Nejc Žorga Dulmin>A veš v smislu, a če se to zgodi, je ta real listek, če se to zgodi, je ta rumen listek, če se tole dvoje zgodi skupaj, je pa rdeč listek.
+
+00:34:20.470 --> 00:34:30.270
+<v Nejc Žorga Dulmin>In je v bistvu ful hecno, da potem dobivaš neke drovne, oziroma da ljudje pa v uporabi sploh ne razmišljajo, kaj klikajo in lahko to posledično.
+
+00:34:30.270 --> 00:34:41.500
+<v Nejc Žorga Dulmin>Če zdaj še malo celostno zadevo zastavam, lahko pripelje oziroma se mi zdi, da tak klikanje na pamet oziroma, ne, zdaj pa kliknem najprej gor, pa pa dol, pa pa levo.
+
+00:34:41.500 --> 00:34:57.765
+<v Nejc Žorga Dulmin>Lahko pripelje oziroma dejansko pripelje do večjih zlorab oziroma ne, da ti potem tam nekdo, ki računa ravno na to, da bodo useri slepo klikali, ne pa dejansko uporabljali programa, ne, ti podtakne neko kodo oziroma nek okn, ki klikneš pa.
+
+00:34:57.765 --> 00:35:04.162
+<v Nejc Žorga Dulmin>Potem tisto okno ne naredi tistga, kar bi pričakoval, da bo naredil, ampak naredi glih kontra.
+
+00:35:04.162 --> 00:35:17.910
+<v Nejc Žorga Dulmin>Tako da je zanimivo, oziroma se pravim, glavna lastnost, pomembna oziroma najpomembnejša lastnost se mi zdi to, da tech support, oziroma ta pomoč uporabnikov, da se res pogovarjaš z uporabniki, pa da...
+
+00:35:17.950 --> 00:35:39.973
+<v Nejc Žorga Dulmin>To je, mislim, vse finta je v tem, da ti v bistvu vse se lahko greš tako, instrumentalen odnos do programa, oziroma rečeš, ta program uporabljam samo za funkcijo A, ker pomeni, da se moram to funkcijo napifljati in me vse, nič ostalega ne zanima.
+
+00:35:39.973 --> 00:36:00.563
+<v Nejc Žorga Dulmin>Problem je v tem, ker so to recimo, ne vem, ponavad so kakšni, ne vem, browseri problem, pa kako printer naštimat, pa ne vem, driveri ne delajo, pa ne vem, računalnik ne prikazuje slike na zaslonu, sem na televizorju ali whatever.
+
+00:36:00.563 --> 00:36:12.291
+<v Nejc Žorga Dulmin>So v bistvu to take zadeve, ki se jih da razložiti konceptualno, oziroma, ki mu lahko z enim pojasnilom poveš več različnih stvari.
+
+00:36:12.291 --> 00:36:27.868
+<v Nejc Žorga Dulmin>Pri pifljanju je pa res tako, se pravim, da se napiflaš točno eno stvar in potem ti, ne vem, obrnejo zaporedje znakov oziroma obrnejo zaporedje ikon in ne veš več, kaj delaš.
+
+00:36:27.868 --> 00:36:35.478
+<v Nejc Žorga Dulmin>Zgleda tako, da si inštaliral ne novo verzijo programa, ampak čisto en tretj program.
+
+00:36:35.478 --> 00:36:38.164
+<v Nejc Žorga Dulmin>Ej, super si to povzel, Domen.
+
+00:36:38.164 --> 00:36:42.461
+<v Nejc Žorga Dulmin>Hvala, da si se oglasil, pa se vidmo naslednjič.
+
+00:36:42.461 --> 00:36:43.625
+<v Nejc Žorga Dulmin>No, zmenjeno.
+
+00:36:43.625 --> 00:36:44.967
+<v Nejc Žorga Dulmin>Fajn se imajte.
+
+00:36:44.967 --> 00:36:48.280
+<v Nejc Žorga Dulmin>Tako, doma na mizu po svojo izkušnjo.
+
+00:36:48.280 --> 00:36:56.695
+<v Nejc Žorga Dulmin>Zdaj pa z nami še Blaž Galič, ki nam bo povedal svoje zgodbe iz časa, ko je delal na Telekomu.
+
+00:36:56.695 --> 00:37:04.126
+<v Nejc Žorga Dulmin>No, jaz sem bil ja, kot je rekel, na Telekomu oziroma v Siolu in zgodba je sledeča.
+
+00:37:04.126 --> 00:37:09.766
+<v Nejc Žorga Dulmin>Bili smo na helpdesku, takrat smo bili še prvi in second level.
+
+00:37:09.766 --> 00:37:15.048
+<v Nejc Žorga Dulmin>Jaz sem sprejemal na prvem levelu klice, ker je bila gužva.
+
+00:37:15.048 --> 00:37:24.000
+<v Nejc Žorga Dulmin>In kliče en gospod, tako čisto umirjen glas, prijazen možakar, kolikor se ga lahko pač predstavljaš.
+
+00:37:24.000 --> 00:37:31.464
+<v Nejc Žorga Dulmin>In pove, da mu internet ne dela, kar pač je bil standard, ker takrat se ima samo internet čez.
+
+00:37:31.464 --> 00:37:45.678
+<v Nejc Žorga Dulmin>V redu, ne, bomo pogledali, kaj se kaj dogaja, pa če ga najprej vprašajo za uporabniško ime, ne, in pa če gospod pove, zdaj, ne spomnim se več imena, recimo reče, Janez Novak, ne.
+
+00:37:45.678 --> 00:38:09.102
+<v Nejc Žorga Dulmin>Pač ti, itak ti že jasen, da pač uporabniške imena ne bo vedel, ne, mu sam poveš, da to že v njih uporabniško ime, da uporabniško ime pa sestavljajo nekaj črk, pa vsaj ena številka, ne, mu to pač umenaš, mu čakaš, da se pogrunta, ne, ampak zdaj, če bi čakal na ta odgovor, bi lahko tudi prespal.
+
+00:38:09.102 --> 00:38:19.822
+<v Nejc Žorga Dulmin>Tako da, rečeš, dajte mi prosim stacionarno številko povedati, ker možda kar je vse rejši, verjetno, da še celo ima stacionarn telefon.
+
+00:38:19.822 --> 00:38:21.966
+<v Nejc Žorga Dulmin>In pove, da kliče iz njega.
+
+00:38:21.966 --> 00:38:33.162
+<v Nejc Žorga Dulmin>Dobro, jaz sem malo začuden, še enkrat pogledam, vidim, da kliče z mobitela, gospod, tole ne bo, greva, boste pogledal za stacionarn telefon.
+
+00:38:33.162 --> 00:38:49.202
+<v Nejc Žorga Dulmin>Kako, ne, se pa kličem, ne, sej, gledajte, ne kličete, ne, scenarijen je tista, veste, ko imate ga verjetno, pač nekje izranj, kakšne lučke, ko ga ne noste okoli po stanovanju in posaj se vse razpomlju.
+
+00:38:49.202 --> 00:38:57.619
+<v Nejc Žorga Dulmin>In tak ni vedel številke, ne, ampak je pa saj vedel, kje živi, ne, tako da smo ga potem po naslovu iskali.
+
+00:38:57.619 --> 00:39:08.895
+<v Nejc Žorga Dulmin>In dobro, pogledamo situacijo, modem se sicer lepo odziva, tako da to je ena A, čim se modem odziva, pa veš, da je željansko lahko in naredno.
+
+00:39:08.895 --> 00:39:25.411
+<v Nejc Žorga Dulmin>In ga vprašamo najprej, kaj s temi lučkami, ne, imel je sicer enega senov, pa to bi brez veze razlagal, ampak ena lučka je pomembna, tam, kaj piše v Broadband, in ga ti lepo vprašaš, kaj se s to lučko dogaja.
+
+00:39:25.411 --> 00:39:29.302
+<v Nejc Žorga Dulmin>In gospod lepo umirjeno, da je na monitorju tema.
+
+00:39:29.302 --> 00:39:33.590
+<v Nejc Žorga Dulmin>Dobro, da je monitor izklopljen, da je monitor pržgan.
+
+00:39:34.430 --> 00:39:37.095
+<v Nejc Žorga Dulmin>Gospod trdu, da je monitor pržgan.
+
+00:39:37.095 --> 00:39:50.577
+<v Nejc Žorga Dulmin>V redu, dobro, monitor je pržgan, očitno še zmer tema, kaj mogoče pa računalnik ugasnen, kaj pa če bi vi računalnik pogledali, a kaj sveti, ne, kakšna lučka na računalniku.
+
+00:39:50.577 --> 00:39:55.516
+<v Nejc Žorga Dulmin>Gospod, da je pržgov, da je, ampak lučke pa trenutno ni nobene.
+
+00:39:55.516 --> 00:40:03.276
+<v Nejc Žorga Dulmin>Ok, cool, računalnik je ugasnen, tudi na modemu ga ni bilo videti, in ne prek Wi-Fi, ne prek kabla.
+
+00:40:03.276 --> 00:40:07.509
+<v Nejc Žorga Dulmin>Zdaj bomo pogledali, kaj se dogaja s tem računalnikom.
+
+00:40:07.509 --> 00:40:19.188
+<v Nejc Žorga Dulmin>Če mi boste odzad pogledali, najprej kaj kabel za 220, to je tak črn kabel, dost velik, če je ponavad na vrh na delu računalnika, če je to vklopljen.
+
+00:40:19.188 --> 00:40:21.148
+<v Nejc Žorga Dulmin>Gospod, to zdaj bo težko.
+
+00:40:21.148 --> 00:40:22.167
+<v Nejc Žorga Dulmin>Kaj bo težko?
+
+00:40:22.167 --> 00:40:25.302
+<v Nejc Žorga Dulmin>V računovanji kvartem imate nekaj blizu.
+
+00:40:25.302 --> 00:40:30.554
+<v Nejc Žorga Dulmin>Ja, ja, imam kaj pr nogi, samo bo težko, ker neč kaj dost ne vidim.
+
+00:40:30.554 --> 00:40:33.533
+<v Nejc Žorga Dulmin>Gospod, kako ne vidite, kaj se dogaja?
+
+00:40:33.533 --> 00:40:34.787
+<v Nejc Žorga Dulmin>Ja, ima je tema.
+
+00:40:34.787 --> 00:40:40.039
+<v Nejc Žorga Dulmin>Dobro, je tema, ni problema, pač neko svetlobo najte, da bote vidu.
+
+00:40:40.039 --> 00:40:56.265
+<v Nejc Žorga Dulmin>Ne, da ne more nač, ok, kako zdaj mislite, je to tema, imate luči pržgane sploh, ja, ja, imam, imam, ja, in, ja, tema je, tema, v redu, kaj bomo zdaj, ja, bom šel po baterijo, čak malo, vi ste v sobi pravte.
+
+00:40:56.265 --> 00:40:59.243
+<v Nejc Žorga Dulmin>Tema je, kaj vam bo zdaj baterija, ne?
+
+00:40:59.243 --> 00:41:13.666
+<v Nejc Žorga Dulmin>In je pol so pogluntala, da dejansko tam, kjer je bil modem, ne, je bila neka predsoba, varovalka super delala, ne, ampak v tej sobi varovalka ni delala in je bilo valda vse kaput, ne.
+
+00:41:13.666 --> 00:41:16.410
+<v Nejc Žorga Dulmin>No, pol sicer je pogluntal, kje bo.
+
+00:41:16.410 --> 00:41:21.034
+<v Nejc Žorga Dulmin>Tvojim pogovorom pogruntil, da nima elektrike v tisti sobi?
+
+00:41:21.034 --> 00:41:34.517
+<v Nejc Žorga Dulmin>Očitno ne, vse varete ne to pogruntil, pa kon je bil, ker ni bilo interneta, je bilo samoumevno, ok, internet ne dela, ne, pustimo zdaj to, da ne dela, ne, luč, računalnik.
+
+00:41:34.517 --> 00:41:49.410
+<v Nejc Žorga Dulmin>Mogoče še televizor, če ga imel, ne vem, ampak problematično je bilo to, da on ni mogel na Google ali pa na Mail, to je bilo problem in ker je bila tema, smo bili avtomatično lahko mi krivi.
+
+00:41:50.320 --> 00:42:00.429
+<v Nejc Žorga Dulmin>Vse to drugače ni bilo edini, se so bili tudi podobni primeri, ampak tistih primerih smo hitro ugotovili, ker se modem ni odzivu.
+
+00:42:00.429 --> 00:42:05.131
+<v Nejc Žorga Dulmin>Zanimivo je, da se modem dejansko odziva tako, kaj bi treba.
+
+00:42:05.131 --> 00:42:13.125
+<v Nejc Žorga Dulmin>Ja, sveda, pa je bil problem že kar razdrobljen sam na tisto sobo, je bilo treba to najprej ugotoviti.
+
+00:42:13.125 --> 00:42:21.980
+<v Nejc Žorga Dulmin>Ker če recimo ta broadband ali pa WLAN, kako lučka utripa, potem tudi folku ponavad, je jasno, da nekaj ne štima.
+
+00:42:21.980 --> 00:42:26.290
+<v Nejc Žorga Dulmin>Zdaj, ali smo mi krivi ali oni krivi, je to zdaj drugo.
+
+00:42:26.290 --> 00:42:30.287
+<v Nejc Žorga Dulmin>Ampak jim je bolj jasno, da če utripa, da nekaj ni.
+
+00:42:30.287 --> 00:42:36.086
+<v Nejc Žorga Dulmin>Tako da se da potem razglabljati in ugotavljati, kje bi bila lahko težava.
+
+00:42:36.086 --> 00:42:38.985
+<v Nejc Žorga Dulmin>Je to res pri nas ali je to pri njih?
+
+00:42:38.985 --> 00:42:44.863
+<v Nejc Žorga Dulmin>Tale je bila prav simpatična, ampak si rekel, da imaš mogoče še eno zgodbo.
+
+00:42:44.863 --> 00:42:46.744
+<v Nejc Žorga Dulmin>Daj vašo tisto pogledaj.
+
+00:42:46.744 --> 00:42:48.076
+<v Nejc Žorga Dulmin>Ja, eno je super.
+
+00:42:48.076 --> 00:42:54.110
+<v Nejc Žorga Dulmin>Sicer je tako, da je določen in bo mogoče to samoumevno, kar je bilo stranki.
+
+00:42:54.110 --> 00:43:08.451
+<v Nejc Žorga Dulmin>Nam, ko smo recimo neki malega vedeli, kako deluje sama mreža, internet in tako naprej, in predvsem ta PPP je povezava, se pravi, on rakova jih na klic, ne me je bilo to spresmešanje.
+
+00:43:08.451 --> 00:43:17.542
+<v Nejc Žorga Dulmin>To je v bistvu klicala mama, od sina, če se spomnim še, in da je govorila z njim po telefonu in da internet ne dela.
+
+00:43:17.542 --> 00:43:25.613
+<v Nejc Žorga Dulmin>In je rekla, dobro, v redu, bomo spet pogledali, zdaj niste mama, kajšno uporabniško ime veste od sina?
+
+00:43:25.613 --> 00:43:34.861
+<v Nejc Žorga Dulmin>In je rekla, ja, to mi je pa posebej mi je povedal, da to bomo zihar vprašali, ker smo kreteni in to drugače ne znamo.
+
+00:43:34.861 --> 00:43:37.917
+<v Nejc Žorga Dulmin>In je rekla, ok, kul no, dejte povedat.
+
+00:43:37.917 --> 00:43:42.541
+<v Nejc Žorga Dulmin>Poveti so uporabniško ime, jaz pogledam, ok, modem mrtv že.
+
+00:43:42.541 --> 00:44:05.110
+<v Nejc Žorga Dulmin>Pa ja, pa to zdaj to nekaj ne gre, tem pr njemu imajo vsi okoli internet, tudi te neki imena mrež so, ne, se nekako, ki pa smo ugotovili, da govori v nekih Wi-Fi, da vsi imajo internet, ne, da kako, da ga on nima, ne, se nekako, ja, ne vem, ne, lahko mi pa poveste dejansko njegov naslov.
+
+00:44:05.010 --> 00:44:20.254
+<v Nejc Žorga Dulmin>Vmes pogledal njegovo plato, pa da vidim, mogoče je pa res cela centrala dol padla, oziroma centrala ima več plat, mogoče je samo njegova plata dol padla.
+
+00:44:20.254 --> 00:44:34.309
+<v Nejc Žorga Dulmin>Pove, pogledam, če vse štima, dva modema, ki nista bila povezana, eden je po njegov in en pač od neke stranke, ki očitno je še ni zanimali to.
+
+00:44:34.309 --> 00:44:46.781
+<v Nejc Žorga Dulmin>In potem po nekem razglabljanju, kaj sin dela, kako ima to on kaj povezan, če mogoče ve, da vas na slahovom pokliče kakorkoli.
+
+00:44:46.781 --> 00:44:54.601
+<v Nejc Žorga Dulmin>Kako si zdaj to oni predstavljajo, je to dejansko naš internet ali kakšen drug.
+
+00:44:54.601 --> 00:45:15.487
+<v Nejc Žorga Dulmin>No, pa smo potem ugotovili, da je možak kar veselo, očitno oboršal z vsemi svojimi gatami in ostalimi stvarmi, spakiral tudi modem in ga je hotel očitno v tem priklopiti v nekem hotelu in se preko našega modema.
+
+00:45:15.487 --> 00:45:23.999
+<v Nejc Žorga Dulmin>Na Hrvaškem z nekim X UTP kablom, ki ga je dal modem kot linijskega, bo potem povedal.
+
+00:45:23.999 --> 00:45:47.261
+<v Nejc Žorga Dulmin>Sveda ni šlo, gospe to razložiti se je bilo dokaj nemogoče, ampak se je pač vdala v usodo, da sin dokler ne bo prišel v Slovenijo in ga v Sloveniji priklopil nazaj tam, kjer je pač modem bil, ne bo mogel preko nas dostopiti v internet.
+
+00:45:47.261 --> 00:45:55.279
+<v Nejc Žorga Dulmin>To je dobro, ja, vzameš modem, pa se priklopiš kjerkoli na svetu nazaj v omrežje.
+
+00:45:55.279 --> 00:45:56.070
+<v Nejc Žorga Dulmin>Odlično.
+
+00:45:56.070 --> 00:45:56.664
+<v Nejc Žorga Dulmin>Ena A.
+
+00:45:56.664 --> 00:46:02.801
+<v Nejc Žorga Dulmin>Zdaj, dobro to pogruntal, to bomo videli, ampak za enkačenino.
+
+00:46:02.801 --> 00:46:04.880
+<v Nejc Žorga Dulmin>Lepo večer tudi tebi.
+
+00:46:08.200 --> 00:46:29.424
+<v Alan Rener>Ja, tega sicer ne uporabljam redno, ker pač nimam dosti teh primerov, da bi ga moral, ampak nekoč, ko sem rabo eno tako orodje, se je izkazalo za zelo praktično TeamViewer, za osebno uporabo do enega računalnika, se mi zdi, nekaj takega je dovolj.
+
+00:46:29.424 --> 00:46:30.885
+<v Alan Rener>Zakaj TeamViewer?
+
+00:46:30.885 --> 00:46:38.619
+<v Alan Rener>Izkazal se je zelo praktičen in lahek za uporabo tudi neizkušenim uporabnikom računalnika.
+
+00:46:38.619 --> 00:46:48.157
+<v Alan Rener>Ni mi bilo treba veliko razlagati, kaj morajo storiti, da se lahko jaz na njihov računalnik preko tega povežem.
+
+00:46:48.157 --> 00:46:54.773
+<v Alan Rener>Je dovolj enostavno, samo tisto kodo vpiše noter, dovoli povezavo in potem...
+
+00:46:54.773 --> 00:46:58.640
+<v Alan Rener>Se mi je lahko rešil, pač preproste probleme.
+
+00:47:31.750 --> 00:47:42.578
+<v Nejc Žorga Dulmin>in tudi ni bilo problem, tudi v večjih slovenskih firmah je uspešno šlo čez vse tiste njihove mreže, ki so kar dost zaščitene gotovo.
+
+00:47:42.578 --> 00:47:46.241
+<v Nejc Žorga Dulmin>Tako da Mikogo zelo fajna izkušnja je z njim.
+
+00:47:46.241 --> 00:47:48.683
+<v Nejc Žorga Dulmin>Obstaje tako za Mac kot za PC.
+
+00:47:48.683 --> 00:47:51.370
+<v Nejc Žorga Dulmin>Pa ti Mark, imaš kaj v tej smeri?
+
+00:47:52.400 --> 00:47:53.389
+<v Mark Bizilj>Ja, isto.
+
+00:47:53.389 --> 00:47:59.761
+<v Mark Bizilj>Mislim, jaz sem tukaj na par stvari, ampak širamo najprej.
+
+00:47:59.761 --> 00:48:09.868
+<v Mark Bizilj>To najbolj profi rešitev, tisto, kar se jaz uporabljam, se je bilo GoToAssist, ker pa čisto.
+
+00:48:09.868 --> 00:48:19.316
+<v Mark Bizilj>Dati neko kodo, oseba vpiše in si na njihovem računalniku pač zažene neko java zadeva.
+
+00:48:19.316 --> 00:48:22.831
+<v Mark Bizilj>In to je to, in isto dela posod.
+
+00:48:22.831 --> 00:48:33.378
+<v Mark Bizilj>Stvar je toliko draga in narijena za ldi, ker ne vem, je njihova služba podpirati druge ldi, ne?
+
+00:48:33.378 --> 00:48:34.696
+<v Mark Bizilj>Hvala, Mark.
+
+00:48:34.696 --> 00:48:38.651
+<v Mark Bizilj>Ta je bila ta najbolj močna rešitev.
+
+00:48:38.651 --> 00:48:56.669
+<v Mark Bizilj>Pol en nivo bolj dol je, če imaš Maca, pa če ima oseba, ki bi rad pomagal tudi Maca, lahko preko nekdanih iChat-a oziroma messages se povežeš preko screen sharinga.
+
+00:48:56.669 --> 00:49:02.271
+<v Mark Bizilj>In potem ti lahko upravljaš računalnik druge osebe.
+
+00:49:02.271 --> 00:49:09.522
+<v Mark Bizilj>Isto, ali pa ten najbolj low-tech rešitev, ki jo ima večino ljudi.
+
+00:49:09.522 --> 00:49:13.587
+<v Mark Bizilj>To tudi večino ljudi se mi zdi ne ve.
+
+00:49:13.587 --> 00:49:21.497
+<v Mark Bizilj>Če se preko Skype-a kličeš iz dveh računalnikov, lahko deliš svoj ekran.
+
+00:49:21.497 --> 00:49:27.100
+<v Mark Bizilj>Sicer lahko samo vidiš sliko, ne moreš vzeti miške.
+
+00:49:49.700 --> 00:50:01.264
+<v Nejc Žorga Dulmin>Ja, jaz bi brez Mikoga, torej tega pač programa za oddaljeno namizje, bi zelo, zelo težko rešil težave, ker pri nas je doskrat te tečaje se zaženejo v novem oknu.
+
+00:50:01.264 --> 00:50:14.612
+<v Nejc Žorga Dulmin>In v Internet Explorerju večinoma, torej pop-up, ne, se odpre in seveda Internet Explorer blokira to okno, ker to zdaj pač vsi brskaniki delajo, ker včasih je bil ful problem z reklamami.
+
+00:50:14.612 --> 00:50:18.181
+<v Nejc Žorga Dulmin>In noben ne vid tiste rumene vrstice, ki so odpre.
+
+00:50:18.181 --> 00:50:26.033
+<v Nejc Žorga Dulmin>Zdaj pa v bistvu pri tem novem, pa sploh ni več rumena na vrhu, ampak je spod je ena taka manjša temno rumena.
+
+00:50:26.033 --> 00:50:26.961
+<v Nejc Žorga Dulmin>Škatlica, ja.
+
+00:50:26.961 --> 00:50:30.530
+<v Nejc Žorga Dulmin>Ja, ja, tako je, v manjšem boksu, v manjši škatli.
+
+00:50:30.530 --> 00:50:32.814
+<v Nejc Žorga Dulmin>In noben ne opazi, vedno, vedno.
+
+00:50:32.814 --> 00:50:41.451
+<v Nejc Žorga Dulmin>Moram pa tudi, če jim povem, se ne vidijo, tudi tiste rumene, taka blede rumena, kdo zameša, pa mislijo, da bi isto bela.
+
+00:50:41.451 --> 00:50:46.876
+<v Nejc Žorga Dulmin>Pa tudi potem, če jo kdo najde, pa vklopi pojavno okno, pa še vedno ne dela.
+
+00:50:46.876 --> 00:50:51.088
+<v Nejc Žorga Dulmin>To je pa zato, ker imajo cel kup orodnih vrstic nameščenih.
+
+00:50:51.088 --> 00:50:54.086
+<v Nejc Žorga Dulmin>Na primer od Google sama tudi zapira okno.
+
+00:50:54.086 --> 00:50:57.512
+<v Nejc Žorga Dulmin>In potem rešiš eno, ti pa druga začne blokirati.
+
+00:50:57.512 --> 00:50:59.725
+<v Nejc Žorga Dulmin>In pa moraš še tisto skenslati.
+
+00:50:59.725 --> 00:51:06.078
+<v Nejc Žorga Dulmin>In noben ne vidi, kje se tam prgoogluje in tak klicaj se nariše, pa nekjer deš ga v krog.
+
+00:51:06.078 --> 00:51:07.577
+<v Nejc Žorga Dulmin>To se sploh ne opazi.
+
+00:51:07.577 --> 00:51:14.929
+<v Nejc Žorga Dulmin>In dokler mi človek ne pokaže svojega zaslona, je blazno težko rešiti in poklikati točno tisto, kar je.
+
+00:51:14.929 --> 00:51:18.070
+<v Nejc Žorga Dulmin>Ker mi itak ne zna opisati, kaj ima tam gor.
+
+00:51:18.070 --> 00:51:26.421
+<v Nejc Žorga Dulmin>Če rečem, imate kakšne orodne vrstice v Internet Explorerju nameščene, pač večinoma je tako, kako bi Francoz govoril.
+
+00:51:26.421 --> 00:51:30.490
+<v Nejc Žorga Dulmin>In moraš se skonektati in lahko rešiš potem precej hitro.
+
+00:51:30.650 --> 00:51:34.670
+<v Mark Bizilj>Ja, orodne vrstice v Internet Explorerju so posebna vrsta pekle, ja.
+
+00:51:36.200 --> 00:51:37.612
+<v Nejc Žorga Dulmin>Ja, točno to je.
+
+00:51:37.612 --> 00:52:01.435
+<v Nejc Žorga Dulmin>Zdaj, kaj smo pri oddaljenih namizjih še eno priporočilo za mogoče pomoč bližnim prijateljem in družini je orodje oziroma spletna stran logmein.com, ki pa v bistvu gre isto za oddaljeno namizje, ampak na malo drugačen način, štos je v tem, da ti naložiš logmein na te...
+
+00:52:01.435 --> 00:52:16.700
+<v Nejc Žorga Dulmin>Klijente, računalnike, jaz imam recimo pri dedku, ki je na meščenju, pa pri mami na njenem laptopu in potem, če me kliče za kakšno težavo, se jaz lahko direktno tja povežem.
+
+00:52:42.400 --> 00:52:46.800
+<v Nejc Žorga Dulmin>me rešuje kar že en čas, kar nekaj let že zelo uspešno.
+
+00:52:46.460 --> 00:52:48.208
+<v Mark Bizilj>To bi so vnaprej, ne?
+
+00:52:48.208 --> 00:52:51.120
+<v Mark Bizilj>Mislim, vse to je vnaprej, ampak...
+
+00:53:05.700 --> 00:53:10.140
+<v Nejc Žorga Dulmin>Ja, ja, v bistvu, sam da je računalnik pržgan, se lahko povežem.
+
+00:53:10.140 --> 00:53:12.780
+<v Mark Bizilj>Ja, torej, ljudi ti zaupajo.
+
+00:53:12.740 --> 00:53:14.040
+<v Nejc Žorga Dulmin>Tako, ja, drži.
+
+00:53:14.040 --> 00:53:19.500
+<v Nejc Žorga Dulmin>Ma kdo še kajšno priporočilo, ker jaz imam še eno dobro zadevo?
+
+00:53:19.700 --> 00:53:20.800
+<v Mark Bizilj>Ej, povej.
+
+00:53:21.200 --> 00:53:35.891
+<v Nejc Žorga Dulmin>Torej obstaja še eno tudi brezplačno orodje, ki ima sicer neke pro funkcije za doplačilo, ampak se imenuje Jing, ki je od avtorjev Camtasia, ki je tudi neko orodje za snemanje zaslona.
+
+00:53:35.891 --> 00:53:40.123
+<v Nejc Žorga Dulmin>In Jing je tak zelo simple in super praktično orodje.
+
+00:53:40.123 --> 00:53:49.864
+<v Nejc Žorga Dulmin>Kaj ga odpreš, se tako en tak sonček skoči gor v na vrh zaslona in potem imaš tak pol, rumen polkrog čist na vrhu zaslona.
+
+00:53:49.864 --> 00:54:19.965
+<v Nejc Žorga Dulmin>In kadar moži ti nek del zaslona svojega posnet ali pa fotkat, greš samo tja gor, klikneš na tist rumen polkrog in rečeš ok, screen capture, da boš naredil zajem zaslona, označiš del svojega zaslona in potem lahko ali narediš Kratek video, ki je lahko dolgo do pet minut, ali pa narediš sliko, ki jo potem z dodatnimi puščicami in oblački opremiš in lahko neke stvari pojasniš.
+
+00:54:19.965 --> 00:54:27.790
+<v Nejc Žorga Dulmin>Torej, ima dve stvari, video ali pa zajemanje slik, ampak tista tretja zelo velika praktičnost je.
+
+00:54:27.790 --> 00:54:33.139
+<v Nejc Žorga Dulmin>Pri Jingu imaš ti uporabniški račun in en giga prostora je zastonj.
+
+00:54:33.139 --> 00:54:42.321
+<v Nejc Žorga Dulmin>In vsako stvar, ki ti zajamaš, lahko takoj pošliš tja na strežnik, torej se samo uploada pod tvojo uporabniško ime.
+
+00:54:42.321 --> 00:54:44.158
+<v Nejc Žorga Dulmin>Ta prenos je zaključen.
+
+00:54:44.158 --> 00:54:48.709
+<v Nejc Žorga Dulmin>Ti Jing skopira link do tega že v clipboard, v odložišče.
+
+00:54:48.709 --> 00:54:57.651
+<v Nejc Žorga Dulmin>In tegaš potem sam še v kakšen email in prelepeš ta link v sporočilo in pošleš tisti osebi, ki rab neko rešitev.
+
+00:54:57.651 --> 00:55:10.666
+<v Nejc Žorga Dulmin>In recimo, če nimaš možnosti tega oddaljenega namizja, ki smo ga prej omenjali, je Jing super rešitev, ker zelo hitro lahko nekaj posnameš, poveš in pošleš naprej.
+
+00:55:10.666 --> 00:55:15.457
+<v Nejc Žorga Dulmin>Ne samo, da lahko pošleš eni osebi, lahko pošleš več osebam.
+
+00:55:15.457 --> 00:55:29.030
+<v Nejc Žorga Dulmin>Tako da enkrat, ko smo delali na nekem projektu in je več ljudi rabili isto navodilo, sem jih vse tako pripravil, sem se posnel pa pripravil link in poslal vsem naenkrat.
+
+00:55:29.480 --> 00:55:35.778
+<v Nejc Žorga Dulmin>Prednost je tudi v tem, da če kdo je kaj pozabil, gre lahko spet gledati in si spet ogleda tisto stvar.
+
+00:55:35.778 --> 00:55:37.857
+<v Nejc Žorga Dulmin>Ni treba meni desetkrat razlagati.
+
+00:55:37.857 --> 00:55:39.752
+<v Nejc Žorga Dulmin>Enkrat se posnameš in je to to.
+
+00:55:39.752 --> 00:55:47.640
+<v Nejc Žorga Dulmin>In Jing je na voljo za Mac in za PC in v službi je, sem mu kar hvaležen, ker mi je prihranil veliko časa in verjetno tudi živcev.
+
+00:55:48.050 --> 00:55:55.459
+<v Mark Bizilj>Jaz se mislim, da enkrat tudi Jing uporabljal, ampak potem sem pozabil na njega, se mi zdi.
+
+00:55:55.459 --> 00:55:57.738
+<v Mark Bizilj>Ne vem, kaj je bilo za fora.
+
+00:55:57.738 --> 00:55:58.878
+<v Mark Bizilj>Ja, kolo rodi.
+
+00:55:58.878 --> 00:56:14.428
+<v Mark Bizilj>Jep, jaz imam rajš čim men orodij, tako da večinoma te stvari rešim iz screen grabom, pa potem iz preview, pač dam pušice gor ali pa če imam video, posnamem najim iz QuickTime-a in pa značim.
+
+00:56:14.428 --> 00:56:21.430
+<v Mark Bizilj>Pač, kolikor da imam še eno stvar, ki teče v ozadju ali pa je počinjeno ali pa kakoli.
+
+00:56:21.200 --> 00:56:24.259
+<v Nejc Žorga Dulmin>Ne, mislim, da Skitch ni.
+
+00:56:24.259 --> 00:56:32.700
+<v Nejc Žorga Dulmin>Skitch podobno dela na Macu, ampak ne posname videa, ne posname pa...
+
+00:56:32.700 --> 00:56:37.140
+<v Mark Bizilj>Ne, ne, samo za slike.
+
+00:56:37.040 --> 00:56:46.590
+<v Nejc Žorga Dulmin>Samo za slike, pa tudi zelo lepo se da opremiti potem s puščicam in besedilom.
+
+00:56:46.590 --> 00:57:01.527
+<v Nejc Žorga Dulmin>Tako, na hitr smo šli čez tele namige in orodja, zgodb smo imeli malo več, tako da bomo zelo selotno še naših priporočili.
+
+00:57:01.527 --> 00:57:05.200
+<v Nejc Žorga Dulmin>Alan, kaj si za nas pripravil?
+
+00:57:05.700 --> 00:57:06.499
+<v Alan Rener>Ej, Waze.
+
+00:57:06.499 --> 00:57:11.823
+<v Alan Rener>Veliko potujete in imate pametni telefon, uporabljajte Waze.
+
+00:57:11.823 --> 00:57:15.993
+<v Alan Rener>To je pač ena socialna navigacija, rečemo temu.
+
+00:57:15.993 --> 00:57:31.965
+<v Alan Rener>Stvar prižgajte, se peljate po cesti, to vas skozi lovi na satelitu, povezano je na internet in če se kaj zgodi, poveste to drugim uporabnikom ali pa izveste od drugih uporabnikov.
+
+00:57:31.965 --> 00:57:34.539
+<v Alan Rener>Vem, kakšni zastoji na cesti.
+
+00:57:34.539 --> 00:57:37.378
+<v Alan Rener>In podobne reči uporabne zadeva.
+
+00:57:37.378 --> 00:57:41.460
+<v Alan Rener>Več ko bomo to uporabljali, bolj bo praktično.
+
+00:57:41.590 --> 00:57:43.570
+<v Nejc Žorga Dulmin>Ja, tudi jaz priporočam.
+
+00:57:43.570 --> 00:57:48.730
+<v Alan Rener>Ampak glejte na cesto, ne, buljit noter v to med vožnjo.
+
+00:57:49.190 --> 00:57:50.045
+<v Nejc Žorga Dulmin>Ja.
+
+00:57:50.045 --> 00:57:51.470
+<v Nejc Žorga Dulmin>Mark?
+
+00:57:51.700 --> 00:57:55.912
+<v Mark Bizilj>Moja, evo, ja isto, aplikacija za iPad imenuje se Paper.
+
+00:57:55.912 --> 00:57:58.168
+<v Mark Bizilj>Je za risat, kdo bi si mislil.
+
+00:57:58.168 --> 00:58:03.884
+<v Mark Bizilj>In sicer originalno je zastonj, ampak zastonj ima še en tak čuden flomaster.
+
+00:58:03.884 --> 00:58:10.427
+<v Mark Bizilj>In za vse drugo moraš nabaviti stvari, ampak 100% priporočam, da je to nabaviti stvari.
+
+00:58:10.427 --> 00:58:21.709
+<v Mark Bizilj>Do zdaj je tudi najbolj naravna risarska aplikacija, ki se jo najde, uporabljena praktično vsak dan, če si moraš kaj izskicirati ali pa karkoli tazga.
+
+00:58:21.709 --> 00:58:24.717
+<v Mark Bizilj>Res, toliko je odzivna, ki nobena druga.
+
+00:58:24.717 --> 00:58:37.277
+<v Mark Bizilj>In tista hecna stvar je pa, da imaš palete barv, ki so, nimaš tako, kot v navadnih aplikacijah, ko imaš pač, uu, tukaj imaš vse barve na svetu, RGB in izberi neki, ne.
+
+00:58:37.277 --> 00:58:40.060
+<v Mark Bizilj>Tukaj imaš palete barv, ki so posebi.
+
+00:58:54.000 --> 00:59:03.612
+<v Mark Bizilj>Zmešaj še dve barve skup, kot bi jih mešal s čopičom in dejansko funkcionira tako, kot s čopičom, ne kot če bi mešal barve skup v Photoshopu.
+
+00:59:03.612 --> 00:59:14.382
+<v Mark Bizilj>Funkcionira pravilno, zato ker je nekdo šel dejansko na roke v samo mešanje vseh barv ali pa neke templatee so delali za več kot sto različnih mešanj na roke.
+
+00:59:14.382 --> 00:59:17.927
+<v Mark Bizilj>Tako da se meša prav, kot bi se mešala barva za res.
+
+00:59:17.927 --> 00:59:21.063
+<v Mark Bizilj>Kar so zdaj z računalniki, očitno še ne znamo.
+
+00:59:21.063 --> 00:59:24.198
+<v Mark Bizilj>Na spletni strani je ful zanimivih informacij.
+
+00:59:24.198 --> 00:59:33.947
+<v Mark Bizilj>V glavnem, paper, ful odziven, stane na 4 evre, je zastonj, ampak stane na 4 evre, resno, resno, resno kupte v nekaj in app purchase za 4 evre.
+
+00:59:33.947 --> 00:59:39.400
+<v Mark Bizilj>Super odziven, ful lepa aplikacija, po mojem mnenju najboljšo za risat na iPadu.
+
+00:59:40.200 --> 00:59:41.702
+<v Nejc Žorga Dulmin>Ok, najlepši.
+
+00:59:41.702 --> 00:59:56.838
+<v Nejc Žorga Dulmin>Štos je v tem, da z vrha prihajajo tak blok teh oblakov in potem ti pa potem tapkneš in Se označi te znane oblike za Tetris, ki so.
+
+00:59:56.838 --> 01:00:08.623
+<v Nejc Žorga Dulmin>Torej, če imam tisto črko L, mislim tisto obliko L in tapkne gor, en kos teh oblakov se utrga in pade.
+
+01:00:08.623 --> 01:00:18.675
+<v Nejc Žorga Dulmin>Potem tapnem drugo in ti tapkaš in s temi oblikami režeš te oblake, da dol padajo skoz.
+
+01:00:18.675 --> 01:00:29.421
+<v Nejc Žorga Dulmin>Se pa ta kompletna struktura počas pomika na dol, ne, in ko pride do roba zaslona, si izgubi.
+
+01:00:29.421 --> 01:00:37.740
+<v Nejc Žorga Dulmin>Tako da moraš tist hitro tapkati in te oblike pravzaprav v stran rezati.
+
+01:00:37.740 --> 01:00:40.859
+<v Nejc Žorga Dulmin>Videš, kjer je naslednji...
+
+01:00:40.859 --> 01:00:51.605
+<v Nejc Žorga Dulmin>Lik, tako da lahko tapneš, seveda tja kamor je treba, kamor ocenjuješ, da je pametno tapkati.
+
+01:00:51.605 --> 01:01:04.430
+<v Nejc Žorga Dulmin>Kar se tiče same pozicije lika, ker pri Tetrisu so se pač ti oblika obrača, ti aplikacije proba sama najbolj...
+
+01:01:52.200 --> 01:01:55.039
+<v Mark Bizilj>Ja, torej, negativen Tetris.
+
+01:01:55.039 --> 01:02:03.760
+<v Mark Bizilj>Mislim, Tetris, ki moraš, čim hit, ki moraš v bistvu odvzemati stvari in jih dodajati.
+
+01:02:03.700 --> 01:02:05.189
+<v Nejc Žorga Dulmin>Tako je, tako.
+
+01:02:05.189 --> 01:02:13.910
+<v Nejc Žorga Dulmin>In trenutno je še, ja, in je kar zasvojljiva, zasvojljiva, zasvojljiva aplikacija.
+
+01:02:13.910 --> 01:02:21.674
+<v Nejc Žorga Dulmin>Zdaj, trenutno še na voljo v App Store za 89 centov, pol gre gor na 2,69.
+
+01:02:21.674 --> 01:02:36.776
+<v Nejc Žorga Dulmin>Nekaj taka oblika teh oblakov je v sredini zaslona in moraš potem ti s temi puzli vse te dele stran porezati, da na konc seveda nič ne ostane.
+
+01:02:36.776 --> 01:02:47.411
+<v Nejc Žorga Dulmin>To so taki puzli, moraš pravilni vrst red najdeti, da te kose, da pač s temi liki odrežeš vse stran.
+
+01:02:47.411 --> 01:02:53.154
+<v Nejc Žorga Dulmin>Pol je še eno nightmare, ta je taka, ki ti da ful teh.
+
+01:02:53.154 --> 01:02:55.601
+<v Nejc Žorga Dulmin>A veš, če ti nek kos...
+
+01:02:55.601 --> 01:03:06.449
+<v Nejc Žorga Dulmin>Pustiš, da je tam v zraku, ki ga nisi uspel pravilno odrezati stran, ker so pač liki so se tako izšli.
+
+01:03:06.449 --> 01:03:10.490
+<v Nejc Žorga Dulmin>Teh koščkov ti da tako ful, ene deset.
+
+01:03:10.490 --> 01:03:22.083
+<v Nejc Žorga Dulmin>Tako da začne se igrati tako, da teh deset koščkov pride do dol, potem pa še pol zaslona je tist čisti oblak.
+
+01:03:22.083 --> 01:03:38.886
+<v Nejc Žorga Dulmin>In zdaj možete tako hitro rezati tist oblak, da te koščki počas začnejo gor do oblaka prideti, da se združijo, tako kot pri Tetrisu, kaj te neke vrstice po...
+
+01:03:38.886 --> 01:04:03.135
+<v Nejc Žorga Dulmin>Temu se reče nightmare, ker moraš biti res hiter in hiter je lahko konc, ker tisti košč, ki so na začetku že čisto pri dnu zaslona in moraš kar hitet, da začneš tako kvalitetno in hitro rezati stran, da jih lahko potem potegneš.
+
+01:04:03.135 --> 01:04:17.280
+<v Nejc Žorga Dulmin>Polo red je priporočen zasvojljivo, lepa grafika, avtorska glasba, taka, ne vem, mistično popovska obarvana in to je Dream of Pixels.
+
+01:04:17.600 --> 01:04:19.640
+<v Alan Rener>Se pridržujem priporočilu.
+
+01:04:19.700 --> 01:04:21.180
+<v Nejc Žorga Dulmin>A si igral?
+
+01:04:21.180 --> 01:04:22.402
+<v Mark Bizilj>Jaz pa kupujem lihkar.
+
+01:04:22.402 --> 01:04:22.902
+<v Mark Bizilj>Vsem.
+
+01:04:23.560 --> 01:04:24.373
+<v Alan Rener>Že igram.
+
+01:04:24.373 --> 01:04:26.000
+<v Alan Rener>Lovim tvoj rekord.
+
+01:04:26.080 --> 01:04:27.960
+<v Nejc Žorga Dulmin>O, kar potrce.
+
+01:04:27.960 --> 01:04:31.137
+<v Mark Bizilj>A, o tem si ti tweetil une score, zdaj pa vem.
+
+01:04:31.137 --> 01:04:32.173
+<v Mark Bizilj>Ja, to je bilo.
+
+01:04:32.173 --> 01:04:41.980
+<v Mark Bizilj>Zelo občasno, ok, ne zelo, ampak malo bilo občasno spremljam Twitter in kar naenkrat vidim, da ljudje postejo score, brez kakršnega konteksta.
+
+01:04:43.200 --> 01:04:44.205
+<v Nejc Žorga Dulmin>To je to, ja.
+
+01:04:44.205 --> 01:04:44.901
+<v Nejc Žorga Dulmin>To je to.
+
+01:04:44.901 --> 01:04:50.005
+<v Nejc Žorga Dulmin>Dajmo kar zapakirati, ker imamo danes meč, ki ga daš kot običajno.
+
+01:04:50.005 --> 01:04:55.340
+<v Nejc Žorga Dulmin>Torej, hvala Alan, hvala Mark, Alan, povej nam, kje te lahko najdemo.
+
+01:04:55.200 --> 01:04:59.582
+<v Alan Rener>Na Twitterju pod vzdevkom, Afna, Alan Pepelko.
+
+01:04:59.582 --> 01:05:03.870
+<v Alan Rener>Včasih, kaj postnem, objavim tudi na Google+.
+
+01:05:03.870 --> 01:05:09.586
+<v Alan Rener>Če vas zanima, je naslov en tak fajn lep za si ga zapomniti.
+
+01:05:09.586 --> 01:05:27.020
+<v Alan Rener>plus.google.com, poševnica U, poševnica Nič, poševnica 1 Nič, 2 Nič, 6 Nič, 2 Nič, 2 Nič, 5 Nič, 4 Nič, 7 Nič, 7 Nič, 5 Nič, 4 Nič, 7 Nič, 7 Nič Super, dobro si to zapomnil, čestitam.
+
+01:05:27.020 --> 01:05:30.940
+<v Nejc Žorga Dulmin>Mark, kjer je iskalnik, bomo pa danes poznali.
+
+01:05:31.200 --> 01:05:35.758
+<v Mark Bizilj>No in mene najdete, v bistvu mene najdete, ampak se vse en.
+
+01:05:35.758 --> 01:05:49.046
+<v Mark Bizilj>Če greš se na qq, torej dva q-ja pika com, ki je kitajski brzkalnik, ki ima izjemno zanimiv dizajn s petne strani, to dobesedno je gora teksta, ampak zabavno je ga gledati.
+
+01:05:49.046 --> 01:05:54.840
+<v Mark Bizilj>V glavnem, not napišete Mark Bizilj in ne boste najdi apsolutno nač o meni.
+
+01:05:59.140 --> 01:06:08.455
+<v Nejc Žorga Dulmin>Povezava do vseh stvari, ki smo jih omenili v tej epizodi, najdete na bitni.dulmin.si.
+
+01:06:08.455 --> 01:06:16.038
+<v Nejc Žorga Dulmin>Smo pa tudi na Twitterju, lepo pod praktičnim vzdevkom Bitni Pogovori.
+
+01:06:16.038 --> 01:06:27.519
+<v Nejc Žorga Dulmin>Naslednjič bomo govorili o igrah na iOS-u in morda bo še z nami mogoče kakšen razvijalec slovenski za iOS.
+
+01:06:27.519 --> 01:06:33.477
+<v Nejc Žorga Dulmin>Hvala, da ste bli z nami, lepo se majte, do naslednjič.
+
+01:06:33.477 --> 01:06:34.127
+<v Nejc Žorga Dulmin>Živjo!
+
+01:06:34.127 --> 01:06:34.627
+<v Nejc Žorga Dulmin>Čau!

@@ -1,0 +1,3081 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:22.280 --> 00:00:29.120
+<v Nejc Žorga Dulmin>357216 In pa še kolega podcaster iz mega mreže Aparatus Anže Tomić.
+
+00:00:29.440 --> 00:00:30.808
+<v Anže Tomić>Nina.
+
+00:00:30.808 --> 00:00:32.998
+<v Anže Tomić>A, Jojo.
+
+00:00:32.998 --> 00:00:34.640
+<v Anže Tomić>Sorry.
+
+00:00:36.580 --> 00:00:40.783
+<v Mark Bizilj>nej, naključno izberanje nam vrže to, kar nam vrže.
+
+00:00:40.783 --> 00:00:41.360
+<v Mark Bizilj>Ja, ja.
+
+00:00:41.360 --> 00:00:44.560
+<v Nejc Žorga Dulmin>To je najbolj pogosto moško ime.
+
+00:00:44.560 --> 00:00:46.100
+<v Mark Bizilj>V top 200.
+
+00:00:46.100 --> 00:00:47.280
+<v Nejc Žorga Dulmin>Top 200, evo.
+
+00:00:47.400 --> 00:00:51.064
+<v Anže Tomić>Okej, to bi, ne bi enkoli rekel, ampak ja, presenetlj mej.
+
+00:00:51.064 --> 00:00:51.564
+<v Anže Tomić>Vsak.
+
+00:00:51.200 --> 00:00:53.060
+<v Mark Bizilj>V tem smo presenečeni v remi.
+
+00:00:53.060 --> 00:00:53.909
+<v Anže Tomić>Ja, verjam.
+
+00:00:53.909 --> 00:01:00.547
+<v Anže Tomić>Ne, sej, jaz si tako slušan, sem ta njeno, ne vem, ne vem, smešen mi je, ne vem zakaj.
+
+00:01:00.547 --> 00:01:01.397
+<v Anže Tomić>Zato, okej.
+
+00:01:01.397 --> 00:01:02.400
+<v Anže Tomić>Živjo, živjo.
+
+00:01:02.400 --> 00:01:03.684
+<v Nejc Žorga Dulmin>Ja, živjo, živjo.
+
+00:01:03.684 --> 00:01:13.954
+<v Nejc Žorga Dulmin>No, danes imamo ene dve novici Apple usmerjeni in potem, kot smo prejšnjič oblubili, gremo na Google I/O, zato imamo tle ekspert Anžeta.
+
+00:01:13.954 --> 00:01:14.784
+<v Nejc Žorga Dulmin>Hi, hi, hi.
+
+00:01:14.784 --> 00:01:18.333
+<v Nejc Žorga Dulmin>Ki je Android guy, to je naš Android guy, Anže.
+
+00:01:18.333 --> 00:01:24.903
+<v Nejc Žorga Dulmin>Ampak začnemo pri iTunes extras, torej Apple je končno dodal iTunes extras za Apple TV.
+
+00:01:24.903 --> 00:01:41.365
+<v Nejc Žorga Dulmin>Am, kar pomeni, če kdo slučajno ne vedo, kot je tisti dodatki pri DVD-ju, imaš tudi na voljo pri iTunes filmih, torej verzije filmov z dodatki, ne, pač komentarji, slikce, ekstra footage, zbrisane scene in tako naprej.
+
+00:01:41.365 --> 00:01:50.880
+<v Nejc Žorga Dulmin>In zdaj to je končno prišlo tudi za tiste, ki imamo Apple TV in želimo to tam gledati, kot gospodje, ne, ne pred računalnikom.
+
+00:01:51.870 --> 00:01:55.510
+<v Mark Bizilj>Ja, jaz sem bil po pravici šokiran, da to že ni bilo prej.
+
+00:01:55.700 --> 00:02:00.714
+<v Nejc Žorga Dulmin>A nisi vedel, da ni bilo prej?
+
+00:02:00.714 --> 00:02:22.606
+<v Nejc Žorga Dulmin>Se najde lepo, najde šlo film v HD in da ima slovenske podnapise, ampak da bi imel še iTunes Extras, je pa tako že ful redkost tak.
+
+00:02:22.606 --> 00:02:23.776
+<v Nejc Žorga Dulmin>Pač ni.
+
+00:02:23.776 --> 00:02:38.816
+<v Nejc Žorga Dulmin>Če je pa kdo že prej kupil HD film, pa dobi te Extras potem pač zastonj, ko bodo na voljo.
+
+00:02:38.816 --> 00:02:42.660
+<v Nejc Žorga Dulmin>Tako da to je tudi kul.
+
+00:02:44.490 --> 00:02:46.788
+<v Anže Tomić>Jaz se to skor moram narediti.
+
+00:02:46.788 --> 00:02:49.240
+<v Anže Tomić>Mi šli pa to še enkrat računati.
+
+00:02:49.240 --> 00:02:49.740
+<v Anže Tomić>Ja.
+
+00:02:49.660 --> 00:02:50.236
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:02:50.236 --> 00:02:52.620
+<v Nejc Žorga Dulmin>Mislim, vse si kupo že, a ne?
+
+00:02:53.800 --> 00:02:57.379
+<v Anže Tomić>Ja, mislim, jaz Apple TV sem samo enkrat od blizu videl.
+
+00:02:57.379 --> 00:02:59.935
+<v Anže Tomić>Ko sem ga testiral nekaj, to se spomnim.
+
+00:02:59.935 --> 00:03:00.510
+<v Anže Tomić>Ampak ja.
+
+00:03:00.510 --> 00:03:07.028
+<v Anže Tomić>Narejem, jaz samo vem, da je daljinec je zanč, pa pač Wi-Fi password, ko sem ga vtipkal, je trane 17h.
+
+00:03:07.028 --> 00:03:07.604
+<v Anže Tomić>To je to.
+
+00:03:07.604 --> 00:03:09.713
+<v Anže Tomić>Ko boš vsako črko po sebi, a veš.
+
+00:03:09.713 --> 00:03:12.780
+<v Anže Tomić>A zdaj je lažji, ne, ker zloh z telefončkom, ne.
+
+00:03:12.700 --> 00:03:21.036
+<v Nejc Žorga Dulmin>Ali vtipkaš telefon, oziroma ne, to lahko kasneje, ker recimo v YouTube searcheš lahko telefon in jo porabiš za tipkovnico.
+
+00:03:21.036 --> 00:03:27.000
+<v Nejc Žorga Dulmin>Ampak zdaj imaš tam nek setup in sam tapkneš telefon po Apple TV in se vse skonfigurira.
+
+00:03:26.680 --> 00:03:29.980
+<v Anže Tomić>To sem tudi bral, da je tako, da NFC sam ni NFC.
+
+00:03:29.980 --> 00:03:30.699
+<v Nejc Žorga Dulmin>Ne, ne, ne.
+
+00:03:30.699 --> 00:03:33.640
+<v Nejc Žorga Dulmin>In enkrat sem doživel to in je bilo the best.
+
+00:03:33.640 --> 00:03:37.300
+<v Nejc Žorga Dulmin>In upišete not, svoje Apple ID ti da in na WiFi te vrže.
+
+00:03:37.100 --> 00:03:38.900
+<v Anže Tomić>A ja, tudi loginate.
+
+00:03:38.700 --> 00:03:42.500
+<v Nejc Žorga Dulmin>Ja, spomaš vse, vse je tako, kar sem imel, more or less.
+
+00:03:42.500 --> 00:03:45.260
+<v Anže Tomić>Ja, ja, ok, to pa lepa, to bo dobra fora.
+
+00:03:45.260 --> 00:03:47.445
+<v Nejc Žorga Dulmin>Ja, to je bilo kar najs.
+
+00:03:47.445 --> 00:03:52.269
+<v Nejc Žorga Dulmin>In druga stvar, App Store ima že šesto obletnico, 10.
+
+00:03:52.269 --> 00:03:56.729
+<v Nejc Žorga Dulmin>juli, pardon, juli, juli bi mogli tle pisati, 10.
+
+00:03:56.729 --> 00:03:57.229
+<v Nejc Žorga Dulmin>juli.
+
+00:03:57.184 --> 00:04:01.372
+<v Nejc Žorga Dulmin>A se, Marka, se spomneš, kaj smo dobili app-e?
+
+00:04:01.372 --> 00:04:06.560
+<v Nejc Žorga Dulmin>Oziroma, a si takrat imel kakšen iOS, kakšno iOS mašinco?
+
+00:04:06.840 --> 00:04:09.220
+<v Mark Bizilj>Ja, je z tri džiumstva čisto.
+
+00:04:10.200 --> 00:04:12.228
+<v Nejc Žorga Dulmin>To je bilo toglih tekrat.
+
+00:04:12.228 --> 00:04:18.881
+<v Nejc Žorga Dulmin>Ker jaz sem celo začel iPod Touch januarja, torej tisto leto, ko je 3G ven prišel.
+
+00:04:18.881 --> 00:04:24.155
+<v Nejc Žorga Dulmin>In se spomnim jaz teh nadgradenj in da je bilo celo za Slovenijo.
+
+00:04:24.155 --> 00:04:30.483
+<v Nejc Žorga Dulmin>Tako wow, nekaj imamo, ker prej ni bilo nič, sploh ni bilo stora za Slovenijo.
+
+00:04:30.483 --> 00:04:33.403
+<v Nejc Žorga Dulmin>Pa pa v bistvu začel so s temi appi.
+
+00:04:33.403 --> 00:04:38.839
+<v Nejc Žorga Dulmin>To je bilo prva stvar, mogoče poleg podcastov, ki je bila na voljo.
+
+00:04:38.839 --> 00:04:50.198
+<v Nejc Žorga Dulmin>In se je kar, iPod Touch se je kar spremenil takrat, mislim pač tista izkušnja, ne, od tistih nič Apple, wow, zdaj pa lahko delamo vse živo.
+
+00:04:50.198 --> 00:04:51.414
+<v Nejc Žorga Dulmin>Tako da, sweet.
+
+00:04:51.414 --> 00:05:00.420
+<v Nejc Žorga Dulmin>In v cifrah, 800 milijonov iTunes računov so povedali, da je, da je, so v aprilu povedali, da so zdaj na voljo.
+
+00:05:00.200 --> 00:05:06.094
+<v Anže Tomić>Ja, ampak mene, zakaj piše with the majority having credit card attached, kaj to pomeni?
+
+00:05:06.094 --> 00:05:08.840
+<v Anže Tomić>Majority, to je pa taka zlo Amazon spika.
+
+00:05:08.840 --> 00:05:21.640
+<v Nejc Žorga Dulmin>To je res, ampak je pa res dočistno vsakmu, ki nam to poveja, tudi kako je s kreditnimi, mislim, ampak tisto je bilo, a mogoče pa tisto 500, ne vem, kako je bila tista cifra.
+
+00:05:21.700 --> 00:05:26.131
+<v Anže Tomić>To je ful bal važeno, koliko je kreditnih, koliko je akantov.
+
+00:05:26.131 --> 00:05:30.271
+<v Anže Tomić>Kakakor akant ima vsak 12-letnik, to on ti nič ne pomaga.
+
+00:05:30.271 --> 00:05:32.740
+<v Anže Tomić>On se samo zabava na napravljanje.
+
+00:05:32.740 --> 00:05:41.020
+<v Nejc Žorga Dulmin>Čeprav jaz nimam pojma, jaz imam feeling, da vse eno v Ameriki so teli gift kardi in to voucheri ful bal popularni, kaj je tle pri nas, no.
+
+00:05:40.700 --> 00:05:49.371
+<v Anže Tomić>Ja, čeprav jaz sem zadnjič sem bil v Avstriji in sem jih videl, pa ne samo tako, ne samo za, v šparu so jih imeli tako na blagajni.
+
+00:05:49.371 --> 00:05:53.342
+<v Anže Tomić>Res, jih so imeli tako za iTunes, za Google Play, za Amazon.
+
+00:05:53.342 --> 00:05:55.990
+<v Anže Tomić>Tako, zelo zelo, pa za kako jih, zraven.
+
+00:05:55.990 --> 00:05:58.770
+<v Anže Tomić>Res, tako zelo zelo, stvarno ne vem, kako.
+
+00:05:58.770 --> 00:06:03.403
+<v Anže Tomić>Jaz vem, da je bilo dovolj tako, da so bili samo Amerike te giftkardi.
+
+00:06:03.403 --> 00:06:05.124
+<v Anže Tomić>Da je tukaj sploh bilo ni.
+
+00:06:05.124 --> 00:06:10.353
+<v Anže Tomić>Tudi če si ga imel, sploh nisem moral gor redeemati, če si imel evropski akant.
+
+00:06:10.353 --> 00:06:14.920
+<v Anže Tomić>Tako da očitno zdaj temu ni več tako, če v Avstriji zadeve prodajajo.
+
+00:06:15.250 --> 00:06:19.230
+<v Nejc Žorga Dulmin>Torej, v bistvu bi tudi ti lahko to koristil kot slovenci, ni to vezen.
+
+00:06:19.680 --> 00:06:24.430
+<v Anže Tomić>Načeloma, pojma nimam, res, kaj, jaz imam kreditno in pa sploh nikoli se nisem s tem srečeval, no.
+
+00:06:24.430 --> 00:06:29.374
+<v Anže Tomić>Ampak tako, mi je pa weird, da veš, da so imeli res vse tri, ne, so imeli Amazon, Apple in Google, ne.
+
+00:06:29.374 --> 00:06:33.300
+<v Anže Tomić>Pa tako šparo, a veš, kaj ni, veš, ne, nisem bil neki high-tech štaconi ali pa...
+
+00:06:33.020 --> 00:06:36.520
+<v Nejc Žorga Dulmin>Pol veš, da je to kar verjetno mainstream tam, ne.
+
+00:06:36.700 --> 00:06:37.465
+<v Anže Tomić>Ja, očitno, ja.
+
+00:06:37.465 --> 00:06:41.185
+<v Anže Tomić>Mislim, sploh, ja, tako, pa to sem, zarej, to sem me presenetil, maj, no.
+
+00:06:41.185 --> 00:06:48.780
+<v Anže Tomić>Tako da, ampak, celo, ja, to imaš v bistvu prav, ja, da te giftkardi zih malo nadomestijo, ampak, ja, bolj važne so kreditne, ne, kreditne so dnarno.
+
+00:06:48.780 --> 00:06:50.485
+<v Nejc Žorga Dulmin>Ja, samo klik in itak.
+
+00:06:50.485 --> 00:06:57.772
+<v Nejc Žorga Dulmin>Tudi zdaj, recimo, glih Monument Valley je bil znižen na ne Mark, sej, ti veš, tist cool game.
+
+00:06:57.772 --> 00:06:58.272
+<v Nejc Žorga Dulmin>In...
+
+00:06:58.840 --> 00:07:00.440
+<v Mark Bizilj>Vse Android je tud, veš.
+
+00:07:00.200 --> 00:07:06.220
+<v Nejc Žorga Dulmin>Ja, vsej, vem, ampak zdaj ne vem, a je bil znižen tudi zdaj na Androidu, je tam zasto, ne vem, kaj je, cena, nekaj.
+
+00:07:06.520 --> 00:07:09.553
+<v Anže Tomić>Ne, ne, mislim, da, mislim, jaz nisem zasledal, da je znižen.
+
+00:07:09.553 --> 00:07:11.840
+<v Anže Tomić>So bili pa zdaj le Threes zniženi na Androidu.
+
+00:07:12.900 --> 00:07:18.720
+<v Nejc Žorga Dulmin>Mislim, da je bil, da je bil tudi tle, da je bilo Threes, pa Monument Valley, da sta bila zdaj znižena, pa pa mogoče je bilo na obeh, ja.
+
+00:07:18.700 --> 00:07:23.736
+<v Anže Tomić>Še sem imel en app, ki mi je za sale se javlja, pa nisem imel nekaj velje videl.
+
+00:07:23.736 --> 00:07:26.947
+<v Anže Tomić>Ker če bo, bom zelo jezen, ker bi ga drjač nabavil.
+
+00:07:26.947 --> 00:07:30.220
+<v Anže Tomić>Ful probam paziti, da ne dajem ful keša za te appje.
+
+00:07:30.220 --> 00:07:30.803
+<v Nejc Žorga Dulmin>Ja, ja, ja.
+
+00:07:30.803 --> 00:07:36.900
+<v Nejc Žorga Dulmin>Ampak tukaj je isto, mislim pač skrditi na uno, sem videl, ok, znižen, vem, da je good game, buy, uno, no thinking.
+
+00:07:36.900 --> 00:07:38.578
+<v Anže Tomić>Ja, ja, ker sploh ne razmišljaš.
+
+00:07:38.578 --> 00:07:42.460
+<v Anže Tomić>Ja, jaz sem mislil, zdaj jaz Threes snaredil, pa pa ne morem nekaj igrati.
+
+00:07:42.460 --> 00:07:46.360
+<v Mark Bizilj>Ja, meni tudi Threes, skrbim, slep mesec vzev, ja.
+
+00:07:46.700 --> 00:07:53.000
+<v Anže Tomić>Pa ne, ker je noj in ker sploh ne vem, kva prav delam, ampak na vsake tajte nekaj prav delam.
+
+00:07:53.000 --> 00:07:56.996
+<v Anže Tomić>To je tak špil, ker ne veš, zakaj ti je nekaj ratal včasih.
+
+00:07:56.996 --> 00:08:01.332
+<v Anže Tomić>Ker se je tako da ful računaš, pa v bistvu ne, sploh ne računaš.
+
+00:08:01.332 --> 00:08:03.770
+<v Anže Tomić>Tako je zelo zanimiva metalna igrca.
+
+00:08:03.770 --> 00:08:08.580
+<v Anže Tomić>Ker res, ker ti kaj rade, tako je yes, zakaj sem pa to naredil, ne vem.
+
+00:08:08.200 --> 00:08:21.541
+<v Mark Bizilj>Ja, si lahko ful špilaš tako, da dejansko pri šahovsko razmišljaš, sem tja levo, desno, pač pol ta korak in pol una dva in pol mam une v enem koti in pol da da da, ali pa pa čisto go with the flow.
+
+00:08:21.541 --> 00:08:22.421
+<v Mark Bizilj>Ja, točno to.
+
+00:08:22.421 --> 00:08:26.620
+<v Mark Bizilj>In meni se zdi, da jaz dobim isto oceno, če delam eno al pa 3.
+
+00:08:26.200 --> 00:08:30.601
+<v Anže Tomić>Ne, jaz sem ugotovil, da najbolj važen je gledati, kjer naslednja pride.
+
+00:08:30.601 --> 00:08:31.334
+<v Anže Tomić>To je važen.
+
+00:08:31.334 --> 00:08:35.613
+<v Anže Tomić>Tako da, če vidiš, kaj ti prav pride, to si že pol naredil, se mi zdi.
+
+00:08:35.613 --> 00:08:39.280
+<v Anže Tomić>Ampak ja, brutalen špil, res, nekaj tako simple, tako dobro.
+
+00:08:39.280 --> 00:08:41.600
+<v Mark Bizilj>Ja, tako simple, da te ni jasno, kako še ni obstajal.
+
+00:08:41.600 --> 00:08:43.000
+<v Anže Tomić>Ja, več ali manj.
+
+00:08:43.000 --> 00:08:51.660
+<v Nejc Žorga Dulmin>Mark, tvoj pristop na Juriš me je spomnil na tisto varijanto, če ne znaš unga ročnega fuzbola, pač sam vrtiš v nedogled, pa enkrat boš trofoval.
+
+00:08:52.060 --> 00:08:53.918
+<v Anže Tomić>Ja, sem toj prepovedal.
+
+00:08:53.918 --> 00:08:54.418
+<v Anže Tomić>Ja.
+
+00:08:54.200 --> 00:08:55.960
+<v Nejc Žorga Dulmin>Dobro, če igraš s profiji, ne?
+
+00:08:55.860 --> 00:08:58.020
+<v Anže Tomić>Ali pa z mano.
+
+00:08:58.000 --> 00:09:00.637
+<v Nejc Žorga Dulmin>Mi smo rekli, da šprudlaš, če to delaš.
+
+00:09:00.637 --> 00:09:02.800
+<v Nejc Žorga Dulmin>Ne vem, pojma, kje je to prišlo.
+
+00:09:02.800 --> 00:09:05.000
+<v Anže Tomić>Mi pa roštiljaš.
+
+00:09:05.000 --> 00:09:11.600
+<v Anže Tomić>Ja, roštiljanje je očitno zelo Ljubljana center.
+
+00:09:11.600 --> 00:09:14.800
+<v Mark Bizilj>Jaz sem tudi za roštiljanje slišal.
+
+00:09:14.800 --> 00:09:16.240
+<v Anže Tomić>Ja, roštiljanje.
+
+00:09:15.800 --> 00:09:19.840
+<v Nejc Žorga Dulmin>Sam, ej, na zadnje, ki sem jaz slišal, bo 15 let nazaj, tako da, ej.
+
+00:09:19.700 --> 00:09:31.436
+<v Anže Tomić>Ne, jaz nam pozabim, da sem imel v Orto Baru, sem imel od spodje en ta fuzbal, a ne, pač mizo, imela tako res jugoslovanska, tako dinamo proti zvezdi, kaj, vse v nečem, v plave pa rdeče.
+
+00:09:31.436 --> 00:09:35.033
+<v Anže Tomić>Smo zmerom tam igrali, pa da za neč mizo, pa že na koncu.
+
+00:09:35.033 --> 00:09:36.547
+<v Anže Tomić>Sej po moje še tam, veš.
+
+00:09:36.547 --> 00:09:42.920
+<v Anže Tomić>A je res vrhunsko, ki je tako sredi Ljubljane, tako dinamo zvezda, ki nima veze z ničima, no, pa kaj.
+
+00:09:44.200 --> 00:09:47.960
+<v Nejc Žorga Dulmin>In od ročnega fuzbola na Google I.O.
+
+00:09:47.960 --> 00:09:50.080
+<v Anže Tomić>Ja, Ja, kjer good segue.
+
+00:09:50.200 --> 00:09:52.300
+<v Nejc Žorga Dulmin>boljši bo prejšnji člen, Anže.
+
+00:09:52.700 --> 00:09:56.080
+<v Anže Tomić>Ja, dobro, ti si je bila res ekspertna, Ispeljano.
+
+00:09:58.880 --> 00:10:05.286
+<v Nejc Žorga Dulmin>Torej, ene 14 dni nazaj približen ima Google svojo konferenco z razvijalce I.O.
+
+00:10:05.286 --> 00:10:11.287
+<v Nejc Žorga Dulmin>Pogledal smo si posnetek dve ure in pol, zame je glih ene pol ure predolg.
+
+00:10:11.287 --> 00:10:12.260
+<v Nejc Žorga Dulmin>Spoh zadnji.
+
+00:10:12.200 --> 00:10:13.600
+<v Mark Bizilj>Zdaj bo še stvar tega.
+
+00:10:13.520 --> 00:10:15.159
+<v Nejc Žorga Dulmin>programe za programerje?
+
+00:10:15.159 --> 00:10:17.140
+<v Nejc Žorga Dulmin>I was like, next, next, next.
+
+00:10:17.280 --> 00:10:18.143
+<v Mark Bizilj>Povej, povej.
+
+00:10:18.143 --> 00:10:23.918
+<v Mark Bizilj>Da so pred kratkim v YouTube-u dal možnost, da lahko z večjimi hitrostmi gledaš videje.
+
+00:10:23.918 --> 00:10:31.750
+<v Mark Bizilj>In še to, tako dokaj jih v redu skup zloži, da nimaš nekega ful distorzije in lahko lepo z dvakratno hitrostjo gledaš.
+
+00:10:31.750 --> 00:10:32.480
+<v Mark Bizilj>Jep, zakon.
+
+00:10:32.580 --> 00:10:34.000
+<v Nejc Žorga Dulmin>Kje pa je tako?
+
+00:10:34.000 --> 00:10:38.308
+<v Mark Bizilj>Tam pod Resolution greš in nad Resolution je Speed.
+
+00:10:38.308 --> 00:10:39.660
+<v Mark Bizilj>In pa možiš, ja.
+
+00:10:39.660 --> 00:10:40.540
+<v Anže Tomić>Ja, hudo.
+
+00:10:40.200 --> 00:10:44.360
+<v Nejc Žorga Dulmin>A pa se motim, da je to sam na HTML5 verziji?
+
+00:10:44.520 --> 00:10:50.080
+<v Mark Bizilj>Včasih je bilo sam na HTML5, pa sam na videjih brez reklam, zdaj pa posel to mogoče.
+
+00:10:50.080 --> 00:10:51.177
+<v Nejc Žorga Dulmin>A, okej, okej.
+
+00:10:51.177 --> 00:10:52.980
+<v Nejc Žorga Dulmin>Ja, popel nisem upazil.
+
+00:10:52.760 --> 00:10:55.040
+<v Mark Bizilj>Čeprav ni pa na mobilnih napravah.
+
+00:10:56.700 --> 00:10:58.242
+<v Anže Tomić>To še bo, sklepamo.
+
+00:10:58.242 --> 00:11:00.677
+<v Anže Tomić>Polka bo vse Material, dizajn.
+
+00:11:00.677 --> 00:11:03.355
+<v Anže Tomić>Ajde, do tega še pridemo, pardon.
+
+00:11:03.355 --> 00:11:03.923
+<v Anže Tomić>Budejo.
+
+00:11:03.923 --> 00:11:06.520
+<v Anže Tomić>Imamo bullet pointe, tako da ja.
+
+00:11:07.040 --> 00:11:11.145
+<v Nejc Žorga Dulmin>Ej, jaz sem zdaj totalno blackoutov in prva točka je Google One.
+
+00:11:11.145 --> 00:11:12.300
+<v Nejc Žorga Dulmin>Kaj je Google One?
+
+00:11:12.780 --> 00:11:18.934
+<v Mark Bizilj>To je ono, kako Google hoče pač malo več kontrole nad pocen telefoni.
+
+00:11:18.934 --> 00:11:19.434
+<v Mark Bizilj>Aaaa.
+
+00:11:19.200 --> 00:11:21.716
+<v Anže Tomić>Možeš, to je eno, en zorni kot, ne?
+
+00:11:21.716 --> 00:11:28.184
+<v Anže Tomić>Drugi zorni kot je pa to, da hočejo to, kar so z Motorola delali, zdaj z vsemi delati, ne?
+
+00:11:28.184 --> 00:11:28.684
+<v Anže Tomić>Ja.
+
+00:11:28.500 --> 00:11:34.300
+<v Nejc Žorga Dulmin>Je pokriten trg, pocen trg, kjer imaš še milijardo userjev, oziroma?
+
+00:11:34.200 --> 00:11:41.816
+<v Anže Tomić>Ampak bolj je fora v tem, da oni hočejo speke tako zakoličati, da bojo vsi telefoni malo boljši.
+
+00:11:41.816 --> 00:11:45.625
+<v Anže Tomić>Aškar Kitajci, ljudi imajo vse enko, a naredijo.
+
+00:11:45.625 --> 00:11:58.160
+<v Anže Tomić>Aškar jaz sem imel telefone na testu, ki je imel petinčen zaslon, pa je zgledal brutalen, notri pa je bilo tako gigaherčen A7 iz pred šestih let, pa 512 rama.
+
+00:11:58.060 --> 00:12:01.600
+<v Nejc Žorga Dulmin>Problem so potem telefoni, ki dajo slabo izkušnjo.
+
+00:12:01.700 --> 00:12:07.295
+<v Anže Tomić>Ja, se to, ampak slabo izkušnjo res, res, res izključno zaradi podhranjenega hardwarea.
+
+00:12:07.295 --> 00:12:07.795
+<v Anže Tomić>Ja, ja.
+
+00:12:07.745 --> 00:12:18.228
+<v Anže Tomić>Tako samo zaradi, ne, vse ostalo, tudi ono, kar oni čez lepijo čez Android, ne mori to, ker, ko imaš enka telefona v roke, ima brutalno velik zaslon in potem neko.
+
+00:12:18.228 --> 00:12:21.573
+<v Anže Tomić>nek grafični čip, ki lahko riše Pac-Mana in nič več.
+
+00:12:21.573 --> 00:12:22.859
+<v Anže Tomić>In to se ful dogaja.
+
+00:12:22.859 --> 00:12:32.956
+<v Anže Tomić>To je tako res, res, ki ti Kitajce, ki dajo v roke do više, tako, ker prvo vidiš, da je rekel, aha, tole bomo vzel, za procesor, ker jih je tam še malo stal.
+
+00:12:32.956 --> 00:12:34.242
+<v Anže Tomić>A veš, pa tale disa.
+
+00:12:34.242 --> 00:12:36.879
+<v Anže Tomić>Ja, točno to, in je res ratal tako kičas.
+
+00:12:36.879 --> 00:12:38.230
+<v Anže Tomić>Zdaj pa oni hočejo...
+
+00:12:38.230 --> 00:12:44.404
+<v Anže Tomić>Ampak ful mi je bilo zanimiv, saj tako sem jaz dobil feeling na tem keynotu, ki je Sundar uletu.
+
+00:12:44.404 --> 00:12:46.140
+<v Anže Tomić>Ful so se z Indijo obadali.
+
+00:12:46.140 --> 00:12:49.700
+<v Nejc Žorga Dulmin>Kar se tiče Google One-a zelo, ja.
+
+00:12:49.560 --> 00:12:54.512
+<v Anže Tomić>Ja, ful so se z Indijo, kar je dosti logično, ker Kitajci jih ne marajo.
+
+00:12:54.512 --> 00:12:56.919
+<v Anže Tomić>Se je v bistvu šutnil ven po svoje.
+
+00:12:56.919 --> 00:13:04.827
+<v Anže Tomić>Mi kar pozabimo na Indijo, mi imamo zmer na te, da je še heka Kitajcov, ampak sem mislil, da ful pozab, da je to...
+
+00:13:04.827 --> 00:13:05.327
+<v Anže Tomić>Če ne.
+
+00:13:04.827 --> 00:13:06.800
+<v Nejc Žorga Dulmin>In je milijarda prebivalcev.
+
+00:13:06.800 --> 00:13:07.733
+<v Anže Tomić>Ja, pa raste.
+
+00:13:07.733 --> 00:13:14.051
+<v Anže Tomić>Ljudje počas službe dobivajo, ne vsi, ker drgač bi bil svet pravičen, pa je bilo narobe.
+
+00:13:14.051 --> 00:13:17.426
+<v Anže Tomić>Ampak tako, pač sko par ljudi ima tam že šihte.
+
+00:13:17.426 --> 00:13:20.226
+<v Anže Tomić>Zanimivo to še tako, ena bolj zanimiva.
+
+00:13:20.226 --> 00:13:29.129
+<v Anže Tomić>Zato, da imaš enkrat pregled na vsem tem sranjem, kaj ga pač te kitajske tovarne ven pljuvajo, to je resen problem Androida.
+
+00:13:29.129 --> 00:13:34.370
+<v Anže Tomić>Ker, kajšne te stvari tudi danes pridejo, ne, veš, to je najbolj uverjne.
+
+00:13:34.370 --> 00:13:44.780
+<v Anže Tomić>In zdaj, če bo ta Google One saj malo zakoličil, veš, bo mogoče malo omejil tudi te norce, ki lepijo skupaj telefone, da dobesedno praktično, ne.
+
+00:13:45.390 --> 00:13:55.710
+<v Nejc Žorga Dulmin>No in tam so tudi v bistvu v okviru tega pokazali en telefon, ki naj bi bil pač spodoben in za manj kot 100 dolarjev, ne, kar je ful, to je zastonj skor.
+
+00:13:55.700 --> 00:14:08.983
+<v Anže Tomić>Ja, se to, ja, valjda, ja, ampak vsegi to je fora neka, zdaj, ta low end je zdaj ful zanimiv rata, ne, se to jaz tako vsakič, poj, ko pišem te stvari, rečem, ne, ampak je zdaj šlo tako, nekak se je gigarama se je zgodil, no.
+
+00:14:08.983 --> 00:14:30.094
+<v Anže Tomić>Tako, jaz na zadnje, ko sem delal, ful velik, tega sem imel že zpred nekih sedemnaest telefonov, to je bilo par mesecev nazaj, teh ta poceni Androidov, je tako, si imel, si imel pač, giga rama je bila dost normalna stvar, je delala, kar velik pomeni, zato je, ker ram je bil vedno problem, mislim, da je potem enkrat ta ram prevaga še tako, kot pri PC-jih.
+
+00:14:30.094 --> 00:14:34.957
+<v Anže Tomić>Zdaj se enkrat čez une 4 giga pršu, a ne, se zdaj le lahko tudi 4 giga rama živiš.
+
+00:14:34.957 --> 00:14:41.717
+<v Anže Tomić>Realno gledam, mislim, ni to zdaj high-end, ne, potem pač mirno lahko imaš kom, 4 giga rama pa sploh ne kovca, ne.
+
+00:14:41.717 --> 00:14:46.224
+<v Anže Tomić>Ali zdaj, ali Winse, ali pa Mac OS X, ne, skoraj dosi vse, ali pa Linux, ne.
+
+00:14:46.224 --> 00:14:52.628
+<v Anže Tomić>In zdaj se isto se mi zdi malo na telefonih dogaja, no, da je ta giga rama je nekaj taka magična meja, ki...
+
+00:14:52.628 --> 00:14:53.281
+<v Anže Tomić>Preves, ne.
+
+00:14:53.281 --> 00:15:01.464
+<v Anže Tomić>In zdaj pa če ta Google One, a veš, če vsaj to notri spravijo pa en spodoben procesor, pa lahko na grafičnem čipu malo šparaš, recimo, ne.
+
+00:15:01.464 --> 00:15:04.370
+<v Anže Tomić>A pa hitro lahko narediš dober pocen telefon, ne.
+
+00:15:04.370 --> 00:15:06.090
+<v Anže Tomić>Kar je Motorola dokazala, ne.
+
+00:15:06.090 --> 00:15:07.750
+<v Anže Tomić>Ker Moto G je anomalija, ne.
+
+00:15:07.750 --> 00:15:09.050
+<v Nejc Žorga Dulmin>Je pa to je ta, ne.
+
+00:15:09.050 --> 00:15:13.770
+<v Nejc Žorga Dulmin>To je vse sega ti omenil presep, da je brez, v bistvu brez marže, no.
+
+00:15:14.540 --> 00:15:15.933
+<v Anže Tomić>Ja, ne mogoče, da ni.
+
+00:15:15.933 --> 00:15:20.180
+<v Anže Tomić>Zato, ker jaz tam, ko sem delal ta test, ne je ta hladno zmagal.
+
+00:15:20.180 --> 00:15:21.905
+<v Anže Tomić>Tako, brez vezave je bilo.
+
+00:15:21.905 --> 00:15:26.351
+<v Anže Tomić>In je bil tako, brez vezave, neka dobiš za 190 evrov ali 180 evrov.
+
+00:15:26.351 --> 00:15:29.138
+<v Anže Tomić>Pa pa tako, najbližji, recimo nek Samsung.
+
+00:15:29.138 --> 00:15:48.647
+<v Anže Tomić>Trend, res en jajc od telefona, nor, ne, ker tudi stane brez vezave 180 evrov, ne, je tako spoh ne razumeš, ali veš, tako ne gresta skup, on ima, ne vem, 512 rama, petkrat slabši procesor, manjši zaslon, slabšo resolucijo, bolj za nič je narejen, ne, ali pa v bistvu isto stane brez vezave, ne.
+
+00:15:48.647 --> 00:15:49.244
+<v Anže Tomić>Nora, ja.
+
+00:15:49.244 --> 00:15:51.566
+<v Anže Tomić>Tako, res, sploh nimel veze, nimel.
+
+00:15:51.566 --> 00:15:58.003
+<v Anže Tomić>In to se bo zdaj končal, ki je Lenovo kupil Motorola, ne, to vemo, da bo šlo zdaj stran, ne, žal.
+
+00:15:58.003 --> 00:16:07.160
+<v Anže Tomić>Ampak ta let je bil pa res, če hočeš imeti pocen, ali pa še še zmeram, če hočeš imeti pocen, smartphone je tako, Moto G zameš in imaš mir.
+
+00:16:07.160 --> 00:16:13.160
+<v Nejc Žorga Dulmin>In kje bi pol, mislim, kje bi pol ti, a se to dobi pri nas, se treba Amazon, pa nekaj?
+
+00:16:12.960 --> 00:16:15.980
+<v Anže Tomić>Ne, Amazon je, ne, Amazon je v igri, ne, to je res.
+
+00:16:16.120 --> 00:16:20.800
+<v Mark Bizilj>Amazon UK je v to pol heti iz Anglije ne kot iz Nemčije.
+
+00:16:20.520 --> 00:16:22.340
+<v Anže Tomić>Ja, to sem tudi še opazil.
+
+00:16:22.340 --> 00:16:26.440
+<v Nejc Žorga Dulmin>Sej bilo mislim, da podobno z mojim skenerjem za ene deset evrov.
+
+00:16:27.160 --> 00:16:29.935
+<v Anže Tomić>No, sama veš, to meni ni več uverano.
+
+00:16:29.935 --> 00:16:30.760
+<v Anže Tomić>Ne, ne, ne.
+
+00:16:30.760 --> 00:16:35.860
+<v Anže Tomić>Da res daš to, saj z brutalnem telefonček pa še veza se ti ni treba.
+
+00:16:35.860 --> 00:16:39.760
+<v Anže Tomić>Še tam neki požretnega paketa, kaj ga nočiš, recimo.
+
+00:16:39.700 --> 00:16:48.872
+<v Nejc Žorga Dulmin>Saj to, kar lih ena prijateljica mi je spraševala nek telefon, ki bi bil spodoben za 200 euro in, a veš, moje misli so bile, ne obstaja za 200 euro spodoben.
+
+00:16:48.872 --> 00:16:53.020
+<v Nejc Žorga Dulmin>Ampak pol k sem tebe slišal, sem se pa spomnil, da bi bilo to varianta.
+
+00:16:52.860 --> 00:16:55.433
+<v Anže Tomić>Ne, ja, mislim, jaz to vsakmu rečem.
+
+00:16:55.433 --> 00:17:04.794
+<v Anže Tomić>In tato, to bo še en let res, a veš, to ne bo tako hitro šlo strana, veš, to ta telefon bo čisto, naslednji let bo še čisto v redu.
+
+00:17:04.794 --> 00:17:09.081
+<v Anže Tomić>Pa res, mislim, smešen dnar, realno gledam, res smešen dnar.
+
+00:17:09.081 --> 00:17:10.868
+<v Anže Tomić>To ne bi smelo obstajati.
+
+00:17:10.868 --> 00:17:15.655
+<v Anže Tomić>Mislim, da sem dal članko, tam v Monitorju sem dal nekaj anomalija.
+
+00:17:15.655 --> 00:17:18.228
+<v Anže Tomić>To sem dal naslov, ker je brez veze.
+
+00:17:18.228 --> 00:17:21.158
+<v Anže Tomić>Vsi ostali so tako brez veze, da je noro.
+
+00:17:21.158 --> 00:17:26.732
+<v Anže Tomić>Počakal sem, da je tukaj za 10 evrov, ali za 1 evro, nek Samsung 3 ne vem kaj.
+
+00:17:26.732 --> 00:17:31.376
+<v Anže Tomić>Kaj pa si uč ven stakneš, to pojemo, tedno oboliš, jaz bi obolil.
+
+00:17:31.376 --> 00:17:33.020
+<v Anže Tomić>To ne moreš nič delati.
+
+00:17:34.680 --> 00:17:39.806
+<v Mark Bizilj>Ali pa, ne vem, moja mati ima Ace 2, pač leto zgodila.
+
+00:17:39.806 --> 00:17:40.470
+<v Mark Bizilj>Ja, no.
+
+00:17:40.470 --> 00:17:41.040
+<v Mark Bizilj>V 2.3.
+
+00:17:41.700 --> 00:17:42.200
+<v Anže Tomić>Ja, ja.
+
+00:17:42.161 --> 00:17:59.168
+<v Anže Tomić>Pa ne, veš kaj fora, ki jaz tako, mislim, pa tudi če bi bil 2,3, vse en, sam dajte, da nam zadevi, a veš, ker res, vse ti vem to, ok, kaj je zdaj, in fragmentacija in ne vem kaj, ne, ampak realno, to je čisto vseen, a zdaj imaš itak Google Play services, ne.
+
+00:17:59.168 --> 00:18:05.365
+<v Anže Tomić>Tako da večino appov lahko spravljaš na neko normalno sceno, tudi če imaš dva, tri, se mi zdi.
+
+00:18:05.365 --> 00:18:06.156
+<v Anže Tomić>To je resno.
+
+00:18:06.156 --> 00:18:14.396
+<v Anže Tomić>In je res, jaz, fulko je to tako sejeno, veš, je pa razlika, ki pritisneš na ikono od appa, pa traje 27 let, da se odpre, ne.
+
+00:18:14.396 --> 00:18:15.714
+<v Anže Tomić>Tam se pa pozna, ne.
+
+00:18:15.714 --> 00:18:16.769
+<v Anže Tomić>Samo to je fora.
+
+00:18:16.769 --> 00:18:27.711
+<v Anže Tomić>Tako da kaj, jaz ful Google, malo tako kar spoštujem, kar delajo te svoje eksperimente, da dajo nek hardware ven, ki je res, ki gre mem vsega, kar vsi ostali počnejo.
+
+00:18:27.711 --> 00:18:30.216
+<v Anže Tomić>Za voljo tega, da po mojem ni profita.
+
+00:18:30.216 --> 00:18:34.501
+<v Anže Tomić>Ali pa pri Motorola si skor upam reči, da ga je nekaj mogel biti.
+
+00:18:34.501 --> 00:18:41.554
+<v Anže Tomić>Moto G so saj nekaj zaslužili, ni bila nula ali pa minus, ampak prav veliko pa niso mogli, glede na ostale.
+
+00:18:41.554 --> 00:18:42.054
+<v Anže Tomić>Ja.
+
+00:18:41.752 --> 00:18:42.543
+<v Anže Tomić>Tako da, ja.
+
+00:18:42.543 --> 00:18:46.630
+<v Anže Tomić>Google One pa Moto G, ja, ok, zdej vem, zakaj smo to govorili.
+
+00:18:47.700 --> 00:19:04.476
+<v Nejc Žorga Dulmin>V redu, tukaj nismo prišli do ročnega fuzbala, ampak naslednja stvar, Google L, torej naslednja verzija Androida, ki očitno še nima imena, vsi ugibajo, da je mogoče Lollipop ali pa whatever.
+
+00:19:04.476 --> 00:19:05.271
+<v Nejc Žorga Dulmin>Licorice.
+
+00:19:05.271 --> 00:19:08.273
+<v Nejc Žorga Dulmin>Jaz sem tudi pomislil na Licorice.
+
+00:19:08.273 --> 00:19:14.100
+<v Nejc Žorga Dulmin>Torej, naslednja noja, ti boš bolj znal to primerjati s ta starim.
+
+00:19:14.700 --> 00:19:22.296
+<v Anže Tomić>Ja, mislim, jaz sem itak zdaj že celo čas na Nexusih, tako da več ali manj vsak dan gledam stock Android.
+
+00:19:22.296 --> 00:19:29.241
+<v Anže Tomić>Jaz to tako malo tudi zavestno delam, zato da vem pol, kaj vse Samsung narobe dela s TouchWizom.
+
+00:19:29.241 --> 00:19:32.063
+<v Anže Tomić>Da veš, koliko za serijo je v telefonu.
+
+00:19:32.063 --> 00:19:41.323
+<v Anže Tomić>Ne, ampak tisto, kar je dobro, se pa bomo šli tudi v material design, pa malo v vizualno, ampak tisto, kar je bolj važen je art.
+
+00:19:41.323 --> 00:19:50.800
+<v Anže Tomić>Pač ta run time se res pozna, ker itak si ga že zdaj lahko ožgal, ampak v očitno L-u bo to tako zapečen, da tega Dalvika ne bo več.
+
+00:19:51.650 --> 00:19:55.550
+<v Nejc Žorga Dulmin>Anže, za tiste poslušalce, ki ne vejo, kaj je ta run time, daj razloži.
+
+00:19:55.430 --> 00:19:58.270
+<v Anže Tomić>Ja, re, tehnične zadeve.
+
+00:19:58.270 --> 00:20:02.510
+<v Nejc Žorga Dulmin>Mislim, rekel si, da je že bilo, a zdaj pa spet nekaj, kaj zdaj to pomeni?
+
+00:20:02.200 --> 00:20:14.543
+<v Anže Tomić>Ja, to sam pomeni, da si v developer optionsih, pač v nastavitvah si lahko pognal art, ki je novi runtime za Androida, to sam pomeni, ta najbolj simpa razlaga je, ko hitro se appi poženejo.
+
+00:20:14.543 --> 00:20:31.392
+<v Anže Tomić>Realno gledam, to je ta najbolj simpa razlaga in so vse dejansko hitreje, sam pač kaj je bila to zelo, do zdaj je bila to zelo eksperimentalna zadeva in je dejansko tudi malo baterijo žrla, pa kaj se je tudi sesedel, kaj se ne bi smel, nekaj se drugač ne bi.
+
+00:20:31.392 --> 00:20:37.922
+<v Anže Tomić>Če si to ožgal, zdaj pa očitno v L-u so pa že tako samozavesni, da ga bojo dali v naslednji release.
+
+00:20:37.922 --> 00:20:51.049
+<v Anže Tomić>In kolikor sem ga jaz uporabljal, pa sem ga potem, moram reči, da je izklopil, ker mi je en app, mi je tako krešno se prevečkrat, mislim, da so tako calendar, neka taka stvar, ki jo nonstop uporabljam.
+
+00:20:51.049 --> 00:20:53.465
+<v Anže Tomić>Ampak je bilo hitro in se je poznalo.
+
+00:20:53.465 --> 00:21:05.547
+<v Anže Tomić>Konec Dalvika, ker res nekaj tako stara zadeva še iz tistih časov, Android, da ni bil mišljen kot to, kar je zdaj, ko je bil BlackBerry killer več ali manj, ne pa to, kar je zdaj ratal.
+
+00:21:05.547 --> 00:21:10.706
+<v Anže Tomić>Ampak tisto, kar je meni pri L-u šestkrat bolj zanimivo, je ta Material dizajn.
+
+00:21:10.706 --> 00:21:15.277
+<v Anže Tomić>Jaz sem ful fan Matiasa Duarteja, človek, ki ne vem, kje najde srajce.
+
+00:21:15.277 --> 00:21:16.649
+<v Anže Tomić>To moram pa googleti.
+
+00:21:16.649 --> 00:21:19.196
+<v Anže Tomić>A ne veš, kdo je Matias Duarte, res ne?
+
+00:21:19.196 --> 00:21:21.547
+<v Anže Tomić>Ja, on pride, valjda, unkejo srajci.
+
+00:21:21.547 --> 00:21:26.510
+<v Anže Tomić>In ko boš videl tega človeka, boš točno vedel, kaj mislim, ker rečem srajca.
+
+00:21:26.700 --> 00:21:31.500
+<v Nejc Žorga Dulmin>A, of course, ja, pa letos, letos je imel, to sem pa opazil, da je imel brado.
+
+00:21:31.680 --> 00:21:34.021
+<v Anže Tomić>Ja, ja, letos neki hipsteraja.
+
+00:21:34.021 --> 00:21:34.880
+<v Anže Tomić>Ja, ja, ja.
+
+00:21:34.620 --> 00:21:35.751
+<v Nejc Žorga Dulmin>To je res, ja.
+
+00:21:35.751 --> 00:21:36.640
+<v Nejc Žorga Dulmin>Ja, ja, ja.
+
+00:21:36.640 --> 00:21:42.463
+<v Anže Tomić>Ne, to je pa kaj, on je pač, on je un človek, ki je naredil od Palma, ne, WebOS.
+
+00:21:42.463 --> 00:21:42.963
+<v Anže Tomić>WebOS.
+
+00:21:43.140 --> 00:21:44.820
+<v Nejc Žorga Dulmin>Ja, in to so te ljudje.
+
+00:21:46.740 --> 00:21:49.246
+<v Anže Tomić>Google je na eni točki kupil Palm.
+
+00:21:49.246 --> 00:21:54.701
+<v Anže Tomić>Nikoli kot firmo, to je HP naredil in potem valjda iz tistega nič naredil.
+
+00:21:54.701 --> 00:21:56.987
+<v Anže Tomić>Ampak Google je pa folk pobral.
+
+00:21:56.987 --> 00:21:59.788
+<v Anže Tomić>Saj te neke ljudi, ki so bili ključni.
+
+00:21:59.788 --> 00:22:07.307
+<v Anže Tomić>Zdaj ta Andy Rubin je v bistvu malo skup v tem pozicijo, zdaj dela neke special projects ali whatever.
+
+00:22:07.307 --> 00:22:09.592
+<v Anže Tomić>Ga je ta Sundar Pichai zamenil.
+
+00:22:09.592 --> 00:22:14.163
+<v Anže Tomić>Ampak Duarte je pa ta človek, ki je Androidu res dal ful duše.
+
+00:22:14.163 --> 00:22:22.861
+<v Anže Tomić>Kaj je ono leto, je prva stvar, ki so jo dal, van je bil 3.0 Honeycomb, to je bil on, ki je bil narejen sam za tablce.
+
+00:22:22.861 --> 00:22:23.672
+<v Anže Tomić>In je že...
+
+00:22:23.672 --> 00:22:24.409
+<v Anže Tomić>Ma hledal.
+
+00:22:24.409 --> 00:22:29.791
+<v Anže Tomić>Ja, on je pač dost drugače gledal, ne, kot kar 2.3, ker 2.3 je bil res...
+
+00:22:29.791 --> 00:22:30.291
+<v Anže Tomić>O.S.
+
+00:22:30.086 --> 00:22:38.268
+<v Anže Tomić>je bil z dizajnem, mislim, ni bil z dizajnem, kar se je vizualizacija, ti si čelo, res, bolj katastrofa, ka ne.
+
+00:22:38.268 --> 00:22:49.842
+<v Anže Tomić>Pa je pa 3.0 pršu, ki se je malo makno, tega je bilo tudi še za nač, se je tudi to nareko, da to so pa sami naredili, zato, ker so mogli z stvari premakniti.
+
+00:22:49.842 --> 00:22:54.781
+<v Anže Tomić>Pa je pa 4.0 pršu, ne, I.C.S., ne, pač ki pa je skrim pršu ven, ne.
+
+00:22:54.781 --> 00:22:56.181
+<v Anže Tomić>Tam se je pa začel.
+
+00:22:56.181 --> 00:23:02.521
+<v Anže Tomić>Kar se mene tiče, je 4.0 in to je kaj, Duarte je že ful zraven, je prvi pravi Android.
+
+00:23:02.521 --> 00:23:13.210
+<v Anže Tomić>Tam se je Android res začel kot proper, legit operacijski sistem, ki je potem čakal samo še na hardware, da je začel konkurirati konkretno iOS-o.
+
+00:23:12.870 --> 00:23:16.022
+<v Nejc Žorga Dulmin>Sej to je pa v bistvu isto leto nekaj Nexus 7.
+
+00:23:16.022 --> 00:23:17.530
+<v Nejc Žorga Dulmin>Mislim, da ste skupaj.
+
+00:23:17.700 --> 00:23:21.751
+<v Anže Tomić>Ja, mislim, da je bila kako sedmica, nekaj tazga je mogel biti.
+
+00:23:21.751 --> 00:23:32.360
+<v Anže Tomić>In zdaj pač ta material design in se že spet vidi, da ima on ful zraven, se je kaj tudi on predstavljal in gre za, kar se meni tiče, zelo lepo tako vizualen upgrade.
+
+00:23:32.180 --> 00:23:36.520
+<v Nejc Žorga Dulmin>Meni je zelo tako clean, flat.
+
+00:23:38.120 --> 00:23:40.041
+<v Anže Tomić>Ja, sam ni flat, kamar.
+
+00:23:40.041 --> 00:23:40.960
+<v Anže Tomić>Ne, ne, ne.
+
+00:23:41.200 --> 00:24:02.600
+<v Nejc Žorga Dulmin>Ne, flat v smislu, da nimaš ti 3D ikon pa takih stvari, ampak imajo pa stvari neke sloje, vidi se, kako pač, kaj nekaj primeš, se dvigne, tiste tu transition animacije se mi zdijo tudi ful simpatične, iz enega zaslona na drugega, kaj nekaj pritisneš, kontakt odpre, kaj ga zbereš.
+
+00:24:02.700 --> 00:24:15.485
+<v Anže Tomić>Ja, jaz čakam, oni to non stop že malo delajo pri Google Nowu, jaz sem na Google Nowu vklopljen in te kardi v Google Nowu, mislim, ni isto, ali veš, ampak se vidi, da...
+
+00:24:15.485 --> 00:24:17.906
+<v Anže Tomić>Tam so začeli že to razmišljati.
+
+00:24:17.906 --> 00:24:20.251
+<v Anže Tomić>Čisto po feelingu, kako zgleda.
+
+00:24:20.251 --> 00:24:22.898
+<v Anže Tomić>Kako kardi, tam kar nekako lep dio.
+
+00:24:22.898 --> 00:24:27.891
+<v Anže Tomić>Google Now zgleda čisto kregan za Androidom, kar se vizualno tiče.
+
+00:24:27.891 --> 00:24:31.749
+<v Anže Tomić>In se mi zdi, da je to samo nek tak podaljšek tega.
+
+00:24:31.749 --> 00:24:35.154
+<v Anže Tomić>Kar se meni tiče, je ful, da pa sko mi čakam.
+
+00:24:35.154 --> 00:24:41.660
+<v Anže Tomić>Res, iskren, pa ponovno res nisem tako napaljen, zmeram je malo lepši, pa malo boljši.
+
+00:24:41.660 --> 00:24:45.896
+<v Anže Tomić>Ampak lepa res prav komi čakam, da pride to na nek svoj.
+
+00:24:45.896 --> 00:24:50.057
+<v Anže Tomić>Res ko, prvič, da čist eye candy, da me malo preseneto.
+
+00:24:50.057 --> 00:24:52.780
+<v Anže Tomić>Ker mi je res lepo, pač proper lepo.
+
+00:24:54.100 --> 00:24:56.020
+<v Nejc Žorga Dulmin>Mark, si ti hotel nekaj dodati?
+
+00:24:56.200 --> 00:24:58.033
+<v Mark Bizilj>Ja, torej, kje začeti?
+
+00:24:58.033 --> 00:25:24.525
+<v Mark Bizilj>Ja, seveda fajn, se strinjam, tudi nekako, honestly, pač, če bi bil prisiljen, recimo, tem uporabljati tak telefon, mislim, ne bi bilo treba me prisiliti, če bi mi nekdo preprosto kupil vse appe, ki jih trenutno imam, pa jih magično razvil, tiste, ki manjkajo za Android, bi bil ješče zadovoljni s tem, kako to zgleda.
+
+00:25:24.525 --> 00:25:41.354
+<v Mark Bizilj>Tako da res je fajn, mislim, njihove metafore papira in ne vem česa so površinske, ne vem, pa črnilo ga ni, ampak tistka, mislim, zdaj čisto takih, vse dizajnerske stvari so cool in vse, edin ena stvar.
+
+00:25:41.354 --> 00:25:42.020
+<v Mark Bizilj>Tako je.
+
+00:25:47.700 --> 00:25:51.580
+<v Anže Tomić>Ja, samo, škaj, jaz sem tudi, ja, jaz vem kva misliš.
+
+00:25:51.300 --> 00:25:58.560
+<v Mark Bizilj>To se mi zdi, da so preveč vezani do tega, to mora biti kukor papir in papira se ne da pritisniti noter, zato se valda dvigne, ne vem.
+
+00:25:58.660 --> 00:26:01.540
+<v Nejc Žorga Dulmin>Ampak ni to fora zaradi tega, ki ne videš pod prst?
+
+00:26:02.380 --> 00:26:09.300
+<v Anže Tomić>Ne, pa ni samo to, škaj, ne, škaj, jaz to je ful težko razložiti, to moraš enkrat uporabljati, ne, in jaz želim, da to ful...
+
+00:26:10.220 --> 00:26:16.240
+<v Mark Bizilj>Na spletu je pač ta Project Polymer, ki so cel ta njihov user interface prinesel na splet.
+
+00:26:16.480 --> 00:26:18.160
+<v Anže Tomić>Vem, sem to z miško.
+
+00:26:18.160 --> 00:26:20.000
+<v Mark Bizilj>Ne, si ga lahko na tablici odpreš.
+
+00:26:19.700 --> 00:26:41.400
+<v Anže Tomić>Ja, ampak jaz sem tam probal, pa ni isto, mislim, ful ni, ne vem, jaz sem tist probal, pač na, na, na, na, s telefončkom tudi, pa je tako, pač meni ni delvali tako, mislim, še kaj furek, jaz imam res ta, ta, z Google Nowom, kaj te kartice premikaš, pa to, res vse tako glajda, veš, je res nekaj ekstrafizem.
+
+00:26:41.400 --> 00:26:42.880
+<v Mark Bizilj>Za karte je super, to se stiče.
+
+00:26:42.700 --> 00:27:10.590
+<v Anže Tomić>Ne, ne, ne, pa kaj to ti hočem reči, za gumbe tudi, a veš, tako skor, mislim, je kontraintuitivno, ampak polka pa, jaz si predstavljam, da to funkcionira, no, jaz sem znal, a veš, ker vse res, pa tako glajda vse, no, in potem se mi zdi logično, da gumb pa ne, a veš, da se ne udre noter, ne, ampak bo mogel videti, meni je tudi to weird, načeloma tako na papirju mi to zelo weird deluje, ne, ampak ne, meni je v bistvu.
+
+00:27:10.590 --> 00:27:15.649
+<v Anže Tomić>Fajn mi je ta fora, da v bistvu vse tako premikaš, až tudi če je nekaj čest.
+
+00:27:15.649 --> 00:27:20.508
+<v Anže Tomić>Kaj meni to lepši, recimo, kot ta zadnja iOS, kaj un-translucency pa tis.
+
+00:27:20.508 --> 00:27:29.228
+<v Anže Tomić>Meni je v bistvu bolj ško metati te kolaž papirčke levo-desno, se mislim, meni bolj logično deluje, až ko veš, kam si nekaj poslal.
+
+00:27:29.228 --> 00:27:30.559
+<v Anže Tomić>If that makes sense.
+
+00:27:30.559 --> 00:27:31.059
+<v Anže Tomić>Ja.
+
+00:27:30.759 --> 00:27:40.477
+<v Anže Tomić>Ja, veš, jaz sem neki potegnil in se je ta stvar pokazala nad uno stvarjo, ki je bila prej tam in je od spodi malo vidim, se tako je prozorno, ne.
+
+00:27:40.477 --> 00:27:40.977
+<v Anže Tomić>Ja.
+
+00:27:40.677 --> 00:27:42.740
+<v Anže Tomić>A veš, kaj je pa v bistvu tako.
+
+00:27:42.740 --> 00:27:44.740
+<v Nejc Žorga Dulmin>Kaj pa umakneš tisto, ne, v bistvu.
+
+00:27:44.740 --> 00:27:46.780
+<v Anže Tomić>Ja, pa dejansko je nekam pošli.
+
+00:27:46.780 --> 00:27:47.920
+<v Nejc Žorga Dulmin>Al pa se stisne ali nekaj.
+
+00:27:47.600 --> 00:27:53.040
+<v Anže Tomić>Točno to, ja, ali pa gre ena stvar nad drugo, ampak gre nad drugo tako, pa če f**king prekrije, jaz ga, ne.
+
+00:27:53.200 --> 00:28:00.220
+<v Nejc Žorga Dulmin>Ja, tako da v tem smislu spoh ni lejerjev, samo stvari se grejo iz ene forme v drugo in se umikajo ena drugi.
+
+00:28:00.260 --> 00:28:01.760
+<v Anže Tomić>Ja, v bistvu, ja.
+
+00:28:01.760 --> 00:28:18.297
+<v Mark Bizilj>In so tudi lejerji, vsem sej so cela velika navodila za uporabo tega interfejsa, ki so kar tako zelo v redu ilustrirane in vse in je zelo ful teh, naredi to, ne naredi ono, naredi to, ne naredi ono.
+
+00:28:18.297 --> 00:28:19.299
+<v Mark Bizilj>Ja, tako je.
+
+00:28:19.299 --> 00:28:19.800
+<v Mark Bizilj>Aj to.
+
+00:28:19.800 --> 00:28:20.519
+<v Nejc Žorga Dulmin>Ne vem, no.
+
+00:28:20.519 --> 00:28:23.460
+<v Nejc Žorga Dulmin>Je to prvič, ki so dali takle orang navodila?
+
+00:28:23.460 --> 00:28:27.720
+<v Mark Bizilj>Po pravici povedano ti ne znam povedati, ker temu nisem to zdaj toliko sledil.
+
+00:28:27.720 --> 00:28:31.848
+<v Anže Tomić>Ne, ne, mislim, da so imeli oni tudi nek svoj HIG, tako, pač non-stop dajo ven.
+
+00:28:31.848 --> 00:28:35.087
+<v Anže Tomić>Oni imajo, oni ful se trudijo s temi, neki developer page, no.
+
+00:28:35.087 --> 00:28:37.909
+<v Anže Tomić>Koliko vem, mislim, da so imeli, to so skor zihar, no.
+
+00:28:37.909 --> 00:28:42.820
+<v Anže Tomić>Ker si imel neke, ej, zdaj, stvarko je bil Ice Cream Sandwich, mislim, ki je Duarte uletu, no.
+
+00:28:42.700 --> 00:28:44.100
+<v Nejc Žorga Dulmin>Okej, jaja.
+
+00:28:44.100 --> 00:28:46.660
+<v Anže Tomić>Res, mislim, ja, sorry, povedal.
+
+00:28:46.200 --> 00:28:56.373
+<v Mark Bizilj>Tukaj je tudi ful takih, ne vem, kako kadrerati slike za vzadje, pač ful je ful globoko, pač hočejo naučiti programerje, kako nekaj lepo zgleda.
+
+00:28:56.373 --> 00:29:00.612
+<v Mark Bizilj>Res so veliko teh strani, kaj ja, kaj ne, kaj dobro, kaj ni.
+
+00:29:00.612 --> 00:29:11.280
+<v Mark Bizilj>Edin, ne vem, tisto, kar se nablj bo imel animacija, da se nekaj pravilno lepo animira, je v bistvu težko, mislim res, jaz kot animator lahko mogoče...
+
+00:29:11.280 --> 00:29:34.664
+<v Mark Bizilj>Ne vem, lahko rečem, da je to dejansko težko in moraš premisliti in pa če daš ti samo, aha, pač dobro, ne bomo imeli v nekih animacij, ki gre pač, ki gre samo levo, desno, samo pač se z isto hitrostjo premika, ampak naredimo tako, da se ne prej malo upočasni in potem malo pohitri in potem spet upočasni, dokler pride do cilja, ne.
+
+00:29:34.664 --> 00:29:36.148
+<v Mark Bizilj>To še zmeram ni dost.
+
+00:29:36.148 --> 00:29:37.207
+<v Mark Bizilj>Ti rabeš pač...
+
+00:29:37.207 --> 00:30:04.760
+<v Mark Bizilj>In vsaka ta hitrostna krivulja mora biti res prilagojena in potem plus, če hočeš pač imeti občutek teže, ne, zato, ker pač vse te karte morajo imeti neki občutek teže in tega, pač je, mislim, res je veliko nekega znanja, ki je treba vložiti in jaz se malo bojim, pač kaj bojo, kako bi rekel, Android programeri, pač spoh tisti, ki niso na ta najvišjih nivojih, ne, kaj bojo z tega naredili.
+
+00:30:05.600 --> 00:30:08.020
+<v Nejc Žorga Dulmin>A jim ne pomaga OS pri tem?
+
+00:30:10.360 --> 00:30:18.540
+<v Mark Bizilj>Ne, mislim, ti imaš pač one, imaš kendexpress, imaš pač canned animacije, ki so pač naprej narejene, ampak one niso tiste, ki so lepe.
+
+00:30:19.160 --> 00:30:24.920
+<v Anže Tomić>Ja no, veš, to že spet odvisam, ne, veš, odvisno, kaj jim bojo potem dal, ne, tam v dev toolih, ne.
+
+00:30:24.920 --> 00:30:29.400
+<v Anže Tomić>Sej to, veš, lahko bo pa teh cannedov to, da boš lahko vse praktično naredil.
+
+00:30:29.160 --> 00:30:31.250
+<v Mark Bizilj>Ja, no, sej, sem...
+
+00:30:31.250 --> 00:30:33.780
+<v Mark Bizilj>Moraš izbrati te prave.
+
+00:30:33.780 --> 00:30:35.075
+<v Anže Tomić>To je res, ja.
+
+00:30:35.075 --> 00:30:37.942
+<v Anže Tomić>Saj ni dovolj, da jih samo maš.
+
+00:30:37.942 --> 00:30:38.442
+<v Anže Tomić>Ja.
+
+00:30:38.200 --> 00:30:39.520
+<v Nejc Žorga Dulmin>Pravilno uporabiti, ja.
+
+00:30:39.520 --> 00:30:41.402
+<v Mark Bizilj>Platforma zdaj to omogoča.
+
+00:30:41.402 --> 00:31:01.090
+<v Mark Bizilj>Z enim intervjujem z developerem od Pocket Casts-u, od Shifty Jelly, je pač, on je rekel, da, ne vem, leta in leta je že probal narediti tako, ali še ko imaš na iOS-u, pač več al manj vseh in pač v teh klientih, da če levo potegneš na podcast, se pač naredi predvajan, ne?
+
+00:31:01.090 --> 00:31:05.723
+<v Mark Bizilj>Ali pa desno, če pač povlečeš po imenu, se naredi predvajan, ne?
+
+00:31:05.723 --> 00:31:06.223
+<v Mark Bizilj>Ja.
+
+00:31:05.723 --> 00:31:09.140
+<v Nejc Žorga Dulmin>Al pa prebrano ali zvezdico, dajš nekakšne take stvari.
+
+00:31:08.800 --> 00:31:13.222
+<v Mark Bizilj>Ja, koliko sem ga jaz razumel, pač tega ni v Android verziji.
+
+00:31:13.222 --> 00:31:13.722
+<v Mark Bizilj>Ne,
+
+00:31:14.560 --> 00:31:15.500
+<v Anže Tomić>mislim, da ne.
+
+00:31:15.700 --> 00:31:23.052
+<v Mark Bizilj>In on je probal to večkrat čez leta, pač vsakič, ki je bil nov Android, je probal implementirati in je bilo vsakič preveč težko.
+
+00:31:23.052 --> 00:31:27.360
+<v Mark Bizilj>Tako osnovna stvar je bila preveč težka, ker bi mogel vse na roke napisati.
+
+00:31:27.360 --> 00:31:28.900
+<v Nejc Žorga Dulmin>To sem pa ful presenečen.
+
+00:31:28.900 --> 00:31:37.581
+<v Mark Bizilj>Ja, no sej, in v tej versiji je pa končno toliko teh pač raznih animacijskih in teh zadev, da je končno lahko to naredil, ne.
+
+00:31:37.581 --> 00:31:38.900
+<v Mark Bizilj>Sej, pač te neke...
+
+00:31:38.700 --> 00:31:44.440
+<v Anže Tomić>Mene to iskreno ne preseneča, ker je Android čud počistil eni in drugi poti.
+
+00:31:44.440 --> 00:31:48.745
+<v Anže Tomić>Res, jaz znam še sedmi čelek, ampak Matias Duarte ljudje.
+
+00:31:48.745 --> 00:31:52.596
+<v Anže Tomić>Res, to je ena od bolj pomembnih imenj per Android.
+
+00:31:52.596 --> 00:31:56.297
+<v Anže Tomić>A ško, kaj imaš, ne vem, per iOS-o, Ive, zdaj ne.
+
+00:31:56.297 --> 00:32:00.300
+<v Anže Tomić>pa prej je bil kvaj unke, ki je mogel iti v Forstall.
+
+00:32:00.300 --> 00:32:02.641
+<v Anže Tomić>Ja, kaj pa ta človek v srajcah.
+
+00:32:02.641 --> 00:32:04.831
+<v Anže Tomić>Tako da, res, ta ve kva dela.
+
+00:32:04.831 --> 00:32:08.759
+<v Anže Tomić>Ker meni je bil že webOS majka, ti si bil res dober.
+
+00:32:08.759 --> 00:32:10.269
+<v Anže Tomić>Ti si bil res dober.
+
+00:32:10.269 --> 00:32:16.160
+<v Anže Tomić>Če bi unije ljudje imeli šanso par let še živeti, bi jaz imel palma, po mojem.
+
+00:32:16.390 --> 00:32:21.590
+<v Nejc Žorga Dulmin>Drgač, meni je kar pristane, telko hitih je HP skensilo, v bistvu, že po svojemu dogodku.
+
+00:32:21.700 --> 00:32:25.597
+<v Anže Tomić>Čudan ljudje, ki znajo samo še printerje delati.
+
+00:32:25.597 --> 00:32:27.140
+<v Anže Tomić>Ško je to žalostno?
+
+00:32:27.140 --> 00:32:38.425
+<v Anže Tomić>Če bi se mi tole pogovarjali, leta 1974 bi bil HP najjača firma v zgodbi človeštva, ki dela ful zanimive stvari in hara in so ful napredni.
+
+00:32:38.425 --> 00:32:41.835
+<v Anže Tomić>Zdaj se povodimo deli, ki naredijo 16 fin.
+
+00:32:41.835 --> 00:32:45.488
+<v Anže Tomić>Printerjev na leto in potem prodajo kartriže.
+
+00:32:45.488 --> 00:32:52.795
+<v Anže Tomić>Kako je že un HP Black Ink, ki je draži kaj diamanti ali kaj zlato, če ga gledaš po kilih.
+
+00:32:52.795 --> 00:32:54.500
+<v Anže Tomić>Ja, ja, to je bolano.
+
+00:32:54.570 --> 00:32:56.950
+<v Mark Bizilj>Se je v večinah črnila, ja.
+
+00:32:57.200 --> 00:32:57.812
+<v Anže Tomić>Ja, ja, ne.
+
+00:32:57.812 --> 00:33:02.767
+<v Anže Tomić>Ampak oni imajo prav tako, ta HP Black Ink, ne, ki ga oni ful prodajajo, ne, ki so dragi.
+
+00:33:02.767 --> 00:33:07.999
+<v Anže Tomić>Kaj, veš, v Ameriki imaš kot, da če kupiš printer s kartuša v red, je cnej, ko je sam kartuša.
+
+00:33:07.999 --> 00:33:14.234
+<v Anže Tomić>Pač hočejo, a veš, raje ti ga printeri dajo praktično džabe, samo zato, da boš potem njihove kartuše uporabljal.
+
+00:33:14.234 --> 00:33:20.580
+<v Anže Tomić>Tako da, ja, a veš, to je ta firma, ki je potem kupila Palm in, jaz takrat sem vedel, da je to, pač bo zelo težko.
+
+00:33:20.640 --> 00:33:23.132
+<v Mark Bizilj>A ni zdej webOS v nekih televizijah?
+
+00:33:23.132 --> 00:33:24.240
+<v Mark Bizilj>Ali nekih tazga?
+
+00:33:24.200 --> 00:33:42.060
+<v Anže Tomić>Ja, LG ga je zdaj nekaj zahaklil, ki so HP open source-al, ne, WebOS, in pa je LG je naredil nekaj, sem to, ališ LG daje nekaj na TV, ki ima kašen, mislim, to je, še tukaj skregam se sem, da, ja, mislim, to nima veze z njim, vero, veze.
+
+00:33:41.760 --> 00:33:48.894
+<v Mark Bizilj>Ja, sem, če bi, WebOS je bil dve leti prezgodi, ne, pač prišli so, ko je web tehnologija še ni bila zrela, da bi delala tekoče.
+
+00:33:48.894 --> 00:33:49.680
+<v Mark Bizilj>Ja, apsolutno.
+
+00:33:49.200 --> 00:33:56.700
+<v Anže Tomić>Apsolutno, že spet hardware, ne, sej, a veš, sej, dosi isto je bilo v bistvu pa z Androidom, ne, a veš, sam Android je imel ta, ta, mislim, ta žegen, da je bil pri Googlu, ne.
+
+00:33:56.700 --> 00:34:03.200
+<v Nejc Žorga Dulmin>Ampak se moram ne strinjati, da si mislim, da še kar ni toliko zrela, pač native je native še vedno.
+
+00:34:03.200 --> 00:34:21.100
+<v Anže Tomić>Ne, ne, to ja, ampak fora webOS-a je bila, da je bila v bistvu, narejena je bila spletnimi tehnologijami, ne, a veš, celo OS je bil, ne, in pa je tako, zdaj, če bi ti to dal, tako, kaj sem rekel, na dva giga rama, pa te proce, ki so zdaj, ne, a veš, bi to veliko, boljš bi delal, ne, a veš, kako kolo obrneš.
+
+00:34:20.700 --> 00:34:34.111
+<v Mark Bizilj>Igerce pa to itak še zdaj niso na native code, mislim še zdaj samo na native code delajo, ampak ne vem, ki se je koledar odpiral 20 sekund, ne, ali pa ki tazga, pač neki appi, ki bi mogli pač delati, ne.
+
+00:34:34.111 --> 00:34:35.300
+<v Mark Bizilj>To je bil problem.
+
+00:34:36.220 --> 00:34:46.491
+<v Anže Tomić>Ja, to je bila tam štala, ne, je bil pa tako, kar se je pač v uporabniškega vmesnika, pa tega tiče je bil pa webOS nor, mislim, ti si bilo res dober.
+
+00:34:46.491 --> 00:34:47.180
+<v Anže Tomić>Tako, res.
+
+00:34:48.200 --> 00:34:51.504
+<v Mark Bizilj>Počasih si kradejo, da je iOS stvari.
+
+00:34:51.504 --> 00:34:53.380
+<v Mark Bizilj>Mislim, webOS stvari.
+
+00:34:53.480 --> 00:34:54.541
+<v Anže Tomić>Več ali manj, ja.
+
+00:34:54.541 --> 00:34:56.164
+<v Anže Tomić>Tako Google kot Apple, ne?
+
+00:34:56.164 --> 00:34:56.664
+<v Anže Tomić>Tako da.
+
+00:34:56.663 --> 00:35:04.028
+<v Anže Tomić>Grem stav, da je tudi eden, ki je delal takrat, razumeš, pri palmu na webOSu, ene parih tudi v Applu zdaj le sedi, ne?
+
+00:35:04.028 --> 00:35:05.089
+<v Anže Tomić>Ne mogoče, da ne.
+
+00:35:05.089 --> 00:35:09.334
+<v Anže Tomić>Mislim, to je tako, da so tam pokupili vse folke, znajo, kaj delati.
+
+00:35:09.334 --> 00:35:20.256
+<v Anže Tomić>Kaj pa je bila huda firma, veš, pa je bila ena od onih firm, ki so dejansko hardware produkte dali na trg, ki so bili uspešni, pa še dizajn so približno vedel, kva delajo, ne.
+
+00:35:20.256 --> 00:35:25.000
+<v Anže Tomić>Mislim, da je bila dost huda firma, ne, ker je res škoda, da je ni več, pač.
+
+00:35:25.000 --> 00:35:25.922
+<v Mark Bizilj>Ja, tisti firma.
+
+00:35:25.922 --> 00:35:27.650
+<v Mark Bizilj>Spoh pa oh my god une reklame.
+
+00:35:27.950 --> 00:35:32.225
+<v Anže Tomić>No, reklama, ona tista je bila res weird, za Pre, ne, ona ženska.
+
+00:35:32.225 --> 00:35:34.790
+<v Anže Tomić>Ja, to najte, ker to je res creepy, ja.
+
+00:35:34.790 --> 00:35:37.030
+<v Nejc Žorga Dulmin>Bom najdu, ker jaz pa nisem te videl.
+
+00:35:36.700 --> 00:35:42.580
+<v Anže Tomić>O moj bog, res, kar nek tako, ki evropski uni art filmi izpadejo pop praktično.
+
+00:35:42.980 --> 00:35:45.620
+<v Nejc Žorga Dulmin>Jaz to zapišem, da bomo dodali.
+
+00:35:47.740 --> 00:35:49.148
+<v Anže Tomić>Ok, kva še?
+
+00:35:49.148 --> 00:35:50.940
+<v Anže Tomić>Kva se dogaja?
+
+00:35:50.700 --> 00:36:10.176
+<v Nejc Žorga Dulmin>A, puh, ja, ok, material design in zdaj gremo na, ok, čakaj, sam tlele mene nekaj samo zmotala, ne, kaj gori je razlagal, kako je material design the best in kako je clean in the focus is the content in pol naredi un transition iz ta starga Androida v, torej, pač Google L.
+
+00:36:10.176 --> 00:36:10.676
+<v Nejc Žorga Dulmin>Ja.
+
+00:36:10.390 --> 00:36:10.890
+<v Nejc Žorga Dulmin>In.
+
+00:36:10.604 --> 00:36:27.940
+<v Nejc Žorga Dulmin>Je res najs, ampak recimo tam je bil nek seznam, ne vem, a so bili mailji, neka sporočila se bila in tist preview maila je šel iz dveh vrstic na eno vrstico, tako da ja, ok, vse je bilo clean, ampak manj sporočila vidim, kot sem ga prej videl.
+
+00:36:27.840 --> 00:36:46.445
+<v Anže Tomić>tako da malo gre tudi malo malo odmečken moraš pojesti kontent če hočeš klin narediti, tukaj mislim da pač žal ni druge To je res, ampak po drugi strani bo to tako, bomo videli kva to pomeni na različnih screen sajzih, kakle so, kaj jih recimo, pa ne.
+
+00:36:46.445 --> 00:36:46.945
+<v Anže Tomić>Niše.
+
+00:36:46.815 --> 00:36:49.928
+<v Anže Tomić>Niše, ok, to je res, še par mesecev pa bo.
+
+00:36:49.928 --> 00:36:53.486
+<v Anže Tomić>Tako no, a veš, to dokler ne bo ta zadeva tekla.
+
+00:36:53.486 --> 00:36:54.376
+<v Anže Tomić>Kaj pa vema?
+
+00:36:54.376 --> 00:36:59.713
+<v Anže Tomić>Kaj je pa Android včas, ne, pa to do celo cajtne že o tem razmišlja, ne?
+
+00:36:59.713 --> 00:37:05.420
+<v Anže Tomić>Kaj pravi, v iOS še zdaj začeli o tem razmišljati, ko prej ni bilo treba, ne?
+
+00:37:09.330 --> 00:37:17.530
+<v Nejc Žorga Dulmin>Saj, sej mogoče tist moj primer je čist brezvezen, ker so v nas poročila, ne vem, blazno nepomembno in tiste dve vrstici ne bi naredili nobene razlike, ne, recimo.
+
+00:37:18.200 --> 00:37:18.700
+<v Anže Tomić>Čisto.
+
+00:37:18.580 --> 00:37:31.383
+<v Anže Tomić>Ja, no, vse je, se pravi, ampak tako, jaz čim gre, pač prej Androidu jaz bolj zaupam temu, da bojo zadeve vidne na zaslonu, ne, ne glede na to, na kakšen redesign bo šlo, ne, res imam kaj pravi vse, ne.
+
+00:37:31.383 --> 00:37:42.158
+<v Anže Tomić>Ališ kaj mislim, zato je, ker pač pri Androidu, oni že celo cajta razmišljajo, da bo to teklo na od štir, od ne vem, tri pa pol inčnih zaslonov do osemke, ne, recimo, ne.
+
+00:37:42.158 --> 00:37:42.658
+<v Anže Tomić>Ja, ja.
+
+00:37:42.601 --> 00:37:44.946
+<v Anže Tomić>Oziroma do desetke v končni fazi, ne.
+
+00:37:44.946 --> 00:37:49.700
+<v Anže Tomić>Ališ, in pa kaj enkrat to že toliko cajta built-in, ne, je, je, ne vem, no.
+
+00:37:49.370 --> 00:37:55.050
+<v Nejc Žorga Dulmin>Pa, pa, v bistvu, vedno bila, ne, sej, mislim, da pred dve še ni bilo, ne, to se je pol s tri začelo.
+
+00:37:55.050 --> 00:37:56.790
+<v Anže Tomić>Ja, mislim, da s trojko se je zdaj.
+
+00:37:56.790 --> 00:37:58.790
+<v Nejc Žorga Dulmin>Sej, to je zdaj že dve, tri leta, tako da.
+
+00:37:58.700 --> 00:38:08.987
+<v Anže Tomić>Ali što je operacijski sistem, ki ima že par let, ne vem, resizable widgete, ali što ni tako, pač, ne vem, se mi zdi, da to me še najmanj skrbi.
+
+00:38:08.987 --> 00:38:16.774
+<v Anže Tomić>Meni je bolj skrbilo to, ali počas delal, ali pa ker je tak major overhaul, da bodi buggy as hell na začetku.
+
+00:38:16.774 --> 00:38:19.060
+<v Anže Tomić>pa bomo videli, kaj L ven pride.
+
+00:38:18.720 --> 00:38:20.297
+<v Nejc Žorga Dulmin>Kako pa je z betami tle?
+
+00:38:20.297 --> 00:38:26.800
+<v Nejc Žorga Dulmin>Mislim, pravim, jaz imam paš devela, pri mojo beto zdaj dojzi, da so tle zdaj že dobila, to zdaj...
+
+00:38:26.800 --> 00:38:28.518
+<v Anže Tomić>Ja, ja, neki imajo, ne?
+
+00:38:28.518 --> 00:38:32.029
+<v Anže Tomić>Ker vem, da neki so lahko že poinstalirali, ne?
+
+00:38:32.029 --> 00:38:33.000
+<v Anže Tomić>Ja, zaradi...
+
+00:38:34.980 --> 00:38:39.560
+<v Mark Bizilj>To je bilo zdaj, kako res vem, Google ful ne daje bet, ne?
+
+00:38:39.560 --> 00:38:41.920
+<v Anže Tomić>Ne, pa kje so jo dal, ne?
+
+00:38:41.920 --> 00:38:46.520
+<v Mark Bizilj>No, sej, sej, sej, in zato me zanimijo, ko so dal, verjetno zaradi tega, pač, ko so toliko spremenili, ne?
+
+00:38:46.900 --> 00:38:48.000
+<v Anže Tomić>Ja, jaz toliko.
+
+00:38:48.200 --> 00:38:48.939
+<v Mark Bizilj>tudi na...
+
+00:38:48.939 --> 00:38:54.557
+<v Mark Bizilj>Šel sem gledati, kakšen je postopek in pač niso bili pripravljeni na to, ne.
+
+00:38:54.557 --> 00:38:55.057
+<v Mark Bizilj>Ker...
+
+00:38:55.000 --> 00:38:56.800
+<v Nejc Žorga Dulmin>Kdo, zdaj, developeri ali?
+
+00:38:56.800 --> 00:38:58.444
+<v Mark Bizilj>Apple, pa mislim, ja.
+
+00:38:58.444 --> 00:38:58.992
+<v Mark Bizilj>Google?
+
+00:38:58.992 --> 00:38:59.540
+<v Mark Bizilj>Pač ja.
+
+00:38:59.540 --> 00:39:01.966
+<v Mark Bizilj>Google ni bil pripravljen na...
+
+00:39:01.966 --> 00:39:26.780
+<v Mark Bizilj>OS ni pripravljen na to, da se bo kr bete dal, gor ne, ker pač ti, več al manj moraš iti v terminal in potem na roke prenesi zadeve in ful je pač, ni nek, mislim, za developer je kul, ne, mislim, bojo že preživeli, ampak pač ni pa lih neki uporabniku prijazno, ker imaš res, ono, posegaš v sistem, da inštaliraš, gor.
+
+00:39:27.870 --> 00:39:29.146
+<v Anže Tomić>Še kaj?
+
+00:39:29.146 --> 00:39:30.970
+<v Anže Tomić>E, ne, ne.
+
+00:39:31.540 --> 00:39:45.560
+<v Mark Bizilj>No, recimo, mislim, tisto, kar mi je še tudi hecen, je to, da, to spet ne vem, če sem prav zasledil, ampak, kolikor vem, pač ta beta verzija ima v bistvu samo dve ali tri app-e, ki so dejansko, pač material, dizajn, vsi drugi so pač še ta stari.
+
+00:39:45.400 --> 00:39:52.220
+<v Nejc Žorga Dulmin>Ja, tale, Color, kako naj rečem, tam, ko možeš stike.
+
+00:39:53.200 --> 00:39:53.735
+<v Anže Tomić>Stiki.
+
+00:39:53.735 --> 00:39:54.627
+<v Anže Tomić>Ja, stiki.
+
+00:39:54.627 --> 00:40:01.760
+<v Anže Tomić>Ne, saj ne, ja, ampak so rekli, da do full relisa ne bi se, ne bi hitro sledili.
+
+00:40:01.760 --> 00:40:06.460
+<v Mark Bizilj>To valda, to valda, ampak ful mi hecen, da pa če zdaš nekaj, ki je še toliko nedokončano.
+
+00:40:06.880 --> 00:40:09.719
+<v Anže Tomić>Ja, sej se to pa mislim, da so ga dal toliko prej ven.
+
+00:40:09.719 --> 00:40:11.980
+<v Anže Tomić>Ampak realno gledam, je bil toliko posebno.
+
+00:40:11.980 --> 00:40:12.520
+<v Mark Bizilj>Kdaj pa je spoh relis?
+
+00:40:13.780 --> 00:40:15.580
+<v Nejc Žorga Dulmin>Later this year, men se zdi.
+
+00:40:15.580 --> 00:40:19.132
+<v Anže Tomić>Torej this year, kar pa ne vem kaj pomeni.
+
+00:40:19.132 --> 00:40:19.725
+<v Anže Tomić>Iskren.
+
+00:40:19.725 --> 00:40:23.700
+<v Anže Tomić>Jaz bom videl, mi bo nekdo javil, da je update.
+
+00:40:23.760 --> 00:40:24.260
+<v Nejc Žorga Dulmin>20.
+
+00:40:23.972 --> 00:40:27.080
+<v Nejc Žorga Dulmin>oktober, gremo stavit za eno pšenično raško?
+
+00:40:27.500 --> 00:40:28.540
+<v Anže Tomić>Zakaj pa 20.
+
+00:40:28.540 --> 00:40:29.233
+<v Anže Tomić>oktober?
+
+00:40:29.233 --> 00:40:31.660
+<v Anže Tomić>Zato, ker bo takrat keynote.
+
+00:40:31.060 --> 00:40:36.160
+<v Nejc Žorga Dulmin>Ne, ne bo, ne bo, Mislim prej bo in mislim da bo prej, ugibam da bo prej.
+
+00:40:36.840 --> 00:40:39.220
+<v Anže Tomić>jaz pa ne vem, kaj je bilo veliko.
+
+00:40:39.200 --> 00:40:41.569
+<v Nejc Žorga Dulmin>Zdaj lahko, kdo bo bližji.
+
+00:40:41.569 --> 00:40:42.116
+<v Nejc Žorga Dulmin>Dajmo.
+
+00:40:42.116 --> 00:40:42.616
+<v Nejc Žorga Dulmin>Eno.
+
+00:40:43.200 --> 00:40:47.780
+<v Anže Tomić>Ja, lahko, lahko, a še, zdaj, zdaj, kaj, kdaj bo L od zuni?
+
+00:40:47.500 --> 00:40:53.500
+<v Nejc Žorga Dulmin>Yes, torej datum, da bo L od zuni, da bo na tvoji, torej, stock Android upgrade išel.
+
+00:40:53.340 --> 00:40:57.580
+<v Anže Tomić>Ja, me jaz, ne, jem pa rekel tako, začetek oktobra, kaj je to, petga.
+
+00:40:57.420 --> 00:41:00.115
+<v Nejc Žorga Dulmin>Datum, datum, peti, okej, okej.
+
+00:41:00.115 --> 00:41:01.245
+<v Nejc Žorga Dulmin>Peti oktober.
+
+00:41:01.245 --> 00:41:01.745
+<v Nejc Žorga Dulmin>Mark?
+
+00:41:02.340 --> 00:41:07.400
+<v Mark Bizilj>Res moram nekaj reči, tam, okej, tretji november.
+
+00:41:08.980 --> 00:41:10.284
+<v Nejc Žorga Dulmin>Čakaj, Anže 5.
+
+00:41:10.284 --> 00:41:11.773
+<v Nejc Žorga Dulmin>oktober, Mark 3.
+
+00:41:11.773 --> 00:41:12.611
+<v Nejc Žorga Dulmin>november.
+
+00:41:12.611 --> 00:41:20.340
+<v Nejc Žorga Dulmin>Ok, ok, Mark, zdaj vem, da ti ne boš piva, tako da boš kaj drugo dobil, če zadaneš.
+
+00:41:21.980 --> 00:41:23.320
+<v Anže Tomić>Frutek, en frutek.
+
+00:41:23.320 --> 00:41:25.240
+<v Nejc Žorga Dulmin>Frutek bomo pa kupili.
+
+00:41:25.240 --> 00:41:26.591
+<v Anže Tomić>Frutek, ampak res.
+
+00:41:26.591 --> 00:41:28.618
+<v Anže Tomić>Pa z majoma, veš, na kapce.
+
+00:41:28.618 --> 00:41:31.320
+<v Anže Tomić>Veš, ki imajo črke, tako da, ja, ok.
+
+00:41:32.400 --> 00:41:34.080
+<v Nejc Žorga Dulmin>A ja, ne, ne vem.
+
+00:41:34.200 --> 00:41:35.001
+<v Anže Tomić>A ne veš?
+
+00:41:35.001 --> 00:41:35.501
+<v Anže Tomić>Ne.
+
+00:41:35.267 --> 00:41:36.513
+<v Anže Tomić>Ja, gor imajo.
+
+00:41:36.513 --> 00:41:38.737
+<v Anže Tomić>Na pokrovčkih imajo črke.
+
+00:41:38.737 --> 00:41:41.139
+<v Anže Tomić>Veš, da lahko zberaš pa to.
+
+00:41:41.139 --> 00:41:42.206
+<v Anže Tomić>Bola mnajla.
+
+00:41:42.206 --> 00:41:43.007
+<v Anže Tomić>Dil, dil.
+
+00:41:43.007 --> 00:41:43.507
+<v Anže Tomić>Ok.
+
+00:41:43.273 --> 00:41:46.120
+<v Anže Tomić>Zdaj Marko upa, da se je zmotil.
+
+00:41:48.700 --> 00:42:04.467
+<v Nejc Žorga Dulmin>Ja, no potem nekak je sledel tale, nekdo z uro na zapestju in je kazal, kako je telefon odklenen, če ima uro zraven, ker je pač context aware vse skupaj in ve, kje si.
+
+00:42:04.467 --> 00:42:16.080
+<v Nejc Žorga Dulmin>In veliko teh context aware stvari so imeli, ne, in se mi zdi zelo zanimivo, da od računalnika, ki si blizu telefon, ura...
+
+00:42:16.700 --> 00:42:21.497
+<v Anže Tomić>Ja, sem te ure so, te ure, te ure so, to je zelo začetek, ne.
+
+00:42:21.497 --> 00:42:23.778
+<v Anže Tomić>To je tako slabo, še s nojem.
+
+00:42:23.778 --> 00:42:28.417
+<v Anže Tomić>Ja, jaz sem tako hočem biti navdušen, pa res ne moreš biti.
+
+00:42:28.417 --> 00:42:29.518
+<v Anže Tomić>Tako, najemno.
+
+00:42:29.518 --> 00:42:32.900
+<v Anže Tomić>A gremo o Android Wearu se pogovarjati, no?
+
+00:42:32.600 --> 00:42:34.910
+<v Nejc Žorga Dulmin>Ja, saj, saj, v bistvu, saj.
+
+00:42:34.910 --> 00:42:35.900
+<v Nejc Žorga Dulmin>No, ja, saj.
+
+00:42:36.200 --> 00:42:41.299
+<v Anže Tomić>Vse lahko tam pa prijemo, ja, se to je to, ne, ker, ja, jaz ne vem.
+
+00:42:41.299 --> 00:42:45.560
+<v Anže Tomić>Kaj vam vidva, mislite, ne, resno, tako, pač te ure, ja.
+
+00:42:45.200 --> 00:42:50.580
+<v Nejc Žorga Dulmin>Ja, v bistvu, kar sem videl, je bilo boljš, kot sem mislil.
+
+00:42:50.580 --> 00:42:52.540
+<v Anže Tomić>A, res, ok, tako.
+
+00:42:52.640 --> 00:42:55.360
+<v Nejc Žorga Dulmin>Ja, v bistvu, skoraj nič nisem videl, no, tako da.
+
+00:42:55.360 --> 00:42:58.160
+<v Anže Tomić>Ja, imaš še fora, ne, ker imajo zaslone, ne.
+
+00:42:58.780 --> 00:42:59.880
+<v Nejc Žorga Dulmin>Ja, itak.
+
+00:42:59.700 --> 00:43:02.288
+<v Anže Tomić>In jaz potem ne vem, kaj se zgodi.
+
+00:43:02.288 --> 00:43:09.140
+<v Anže Tomić>Čim je zaslon je baterija, čim je baterija, moraš polniti, čim moraš polniti, moraš nekaj.
+
+00:43:09.140 --> 00:43:11.093
+<v Nejc Žorga Dulmin>Ne, to je vsekakor problem.
+
+00:43:11.093 --> 00:43:17.098
+<v Nejc Žorga Dulmin>To tudi ne vem, mislim, tudi če si Apple predstavljam, to ne moreš kar tako rešati.
+
+00:43:17.098 --> 00:43:18.400
+<v Nejc Žorga Dulmin>To je čist fizika.
+
+00:43:18.700 --> 00:43:22.540
+<v Anže Tomić>Ja, mislim, jaz tudi ne vem, kaj narediš pa, jaz to ni mi jasno.
+
+00:43:22.540 --> 00:43:27.160
+<v Anže Tomić>Ker ura je bila zmeram ena taka stvar, ki je bila pač random ali na zapestju.
+
+00:43:27.160 --> 00:43:31.420
+<v Anže Tomić>Dobar, v zadnjih stotih letih naprednje si jo mogu navijati na dve ure.
+
+00:43:31.420 --> 00:43:34.500
+<v Nejc Žorga Dulmin>Mogoče boš lahko navijal, pa boš filo baterijo.
+
+00:43:35.080 --> 00:43:36.077
+<v Anže Tomić>Ja, to je to.
+
+00:43:36.077 --> 00:43:42.060
+<v Anže Tomić>Baterijo boš lahko nafilo, s tem, da jo boš navijal, pa bo LCD zaslon poganja.
+
+00:43:41.780 --> 00:43:45.080
+<v Nejc Žorga Dulmin>Ja, pa tako vsakeč, ko boš zvrtev, bo zaslon mečkim brzo zasvetil.
+
+00:43:45.200 --> 00:43:46.143
+<v Anže Tomić>Ja.
+
+00:43:46.143 --> 00:43:49.600
+<v Anže Tomić>Ja, ne vem.
+
+00:43:49.600 --> 00:43:58.026
+<v Nejc Žorga Dulmin>Ne, ampak bilo mi je zanimivo, da je bilo, da v bistvu niso bila sam sporočila, da se dejansko lahko neke stvari deluje, ne.
+
+00:43:58.026 --> 00:44:08.286
+<v Nejc Žorga Dulmin>Zdaj, to je sicer ful vezen na Google Now in na Voice Recognition in seveda na storitve, ki so vezane na to, kar pa pomeni, da za Slovenijo ni neč, ne.
+
+00:44:08.286 --> 00:44:10.800
+<v Nejc Žorga Dulmin>Ne moraš reči, da mi pico naroči, ne.
+
+00:44:10.800 --> 00:44:11.480
+<v Nejc Žorga Dulmin>To pač ne.
+
+00:44:11.480 --> 00:44:13.220
+<v Anže Tomić>Ja, to je res, ja.
+
+00:44:13.200 --> 00:44:15.980
+<v Mark Bizilj>Loh se pa navigiraš po Ljubljani ali pa nekje.
+
+00:44:15.720 --> 00:44:19.800
+<v Nejc Žorga Dulmin>Ja, ok, zemljevidi, to se mi zdi cool.
+
+00:44:19.640 --> 00:44:21.718
+<v Anže Tomić>Ne, pa mapsi ful ne delajo dober.
+
+00:44:21.718 --> 00:44:23.356
+<v Anže Tomić>Mislim, da mapsov skor ni.
+
+00:44:23.356 --> 00:44:27.827
+<v Anže Tomić>To sem pa glih bral na Ars Techniki, on ta Ron Amadeo, ki je ful model.
+
+00:44:27.827 --> 00:44:29.149
+<v Anže Tomić>A kaj pa je testiral?
+
+00:44:29.149 --> 00:44:33.180
+<v Anže Tomić>Ja prav, pa te, Motorola 360 pa to, ali ne vem, kjer ga je imel.
+
+00:44:33.180 --> 00:44:34.822
+<v Nejc Žorga Dulmin>A je to že za testirat?
+
+00:44:34.822 --> 00:44:36.820
+<v Nejc Žorga Dulmin>So že dobili za testirat to?
+
+00:44:36.620 --> 00:44:38.440
+<v Anže Tomić>Sej oni so ure dobili to.
+
+00:44:38.120 --> 00:44:39.900
+<v Nejc Žorga Dulmin>Ja, pa ne Motorola 360.
+
+00:44:44.920 --> 00:44:47.220
+<v Anže Tomić>Ok, mogoče mi opom, tudi tega, delji.
+
+00:44:47.680 --> 00:44:49.460
+<v Nejc Žorga Dulmin>Ne, ne, ne, mil je, mil je, on je to okrogle mil.
+
+00:44:49.240 --> 00:44:49.740
+<v Anže Tomić>imel.
+
+00:44:49.482 --> 00:44:50.984
+<v Anže Tomić>Ja, ampak vse senki raura imel.
+
+00:44:50.984 --> 00:44:54.569
+<v Anže Tomić>Hočem samo tako reči, da full mapsi, pa čez res, kot da ne bi bili Garmin.
+
+00:44:54.569 --> 00:45:01.980
+<v Anže Tomić>Vem, da je tako neki tasga pisal, dajem, to bi mogel preveriti, ampak tako, ja, ni tako, da bo, aha, lej, tukaj sem, ne, mislim, da to ne da funkcionira.
+
+00:45:02.200 --> 00:45:08.260
+<v Nejc Žorga Dulmin>Pa sej, a ne, a ne, ne, pa sej sta prijatelja s telefonom, sej ja telefon pove, kje sta.
+
+00:45:08.260 --> 00:45:12.560
+<v Anže Tomić>Sej se to pa pravim, da je ta, te ure so, to sej se bolj sliško krije.
+
+00:45:13.200 --> 00:45:15.620
+<v Nejc Žorga Dulmin>Ja, ali očitno samo demo, dobro.
+
+00:45:15.700 --> 00:45:31.772
+<v Anže Tomić>Ja, ne vem, mislim, ne, se on je rekel, da za ene par stvari je cool, za tako, za dismisat, zadeve, za kašne maile, a veš, na hitar, pa to, pa za messagee, pošiljat, a veš, ka voice recognition na Google-u res dela, jaz sem se zdaj že, jaz sem že un model ka searcha, konstantno, ne.
+
+00:45:31.772 --> 00:45:37.110
+<v Anže Tomić>Ok, Google, jaz sem tam odes zdaj rato, ne v javnosti, doma, ampak, kar je moj punci ful všeč.
+
+00:45:37.110 --> 00:45:43.300
+<v Anže Tomić>Tako da, to res dobra dela, ne, tako se predstavljam, da na uri to dobra dela, ampak jaz jaz ne vem, men čin.
+
+00:45:43.200 --> 00:45:48.960
+<v Nejc Žorga Dulmin>Sam problem tega govorjenja je pač, ko si v javnosti, a ne?
+
+00:45:49.840 --> 00:45:52.232
+<v Anže Tomić>Ampak sam zaradi tega, ko weird zgleda.
+
+00:45:52.232 --> 00:45:53.520
+<v Anže Tomić>Ne zato, ker ne dela.
+
+00:45:53.220 --> 00:45:56.000
+<v Nejc Žorga Dulmin>Mogoče zdaj weird, pa čez pet let ne bo več weird, ne?
+
+00:45:56.000 --> 00:45:56.689
+<v Anže Tomić>To je res, ja.
+
+00:45:56.689 --> 00:45:57.427
+<v Anže Tomić>Ampak res dela.
+
+00:45:57.427 --> 00:46:03.773
+<v Anže Tomić>Jaz sem bil tudi že tako kje od zunija, pa so ljudje okol govorili, pa če daš telefon, saj malo bližji, pa rečeš, ok, Google, ne?
+
+00:46:03.773 --> 00:46:05.200
+<v Anže Tomić>Hladno ve, da mu govoriš, ne?
+
+00:46:05.200 --> 00:46:10.088
+<v Mark Bizilj>Vse, kar bi jaz hotel, je, da bi to delal, prez, da rabiš za stvarno gledat.
+
+00:46:10.088 --> 00:46:11.246
+<v Mark Bizilj>Zato ne rabiš ure.
+
+00:46:11.246 --> 00:46:12.789
+<v Mark Bizilj>Mislim, se nekako delaš.
+
+00:46:12.789 --> 00:46:32.020
+<v Mark Bizilj>Ampak, če bi pač bilo lahko čist, jaz imam slušalke v ušesih, jaz hodim okol s slušalkam, jaz se konstantno pogovarjam z ljudmi čez slušalke na ušesih in jih hodim naprej in zgledam kot idiot, zato pač vprašati Google neko vprašanje in če mi Google lahko lepo odgovoril nazaj, bi bilo to čisto cool.
+
+00:46:32.200 --> 00:46:34.480
+<v Nejc Žorga Dulmin>A si glejh Sirijo opisal?
+
+00:46:36.020 --> 00:46:38.209
+<v Mark Bizilj>Sam Siri tudi ne odgovori nazaj.
+
+00:46:38.209 --> 00:46:39.372
+<v Mark Bizilj>Za večino stvari.
+
+00:46:39.372 --> 00:46:44.160
+<v Mark Bizilj>Za tisto, pač ne vem, koliko je težka zemlja, to ti ne odgovori nazaj.
+
+00:46:43.860 --> 00:46:45.520
+<v Nejc Žorga Dulmin>To dobiš rezultate.
+
+00:46:46.700 --> 00:46:48.303
+<v Anže Tomić>Mislim, ne vem, meni je...
+
+00:46:48.303 --> 00:46:52.928
+<v Anže Tomić>Jaz mislim, jaz bi bil ful rad, da bi bil bolj napaljen na ta Android Wear.
+
+00:46:52.928 --> 00:46:54.717
+<v Anže Tomić>Res se moram videti od blizu.
+
+00:46:54.717 --> 00:46:56.320
+<v Anže Tomić>Ja, moram videti od blizu.
+
+00:46:56.320 --> 00:46:57.800
+<v Anže Tomić>Zdaj mi ful zanima Wear.
+
+00:46:57.800 --> 00:47:00.340
+<v Mark Bizilj>Ljude, ki so skos na letališčih, za njih bo zakon.
+
+00:47:00.200 --> 00:47:01.355
+<v Anže Tomić>Ja, recimo, ja.
+
+00:47:01.355 --> 00:47:05.360
+<v Anže Tomić>Pa še, ne, ne bo, ker bo treba enkrat polnit zadevo.
+
+00:47:05.060 --> 00:47:14.000
+<v Mark Bizilj>Mislim, sej, ne vem, ne vem, kaj je fora s temi letališčini, ampak to prav vsaki, ki demonstrirajo in potem ti najde karto za letalo in ti pokaže, da na letalo moraš iti čez tri ure.
+
+00:47:14.000 --> 00:47:17.640
+<v Nejc Žorga Dulmin>Mark, to je tako, kako bus pri nas je to v Ameriki.
+
+00:47:18.200 --> 00:47:18.700
+<v Anže Tomić>Snažiš?
+
+00:47:18.664 --> 00:47:19.164
+<v Anže Tomić>Moram.
+
+00:47:19.062 --> 00:47:25.496
+<v Anže Tomić>Pa sej to je kulo, Google Now pa ti lepo javi, pa ti da bar kodo od karte, pa jo lepo poskeniraš.
+
+00:47:25.496 --> 00:47:29.476
+<v Anže Tomić>Te stvari so vse fajne, ampak ne vem, zakaj rabiš uro za to.
+
+00:47:29.476 --> 00:47:35.114
+<v Anže Tomić>Mene te zasloni, se vem, to zadežite reči še reko, ampak jaz res ne morem biti často.
+
+00:47:35.114 --> 00:47:44.732
+<v Anže Tomić>Enkrat je treba polniti, jaz ne vem, kaj pa pol narediš, kaj, maš wireless čarženje, ok, super, si jo odložil, ok, kaj pa če ti sred dneva crkne.
+
+00:47:44.732 --> 00:47:53.554
+<v Anže Tomić>A še kaj je to majhna baterija, pa še zmeraj to je LCD zaslon, to ni nek brutalen, ne veš, un Mirasol, e-ink barvni ali pa nekaj, ne.
+
+00:47:53.554 --> 00:47:55.080
+<v Anže Tomić>To je lučke, ki gorijo.
+
+00:47:55.200 --> 00:47:58.542
+<v Nejc Žorga Dulmin>Ja, jaz mislim, da vem, kaj te mori.
+
+00:47:58.542 --> 00:48:07.640
+<v Nejc Žorga Dulmin>To, da je ura samo še en mehen telefon, ki ga imam s sabo, ne pa neki, ki bi razširal moj telefon.
+
+00:48:07.920 --> 00:48:09.401
+<v Anže Tomić>Ja, v bistvu, ja.
+
+00:48:09.401 --> 00:48:13.671
+<v Anže Tomić>Ker pač, dal so telefon v uro, to je lepo rečeno.
+
+00:48:13.671 --> 00:48:16.460
+<v Anže Tomić>Kar ne vem, če je the way to go.
+
+00:48:16.520 --> 00:48:17.780
+<v Nejc Žorga Dulmin>Ja, saj to.
+
+00:48:18.260 --> 00:48:22.620
+<v Anže Tomić>Je pa res, da una Moto 360, ne, zgleda pa lepo.
+
+00:48:22.700 --> 00:48:29.780
+<v Nejc Žorga Dulmin>Ja, tisto okrogo zaslon in tudi to, da so dali podporo in SDK, da se lahko igrajo s tem, je the best.
+
+00:48:30.180 --> 00:48:31.180
+<v Anže Tomić>Ja, mislim tako.
+
+00:48:31.180 --> 00:48:34.480
+<v Nejc Žorga Dulmin>Mislim, kot zaslon, sem bil presenečen, da so res naredili okroglo.
+
+00:48:34.760 --> 00:48:47.588
+<v Anže Tomić>Sej ni čist okrogu, ne, konektorčki so od spodij, ampak, ja, ne, ker to je ful važen, ker to folku ne moreš dopovedati, ne.
+
+00:48:47.588 --> 00:48:56.349
+<v Anže Tomić>Ker vsi, ja, nasleden iPhone bom imel pa zaslon do roba, do roba, ja, ne, ne bo, ne.
+
+00:48:56.349 --> 00:48:57.288
+<v Anže Tomić>Pač, žal.
+
+00:48:57.288 --> 00:49:00.104
+<v Anže Tomić>To ni tako, kako to se uči.
+
+00:49:00.104 --> 00:49:01.877
+<v Anže Tomić>Ja, več ali manj.
+
+00:49:01.877 --> 00:49:06.987
+<v Anže Tomić>Kar je res, ampak še zmeri, meni je ful lepa ura.
+
+00:49:06.987 --> 00:49:11.263
+<v Anže Tomić>Tako, kot gadget je ful privlačna zadeva.
+
+00:49:11.263 --> 00:49:19.920
+<v Anže Tomić>Neki kar, take stvari, ki je Motorola včasih delala, pa jih zdaj dolgo, dolgo nime.
+
+00:49:20.700 --> 00:49:26.060
+<v Mark Bizilj>Vse tako hecen v bistvu, ki pač ista stvar, če je kvadratna in grda, če je okrogla, je lepa.
+
+00:49:26.060 --> 00:49:32.468
+<v Mark Bizilj>In jaz se strinjam z vama, ni, mislim, je od vseh onih zadev najmanj zgleda kot pač medicinski pripomoček, ne?
+
+00:49:32.468 --> 00:49:33.807
+<v Mark Bizilj>Ali pa potapljaška ura.
+
+00:49:33.807 --> 00:49:39.400
+<v Mark Bizilj>Mene pač, če se je kdo prišel v stik s potapljaškimi urami, pač ti točno tako zgleda una LG ura.
+
+00:49:39.400 --> 00:49:40.205
+<v Anže Tomić>Ja, vse to, ne?
+
+00:49:40.205 --> 00:49:42.940
+<v Anže Tomić>Ampak to so te Korejci, ki res nimajo feelinga, ne?
+
+00:49:42.940 --> 00:49:44.620
+<v Mark Bizilj>No, sej, ampak kot...
+
+00:49:44.620 --> 00:49:45.600
+<v Anže Tomić>Samsung pa LG...
+
+00:49:45.700 --> 00:50:00.399
+<v Mark Bizilj>Ja, ki so jih razstavljali, v bistvu videš, pač notri so totalno komponente iz telefonu iz pred treh let in tudi sploh ni nač prilagojeno, da bi bilo kaj pomanjšano za uro, pa kar koli, ampak so pač čisto komponente not zmetane, pa mini baterija.
+
+00:50:00.399 --> 00:50:03.507
+<v Mark Bizilj>Tako da z leti bo pač čas, da se o to malo poboljša.
+
+00:50:03.507 --> 00:50:05.120
+<v Mark Bizilj>To je zdaj res verzija 1.0.
+
+00:50:05.200 --> 00:50:15.100
+<v Nejc Žorga Dulmin>In mislim, da si jim že hotel reči, in zaradi vsega tega, ne navdušenje, ki ga ne čuti še, te zanima, kva bo, če bo Apple predstavil.
+
+00:50:15.240 --> 00:50:22.685
+<v Anže Tomić>Ja, ne res, če bo res karkoli s tem wearable-om pa to, ne, kar sploh ni potrjeno na nikakršen način, ne.
+
+00:50:22.685 --> 00:50:26.121
+<v Anže Tomić>Mislim tako, ja res, pa če res nič ven ne pride.
+
+00:50:26.121 --> 00:50:26.765
+<v Anže Tomić>Ne, zero.
+
+00:50:26.765 --> 00:50:29.771
+<v Anže Tomić>Ja, tako da, ne vem, je ful me zanima, no.
+
+00:50:29.771 --> 00:50:46.378
+<v Anže Tomić>Ker jaz sem bil zdaj ne več, ker ne morem več tako laufati zaradi kolena, ampak uporabnik unga, ki je Nike Uno, samo ne Fuelband, eno prej sem imel, ki si mogel imeti senzor, če ga na čevlo, ampak je bila isto kao z iPodom povezati.
+
+00:50:46.378 --> 00:50:51.246
+<v Anže Tomić>In je super zadevca, katera je sam tako meril in jaz v tistem vidim.
+
+00:50:51.246 --> 00:50:56.543
+<v Anže Tomić>veliko več potencijala v neki zadevi, ki nima zaslona, pa je samo na tebi.
+
+00:50:56.543 --> 00:51:00.480
+<v Anže Tomić>A še pa mogoče baterija zdrži ne vem, pet dni, I guess.
+
+00:51:02.140 --> 00:51:06.443
+<v Mark Bizilj>Pol je pa ono, korake lahko moči šteješ tudi sam s telefonom.
+
+00:51:06.443 --> 00:51:09.900
+<v Mark Bizilj>Tisto se mi zdi je dost natančno za večino ljudi.
+
+00:51:09.900 --> 00:51:11.960
+<v Anže Tomić>Vem, vem, vse za to.
+
+00:51:12.200 --> 00:51:25.020
+<v Mark Bizilj>In potem, kaj, drugo, imaš metr srčnega vtripa, ki spet ni tako nek uporaben podatek, ne, razno, ti si izmatran, jaz sem, hvala telefon, vem, da si izmatran, ne, pač.
+
+00:51:24.720 --> 00:51:30.780
+<v Anže Tomić>Ja, ne, ne, s to imaš ful prav, jaz ne vem, jaz ne vem, kam to, kam gre to, ne vem.
+
+00:51:30.700 --> 00:51:39.817
+<v Nejc Žorga Dulmin>Jaz si mislim, da je zaslon vseeno preveč pomemben, da bi bila naslednja stvar od Apple pač brez zaslona.
+
+00:51:39.817 --> 00:51:44.592
+<v Nejc Žorga Dulmin>Tega si ne predstavljam, da bi bila stvar brez zaslona.
+
+00:51:44.592 --> 00:51:45.200
+<v Nejc Žorga Dulmin>Res ne.
+
+00:51:45.200 --> 00:52:01.317
+<v Anže Tomić>Ja, se pravim, ampak kaj veš, pa pa, ne vem, Hockenberry je pa zadnjič, ja, mogoče bo pa prstan, a veš, mislim, take, pa zdi, glede na te ljudi, ki jih zdaj najemajo, ne, a še pa je zdaj pač zaposlil.
+
+00:52:01.317 --> 00:52:05.911
+<v Anže Tomić>Od TAG Heuerja enega modela, pa uno žensko iz Burberryja.
+
+00:52:05.911 --> 00:52:09.940
+<v Anže Tomić>Neki se dogaja, kjer bo to ratal malo bližje modi.
+
+00:52:09.940 --> 00:52:14.760
+<v Nejc Žorga Dulmin>To se mi zdi ful pozn ta zaposlitev teh ljudi.
+
+00:52:14.660 --> 00:52:19.460
+<v Anže Tomić>Se ne pravim, da ima tako veze direktno, ampak ne vem, za kva te ljudi vzamaš.
+
+00:52:19.660 --> 00:52:22.080
+<v Nejc Žorga Dulmin>Ja, sej, se strinjam.
+
+00:52:22.200 --> 00:52:22.812
+<v Anže Tomić>Ne, ne, ne.
+
+00:52:22.812 --> 00:52:23.424
+<v Anže Tomić>Kaj iPhone?
+
+00:52:23.424 --> 00:52:26.260
+<v Anže Tomić>Očitno bo zgledal tako, kot vsi z iPhone-i do zdaj.
+
+00:52:26.260 --> 00:52:27.680
+<v Nejc Žorga Dulmin>Ja, malo večji, ampak ja.
+
+00:52:27.680 --> 00:52:28.540
+<v Anže Tomić>Ja, to je to.
+
+00:52:30.880 --> 00:52:36.329
+<v Mark Bizilj>Zdaj še dost bolj, kot bi rekel, Android, Android, da se to zgleda.
+
+00:52:36.329 --> 00:52:39.013
+<v Mark Bizilj>Če že kaj drugo, ne, mislim tako.
+
+00:52:39.013 --> 00:52:39.664
+<v Mark Bizilj>Ja, sej.
+
+00:52:39.664 --> 00:52:45.520
+<v Mark Bizilj>Off gumb ob strani, pa odzad je tako bolj zaobljen, pa večji, pa to, ne.
+
+00:52:45.520 --> 00:52:47.360
+<v Nejc Žorga Dulmin>Ja, glede na...
+
+00:52:47.200 --> 00:52:54.660
+<v Anže Tomić>Mislim, na jesen bo ful zanimiv, ne, ker če bo tako sam, sam teli, kva so iPhone-i ven prišli, bo tako, what, ne.
+
+00:52:54.480 --> 00:52:55.780
+<v Nejc Žorga Dulmin>Ja, pa iPad je.
+
+00:52:55.880 --> 00:52:57.320
+<v Anže Tomić>Ja, pa iPad, ok.
+
+00:52:57.320 --> 00:53:01.140
+<v Nejc Žorga Dulmin>Sam tam, kaj, spet je tanjši, pa spet je boljša baterija.
+
+00:53:00.880 --> 00:53:03.853
+<v Anže Tomić>Mislim, raj upite na dva giga rama.
+
+00:53:03.853 --> 00:53:07.591
+<v Anže Tomić>Ok, da to, da ima Air giga rama je kriminal.
+
+00:53:07.591 --> 00:53:09.800
+<v Anže Tomić>Če to gre, to je kriminal.
+
+00:53:09.800 --> 00:53:11.600
+<v Nejc Žorga Dulmin>Ej, te prvo iPad ima 256.
+
+00:53:11.700 --> 00:53:19.684
+<v Anže Tomić>Nima veze, leta 2000, produkt, ki je bil predstavljen konec leta 2014, ne bi smel imeti giga rama.
+
+00:53:19.684 --> 00:53:20.580
+<v Anže Tomić>14, pardon.
+
+00:53:20.580 --> 00:53:22.780
+<v Anže Tomić>Ne bi smel imeti giga rama.
+
+00:53:22.480 --> 00:53:38.500
+<v Nejc Žorga Dulmin>Ampak vse, kar smo glih to uro omenjali, jaz imam feeling, da te zaposlitve in še kakšna stvar se mi zdi toliko pozna, da ne vem, če bojo jesen predstavljali, potem bo na voljo za božič v omejenih količinah.
+
+00:53:39.200 --> 00:53:40.245
+<v Anže Tomić>Tak filing imam.
+
+00:53:40.245 --> 00:53:59.060
+<v Anže Tomić>Ja, sej, lej, ne, jaz se ti pravim, to imaš to, te hire-i niso toliko spet povezani, a veš, ampak je pa zanimivo, da jemljajo ljudi, ki so tako iz te, a veš, iz popa, iz pač fashiona, a veš, to je weird, ne, to se prej res ni dogajalo, a veš, to tudi ena firma računalniška ni delala, ne.
+
+00:53:59.060 --> 00:54:06.020
+<v Nejc Žorga Dulmin>A veš, ampak se veš, da design pa pač fashionable wearables je pač pomembno, ne.
+
+00:54:06.200 --> 00:54:11.480
+<v Anže Tomić>Sej, sej, sej zaradi tega, pač nekam to pele, ne vem pa kam, ampak na eni točki je Dr.
+
+00:54:11.480 --> 00:54:12.217
+<v Anže Tomić>Dre v Applu.
+
+00:54:12.217 --> 00:54:12.717
+<v Anže Tomić>Ja, ja.
+
+00:54:12.647 --> 00:54:16.760
+<v Anže Tomić>A veš kaj, da bi mi eno to pet let nazaj rekel, bi se tako smejalo.
+
+00:54:18.320 --> 00:54:21.300
+<v Nejc Žorga Dulmin>Ja, sej je, mislim, še kar ne je nenavadno.
+
+00:54:21.220 --> 00:54:26.341
+<v Anže Tomić>Ja, mislim, to je res weird, ne, tako da, ja, ful me zanima, kam to pele, no.
+
+00:54:26.341 --> 00:54:29.800
+<v Anže Tomić>Tako, res, oni vejo več, vejo, pač, tako je, želeno.
+
+00:54:29.700 --> 00:54:54.476
+<v Mark Bizilj>To pa, mislim, še ena stvar, ne, ne vem, ta trg je tako omejen, tudi, ne vem, če bo, mislim, ful si ne predstavim, kako tudi, tudi če je bila ta ura, ne vem, kako uspešna ali pa kar koli bi že bilo, ne, stvar, ki se jo nosi nekako, pač ta trg je tako omejen, jaz ful, ful ne štekam, plus, ne vem, cena spet je, spet ni tako velika, da bi pač...
+
+00:54:54.476 --> 00:54:59.590
+<v Mark Bizilj>Te razne analiste in to zmeram, pač to mora biti ta next big thing, ne?
+
+00:54:59.590 --> 00:55:07.296
+<v Mark Bizilj>Ampak to, ne vem, polovice pač nekega dobička od iPhona ne bo to prinesel, ni važno, koliko bo uspešno, ne?
+
+00:55:07.296 --> 00:55:11.402
+<v Mark Bizilj>Ka pač zdejšnji trg za te športne pametne zapestnice, ne?
+
+00:55:11.402 --> 00:55:17.380
+<v Mark Bizilj>Je tako, cel trg je, se mi zdi, dva ali tri milijone naprav na eno četvrtletje, ne?
+
+00:55:17.380 --> 00:55:18.100
+<v Mark Bizilj>To ni nič.
+
+00:55:18.000 --> 00:55:20.100
+<v Nejc Žorga Dulmin>Ja, cel trg, ja.
+
+00:55:20.100 --> 00:55:25.063
+<v Mark Bizilj>In za pametne ure, se mi zdi, pa v prejšnjo četvrtletje je bilo tako.
+
+00:55:25.063 --> 00:55:26.933
+<v Mark Bizilj>Par sto tisoč ur prodanih.
+
+00:55:26.933 --> 00:55:30.026
+<v Mark Bizilj>Mislim, tako je smešno, ima jih neštevilke.
+
+00:55:30.026 --> 00:55:38.082
+<v Mark Bizilj>In to se mora za stokrat povečati, da bo Apple lahko imel kjerkoli, da se v karkoli poznali na njihovi številki.
+
+00:55:38.082 --> 00:55:43.045
+<v Mark Bizilj>In pač, ker je to tisto, kar analisti gledajo in pač Apple Doom, itd.
+
+00:55:43.045 --> 00:55:49.303
+<v Mark Bizilj>Eeeh, ne vem no, mislim, ful ne vidim to kot nekaj, kar bi bilo next big thing za njih.
+
+00:55:49.303 --> 00:56:00.020
+<v Mark Bizilj>Bolj kot nek, mislim, vse zgledam to, kor da bo, ampak jaz si ful ne predstavljam, kako bi lahko bilo več kot nek pač aksesori, bolj kot kaj drugega.
+
+00:55:59.700 --> 00:56:07.557
+<v Nejc Žorga Dulmin>Sej, to je za vprašanje, a lahko zadeva, a lahko kar kol bo Apple Watch stoji stand alone, a ne?
+
+00:56:07.557 --> 00:56:12.140
+<v Nejc Žorga Dulmin>A ti zdaj rabaš iPhone zraven, ker to je en velik pogoj.
+
+00:56:13.200 --> 00:56:25.678
+<v Anže Tomić>Ja, ne, pa veš, ampak vse, kar kaže, da bi, kaj, ne, to vse res, kar ste rekli, ali po drugi strani Nike hladno na cesto vrže vse v nekaj sodelavcih Fuelband.
+
+00:56:25.678 --> 00:56:33.496
+<v Anže Tomić>Veš, kaj mislim, tako, če to nav neki na roki od Apple, ne, jaz res, jaz ne vem, ful bi bilo weird.
+
+00:56:33.496 --> 00:56:34.760
+<v Anže Tomić>Zakaj bi Nike...
+
+00:56:34.760 --> 00:56:40.000
+<v Mark Bizilj>Vse sem, če bo pač tak Nike klon, bomo vsi toliko ne mogoče razočarani, se mi zdi.
+
+00:56:40.200 --> 00:56:48.345
+<v Anže Tomić>Ja, ja, to pa ja, to pa definitivno, ampak se mi pa zdi, da, až če bi vsem Nike klon, bi po moje Nike še vztrajal na Fuel Bando.
+
+00:56:48.345 --> 00:56:49.300
+<v Anže Tomić>Veš kaj mislim?
+
+00:56:49.980 --> 00:56:57.160
+<v Mark Bizilj>Aha, misliš, da so oni odpustili, zato ker vejo, da bo nekaj prišlo, ali pa zato, ker ni bilo to teoretično, zato ker vejo, da bo nekaj prišlo.
+
+00:56:56.200 --> 00:56:57.753
+<v Anže Tomić>da bo nekaj prišlo.
+
+00:56:57.753 --> 00:57:07.395
+<v Anže Tomić>Nike je to, da je folk začel merti svoje teke, pa vse to jim je tako pomagal, da se mislim, da bi oni to kr skensilal.
+
+00:57:07.395 --> 00:57:12.297
+<v Anže Tomić>Ker je Nike dobil tako polne enega vetra, ki se je to začel.
+
+00:57:12.297 --> 00:57:16.465
+<v Anže Tomić>Tako da, jaz mislim, da je to pa more biti povezal.
+
+00:57:16.465 --> 00:57:16.965
+<v Anže Tomić>Nekak.
+
+00:57:16.955 --> 00:57:20.305
+<v Anže Tomić>Ful smo dobri, ker zmeraj na koncu nekak.
+
+00:57:20.305 --> 00:57:21.776
+<v Anže Tomić>Pridemo k iWatchu.
+
+00:57:21.776 --> 00:57:22.920
+<v Anže Tomić>Neki bo nekak.
+
+00:57:23.200 --> 00:57:31.675
+<v Nejc Žorga Dulmin>Ja, je zdaj, meni se zdi, da bi stvar mogla delovati sama, torej samostojno, brez iPhone.
+
+00:57:31.675 --> 00:57:38.722
+<v Nejc Žorga Dulmin>Če imaš iPhone, je super duper, ampak če ga nimaš, je še vedno kul, a veš.
+
+00:57:38.722 --> 00:57:43.960
+<v Nejc Žorga Dulmin>Ker ne bojo prodali, ne vem, 100 dolarsko zadevo, ki...
+
+00:57:43.700 --> 00:57:56.260
+<v Anže Tomić>No, sej to, to je pa ta druga stvar, sorry, ker te prekinjam, ampak točno to, te ure od Google-a, ne, stanejo, kaj, bojo stale, 200 dolje, to je bolano, kdo to kupuje?
+
+00:57:56.260 --> 00:58:01.560
+<v Nejc Žorga Dulmin>Ja, sej, ne, sej, pa večina folke, ki jih poznamo, kupuje telefone, ki so največ toliko dragi.
+
+00:58:01.200 --> 00:58:18.882
+<v Anže Tomić>točno to, plus čim imaš zaslon, večina stvari tog stane ja, lej, a veš, pa prej si rekel bo Apple tudi dal zaslon, ja ok pa 100 dolarjev a 100 dolarjev je pa manj, ja ne, ni, zakaj zato, ker imaš na zapestju zadevo To je, jaz, res, to je, to je tok weird.
+
+00:58:18.882 --> 00:58:30.740
+<v Anže Tomić>Jaz upam, da bo na koncu spet eno, no, lej, kaj so naredili, ne, ampak bolj, bolj, ko poslušam ljudi, pa ko sam razmišljam, je tako, to, klej, neki, neki, TV bojo dal ven.
+
+00:58:32.430 --> 00:58:34.210
+<v Mark Bizilj>Ja, meddimenzijski ptič, ne.
+
+00:58:34.200 --> 00:58:49.720
+<v Anže Tomić>Ja, res, da Apple blender, dostamo Electroluxa in Candyja, naš ma touchscreen pa sam ti sendvič naredi.
+
+00:58:49.320 --> 00:58:55.432
+<v Nejc Žorga Dulmin>Sam še ena špekulacija, da ne bo letos, ampak bo januarje predstavitev, ven pa pride junija.
+
+00:58:55.432 --> 00:58:58.820
+<v Nejc Žorga Dulmin>Tako, kaj je bilo iPhone, pa tako, kaj je bil iP...
+
+00:58:59.200 --> 00:59:05.200
+<v Anže Tomić>Vem, samo to že spet predvidevaš, da mislijo, da bo tako velika hajpa.
+
+00:59:05.380 --> 00:59:06.920
+<v Nejc Žorga Dulmin>Ja, to je pa res, ja.
+
+00:59:06.920 --> 00:59:09.640
+<v Anže Tomić>Mislim, vse je to.
+
+00:59:09.100 --> 00:59:11.840
+<v Nejc Žorga Dulmin>Je zdaj stand-alone ali je dodatek.
+
+00:59:11.840 --> 00:59:13.360
+<v Anže Tomić>Vem, ampak čim je...
+
+00:59:12.700 --> 00:59:17.911
+<v Mark Bizilj>Mislim, tisto, kar res bolj mislim, zakaj še ne bo nekaj časa, je pač ni obenga leaka.
+
+00:59:17.911 --> 00:59:22.820
+<v Mark Bizilj>Ker pač, ko se začnejo deli proizvajati, se takoj pač na kitajskem stvari uidejo.
+
+00:59:22.820 --> 00:59:24.440
+<v Nejc Žorga Dulmin>Razen če si pa v leta preja.
+
+00:59:24.700 --> 00:59:33.165
+<v Anže Tomić>Ne, razen če ni zaslona, pa so to taki deli, a razumeš, ka ni, a veš, ka lahko dve fabrike, ne, ka lahko dve fabrike naredita, ne.
+
+00:59:33.165 --> 00:59:42.020
+<v Anže Tomić>To, kar, a veš, čim ni zaslona, ni več stekla, čim ni več stekla, ni tega supplierja, ne, a veš, to je ene par stvari za sabo potegnilo.
+
+00:59:41.700 --> 00:59:43.100
+<v Mark Bizilj>Se zmeram, je neko v hiši, ne.
+
+00:59:43.120 --> 00:59:50.300
+<v Anže Tomić>Je, nič ne rečem, ampak se predstavljam, da če bi to delali, to lahko dve fabrike delata, ne sedemnajst, kako iPhone, ne.
+
+00:59:50.200 --> 00:59:53.486
+<v Nejc Žorga Dulmin>Ampak kaj je čisto kok je bilo pa leakov za iPad?
+
+00:59:53.486 --> 00:59:54.760
+<v Nejc Žorga Dulmin>Jaz mislim, da nič.
+
+00:59:55.160 --> 00:59:56.775
+<v Anže Tomić>Ja, to pa tudi res, ja.
+
+00:59:56.775 --> 01:00:01.480
+<v Anže Tomić>Sam že spet, iPada tudi približno toliko ne prodaja k iPhone, a ne.
+
+01:00:02.260 --> 01:00:04.100
+<v Nejc Žorga Dulmin>Ja, to je sveda res.
+
+01:00:04.340 --> 01:00:11.600
+<v Mark Bizilj>Vse, ampak tega definitivno v prvi generaciji ne bo poslal prodajal niti četrtine tok, kot niti iPada, ne.
+
+01:00:11.700 --> 01:00:13.860
+<v Anže Tomić>Ja, valjda, valjda, valjda.
+
+01:00:13.860 --> 01:00:16.420
+<v Nejc Žorga Dulmin>Sej tudi ta prva generacija nau tok dobra ko druga, ne.
+
+01:00:16.700 --> 01:00:20.180
+<v Anže Tomić>To je zmej, jaz to ful upam pri temu Android Wearu, no.
+
+01:00:21.480 --> 01:00:22.620
+<v Nejc Žorga Dulmin>Good one.
+
+01:00:23.560 --> 01:00:24.060
+<v Anže Tomić>Ja, ful.
+
+01:00:24.038 --> 01:00:34.546
+<v Anže Tomić>Moram pa reči, da tako, zdaj, če gremo po spisku, ne, če si drznem, ne, da Android Auto pa Android TV, ne, če gremo nazaj na Google I.O., ne, sta pa, zgledata pa zelo zanimiva.
+
+01:00:34.546 --> 01:00:35.046
+<v Anže Tomić>Yes.
+
+01:00:34.785 --> 01:00:36.696
+<v Anže Tomić>Moram reči, zelo, zelo zanimiva.
+
+01:00:36.696 --> 01:00:37.196
+<v Anže Tomić>Ja, ja.
+
+01:00:37.114 --> 01:00:41.532
+<v Anže Tomić>Si upam reči, da bolj zanimiva, kar kolika Apple dela na tem področju, ne.
+
+01:00:41.532 --> 01:00:47.145
+<v Anže Tomić>Pa čeprav je to Android TV, že ta sedemnajsta verzija, ki jo oni probavajo, ampak ta zgleda...
+
+01:00:47.145 --> 01:00:48.399
+<v Anže Tomić>Pa ta je pa ta prava.
+
+01:00:48.399 --> 01:00:52.220
+<v Anže Tomić>Ta res zgleda ta prava, lej, kolikor, mislim, res zgleda v redu.
+
+01:00:52.220 --> 01:00:54.471
+<v Nejc Žorga Dulmin>Ampak zdaj je realno sko v TV-ju, ne?
+
+01:00:54.471 --> 01:00:58.670
+<v Nejc Žorga Dulmin>Mislim, zdaj je bilo tudi ta unata prva dober, sničim, tist ni bil...
+
+01:00:58.670 --> 01:01:03.010
+<v Anže Tomić>Ja, sam unata prva je imel Sony, razumeš, daljinec tipkovnica, tako da dejmo to pozabit.
+
+01:01:03.010 --> 01:01:04.970
+<v Nejc Žorga Dulmin>Iz daljinc bomo dal slikco, ki je za videt.
+
+01:01:04.700 --> 01:01:07.879
+<v Anže Tomić>Dejmo slikso, kaj je res za videt.
+
+01:01:07.879 --> 01:01:23.865
+<v Anže Tomić>Če bi meni eno daljince pokazali leta 2002, ko sem jaz računalnik priklapljal prek S-video avta na TV, če bi meni eno pokazal tisto daljince, bi ga takoj bi ga šel kupiti.
+
+01:01:23.865 --> 01:01:30.128
+<v Anže Tomić>Jaz sem človek, ki je kupil od Atija Remote Wonder 2, to poguglite.
+
+01:01:30.128 --> 01:01:31.063
+<v Anže Tomić>Miško gor.
+
+01:01:31.063 --> 01:01:33.120
+<v Anže Tomić>To je najboljša stvar.
+
+01:01:33.120 --> 01:01:35.540
+<v Nejc Žorga Dulmin>Ok, boling, boling.
+
+01:01:35.200 --> 01:01:37.767
+<v Anže Tomić>Res, Remote Wonder 2, ne enka, 2.
+
+01:01:37.767 --> 01:01:38.545
+<v Anže Tomić>Ah, 2, ok.
+
+01:01:38.545 --> 01:01:39.789
+<v Anže Tomić>Ja, tako da, ok.
+
+01:01:39.789 --> 01:01:40.289
+<v Anže Tomić>Sorry.
+
+01:01:40.256 --> 01:01:44.534
+<v Anže Tomić>Ampak ja, dejansko Android TV zgleda tokrat v redu, ne.
+
+01:01:44.534 --> 01:01:49.279
+<v Anže Tomić>Kar se pa Android Auto tiče, je pa tako, kaj je bil, CarPlay?
+
+01:01:49.279 --> 01:01:50.212
+<v Anže Tomić>Ja, CarPlay.
+
+01:01:50.212 --> 01:01:51.224
+<v Anže Tomić>Pa da je pla?
+
+01:01:51.224 --> 01:01:51.724
+<v Anže Tomić>Ja.
+
+01:01:51.457 --> 01:01:53.557
+<v Anže Tomić>To bo tak jajc, da je noro.
+
+01:01:53.557 --> 01:01:54.057
+<v Anže Tomić>Ne.
+
+01:01:53.791 --> 01:01:59.158
+<v Anže Tomić>Boja ful dober zgleda, sam pol moš pa to dati oplu v roke, da vgradi.
+
+01:01:59.158 --> 01:02:00.480
+<v Anže Tomić>In tam se zalomi.
+
+01:02:00.200 --> 01:02:10.060
+<v Nejc Žorga Dulmin>Je pa smešno že, ko se vidi na predstavitvi, kaj je bil touchscreen, si prav videl, da ni multitač in da je počasen in da mora enkrat...
+
+01:02:10.660 --> 01:02:12.740
+<v Anže Tomić>Ali ima to par CarPlay Ferrari?
+
+01:02:14.620 --> 01:02:16.720
+<v Nejc Žorga Dulmin>En video je bil s Ferrarijem.
+
+01:02:16.720 --> 01:02:20.860
+<v Anže Tomić>Ja, neki Ferrari, pa pa Ferrari nima multitače, pa celo je bil rezistiv, ne?
+
+01:02:20.860 --> 01:02:22.760
+<v Nejc Žorga Dulmin>Ja, možno, čisto možno.
+
+01:02:22.760 --> 01:02:23.839
+<v Anže Tomić>Res neka taka...
+
+01:02:23.839 --> 01:02:26.133
+<v Anže Tomić>Tako da, kaj je pa sam to problem?
+
+01:02:26.133 --> 01:02:27.280
+<v Anže Tomić>To se je ampak...
+
+01:02:27.700 --> 01:02:30.933
+<v Nejc Žorga Dulmin>Ja, ampak to je vsak korak naprej smo od prej, ne.
+
+01:02:30.933 --> 01:02:31.580
+<v Nejc Žorga Dulmin>To je res.
+
+01:02:31.300 --> 01:02:37.065
+<v Mark Bizilj>Ja, čeprav, mislim, ne vem, CarPlay je bolj, pač ti preslikaš svoje appe v avto, no.
+
+01:02:37.065 --> 01:02:46.056
+<v Mark Bizilj>Tist je nekak večinski, večinska fora, meni se pa pri Google Auto varianti, mi je Google Now veliko bolj pomembna stvar, se mi zdi.
+
+01:02:46.056 --> 01:02:54.566
+<v Mark Bizilj>Kaj pač ta nek instanten dostop do pač do Google-ovih, da lahko pač voice searchaš in da videš tako nazaj, kaj si hotel, ne.
+
+01:02:54.566 --> 01:02:55.595
+<v Mark Bizilj>Ja, štekam, ja.
+
+01:02:55.595 --> 01:03:06.096
+<v Mark Bizilj>Mislim, da če ima lahko tudi montiran telefon, tja, kamo še ponavad GPS, pa ga, pa telefon sprašuješ, ne, ampak če je to direkt v avtu, je to štuk boljš.
+
+01:03:06.096 --> 01:03:10.900
+<v Mark Bizilj>Mislim, meni je ta stvar v bistvu boljša, kot pač nekje app in zadeve.
+
+01:03:11.200 --> 01:03:19.543
+<v Nejc Žorga Dulmin>Pa tudi appi so prilagojeni za ti zaslone, oziroma tudi, če se ne motim, je tudi SDK prav še za Google Auto na voljo.
+
+01:03:19.543 --> 01:03:24.820
+<v Nejc Žorga Dulmin>Tako da nisem, da se sam app preslika, mislim, da jaz lahko drugač zgleda.
+
+01:03:25.200 --> 01:03:38.182
+<v Mark Bizilj>Ampak tudi mislim, so tako, vsi Appi v avtu so pač so, so tako, kjer vidiš widgete na Yosemite-ju, v smislu, da imajo pač nek vnaprej predpisano uporabniške vmesniki in vse moreš tjeno odslačiti.
+
+01:03:38.182 --> 01:03:48.302
+<v Mark Bizilj>Pač ti nimaš pač celotne kontrole nad vmesnikom, pač imaš pač, bolje tako kot Google Now ka, imaš pač neke škatle in tjeno odmora svoj kontent vrši, ne?
+
+01:03:48.302 --> 01:03:49.700
+<v Mark Bizilj>Ampak to je v tistih.
+
+01:03:50.200 --> 01:03:54.860
+<v Nejc Žorga Dulmin>V meniju, vse, kar prideš noter v svoj app, je fullscreen.
+
+01:03:55.520 --> 01:04:02.357
+<v Mark Bizilj>Ja, ja, ja, ampak pač uporabniški, pač elementi so določeni, kakšni so, ne moreš imeti svojega custom elementov, no.
+
+01:04:02.357 --> 01:04:15.383
+<v Mark Bizilj>Kar je cool, zato, ker pa bojo vsaj veliki gumbi, ki bojo cool za, pač ta vmesnik je prilagojen za avto, ne, pač, če bi pa razvijalci šli sami delati, ne, bi, ono, a, ja, vsi, naš app se da raztegnit, tako, a, se je cool.
+
+01:04:15.383 --> 01:04:15.883
+<v Mark Bizilj>Ja.
+
+01:04:15.700 --> 01:04:19.273
+<v Anže Tomić>Ja, sam že spet, na koncu to Opel ugrajuje na eni točki.
+
+01:04:19.273 --> 01:04:19.773
+<v Anže Tomić>Ja.
+
+01:04:19.465 --> 01:04:21.124
+<v Anže Tomić>In tle bo šlo vse po gobe.
+
+01:04:21.124 --> 01:04:25.080
+<v Anže Tomić>Je pa res, da je korak naprej, to je pa res, to se pozdravlja.
+
+01:04:24.960 --> 01:04:34.291
+<v Mark Bizilj>Lej, še zmeram, mislim, ne vem kako ima oni, ampak recimo Apple je do te mere pač pritlakotil razvijalcom, da imaš lahko tudi gumbe ob strani.
+
+01:04:34.291 --> 01:04:38.300
+<v Mark Bizilj>Pa take stvari, pa dajle, pa tako naprej, da sploh ne potači.
+
+01:04:38.300 --> 01:04:40.140
+<v Mark Bizilj>Mislim, tisti šele nekravši.
+
+01:04:40.200 --> 01:04:47.860
+<v Anže Tomić>Ja, pa paš pa v ne menije, tako kot v un iDrive od BMW-ja, kajš, not, not, not, not, mal dol, not, mal dol, not.
+
+01:04:47.860 --> 01:04:55.360
+<v Nejc Žorga Dulmin>Ja, ampak, mislim, sam za avto, pa mislim, če že moš to delati med vožno, je dost bolj met knofe, ko po touch screenu iskati knofe.
+
+01:04:55.360 --> 01:05:02.178
+<v Anže Tomić>To valjda, to itak, ampak jaz, aj, že spet, ne, to car company pol ugrajujejo.
+
+01:05:02.178 --> 01:05:02.678
+<v Anže Tomić>Ja.
+
+01:05:02.200 --> 01:05:07.061
+<v Mark Bizilj>To bi jaz sred Google voice control, to bi jaz sred, ne, to se mi zdi najboljša stvar.
+
+01:05:07.061 --> 01:05:07.908
+<v Mark Bizilj>Ja, to res, ja.
+
+01:05:07.908 --> 01:05:14.860
+<v Mark Bizilj>Pač, ko njihov voice control dejansko dela, pač ni tako kot po avtu, pač njihov voice control je, pač, ja, je tako, je, ne.
+
+01:05:15.720 --> 01:05:18.960
+<v Nejc Žorga Dulmin>Ja, sej, call Bob, calling mother, ja.
+
+01:05:19.800 --> 01:05:24.540
+<v Mark Bizilj>Boli, call Bob, calling 3, 5, 7, 2, 1, 6, tiste je.
+
+01:05:25.180 --> 01:05:28.771
+<v Anže Tomić>Ja, to je, to je res, ja.
+
+01:05:28.771 --> 01:05:29.920
+<v Anže Tomić>O, lepo.
+
+01:05:30.200 --> 01:05:34.276
+<v Nejc Žorga Dulmin>Ok, lej, tle imamo še Chromebook pa Google Cardboard.
+
+01:05:34.276 --> 01:05:38.660
+<v Nejc Žorga Dulmin>Chromebook, ja, je še vedno tam, jaz ne vem kaj ne dodam.
+
+01:05:38.800 --> 01:05:50.280
+<v Anže Tomić>Ja, jaz lahko rečem, da sem zadnjič testiral, v bistvu Chromebox, ne, book, to se pravi namizni računalnik, ki je v bistvu Chromebook.
+
+01:05:50.280 --> 01:05:51.572
+<v Nejc Žorga Dulmin>A to je ala iMac?
+
+01:05:51.572 --> 01:05:52.560
+<v Nejc Žorga Dulmin>Brez zaslona.
+
+01:05:52.240 --> 01:05:53.242
+<v Anže Tomić>Ne, ne, ne.
+
+01:05:53.242 --> 01:05:56.340
+<v Anže Tomić>To je škatljca, ki je škok velika.
+
+01:05:56.100 --> 01:05:57.260
+<v Nejc Žorga Dulmin>Kaj Apple TV?
+
+01:05:57.700 --> 01:06:00.186
+<v Anže Tomić>Tako je, mogoče je malo debelej.
+
+01:06:00.186 --> 01:06:09.818
+<v Anže Tomić>Tako je narejena, ta je bila od Asusa in je narejena od Intela Next Unit of Computing, na isto foro, iste tako črno škatlce.
+
+01:06:09.818 --> 01:06:16.344
+<v Anže Tomić>In še zmeram pred rok, saj unka ima 4 giga rama, ampak klet pa reč 4 giga rama meja.
+
+01:06:16.344 --> 01:06:18.519
+<v Anže Tomić>Zdaj sem še spet, ampak res.
+
+01:06:18.519 --> 01:06:25.277
+<v Anže Tomić>Ker te Chromebooki so imeli ta problem, da so imeli 2 giga rama in so pač počas delali.
+
+01:06:25.277 --> 01:06:31.026
+<v Anže Tomić>Ta zadeva je imela pa i3-ko, 4 giga rama in je delala tako lightning fast.
+
+01:06:31.026 --> 01:06:35.220
+<v Anže Tomić>Ampak je cena pol okoli 400 evrov in je to že problem.
+
+01:06:35.220 --> 01:06:42.756
+<v Anže Tomić>Ampak če bi pa kle dal nek Core 2 Duo pa 4 giga rama, bi bil pa to lahko računalnik za marsikoga.
+
+01:06:42.756 --> 01:06:49.980
+<v Anže Tomić>Tako res, ali kot laptop ali kot namizni računalnik, za marsikoga drugega ne bi rabil želeno.
+
+01:06:51.200 --> 01:06:53.580
+<v Mark Bizilj>Kaj so presvetljivo vezani na Word?
+
+01:06:53.580 --> 01:06:55.090
+<v Anže Tomić>To je vse, kar mislim.
+
+01:06:55.090 --> 01:07:02.020
+<v Anže Tomić>Se popolnoma strinjam, ampak to, kar so zdaj začeli delati pri Googlu z doksi, kar se Worda tiče, ne?
+
+01:07:02.020 --> 01:07:03.280
+<v Nejc Žorga Dulmin>To je pa tudi vmesja.
+
+01:07:02.940 --> 01:07:04.125
+<v Mark Bizilj>To je totalno vse en.
+
+01:07:04.125 --> 01:07:05.480
+<v Mark Bizilj>Nažalost, to je totalno.
+
+01:07:05.180 --> 01:07:07.771
+<v Anže Tomić>Ne, ne, se strinjam, ker folk hoče Word.
+
+01:07:07.771 --> 01:07:16.385
+<v Anže Tomić>To mi je jasno, ampak tako, na eni točki, razumem, ti lahko to enmu daš, pa pač to ni več, to ni več sam Chrome browser, ki teče, no.
+
+01:07:16.385 --> 01:07:17.357
+<v Anže Tomić>Veš kaj mislim?
+
+01:07:17.357 --> 01:07:17.857
+<v Anže Tomić>Ja, ja.
+
+01:07:17.810 --> 01:07:19.300
+<v Anže Tomić>Dejansko je računalnik.
+
+01:07:19.200 --> 01:07:21.599
+<v Mark Bizilj>Tukaj ni Worda, to je za mene uporabno.
+
+01:07:21.599 --> 01:07:26.520
+<v Mark Bizilj>Zato ker jaz hočem ljudem pisati Word dokumenti in potem jih po mailu pošiljati.
+
+01:07:26.260 --> 01:07:35.564
+<v Anže Tomić>No, no, no, se ti pravim, Google to ve in so zdaj začeli, zdaj sploh, ko so razbili v aplikacije, Google Docs so v bistvu razbili.
+
+01:07:35.564 --> 01:07:42.220
+<v Anže Tomić>Imaš resko ikonco, ki je Doc, se odpre, zgleda tako kot Word, pa jo shranaš, jo lahko pošleš.
+
+01:07:42.220 --> 01:07:46.156
+<v Anže Tomić>Ajš, se strinjam s tabo, eni še zmeraj ne rabijo Worda.
+
+01:07:46.156 --> 01:07:46.800
+<v Anže Tomić>Ja, itak.
+
+01:07:46.700 --> 01:07:49.180
+<v Mark Bizilj>Ne, ne, vse ne, da ga rabijo, no, ben ne rabi Worda.
+
+01:07:49.180 --> 01:07:50.919
+<v Anže Tomić>Ne, ne rabi, ja, hoče Word, ja.
+
+01:07:50.919 --> 01:08:00.288
+<v Anže Tomić>Ampak tako, hočejo neče, oni se ful trudijo to čim bolj približati, da razumeš svojo varijanto, tako da bi ljudje pač pozabili, da ti zgleda čisto, kako je zgleda, ne.
+
+01:08:00.288 --> 01:08:02.420
+<v Anže Tomić>In je prs, ja, vem, ne, ne, sej, glej.
+
+01:08:02.220 --> 01:08:13.940
+<v Mark Bizilj>Še zmeram, jaz tudi zelo veliko upravljam Google Docs, ne, ampak še zmeram, da dobiš Word, docx dokument ali pa Excel dokument in ga odpreš in ti sam eksplodira brskalnik, ne, pač ne požre tizga cel.
+
+01:08:13.700 --> 01:08:19.107
+<v Anže Tomić>Vem, vem, vsej, to bo daleč največji problem, ampak tudi na tem v koncu Ibar dela.
+
+01:08:19.107 --> 01:08:27.680
+<v Anže Tomić>Jaz sem bil ful presenečen, res, tako si kaj res odprl, pa poslal, pa hitro dela, pa res tako mehne škatlice, da jo lahko skriješ.
+
+01:08:28.140 --> 01:08:30.400
+<v Mark Bizilj>Ja, pa zasrat ga ne moreš, to je tudi...
+
+01:08:30.100 --> 01:08:32.460
+<v Anže Tomić>Nič ne moreš, sej to je najbolj...
+
+01:08:32.460 --> 01:08:36.660
+<v Mark Bizilj>Če ga uničiš, ga formatiraš, pa ga še enkrat nazaj dobiš, ne, ker pa če se sinka.
+
+01:08:36.700 --> 01:08:46.380
+<v Anže Tomić>Ja, pa ne slovo formateraš, tako tam imajo neko settings, ki je tako, sedaj pa naredi ta Chromebox kot nov, tako pritisneš gumb in se restarta in je kot nov.
+
+01:08:46.380 --> 01:08:50.200
+<v Nejc Žorga Dulmin>Na gor piše, ta Chromebox bom prodal in potem se pač resetira.
+
+01:08:50.200 --> 01:08:50.700
+<v Anže Tomić>A?
+
+01:08:50.381 --> 01:08:52.280
+<v Anže Tomić>To ni dvakrat za reč.
+
+01:08:52.280 --> 01:09:16.151
+<v Anže Tomić>Ne, ampak dejansko je tako, jaz sem, zdaj, če bo jedno obstajalo že neki Acerji, Chromebooki, ki imajo 4 giga rama, ne, in tako 14-inčen zaslon in 9 ur baterije, ne, in če cena tukaj ostane tako nizka, ne, čez kakšen let bojo to zelo, zelo, zelo atraktivna opcija.
+
+01:09:16.151 --> 01:09:20.220
+<v Anže Tomić>pa za met računalnik, zelo atraktivna opcija.
+
+01:09:21.210 --> 01:09:27.030
+<v Nejc Žorga Dulmin>Sam pismo, meni se zdi, da so laptopi toliko prevladali, da bo že težko te škatljce prodajati.
+
+01:09:26.730 --> 01:09:28.921
+<v Anže Tomić>Ne, ne škatljce, govorimo o Chromebooku.
+
+01:09:28.921 --> 01:09:29.469
+<v Anže Tomić>A, ok, ok.
+
+01:09:29.469 --> 01:09:32.975
+<v Anže Tomić>Maš tako Acer, ja, 14-inčen zaslon, a veš, sam 4G RAM-a rab, ne.
+
+01:09:32.975 --> 01:09:37.303
+<v Anže Tomić>4G RAM-a imata pa zdaj mislim, da dva modela, kukor sem nazadnje spremljal, ne.
+
+01:09:37.303 --> 01:09:43.438
+<v Anže Tomić>In pol vsi te, ki pač reviewje, pišejo, vsi pravijo, ja, dej, tega, ki ima 4G RAM-a, one 2G sploh ne gledat, ne.
+
+01:09:43.438 --> 01:09:49.081
+<v Anže Tomić>Kaj se tako, veš, tebi se počasneje odpirajo, lahko imaš samo par tabov odprtih, veš, ful se pozna, ne.
+
+01:09:49.081 --> 01:09:54.723
+<v Anže Tomić>Da čim maš pa te štir giga rama je pa tako vse hitrej delal, dve stvari imaš lahko odprtih in tako, no.
+
+01:09:54.723 --> 01:09:59.708
+<v Anže Tomić>Tako da jaz sem bil prej ful anti-Chromebooki, ne, pa to, tako, res nisem bil tok napaljen.
+
+01:09:59.708 --> 01:10:01.790
+<v Anže Tomić>Zdaj zadnje cajte, pa tako, ja, maybe.
+
+01:10:02.200 --> 01:10:13.120
+<v Nejc Žorga Dulmin>Ja, mislim, za me bi bilo res ono, če hočem najbolj poceni laptop, ki ni res glih crap in da nisem vezal na neke appe, ker, a veš...
+
+01:10:14.180 --> 01:10:18.039
+<v Anže Tomić>Ja, veš, kaj je men večji problem, ka Word, ne?
+
+01:10:18.039 --> 01:10:18.860
+<v Anže Tomić>Skype, ne?
+
+01:10:18.800 --> 01:10:20.180
+<v Nejc Žorga Dulmin>Ja, recimo.
+
+01:10:20.200 --> 01:10:21.239
+<v Anže Tomić>Skype-a ni, ne?
+
+01:10:21.239 --> 01:10:24.981
+<v Anže Tomić>A veš, vse Google Hangouts, tudi vse lepo in prav, ne?
+
+01:10:24.981 --> 01:10:27.060
+<v Anže Tomić>Ampak moj bog, Skype-a ni, ne?
+
+01:10:27.060 --> 01:10:29.485
+<v Anže Tomić>In kaj je zadeva kar škatljiva, ne?
+
+01:10:29.485 --> 01:10:34.751
+<v Anže Tomić>Je pa res, da veš, je pa tukaj takoj kontraargument, ki imamo vsi Gmail, ne?
+
+01:10:34.751 --> 01:10:36.552
+<v Anže Tomić>Tako da, pač, odvisno, ne?
+
+01:10:36.552 --> 01:10:38.839
+<v Anže Tomić>Odvisno, kam padeš, v bistvu, no.
+
+01:10:38.839 --> 01:10:40.640
+<v Anže Tomić>Ampak za podcastat ni, no.
+
+01:10:40.640 --> 01:10:44.260
+<v Mark Bizilj>Ja, sej, kako boš potem, sej, tudi če dobiš Skype, kako boš potem to posnel.
+
+01:10:44.700 --> 01:10:48.840
+<v Anže Tomić>Saj to, ne, za nas, lej, mi smo mutanti, mi ne štejemo.
+
+01:10:48.840 --> 01:10:50.860
+<v Mark Bizilj>Ja, ne, ne, sem s čem boš to posnel, Nejc.
+
+01:10:52.180 --> 01:10:54.761
+<v Nejc Žorga Dulmin>Mislim, kako misliš, a ja, ja, ne vem, ne vem.
+
+01:10:54.761 --> 01:10:58.520
+<v Nejc Žorga Dulmin>Vsema, da bi Skype imel plug-ine, ki ne bojo delali na Chromebooku.
+
+01:10:59.080 --> 01:11:03.997
+<v Anže Tomić>Je, ne, ekstra snemalko, ekstra snemalko in ga taskaš, maš zraven.
+
+01:11:03.997 --> 01:11:08.840
+<v Anže Tomić>Sko da, ja, ne, lej, ja, mi smo mutanti, mi ne štejemo, se pravi.
+
+01:11:08.840 --> 01:11:11.600
+<v Nejc Žorga Dulmin>Saj mi pa, mi pa vort ljudi, a ne.
+
+01:11:12.160 --> 01:11:13.420
+<v Anže Tomić>Ja, se to je.
+
+01:11:35.250 --> 01:11:48.408
+<v Nejc Žorga Dulmin>In pa ta Cardboard, ki ga je Sundar samo je omenil, da je to samo neka fajn stvar, kar so je naredili njihovi zaposleni v tistih 20%, ki imajo časa ekstra za svoje stvari.
+
+01:11:48.408 --> 01:11:50.101
+<v Nejc Žorga Dulmin>In nič več ni povedal.
+
+01:11:50.101 --> 01:11:52.102
+<v Nejc Žorga Dulmin>In meni tako, kaj je zato?
+
+01:11:52.102 --> 01:11:54.564
+<v Nejc Žorga Dulmin>In potem YouTube-am, YouTube-am.
+
+01:11:54.564 --> 01:12:11.570
+<v Nejc Žorga Dulmin>A, in je očitno ena zelo zanimiva stvar, kako lahko ti za, ne vem, 10-20 dolarjev narediš eno škatljico iz kartona, daš noter svoj telefon in v bistvu prideš do tistega VR, te navidezne resničnosti za zelo pocen cash, ne?
+
+01:12:11.800 --> 01:12:12.580
+<v Anže Tomić>Ja.
+
+01:12:13.200 --> 01:12:30.461
+<v Nejc Žorga Dulmin>In tam so potem neke demoti oziroma zdaj v Google Play Store-u imaš potem tudi že na voljo mislim da je prav kategorija VR aplikacije, no nisem zihar je kategorija, ampak imaš že blog poste, kjer imaš ti napisane kjer je aplikacija, lahko sprobaš na ta način.
+
+01:12:30.461 --> 01:12:33.060
+<v Nejc Žorga Dulmin>In ja, the best, ful bi rad probal, no.
+
+01:12:33.320 --> 01:12:37.553
+<v Anže Tomić>Ja, to je zelo taka, taka Google stvar je to.
+
+01:12:37.553 --> 01:12:38.212
+<v Anže Tomić>Ja, ja.
+
+01:12:38.212 --> 01:12:40.940
+<v Anže Tomić>To nobena druga firma naredi.
+
+01:12:40.700 --> 01:12:49.240
+<v Nejc Žorga Dulmin>Prav, in to moram reči, da se mi je zdaj ful simpatično, in pač tega, ne vem, tega tazga nimaš pri Applu.
+
+01:12:49.640 --> 01:12:53.640
+<v Anže Tomić>Ja, ni, teh crazy batshit ideas, tega res ne.
+
+01:12:53.640 --> 01:13:03.360
+<v Nejc Žorga Dulmin>Ja, pa tudi ne crazy, pa taka, veš, dajmo približati VR na nek simple način množicam, in zelo zlušten.
+
+01:13:03.700 --> 01:13:14.828
+<v Mark Bizilj>Ja, mislim, pač to je, mislim se, pač zasloni preveč lagajo, da bi bilo za dejanski VR to v redu, ne, ampak tako za se pet minut špilati je pa kul.
+
+01:13:14.828 --> 01:13:20.960
+<v Mark Bizilj>Če bi pa pač kdo to porabil več kot pol ure, mu bi pa najverjetneje slabo ratalo.
+
+01:13:20.680 --> 01:13:23.780
+<v Nejc Žorga Dulmin>Ampak zaslon, okej, to je čisto odvisno, kjer telefon imaš.
+
+01:13:23.700 --> 01:13:29.076
+<v Mark Bizilj>Ja, mislim, vse dela sam z enim telefonom, sam z nej, kaj se vsi dela, kakor vem.
+
+01:13:29.076 --> 01:13:31.399
+<v Mark Bizilj>Ali pa mogoče s petim, šestim, jno.
+
+01:13:31.399 --> 01:13:35.448
+<v Mark Bizilj>Mislim, za dober VR rabiš 60 slik na sekundo z ful malo laga.
+
+01:13:35.448 --> 01:13:40.160
+<v Mark Bizilj>Zdaj, ker ljudje smo pač navajeni, da na svetu okoli nas nima laga, ne.
+
+01:13:40.960 --> 01:13:42.440
+<v Nejc Žorga Dulmin>Razen, ker imaš alkohol.
+
+01:13:42.700 --> 01:13:44.852
+<v Mark Bizilj>Ja, no, dobro, pa te krat, ja.
+
+01:13:44.852 --> 01:13:51.952
+<v Mark Bizilj>In pač, če nekaj te pokrije celo vidno polje, potem je to ful, pač si ful bolj občutljiv na to, ne?
+
+01:13:51.952 --> 01:13:52.813
+<v Mark Bizilj>Ja, itak je.
+
+01:13:52.813 --> 01:13:59.339
+<v Mark Bizilj>To, tist, ker v meni zakon, zakaj sem to dodovno trebil, en mali mini detalj, ki mi je bil.
+
+01:13:59.339 --> 01:14:01.347
+<v Mark Bizilj>To je to, ki je iznajdljivo.
+
+01:14:01.347 --> 01:14:12.822
+<v Mark Bizilj>A veš, to je ta stvar, sestaviš skupaj vse enko iz papirja, ka sestaviš skupaj, odmanj nekaj leče, daš pred glavo, vidiš čez, pač kako se koli prej, pač VR, ne?
+
+01:14:12.822 --> 01:14:15.261
+<v Mark Bizilj>Mislim, da ti je on gumb všeč, ne?
+
+01:14:15.261 --> 01:14:16.910
+<v Mark Bizilj>On gumb mi je všeč, ja.
+
+01:14:16.910 --> 01:14:18.560
+<v Mark Bizilj>Veš, kako on gumb dela?
+
+01:14:18.710 --> 01:14:26.130
+<v Nejc Žorga Dulmin>Mislim, da je samo magnet, ki je na vrhu in ki ti dol potegneš, pač magnet nazaj privleče tist gumb.
+
+01:14:26.200 --> 01:14:36.753
+<v Mark Bizilj>Ja, mislim pač magnet je na liman gor in na magnetu je matica in ti samo to matico gor pa dol potegneš, gor pa dol iz magneta, ne?
+
+01:14:36.753 --> 01:14:37.321
+<v Mark Bizilj>Ja, ja.
+
+01:14:37.321 --> 01:14:39.918
+<v Mark Bizilj>Ampak nič se ne dotika telefona.
+
+01:14:39.918 --> 01:14:40.418
+<v Mark Bizilj>Ja.
+
+01:14:40.162 --> 01:14:42.110
+<v Mark Bizilj>Telefon pač ima prožgan.
+
+01:14:42.110 --> 01:14:43.246
+<v Mark Bizilj>Akcelerometer?
+
+01:14:43.246 --> 01:14:44.464
+<v Mark Bizilj>Ne, kompas, ne?
+
+01:14:44.464 --> 01:14:53.880
+<v Mark Bizilj>In čuti, ko ti prestavljaš, ko ti matico spelješ po magnetnem polju, čuti, da se magnetno polje spremeni okoli tebe.
+
+01:14:53.880 --> 01:14:56.640
+<v Mark Bizilj>In to pa je to pa je gumb aktivir.
+
+01:14:56.350 --> 01:14:58.239
+<v Nejc Žorga Dulmin>Ja, ja, je ključ za to.
+
+01:14:58.239 --> 01:14:58.739
+<v Nejc Žorga Dulmin>To je
+
+01:14:59.690 --> 01:15:03.070
+<v Mark Bizilj>bil tak zakon, pač mali detaljček.
+
+01:15:02.200 --> 01:15:03.690
+<v Nejc Žorga Dulmin>Super, ej, the best.
+
+01:15:03.690 --> 01:15:11.590
+<v Nejc Žorga Dulmin>Ja, kar, tuj z akcelerometr bi bil preveč nenatančen, bi bilo kakšne druge nenamerne gibe bi lahko zaznal.
+
+01:15:11.590 --> 01:15:12.261
+<v Nejc Žorga Dulmin>Ja, lepa.
+
+01:15:12.261 --> 01:15:12.931
+<v Nejc Žorga Dulmin>Da, best.
+
+01:15:12.931 --> 01:15:14.720
+<v Nejc Žorga Dulmin>No, ta je super rešitev.
+
+01:15:14.720 --> 01:15:19.629
+<v Mark Bizilj>To so, to bi lahko modno naredil pač ful pocen remote shutter za fotoparate.
+
+01:15:19.629 --> 01:15:22.600
+<v Mark Bizilj>Kaj vse kar rabiš, en magnet pa en kos železa.
+
+01:15:26.440 --> 01:15:27.160
+<v Nejc Žorga Dulmin>Lepa.
+
+01:15:27.300 --> 01:15:29.400
+<v Anže Tomić>Zdaj sem še prav gledat, ja, vidim, ja.
+
+01:15:29.200 --> 01:15:31.767
+<v Nejc Žorga Dulmin>Dol potegneš in gor skoči in ...
+
+01:15:31.767 --> 01:15:32.809
+<v Nejc Žorga Dulmin>Ha, ful hudo.
+
+01:15:32.809 --> 01:15:33.531
+<v Nejc Žorga Dulmin>The best.
+
+01:15:33.531 --> 01:15:36.980
+<v Nejc Žorga Dulmin>To pa nisem vedel, da s kompasom, da super.
+
+01:15:37.280 --> 01:15:40.180
+<v Anže Tomić>To je res dobra fora, lepo.
+
+01:15:40.640 --> 01:15:42.611
+<v Nejc Žorga Dulmin>In on that bombshell ...
+
+01:15:42.611 --> 01:15:44.501
+<v Nejc Žorga Dulmin>Ej, hvala Mark in Anže.
+
+01:15:44.501 --> 01:15:49.840
+<v Nejc Žorga Dulmin>Anže, povedaj nam, kje te lahko najdemo za tiste tri, ki ne vejo.
+
+01:15:50.200 --> 01:15:50.787
+<v Anže Tomić>Ja, ja.
+
+01:15:50.787 --> 01:16:01.346
+<v Anže Tomić>Jaz sem na Twitterju Afna on ZT, drugač pa aparatus.si, dva P-ja, kjer so vse možne oddaje, ki jih jaz delam in ostali delajo.
+
+01:16:01.346 --> 01:16:03.860
+<v Anže Tomić>Zdaj mislim, da je osem oddaj.
+
+01:16:03.580 --> 01:16:10.740
+<v Nejc Žorga Dulmin>E to se ti hote rečem že, da zdaj, zdaj, kaj imaš tako mrež, imaš feeling, da so Bitni pogovori ful tak indie podcast.
+
+01:16:11.200 --> 01:16:12.682
+<v Anže Tomić>Ja, vi ste fajni.
+
+01:16:12.682 --> 01:16:13.642
+<v Anže Tomić>Ja, ja, to.
+
+01:16:13.642 --> 01:16:14.688
+<v Anže Tomić>Ja, sam res.
+
+01:16:14.688 --> 01:16:22.100
+<v Anže Tomić>O, vau, ja, sej so ne vem, da je toliko velika zadeva rata, ampak je, pa je kar fajn.
+
+01:16:23.580 --> 01:16:27.600
+<v Nejc Žorga Dulmin>Dobro, hvala in Mark, pa povej še nam, kje te najdemo.
+
+01:16:28.200 --> 01:17:16.446
+<v Mark Bizilj>Tako kot po navadi Bizmar na Twitterju, vas marim, še iskalno škatlo napišete Bizmar, Google-o rečete Bizmar, oziroma to verjetno ne bo delalo, ampak če rečete Mark Bizilj, bo pa mogoče najdolj.
+
+01:17:16.446 --> 01:17:27.140
+<v Mark Bizilj>BIZMAR BIZMAR BIZMAR Pridem, da nič morete.
+
+01:17:27.120 --> 01:17:29.216
+<v Nejc Žorga Dulmin>Ja, of course, Bismarck, itak.
+
+01:17:29.216 --> 01:17:31.033
+<v Nejc Žorga Dulmin>BIZMAR BIZMAR BIZMAR Lepa.
+
+01:17:31.033 --> 01:17:32.640
+<v Nejc Žorga Dulmin>Dej reč bitni pogovori.
+
+01:17:32.500 --> 01:17:39.927
+<v Mark Bizilj>BIZMAR BIZMAR BIZMAR BIZMAR Bitni pogovori.
+
+01:17:39.927 --> 01:17:43.209
+<v Mark Bizilj>Te prijare ne vele.
+
+01:17:43.209 --> 01:17:45.800
+<v Mark Bizilj>Bitni pogovori.
+
+01:17:47.700 --> 01:17:50.500
+<v Anže Tomić>načinom.
+
+01:17:49.680 --> 01:17:50.900
+<v Mark Bizilj>Če bi ne imel na slovenščine.

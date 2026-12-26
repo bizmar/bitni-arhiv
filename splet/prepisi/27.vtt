@@ -1,0 +1,1296 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:07.360 --> 00:00:25.876
+<v Nejc Žorga Dulmin>Markdown je sistem za preprosto pisanje in branje neoblikovanih besedil, ki se jih lahko kasneje prevede v HTML.
+
+00:00:25.876 --> 00:00:29.182
+<v Nejc Žorga Dulmin>Tako, konc podcasta.
+
+00:00:29.182 --> 00:00:33.977
+<v Nejc Žorga Dulmin>Lepo se mejte in lep pozdrav.
+
+00:00:33.977 --> 00:00:34.638
+<v Nejc Žorga Dulmin>Deo.
+
+00:00:34.638 --> 00:01:01.420
+<v Nejc Žorga Dulmin>In ga že tam pravzaprav s temi preddoločenimi znaki označil in na ta način oblikoval in kasneje poslal na blog in se je tole poprevedl v neko oblikovano besedilo.
+
+00:01:16.170 --> 00:01:19.170
+<v Nejc Žorga Dulmin>In Alja, tega uporabljaš kot jaz vem.
+
+00:01:19.700 --> 00:01:20.392
+<v Alja Isaković>Tako je.
+
+00:01:20.392 --> 00:01:25.149
+<v Alja Isaković>Verjetno se vidi v mojem blogu, kako je Markdown super.
+
+00:01:25.149 --> 00:01:31.117
+<v Alja Isaković>V bistvu, zdaj že kar nekaj časa vse, kar pišem, nastaja v Markdownu.
+
+00:01:31.117 --> 00:01:53.000
+<v Alja Isaković>Ponavadi uporabljam večinoma Mac program iA Writer in potem pač, ko napišem besedilo, gre to v bodi, se skopiram v kakšen WordPress, v moj blog uporabljam kar direkt Markdown, ampak glavno vse se nekako začne pri raznih aplikacijah, ki podpira Markdown.
+
+00:01:53.200 --> 00:02:10.867
+<v Nejc Žorga Dulmin>Jaz bi za začetek, da bi še malo primerov povedal, kako recimo napišeš nek besedil, ki ima eno besedo napisano krepko, potem je recimo en link, potem imamo nek naslov H1, potem imamo H2.
+
+00:02:10.867 --> 00:02:15.806
+<v Nejc Žorga Dulmin>To so ta naslov, naslov ena, naslov dva pri pisanju.
+
+00:02:15.806 --> 00:02:21.600
+<v Nejc Žorga Dulmin>Tako da recimo te ta osnovna krepko, ležeče, kako napišeš to?
+
+00:02:21.700 --> 00:02:44.600
+<v Alja Isaković>Ja, v bistvu Markdown je tako preprost, da pač, ko ga razlagam, je tako se zdi, da je to vse, ker je v bistvu pišeš besedilo, kar rabiš naslov, pa rabiš spredaj lojtro, to je naslov prvega nivoja, kar rabiš naslov drugega nivoja, napišeš dve lojtri in tako naprej, kar rabiš bulete, kako se je to reče v lepi slovenščini.
+
+00:02:44.480 --> 00:02:46.240
+<v Nejc Žorga Dulmin>Pač označevanje.
+
+00:02:46.700 --> 00:03:02.217
+<v Alja Isaković>Bulete, glavno, ko rabiš bulete, narediš enostavno minus ali pa zvezdico pred vsako vrstico, tako da bistvo res krepko, če želiš krepko, daš dve zvezdice okol besedila.
+
+00:03:02.217 --> 00:03:04.987
+<v Alja Isaković>Če poševno, kako je že italic.
+
+00:03:04.987 --> 00:03:05.634
+<v Alja Isaković>Ležeče.
+
+00:03:05.634 --> 00:03:07.574
+<v Alja Isaković>Ležeče, tako, ležeče.
+
+00:03:07.574 --> 00:03:09.606
+<v Alja Isaković>Daš samo eno zvezdico.
+
+00:03:09.606 --> 00:03:28.355
+<v Alja Isaković>Mogoče recimo samo za povezave malo bolj nenavadna sintaksa, ker je v bistvu to, kar želiš, da se izpiše kot besedilo, daš v oglate oklepaje, potem pa čisto zraven daš v navadne oklepaje še URL povezavo.
+
+00:03:28.355 --> 00:03:29.463
+<v Alja Isaković>In bistvo...
+
+00:03:29.463 --> 00:03:31.957
+<v Alja Isaković>To je skoraj to, nikaj več.
+
+00:03:31.957 --> 00:03:48.120
+<v Alja Isaković>Sicer obstajajo potem nadgradnje, Markdowna na MultiMarkdown, ampak za osnova je v bistvu predvsem to, odpreš priljubljeni program, magar beleško ali karkoli in začneš pisati.
+
+00:03:48.220 --> 00:03:50.780
+<v Nejc Žorga Dulmin>A Mark, kako ga pa ti uporabljaš?
+
+00:03:50.700 --> 00:03:51.200
+<v Mark Bizilj>Ja, vse.
+
+00:03:51.167 --> 00:03:51.667
+<v Mark Bizilj>Vse.
+
+00:03:51.400 --> 00:03:57.641
+<v Mark Bizilj>Mislim, jaz si tukaj, pač stvari so, dela kjerkoli, ker lahko napišeš tekst, zato ker je pač sam tekst, ne.
+
+00:03:57.641 --> 00:04:01.840
+<v Mark Bizilj>Lahko tudi v Wordu delaš, Markdown, ne vem, zakaj bi hotel, ampak lahko.
+
+00:04:02.540 --> 00:04:03.740
+<v Nejc Žorga Dulmin>Tako je, ja.
+
+00:04:04.640 --> 00:04:07.479
+<v Mark Bizilj>Pač, in to je ena stvar, ki je super.
+
+00:04:07.479 --> 00:04:10.164
+<v Mark Bizilj>Lahko daš tudi slike noter, recimo.
+
+00:04:10.164 --> 00:04:16.609
+<v Mark Bizilj>V osnovi se mi zdi, da so samo sredinsko poravnane, ne morem, ne vem, oznak od spod.
+
+00:04:16.609 --> 00:04:18.144
+<v Mark Bizilj>Ja, isto z opisanje.
+
+00:04:18.144 --> 00:04:33.489
+<v Mark Bizilj>Do tega sem prišel, ko sem delal diplomsko nalogo za šolo, ker sem skoraj en mesec štimil perfektno oblikovanje, kako bo se to zgledalo na drugo, tretji, štrtu in potem sem enkrat dognal, da pač, ono.
+
+00:04:33.489 --> 00:04:48.067
+<v Mark Bizilj>Če imam jaz možnosti gumbov, ki jih lahko spremenjam, barv, ki jih lahko delam, delam vse drugo, razen dejansko pišem, sem potem najdu lih ta iA Writer, ki je pač okno s tekstom in to je to.
+
+00:04:48.067 --> 00:05:09.320
+<v Mark Bizilj>In sem potem začel v njem pisati in potem, ko sem rabil oznake, vrstice, naslove itd., sem ugotovil, da se da to z njihov sintakso delati in potem sem ugotovil, da to v bistvu vedel tega Markdown in potem sem šel naprej in nekak nek način ugotovil in zdaj isto poravnem za vse.
+
+00:05:09.150 --> 00:05:13.250
+<v Nejc Žorga Dulmin>Za vse je to tako, tudi če pišeš čist nekaj.
+
+00:05:12.700 --> 00:05:32.520
+<v Mark Bizilj>Ja, mislim, ker je že čisto instinktivno, ker pa čisto, ko se dejamo beležke v nvALT, mislim, v Notation Velocity, ki so isto samo iz teksta in pa če rabim, ne vem, mislim, ker vse tudi te stvari, recimo, če rabiš si narediti listo, a mislim, ena, dva, tri.
+
+00:05:32.520 --> 00:05:35.297
+<v Mark Bizilj>Je, točno tako kot bi si jo zapisal.
+
+00:05:35.297 --> 00:05:37.379
+<v Mark Bizilj>Ena nula, presledek, tekst.
+
+00:05:37.379 --> 00:05:39.461
+<v Mark Bizilj>Dva nula, presledek, tekst.
+
+00:05:39.461 --> 00:05:41.544
+<v Mark Bizilj>Tri nula, presledek, tekst.
+
+00:05:41.544 --> 00:05:44.320
+<v Mark Bizilj>Pač tako kot bi si jo zares napisal.
+
+00:05:44.290 --> 00:05:46.350
+<v Nejc Žorga Dulmin>A si rekel, ena nula?
+
+00:05:46.200 --> 00:05:47.695
+<v Mark Bizilj>Ja, ena nula, prav.
+
+00:05:47.695 --> 00:05:48.403
+<v Mark Bizilj>Ena pika.
+
+00:05:48.403 --> 00:05:51.628
+<v Mark Bizilj>Torej, ja, find and replace nula za pika.
+
+00:05:51.628 --> 00:05:54.932
+<v Mark Bizilj>Ne vem, kaj mi je zdaj ni jasno, ampak ja.
+
+00:05:54.932 --> 00:06:00.202
+<v Mark Bizilj>Gledam predsto in si tako napišeš tekst in potem imaš, to je že to.
+
+00:06:00.202 --> 00:06:03.899
+<v Mark Bizilj>Ni treba neč označevati, to je zdaj ne vem kaj.
+
+00:06:03.899 --> 00:06:10.035
+<v Mark Bizilj>Sicer res je, da nimaš, da lahko pritisneš enter, pa ti bolj kar da naslednjo.
+
+00:06:10.035 --> 00:06:12.080
+<v Mark Bizilj>Jo moraš na roke napisati.
+
+00:06:12.200 --> 00:06:16.829
+<v Nejc Žorga Dulmin>Ampak kokrat se zgodi v Wordu, da ti Word...
+
+00:06:16.829 --> 00:06:31.345
+<v Nejc Žorga Dulmin>Meni se zdel, ker jaz ga tako nekako sem v fazi nekaj tog spoznavanja, ampak bolj uporabe, da bi se ga res posod navadil tako uporabljati.
+
+00:06:31.345 --> 00:06:47.335
+<v Nejc Žorga Dulmin>Ampak tista stvar, ki se mi zdi res ful praktična, je res to, če bi pisl na iPadu ali pa tudi na iPhoneu nek daljši tekst, ki bi ga rad objavil kasneje.
+
+00:06:47.335 --> 00:06:57.118
+<v Nejc Žorga Dulmin>Na iPadu bi mogoče še šlo s temi gumbi, pa označevanje, pa bold, pa krepko, pa ležeče, pa to.
+
+00:06:57.118 --> 00:07:01.325
+<v Nejc Žorga Dulmin>Ampak to bi bilo najfavnje bolečina, ne.
+
+00:07:01.325 --> 00:07:13.738
+<v Nejc Žorga Dulmin>S tem pa samo hitra zvezdica tle, minus tam, pa imaš narejeno, oblikovano zadevo, tako, s čist preprostim tekstom, ne.
+
+00:07:13.738 --> 00:07:25.204
+<v Nejc Žorga Dulmin>Čeprav mislim, da iA Writer ima neke fore za, ima še bližnjico za zvezdice pa to, a ne, na vrh, na tipkovnci.
+
+00:07:25.204 --> 00:07:25.704
+<v Nejc Žorga Dulmin>Ja.
+
+00:07:25.204 --> 00:07:26.623
+<v Alja Isaković>Ne čisto za vse.
+
+00:07:26.623 --> 00:07:35.695
+<v Alja Isaković>Meni sicer kaj mi tudi manjka pri iA Writer, tako da nisem še našla svoje priljubljene iOS aplikacije.
+
+00:07:35.695 --> 00:07:47.080
+<v Alja Isaković>Zato sicer ponavadi, ali začnem recimo v Drafts, ker ima tudi tist plain text, pa potem skopiram kam drugam, pa potem iA Writer.
+
+00:08:14.560 --> 00:08:18.397
+<v Nejc Žorga Dulmin>Vse ta varijanta z Dropboxem mi je zelo zanimiva.
+
+00:08:18.397 --> 00:08:33.591
+<v Nejc Žorga Dulmin>Recimo, nočeš Evernote uporabljati, uporabljaš eno mapa v Dropboxu, notražiš po same tekst datoteke in potem ono mapa povežeš s temi appi za plain text, torej za pisanje neoblikovanega besedila.
+
+00:08:33.591 --> 00:08:44.320
+<v Nejc Žorga Dulmin>Maš perfekt sistem z oblikovanjem besedilov na rkovajih, pa posinkan, pa posod, pa si lahko na Mac in na PC, boš v tekstfajl lahko odprl.
+
+00:08:44.200 --> 00:08:48.043
+<v Alja Isaković>Ja, kar jaz se, v bistvu ravno to je moja izkušnja.
+
+00:08:48.043 --> 00:09:00.931
+<v Alja Isaković>Jaz sem v bistvu v iA Writer zbežala iz Evernota, ker se mi je začelo dogajati, da sem enostavno Evernote na Macu ni sinkal in pa sem bila recimo premium uporabnik in vse.
+
+00:09:00.931 --> 00:09:09.974
+<v Alja Isaković>In sem potem ena dvakrat pisala na support in je bilo vsakeč, ja, nekje en error je, treba reinstalirati aplikacijo, ne.
+
+00:09:09.974 --> 00:09:30.247
+<v Alja Isaković>Ko se ti enkrat to zgodi, ok, če se ti čez pol leta spet tisto zgodi, pa pač se zanašaš na to, da bojo te datoteke tam, je že problem, sploh, ker sem se pač za službene namene to zanašala pred sestanki in sem takrat iskala alternativu in enostavno sem odkrila Markdown.
+
+00:09:30.247 --> 00:09:37.180
+<v Alja Isaković>iA Writer, Dropbox oziroma iCloud in stvari delejo, tako da zelo zadovoljno se to rešitvijo.
+
+00:09:37.380 --> 00:09:42.760
+<v Nejc Žorga Dulmin>Mark, ti imaš pa isto, samo da na iOS-u pa SimpleNote uporabeš, če se prav spomnim.
+
+00:09:42.700 --> 00:09:58.876
+<v Mark Bizilj>Ja, mislim tudi na SimpleNote preko nvALT-a, ki se oba sinhronizirata, pač evo, lihkar sem prv, mojih ne vem, 160 belešk, v katerim so vmes tudi zelo dolge zadeve, je vse skup veliko 990, mislim 909 kilobajtov.
+
+00:09:58.876 --> 00:10:03.960
+<v Mark Bizilj>In če bi bilo to v Word dokumenti, bi bilo to, ne vem, veliko več.
+
+00:10:04.200 --> 00:10:13.785
+<v Alja Isaković>Ja, pa fino je, ker se v bistvu te programi vsi lepo povezujo, ne, ker meni se zdi, tudi Mark, ne, zdaj oba uporabljava več programov.
+
+00:10:13.785 --> 00:10:22.656
+<v Alja Isaković>nvALT meni je tudi super, recimo, za te hitre beležke, ker pač sploh ti ni treba razmišljati ne o imenu, kje boš to shranil.
+
+00:10:22.656 --> 00:10:48.980
+<v Alja Isaković>Nač, potem recimo za malo daljše pisanega mi jaz so iA Writer, imam posebno skripto, ki mi potem recimo v Marked pošle, ki je super recimo za preview, pa različne, imaš lahko CSS-e, kako na koncu zgleda dokument, pa ga lahko v PDF eksportaš, tako da ravno to je, pa recimo na iOS-u imaš potem čisto eno drugo aplikacijo, pa če imaš povezano z Dropboxem, to vse odpira.
+
+00:10:49.200 --> 00:10:55.854
+<v Mark Bizilj>Ja, vse je lih to, ker so tekst datoteki, vse bere, vse piše, vse delajo.
+
+00:10:55.854 --> 00:11:16.365
+<v Mark Bizilj>Moje sistem je tako, da imam vse datoteki v nvALT-u in potem, če je nekaj daljšega, odprem potem v iWriterju, pač kot to, oziroma, če rabim videti pa eksportirati za nekomu poslati ali pa sprintati, pa potem odprem v Markedu.
+
+00:11:16.365 --> 00:11:29.400
+<v Mark Bizilj>Če bi razložil Marked, je to aplikacija za delanje s temi formati, da ti konvertira v HTML ali PDF, da lahko sprintaš in lahko daš oblikovanje.
+
+00:11:29.400 --> 00:11:42.800
+<v Mark Bizilj>Verzijo, ki je pač črtice pa te zadeve, dejansko spremiš, da so poglavja, je veliko malo, je ta prav font itd pač spremiš nekaj ta prav oblikovano.
+
+00:11:43.200 --> 00:11:50.100
+<v Nejc Žorga Dulmin>Dej še, ti si rekel, da imaš tico stvari v Dropboxu, ampak prej si pa tudi rekel, da jih imaš v nvALT, zdaj pa kaj to pomeni?
+
+00:11:50.200 --> 00:11:51.357
+<v Mark Bizilj>V bistvu tako je.
+
+00:11:51.357 --> 00:11:58.163
+<v Mark Bizilj>nvALT se sinhronizira z SimpleNote, potem SimpleNote ima možnost, da se še sinhronizira z Dropboxom.
+
+00:11:58.163 --> 00:12:05.309
+<v Mark Bizilj>Tako da je malo dvojno, ampak pač nekatere aplikacije imajo rajš Dropbox, nekatere imajo rajš SimpleNote.
+
+00:12:05.309 --> 00:12:10.753
+<v Mark Bizilj>Mislim, v bistvu slovenskih imam malih, imajo rajš SimpleNote, razni SimpleNote.
+
+00:12:10.753 --> 00:12:16.811
+<v Mark Bizilj>In zato imam pač dvojno, ampak se se ni, pač so dve kopije, tako da je v bistvu še boljš.
+
+00:12:16.811 --> 00:12:18.580
+<v Mark Bizilj>Ampak nimam pa konfliktov.
+
+00:12:18.200 --> 00:12:20.340
+<v Nejc Žorga Dulmin>In nvALT je Mac App.
+
+00:12:21.000 --> 00:12:23.840
+<v Mark Bizilj>Ja, ampak, ja.
+
+00:12:23.580 --> 00:12:24.080
+<v Nejc Žorga Dulmin>Ok.
+
+00:12:23.927 --> 00:12:27.517
+<v Nejc Žorga Dulmin>Aha, ByWord imamo tudi napisan.
+
+00:12:27.517 --> 00:12:30.180
+<v Nejc Žorga Dulmin>To pa tudi Mac App, ne?
+
+00:12:30.200 --> 00:12:31.945
+<v Alja Isaković>Zelo velike Mac App-e.
+
+00:12:31.945 --> 00:12:39.877
+<v Alja Isaković>Pred kratkim sem se tudi nabavila eno super markdown knjigo, ki je v bistvu prav za iBooks narejena.
+
+00:12:39.877 --> 00:12:49.633
+<v Alja Isaković>Poglavje je Mac Apps, kar je tako dolgo, razlaga različne app-e, screencast-e, poglavje je iOS, potem je poglavje je za PC.
+
+00:12:49.633 --> 00:12:53.441
+<v Alja Isaković>Mislim, da je samo ena aplikacija predstavljena.
+
+00:12:53.441 --> 00:12:55.027
+<v Alja Isaković>Ampak to svi da, ja.
+
+00:12:55.027 --> 00:13:04.863
+<v Alja Isaković>Ampak je, tle smo malo pač, seveda nismo čisto objektivni, ne, Gruber tudi velik Apple fan, tako da smo vsi malo biased, ne.
+
+00:13:04.863 --> 00:13:06.052
+<v Alja Isaković>Oziroma najmal.
+
+00:13:06.052 --> 00:13:22.630
+<v Alja Isaković>Ampak to ne pomeni, da pač, če imate Windowsa, da se ne da Markdown uporabljati, pač beležka bo tudi čisto v redu delala ali pa razna recimo programerska orodja, ne, ki se itak za kodo se da tudi modificirati.
+
+00:13:22.630 --> 00:13:24.217
+<v Alja Isaković>Tako da to ni ovira.
+
+00:13:24.217 --> 00:13:29.531
+<v Alja Isaković>Oziroma na spletu je tudi veliko orodje, ne, ki podpirajo Markdown.
+
+00:13:29.531 --> 00:13:35.480
+<v Alja Isaković>Od tega, da imamo plugin za WordPress, GitHub seveda podpira Markdown in...
+
+00:13:41.790 --> 00:13:43.536
+<v Nejc Žorga Dulmin>Aha, Squarespace, možda.
+
+00:13:43.536 --> 00:13:45.064
+<v Nejc Žorga Dulmin>Squarespace ima tudi.
+
+00:13:45.064 --> 00:13:48.410
+<v Nejc Žorga Dulmin>Verjetno lahko preklapaš tam, a hočeš WYSIWYG.
+
+00:13:47.850 --> 00:13:51.750
+<v Mark Bizilj>Če želiš WYSIWYG ali pa Markdown ali pa teksta.
+
+00:13:51.750 --> 00:13:58.239
+<v Alja Isaković>Tumblr tudi podpira, menda, na svetu.
+
+00:13:58.239 --> 00:14:08.585
+<v Alja Isaković>Sam tistega uporabljaš, tako da to mi je bila glavna ovira.
+
+00:14:08.585 --> 00:14:27.701
+<v Alja Isaković>Drugače pa tudi super aplikacija, seveda pač lahko povežeš z nvALT-om, potem pošilaš v Marked in tako naprej.
+
+00:14:27.701 --> 00:14:41.730
+<v Alja Isaković>Tako v ByWord kot iA Writer imate tudi iOS različico, tako da se fino povezujem.
+
+00:14:41.530 --> 00:14:44.890
+<v Nejc Žorga Dulmin>Samo če sem te prav razumel, a je ByWord za Windows?
+
+00:14:45.070 --> 00:14:46.370
+<v Alja Isaković>Ne, za mek.
+
+00:14:46.700 --> 00:14:47.440
+<v Nejc Žorga Dulmin>Ok.
+
+00:14:51.200 --> 00:15:17.800
+<v Alja Isaković>Scrivener je pa recimo za tiste, ki rabijo malo več možnosti, je prav profesionalno orodje, malo za tiste, ki pišejo daljše, recimo tekste, kašne knjige in podpira tudi različico Markdown na Multi Markdown, ki ima recimo potem kašne reference, napredne, križno sklicevanje in take dobre finte.
+
+00:15:18.200 --> 00:15:20.870
+<v Mark Bizilj>Ja, najmej, tabele lahko delaš.
+
+00:15:20.870 --> 00:15:21.990
+<v Mark Bizilj>Tako, tabele.
+
+00:15:21.990 --> 00:15:27.933
+<v Mark Bizilj>In še na tak smešen način, da v bistvu narišeš tabelo s črticami, ne?
+
+00:15:27.933 --> 00:15:30.001
+<v Mark Bizilj>In potem postane tabela.
+
+00:15:30.001 --> 00:15:31.207
+<v Mark Bizilj>Zato tabele...
+
+00:15:31.207 --> 00:15:38.959
+<v Mark Bizilj>Ne, sej Markdown, mislim, večino stvari, ki podpira Markdown, podpira tudi Multi Markdown.
+
+00:15:38.959 --> 00:15:56.100
+<v Mark Bizilj>Mislim, se tudi tisto, kar pa ne podpira, pa lahko napišeš, samo rabeš tisti programi, ki potem prevede iz Markdowna v nek oblikovan format, tisto rabi podpirati vse druge, povsem, ker je samo tekst.
+
+00:15:56.200 --> 00:16:02.160
+<v Alja Isaković>Mi imamo glede za Windows uporabnike WriteMonkey, kar imaš la tisto aplikacijo.
+
+00:16:01.860 --> 00:16:03.940
+<v Nejc Žorga Dulmin>A, serijsko, to sem pa že slišal, ja.
+
+00:16:04.120 --> 00:16:07.520
+<v Alja Isaković>Da nas ne bojo povzli, da smo čisto Apple.
+
+00:16:07.740 --> 00:16:15.780
+<v Nejc Žorga Dulmin>Če ne pa Notepad, samo ja, kako boš pretvoril v HTML-a je pa druga zgodba.
+
+00:16:15.780 --> 00:16:19.920
+<v Mark Bizilj>Da pa postaja tudi MarkdownPad, ki je tudi za Windows-e.
+
+00:16:19.700 --> 00:16:20.458
+<v Nejc Žorga Dulmin>Aha, cool.
+
+00:16:20.458 --> 00:16:28.870
+<v Nejc Žorga Dulmin>No, na Macu imam pa jaz, enkrat je bila ena akcija, ko sem iskel en pač ta, no distraction writing, a ne, tool.
+
+00:16:28.870 --> 00:16:43.572
+<v Nejc Žorga Dulmin>Imam pa Clean Writer Pro, ki pa tudi omogoča markdown preview, tako da je točno direkt, ko pišeš vmes, ti že kaže, kaj si naredil in besedilo prikazuje že oblikovano, tako da imaš dve okni, eno.
+
+00:16:43.572 --> 00:16:49.180
+<v Nejc Žorga Dulmin>Tudi plain text, te drugo pa že, kako bo zgledal, kako bo tekst v HTML-ju.
+
+00:16:49.350 --> 00:16:54.310
+<v Alja Isaković>Ja, mislim, meni je iA Writer lih za tega dober, ne, ker je samo eno okno.
+
+00:16:54.310 --> 00:16:58.130
+<v Alja Isaković>Ker res sploh ne vidim in me ne zanima, kako bo zgledalo.
+
+00:16:58.130 --> 00:17:02.870
+<v Nejc Žorga Dulmin>No, sej tle, odpreš pač po želji, ne, ne treba, da je prižgan.
+
+00:17:02.870 --> 00:17:09.050
+<v Alja Isaković>Ja, sej mislim, načeloma, večina programov ima nek preview možnost, ne, tako da je to dost.
+
+00:17:08.700 --> 00:17:10.869
+<v Mark Bizilj>Ja, sej ga iA Writer ima tudi.
+
+00:17:10.869 --> 00:17:26.557
+<v Mark Bizilj>Čeprav iA Writer v bistvu ne podpira vse, on v bistvu ima nekaj, kar mi zelo všeč, da ko recimo daš poglavje, dejansko malo poveča tekst, tako da ti že samo oblikuje, čeprav imaš v Markdownu glavno, ti rahlo oblikuje.
+
+00:17:26.557 --> 00:17:28.871
+<v Mark Bizilj>Ne zelo, ampak rahlo, lihk prav.
+
+00:17:28.871 --> 00:17:33.859
+<v Mark Bizilj>In imaš pa tudi možnost odpreš dodatno okno, kaj ti kaže oblikovanje.
+
+00:17:33.859 --> 00:17:49.547
+<v Mark Bizilj>Ampak spet, ne podpira vseh Markdown sposobnosti, zato ker nekak iA Writer je zelo, kako bi rekel, njihovi avtori iWriterja so zelo, imajo mnenje, kako mora ta aplikacija zgledati in tako je in ima nobenih nastavitev.
+
+00:17:49.547 --> 00:17:54.752
+<v Mark Bizilj>S to je meni v redu, ker če bi imel nastavitev, bi se skozi kroz ne bil.
+
+00:17:54.752 --> 00:17:55.620
+<v Mark Bizilj>Hvala, Mark.
+
+00:18:17.450 --> 00:18:19.505
+<v Nejc Žorga Dulmin>Človeku simple berljiva, ne.
+
+00:18:19.505 --> 00:18:30.365
+<v Nejc Žorga Dulmin>Ker če bi ti porinil svoji mami en HTML-a in rekla, daj preber ta tekst, ne, vmes bo pa vsi tisti tagi, pa brejki, pa paj, pa ne vem kaj še vse, ne.
+
+00:18:30.365 --> 00:18:32.199
+<v Nejc Žorga Dulmin>To je nemogoče, brat, ne.
+
+00:18:32.199 --> 00:18:33.227
+<v Nejc Žorga Dulmin>Zdaj tle pa...
+
+00:18:33.227 --> 00:18:34.107
+<v Nejc Žorga Dulmin>Je čisto ok.
+
+00:18:34.107 --> 00:18:38.583
+<v Nejc Žorga Dulmin>Pa tudi, kako so izbrane te recimo tole za lojtra, za naslov.
+
+00:18:38.583 --> 00:18:48.930
+<v Nejc Žorga Dulmin>Tudi, že kaj to pogledaš, ko še ni oblikovano, ti da nek feeling, ene oblike, da aha, to ima nek poudark tle, aha, tle so neke zvezdice okol.
+
+00:18:48.700 --> 00:19:01.816
+<v Mark Bizilj>Še boljša alternativa recimo za title, torej za naslov, lahko tudi napišeš naslov in potem odspod daš je enako znak, kot črtico je enako znakov in to ti nekako loči in to je potem isto naslov.
+
+00:19:01.816 --> 00:19:05.300
+<v Mark Bizilj>Ali pa za podnaslov daš lahko potem črtico minusov.
+
+00:19:05.120 --> 00:19:07.420
+<v Nejc Žorga Dulmin>Samo možda tisto število znakov?
+
+00:19:07.920 --> 00:19:11.100
+<v Mark Bizilj>Ne, vse ene, samo da jih je ne vem več kot pet se mi zdi.
+
+00:19:11.200 --> 00:19:17.501
+<v Nejc Žorga Dulmin>Kul, kul, kul, ker če bi mogo to delati, imeti pomoč med tak font, ki so vsi znaki enak široki.
+
+00:19:17.501 --> 00:19:20.420
+<v Nejc Žorga Dulmin>Drgač bi to težko lovil, zaradi tega mislim.
+
+00:19:20.700 --> 00:19:28.658
+<v Alja Isaković>Ja, mislim, tudi pri tabelah, ne, ki se je dela tudi s črticami, tudi tam ni treba pač lepo oblikovano.
+
+00:19:28.658 --> 00:19:44.807
+<v Alja Isaković>So pa potem posebne skripte, ne, na internetu se da dobiti razne skripte, sploh za Mac, ki ti potem označiš tekst, pa poženeš tisto skripto in ti on se je tabelo poravna tako, da zgleda tudi lepo, ko jo pišeš.
+
+00:19:44.807 --> 00:19:48.439
+<v Alja Isaković>Tako da tudi to je ena taka zanimiva stvar, ne.
+
+00:19:48.439 --> 00:19:52.920
+<v Alja Isaković>Markdown skupnost je zelo aktivna in najdeš kakšne kukije.
+
+00:20:12.200 --> 00:20:18.480
+<v Mark Bizilj>Naši te moč posebi in potem se mi zdi, daš klicaj pred link in to je slika, če se prav spomni.
+
+00:20:18.480 --> 00:20:21.049
+<v Nejc Žorga Dulmin>Mogoče klicaj spredi, zadi, tako imamo najavo.
+
+00:20:21.049 --> 00:20:22.054
+<v Nejc Žorga Dulmin>Klicaj spredi, ja.
+
+00:20:22.054 --> 00:20:22.780
+<v Nejc Žorga Dulmin>A sam spredi?
+
+00:20:22.780 --> 00:20:36.720
+<v Alja Isaković>Klicaj spredi in potem je tako podobno kot link, sam da daš med oglate oklepaje tale alternative text, ki se pokaže, če se slika ne naloada, pa v navadnih oklepajih potem link do slike.
+
+00:20:37.700 --> 00:20:41.260
+<v Nejc Žorga Dulmin>In poravnava je s moderno na sredino.
+
+00:20:41.740 --> 00:20:44.320
+<v Alja Isaković>To v bistvu CSS določa.
+
+00:20:44.060 --> 00:20:47.260
+<v Nejc Žorga Dulmin>Aha, ja, ok, torej običajno levo, ja.
+
+00:20:47.200 --> 00:21:15.927
+<v Alja Isaković>Ja, tako da imaš pa recimo, jaz za svoj blog, ki ga hostam na GitHub pages, popravljam Jekyll oziroma Octopress, imajo ti sistemi potem ene tudi svoje sintakse, da slike pa da lahko malo poravnavaš, ampak jaz sem v bistvu ugotovila, da mi je to še boljše, ker prej, ki sem imela recimo na Blogger, jaz sem se po vsakem postu potem skor še eno uro ukvarjala, pa kako bo zgledalo, pa te poravnave, pa...
+
+00:21:15.927 --> 00:21:26.100
+<v Alja Isaković>Nikoli mi ni bilo všeč, zdaj pa res pač ukvarjam se večinoma s tekstom, slike dam najbolj default, kot je CSS in čisto v redu zgleda na koncu.
+
+00:21:26.770 --> 00:21:35.241
+<v Nejc Žorga Dulmin>E pa pol misliš, da je vse en Markdown, mislite, da je vseeno primeren, tudi če imaš ti nekaj bolj tako kompleksno vsebino za postaviti?
+
+00:21:35.241 --> 00:21:37.670
+<v Nejc Žorga Dulmin>Ali je pol bolj, da greš že na WYSIWYG?
+
+00:21:37.990 --> 00:21:39.230
+<v Alja Isaković>Ne.
+
+00:21:39.230 --> 00:21:42.990
+<v Nejc Žorga Dulmin>Tako, kar se tiče, da bi imel več slik, pa poravnava vlevo, poravnava desno, pa tako.
+
+00:21:42.700 --> 00:21:51.258
+<v Alja Isaković>Mislim, zdaj, če delaš šitek karkol na spletu, mislim, ali delaš dizajn spletne strani, to je potem drugo, ne.
+
+00:21:51.258 --> 00:22:00.438
+<v Alja Isaković>Če pišeš pač neko vsebino, kot na blogeh ali karkol tazga, je itak se ti nasplača preveč dajat s temi poravnavami, ne.
+
+00:22:00.438 --> 00:22:01.216
+<v Alja Isaković>Tako da...
+
+00:22:01.216 --> 00:22:08.685
+<v Alja Isaković>Za vse, kar je vse vrti okolo teksta, ker je tekst glavno, da se meni zdi Markdown super rešito.
+
+00:22:08.685 --> 00:22:14.676
+<v Alja Isaković>Za tiste občasne slike, ki jih rabeš, tako toliko, pa tudi se lepo grejo dol.
+
+00:22:14.676 --> 00:22:15.765
+<v Alja Isaković>Mislim, noter.
+
+00:22:15.765 --> 00:22:22.300
+<v Alja Isaković>Oziroma, če delam recimo za WordPress, potem ponavadi prek WordPressa nalagam slike.
+
+00:22:23.200 --> 00:22:36.980
+<v Mark Bizilj>Ja, sej, pa tudi, mislim, recimo WordPress ali pa Squarespace lahko, pa islaš notri svoj markdown in potem ga pač flipneš zadevo v WYSIWYG in potem naštimaš slike, kaj tako več hočeš in potem objavaš.
+
+00:22:36.980 --> 00:22:39.080
+<v Nejc Žorga Dulmin>Aha, ja, ja, to je to verjante, ja.
+
+00:22:39.700 --> 00:22:42.940
+<v Alja Isaković>Krat ravno mesec je to glavna prednost.
+
+00:22:42.940 --> 00:22:47.426
+<v Alja Isaković>Markdown te nekako prisili, da se ukvarjaš z besedilo.
+
+00:22:47.426 --> 00:22:59.720
+<v Alja Isaković>In tudi ponavadi hitreje pišem, ne razmišljam zraven tako o slikah, ampak so slike tista zadnja finishing touch, nekako ga na tem prvi nekaj objavi.
+
+00:23:00.200 --> 00:23:07.372
+<v Nejc Žorga Dulmin>Hm, ha, zdaj sem pomislil, da si mogoče pa prihodnost Twitterja tudi uporaba Markdowna.
+
+00:23:07.372 --> 00:23:12.400
+<v Nejc Žorga Dulmin>Veš, da napišeš tweet z Markdownom, pa ti potem tako prikaže.
+
+00:23:12.400 --> 00:23:13.680
+<v Alja Isaković>Malo malo je znakov.
+
+00:23:14.500 --> 00:23:17.840
+<v Nejc Žorga Dulmin>Ja, recimo, da bi tiste spustili, da bi znake ignorirali.
+
+00:23:17.540 --> 00:23:22.446
+<v Alja Isaković>Slovenski hashtag, veš, veš, a se hashtag in slovi v bistvu.
+
+00:23:22.446 --> 00:23:23.100
+<v Alja Isaković>Twitter.
+
+00:23:22.780 --> 00:23:23.280
+<v Nejc Žorga Dulmin>A ja.
+
+00:23:23.120 --> 00:23:23.665
+<v Nejc Žorga Dulmin>Vzdi ne.
+
+00:23:23.665 --> 00:23:25.640
+<v Nejc Žorga Dulmin>Ne, sej možeš presledek dati.
+
+00:23:26.200 --> 00:23:29.720
+<v Alja Isaković>To je res, sem pa je bila čisto z njim.
+
+00:23:29.720 --> 00:23:33.300
+<v Nejc Žorga Dulmin>Ne, recimo Bold pa italic, to bi lahko bilo.
+
+00:23:33.700 --> 00:23:36.682
+<v Alja Isaković>Tako ljudje itak že skozi pišemo.
+
+00:23:36.682 --> 00:23:43.459
+<v Alja Isaković>Čim si v nekem plain text okolju, uporabljamo zvezdice, da nekaj poudarimo.
+
+00:23:43.459 --> 00:23:45.176
+<v Alja Isaković>Čisto instinktivno.
+
+00:23:45.176 --> 00:23:53.490
+<v Alja Isaković>Tako da tu si ni Gruber nekaj čisto svojega, samo uporabljamo to, kar se je že skozi delalo.
+
+00:23:53.490 --> 00:23:57.285
+<v Alja Isaković>Internet se je začel kot tekstovno okolje.
+
+00:23:57.285 --> 00:24:00.900
+<v Alja Isaković>Tako da v bistvu se izhaja tudi iz tega.
+
+00:24:01.200 --> 00:24:10.798
+<v Nejc Žorga Dulmin>Ja, sej to se spomnim, da sem videl, so ljudje tako uporabljali, pač, poj pa reku, pa pa zvezdica, pa zvezdica.
+
+00:24:10.798 --> 00:24:15.900
+<v Nejc Žorga Dulmin>Ja in vsej, zdaj pa takle jezik rato, iz tega tak, da prav.
+
+00:24:15.900 --> 00:24:32.070
+<v Nejc Žorga Dulmin>Čakaj, sam najdem en, ker Gruber je na Twitter dal, fotko je, en skoraj da prtiček, na kateremu je osnoval Markdown, ko se ga je spomnil, ne, oziroma, da bi on nekaj tazga rad uporabljal.
+
+00:24:32.070 --> 00:24:35.096
+<v Nejc Žorga Dulmin>In sem favoritel to, sam da najdem.
+
+00:24:35.096 --> 00:24:49.277
+<v Nejc Žorga Dulmin>Field Notes, aha, prav ime ima Markdown in pa ima z roko napisano na tak mini pad zvezdica Italic zvezdica in to bo M, zvezdica, zvezdica, bold, zvezdica, zvezdica.
+
+00:24:49.277 --> 00:24:53.774
+<v Nejc Žorga Dulmin>Aha, dva slikove, dve strani tega zvezka, dajo link.
+
+00:24:53.774 --> 00:24:54.638
+<v Nejc Žorga Dulmin>Pol dobro.
+
+00:24:54.638 --> 00:24:55.503
+<v Nejc Žorga Dulmin>Inception.
+
+00:24:55.503 --> 00:24:59.740
+<v Nejc Žorga Dulmin>Mi jo v skor sakmo podcast rečemo Inception, jaj.
+
+00:25:14.200 --> 00:25:20.542
+<v Alja Isaković>Ponavadi čakam na računalnik zaradi kakšnih slik in podobnih nevšečnosti.
+
+00:25:20.542 --> 00:25:34.876
+<v Alja Isaković>Zdaj imam mi trenutno za svoj blog tak sistem, ki že zahteva uporabo Gita, tako da ne gre leh na iPadu, pa tudi Wordpress, mislim, tista aplikacija je bolj tako, no.
+
+00:25:34.876 --> 00:25:42.000
+<v Alja Isaković>Meni so spelo čist direkt iz Markdowna na karkol objaviti, tako da na to še čakam.
+
+00:25:43.340 --> 00:25:46.224
+<v Nejc Žorga Dulmin>Gospod Mark, ti imaš pa pač v navcih, ne?
+
+00:25:46.224 --> 00:25:46.998
+<v Nejc Žorga Dulmin>Je odlično.
+
+00:25:46.998 --> 00:25:51.500
+<v Nejc Žorga Dulmin>Mislim, če smo z Markdownom zaključili, gremo pa še malo naprej.
+
+00:25:51.400 --> 00:26:04.460
+<v Mark Bizilj>Okej, nekaj v koledarjih, pa iPhonejih, pa invitejih, pa sortah koledarjev.
+
+00:26:04.360 --> 00:26:14.899
+<v Nejc Žorga Dulmin>Bom jaz tole zgodbo povedal, ki se je zgodila, ki sem vajo invitev, pa je bilo vse skupaj dost neuspešno.
+
+00:26:14.899 --> 00:26:18.110
+<v Nejc Žorga Dulmin>Torej invitev sem Alja pa Marka.
+
+00:26:18.110 --> 00:26:25.839
+<v Nejc Žorga Dulmin>Na današnji dogodek, ne, ker smo snemali, sem hotel dati koledarsko povabilo.
+
+00:26:25.839 --> 00:26:34.972
+<v Nejc Žorga Dulmin>In poslal sem, upisal sem v Sunrise na iPhoneu, v ta app, ki je podpira gmailove koledarje.
+
+00:26:34.972 --> 00:26:49.827
+<v Nejc Žorga Dulmin>Potem sem pa še poslal, mislim, da kukor da reminder direkt iz Google Calendar je, pa če enkrat sem poslal, ker se vidim, da do nobeni odgovoru, ne.
+
+00:26:49.827 --> 00:26:50.529
+<v Nejc Žorga Dulmin>Zdaj...
+
+00:26:50.529 --> 00:26:56.551
+<v Nejc Žorga Dulmin>V prvo, ko sem dal ta invite, Mark, ti nisi nač dobil, a ne?
+
+00:26:56.551 --> 00:26:58.559
+<v Nejc Žorga Dulmin>Jaz nisem nač dobil.
+
+00:26:58.559 --> 00:27:01.670
+<v Nejc Žorga Dulmin>Ja, zdaj Alja, ti si pa dobila.
+
+00:27:01.670 --> 00:27:14.960
+<v Alja Isaković>Jaz sem vse dobila, samo ker si mi je pošiljal na iCloud email, pač ko sem klikla na tam jaz, na Google, mi je rekel, da je bilo to mišljeno za nekoga drugega.
+
+00:27:15.200 --> 00:27:15.738
+<v Nejc Žorga Dulmin>Tako da.
+
+00:27:15.738 --> 00:27:25.220
+<v Nejc Žorga Dulmin>Ja, torej zato, ker sem poslal iz Sunrise-a, ki podpira gmail na tvoj mail, ki je v iCloudu, ti je iCloud hotel shraniti to pač v iCloud, ne?
+
+00:27:25.220 --> 00:27:25.960
+<v Nejc Žorga Dulmin>Ampak ni...
+
+00:27:25.660 --> 00:27:28.497
+<v Alja Isaković>Zelo me ne Google mi je hotel shraniti, ne?
+
+00:27:28.497 --> 00:27:35.360
+<v Alja Isaković>Ker sem se tako gledala na Google, jaz, in potem, ker pač moj iCloud ni Google akont, je bil zmedan, ja.
+
+00:27:35.200 --> 00:27:39.788
+<v Nejc Žorga Dulmin>Aha, ja, okej, torej to je bil prvi fail, pač ni to delal.
+
+00:27:39.788 --> 00:27:46.276
+<v Nejc Žorga Dulmin>No, popa pazi to, popa jaz zbrišem iz Sunrise-a ta event, torej zbrišil sem event.
+
+00:27:46.276 --> 00:27:52.763
+<v Nejc Žorga Dulmin>In sem šel v Fantastical, ker si pač rekel, da Fantastical pa podpira iClouda, ne?
+
+00:27:52.763 --> 00:27:58.380
+<v Nejc Žorga Dulmin>In upiš dam noter dogodek in vajo povabim in neč, nebe neč to bolo, ne?
+
+00:27:58.380 --> 00:28:03.838
+<v Nejc Žorga Dulmin>In grem jaz tu v svoj Google Calendar na računalniku, not na desktop.
+
+00:28:03.838 --> 00:28:14.677
+<v Nejc Žorga Dulmin>Pogledati, če se event pač upisal, da je vse cool, refresh, nač, dogodka nikjer, ne v Sunrise na iPhoneu, ne na desktopu, na računalniku.
+
+00:28:14.677 --> 00:28:25.199
+<v Nejc Žorga Dulmin>In tako, kaj je zato, pismo, to bi mogli delati, še enkrat odprem Fantastical, tam not mi ga kaže, kaj je zato, ja, in kaj fora bila.
+
+00:28:25.199 --> 00:28:32.952
+<v Nejc Žorga Dulmin>Jaz sem imel koledarje zvezane z Microsoft Exchange prek Google, ne, to ta Google Sync to podpira.
+
+00:28:32.952 --> 00:28:41.654
+<v Nejc Žorga Dulmin>Ampak, ker imam jaz nov iPhone, Google pa ne podpira več Exchange-a na novih napravah, ne, od februarja letos.
+
+00:28:41.654 --> 00:28:42.999
+<v Nejc Žorga Dulmin>To spoh ni delal.
+
+00:28:42.999 --> 00:29:01.590
+<v Nejc Žorga Dulmin>Mislim, on je imel koledarje, zgleda iz back-upa noter, ne, ker sem iPhone restorel, ampak to spoh ni delal, to ni bilo nikamor povezano, to je bilo samo na telefonu, pa brez upozoril, da to ni sinkan, da to ne dela, nač, pač ni delal.
+
+00:29:01.590 --> 00:29:17.412
+<v Nejc Žorga Dulmin>In jaz potem Exchange odstranam in dodam Google link, mislim pač, potem sem odkljukal, pr Google mail sem odkljukal, naj mi še koledarje sinka, no in potem, no potem pa še tretji še dal, kako je bilo.
+
+00:29:17.412 --> 00:29:18.757
+<v Nejc Žorga Dulmin>Ja, ene tri vsaj.
+
+00:29:18.757 --> 00:29:25.640
+<v Nejc Žorga Dulmin>Ja, tretji je bil pol, sam titek ne moreš odgovoriti, Mark, ti si pa dobil ta zadnjega.
+
+00:29:25.700 --> 00:29:29.615
+<v Mark Bizilj>Ja, zdaj sem nekaj odprl koledar, pa vidim, da Invite 3 je prišel.
+
+00:29:29.615 --> 00:29:30.115
+<v Mark Bizilj>Tako.
+
+00:29:29.912 --> 00:29:31.217
+<v Mark Bizilj>Sicer pomelo ga nisem.
+
+00:29:31.217 --> 00:29:31.717
+<v Mark Bizilj>Ja.
+
+00:29:31.395 --> 00:29:32.700
+<v Mark Bizilj>Pomelo ga nikoli zdaj.
+
+00:29:32.700 --> 00:29:33.215
+<v Nejc Žorga Dulmin>Aha, aha.
+
+00:29:33.215 --> 00:29:36.474
+<v Nejc Žorga Dulmin>A to zdaj je Fantasticalo, si odprl in se Invite pokazal.
+
+00:29:36.474 --> 00:29:36.974
+<v Nejc Žorga Dulmin>Ja.
+
+00:29:36.646 --> 00:29:40.877
+<v Nejc Žorga Dulmin>Ja, mislim, da sem ti šel od dons, ko sem učil samo Alji, ko sem testiral.
+
+00:29:40.877 --> 00:29:43.908
+<v Nejc Žorga Dulmin>Ampak okej, zdaj vsaj vem, da dela prek Fantasticala.
+
+00:29:43.908 --> 00:29:48.540
+<v Nejc Žorga Dulmin>Ker drgač, ko sem ti pošiljal Sunrise, da ti praviš, da itak, da ni bilo neč, ne?
+
+00:29:48.780 --> 00:29:49.520
+<v Mark Bizilj>Promeni.
+
+00:29:50.760 --> 00:29:51.708
+<v Nejc Žorga Dulmin>Nikoli, ja.
+
+00:29:51.708 --> 00:29:55.671
+<v Nejc Žorga Dulmin>Alan Pa, kar mi tudi ni jasno kako, ampak, ja.
+
+00:29:55.671 --> 00:29:56.171
+<v Nejc Žorga Dulmin>Noro.
+
+00:29:56.102 --> 00:29:56.791
+<v Nejc Žorga Dulmin>Skratka.
+
+00:29:56.791 --> 00:29:58.514
+<v Nejc Žorga Dulmin>Ja, pa še nekaj, ne.
+
+00:29:58.514 --> 00:30:05.062
+<v Nejc Žorga Dulmin>Prej prek Exchange-u oziroma pač Google Sync je bilo tako, da si šu ti na...
+
+00:30:05.062 --> 00:30:16.003
+<v Nejc Žorga Dulmin>M.google.com slash sync pa še kakšna stvar in se tam potem izbral svoje napravo in pokljukal v kjeri koledarji ne bojo syncani.
+
+00:30:16.003 --> 00:30:23.929
+<v Nejc Žorga Dulmin>Zdaj, kaj greš pa prek tega gmail računa, ti pa gmail da vse tvoje koledarje ti pač posinka.
+
+00:30:23.929 --> 00:30:24.429
+<v Nejc Žorga Dulmin>Cool.
+
+00:30:24.630 --> 00:30:26.644
+<v Alja Isaković>Ja, samo ne pa šert.
+
+00:30:26.644 --> 00:30:30.570
+<v Alja Isaković>Pa šert moraš pa še iti na tole na web.
+
+00:30:30.700 --> 00:30:37.085
+<v Nejc Žorga Dulmin>Ja, prešert, če hočeš dodati koledarje, ki jih deliš z drugimi, pa to spet ni tako simple.
+
+00:30:37.085 --> 00:30:51.629
+<v Nejc Žorga Dulmin>Moraš najdeti en dolg, kačast naslov, google.com slash sync slash calendar slash ne vem kaj, bomo dal povezava v shownotes in prideš potem na uno spletno stran in potem tam pokljukaš, daj mi še ta koledar.
+
+00:30:51.629 --> 00:30:55.460
+<v Nejc Žorga Dulmin>Tako da tista pot do tja je tako ful, dost neprijazno.
+
+00:30:55.460 --> 00:30:58.368
+<v Nejc Žorga Dulmin>Sem mogel kar dost googla, da sem najdel.
+
+00:30:58.368 --> 00:31:04.541
+<v Nejc Žorga Dulmin>Od google je navodila, da sem najdel, kako potem dodati tist koledar, ki mi je manjkal.
+
+00:31:04.541 --> 00:31:10.500
+<v Nejc Žorga Dulmin>Sem se pa naučil, sploh nisem vedel, da iCloud podpira šeranje med iCloud koledarji.
+
+00:31:10.490 --> 00:31:14.661
+<v Alja Isaković>Ja, to je dost novo, mislim, relativno novo.
+
+00:31:14.661 --> 00:31:19.970
+<v Alja Isaković>Samo da jaz so dodala, je bilo to z iOS 6, to je že pet.
+
+00:31:19.700 --> 00:31:21.140
+<v Nejc Žorga Dulmin>Šest, po moj.
+
+00:31:21.500 --> 00:31:22.455
+<v Alja Isaković>Ja, no, možno.
+
+00:31:22.455 --> 00:31:23.273
+<v Alja Isaković>Ker to je...
+
+00:31:23.273 --> 00:31:30.980
+<v Alja Isaković>A se opet tako že stestirali, pa smo lahko sami tisti, ki smo imeli prej, MobileMe akonte, testirali nekaj tazga.
+
+00:31:30.700 --> 00:31:39.742
+<v Nejc Žorga Dulmin>Saj iCloud.com je od petke naprej, tako da, po moji je, takrat je že bil koledar, šeranje pa pa bolj bo z 6, verjetno, oktober lani.
+
+00:31:39.742 --> 00:31:40.242
+<v Nejc Žorga Dulmin>Ja.
+
+00:31:39.947 --> 00:31:50.359
+<v Nejc Žorga Dulmin>Ja, ker to je bilo tisto, ki je mene držalo nazaj, nisem hodil tja, ker ni šeranje, ne, tako da zdaj bi bila varianta, da bi šel tudi na iCloud koledar.
+
+00:31:50.359 --> 00:31:51.455
+<v Nejc Žorga Dulmin>No, bomo videli.
+
+00:31:51.455 --> 00:31:55.223
+<v Nejc Žorga Dulmin>A imaš kdo, ki še ne mi glede te koledarjev posinkanje?
+
+00:31:55.223 --> 00:31:57.620
+<v Nejc Žorga Dulmin>Mislim, ki se je spomnil zelo vmes.
+
+00:31:58.760 --> 00:32:00.366
+<v Alja Isaković>Ne, pač čudno je.
+
+00:32:00.366 --> 00:32:06.127
+<v Alja Isaković>Pa moraš včasih večkrat uproba, da ti uspeje želeni rezultat.
+
+00:32:06.127 --> 00:32:08.960
+<v Alja Isaković>Ni drugega za dodat, po mojem.
+
+00:32:10.020 --> 00:32:11.162
+<v Nejc Žorga Dulmin>No, pa še nekaj.
+
+00:32:11.162 --> 00:32:16.087
+<v Nejc Žorga Dulmin>Pač omenil sem prej, da je bil tudi novo iPhone in Exchange ni delal.
+
+00:32:16.087 --> 00:32:22.939
+<v Nejc Žorga Dulmin>Ja, no, jaz sem ga pač obnovil iz varnostne kopije, ki je bila v iCloud in postopek je še super.
+
+00:32:22.939 --> 00:32:29.219
+<v Nejc Žorga Dulmin>V glavnem, vpisal sem vse, malo je trajal, potegno je app-e dol, pa podatke, pa to in...
+
+00:32:29.219 --> 00:32:31.646
+<v Nejc Žorga Dulmin>Jej, the best, zgleda da dela, ne.
+
+00:32:31.646 --> 00:32:47.205
+<v Nejc Žorga Dulmin>Ja, dokler ne hočeš poslati prvega tweeta direkt iz sistema ven, ne, potem te pa koj izbereš Twitter akant, nekaj napišeš, daš post, reči, ja, moraš geslo upisati, ne, in vsa Twitter gesla se ne mogo še enkrat upisati.
+
+00:32:47.205 --> 00:32:59.196
+<v Nejc Žorga Dulmin>In predtem je še to tako zoprno, da kaj ti napišeš un cel tweet napišeš, cel tweet napišeš, daš post in te reče, ej, geslo moraš upisati, ampak pol ono sporočilo zgine.
+
+00:32:59.196 --> 00:33:03.050
+<v Nejc Žorga Dulmin>Ne priješ več nazaj, te vrže vse, tink si ne konc, ne.
+
+00:33:03.050 --> 00:33:06.405
+<v Nejc Žorga Dulmin>Zgubil si tistih 140 znakov, ki si jih napisal.
+
+00:33:06.405 --> 00:33:08.403
+<v Nejc Žorga Dulmin>To je bila taka fajn cvetka.
+
+00:33:08.403 --> 00:33:11.258
+<v Nejc Žorga Dulmin>Po pa še ena, isto povezana z gesli, ne.
+
+00:33:11.258 --> 00:33:14.827
+<v Nejc Žorga Dulmin>Jaz pošiljam slike svojega sina svojemu tastu, ne.
+
+00:33:14.827 --> 00:33:18.110
+<v Nejc Žorga Dulmin>Minja pač mu napiše, vej, na mailu imaš, a ne?
+
+00:33:18.110 --> 00:33:19.395
+<v Nejc Žorga Dulmin>Ja, nič ni prišlo.
+
+00:33:19.395 --> 00:33:22.107
+<v Nejc Žorga Dulmin>A kak ne, no more mail pa ja dela, ne?
+
+00:33:22.107 --> 00:33:23.391
+<v Nejc Žorga Dulmin>Pošljem še enkrat.
+
+00:33:23.391 --> 00:33:27.246
+<v Nejc Žorga Dulmin>Tako, sem se mislil, itak bosta dva maila zdaj prišla.
+
+00:33:27.246 --> 00:33:28.388
+<v Nejc Žorga Dulmin>Pa še vedno nič.
+
+00:33:28.388 --> 00:33:35.882
+<v Nejc Žorga Dulmin>Grem na gmail.com, se opišem noter na računalniku, pogledam pod send items, nič, prazno, ni bilo poslano.
+
+00:33:35.882 --> 00:33:36.382
+<v Nejc Žorga Dulmin>Kaj ne?
+
+00:33:36.381 --> 00:33:39.665
+<v Nejc Žorga Dulmin>A veš, nobene napake na telefona, nič ni bilo.
+
+00:33:39.665 --> 00:33:42.377
+<v Nejc Žorga Dulmin>Direkt iz foto sem poslal mail, fotko.
+
+00:33:42.377 --> 00:33:44.090
+<v Nejc Žorga Dulmin>Ja, in kaj je bilo fora?
+
+00:33:44.090 --> 00:33:48.229
+<v Nejc Žorga Dulmin>Ja, nobenega gesla ni bilo upisanega pr mail-akountih, ne.
+
+00:33:48.229 --> 00:33:56.366
+<v Nejc Žorga Dulmin>In potem sem šel geslo upisati, potem pa naenkrat gu ne maile poslali nikje z ozadja, ker so počakali na to geslo.
+
+00:33:56.366 --> 00:34:03.860
+<v Nejc Žorga Dulmin>Ja, tako da pazite pr backupu države z gesli in Mark, ti si mi že prej rekel, da si imel nekaj podobnega.
+
+00:34:03.700 --> 00:34:10.720
+<v Mark Bizilj>Ja, kot vem, mislim, predvsem, da si restauriral telefon iz iClouda, ne?
+
+00:34:10.720 --> 00:34:12.040
+<v Nejc Žorga Dulmin>Ja, tako je.
+
+00:34:12.040 --> 00:34:14.603
+<v Mark Bizilj>Ja, kot vem, iCloud ne shranjuje gesel.
+
+00:34:14.603 --> 00:34:17.626
+<v Mark Bizilj>Edina stvar, ki ti shrani gesla, je, če daš...
+
+00:34:17.626 --> 00:34:21.964
+<v Mark Bizilj>Narediš backup na iTunes in na backupu izbereš, da ga enkriptiraš.
+
+00:34:21.964 --> 00:34:23.672
+<v Mark Bizilj>Kaj lepa slovenska beseda.
+
+00:34:23.672 --> 00:34:24.330
+<v Mark Bizilj>Šifrirano.
+
+00:34:24.330 --> 00:34:26.301
+<v Mark Bizilj>Šifrirano, ja, da ga šifriraš.
+
+00:34:26.301 --> 00:34:32.545
+<v Mark Bizilj>In če šifriram, potem shrani tudi gesla zraven, če ni šifriran, potem jih ne shrani in je isto.
+
+00:34:32.545 --> 00:34:36.488
+<v Mark Bizilj>Na iCloudu pa se mi zdi, da jih v nobenem primeru ne shrani.
+
+00:34:36.488 --> 00:35:03.302
+<v Mark Bizilj>In potem, ne vem, tako da jaz sem, pač ko sem jaz dobil nov telefon, sem imel tudi cele probleme, ker pač skladu bil, pa sem bil nekje, kjer je bil zelo, kjer je sicer bil internet, ampak je bil zelo slab, ampak nisem mogel čakati, tako da sem ga takrat odprl, pa začel downloadat dol, pa sem mogel nemo prijet, pa sem se vstavil in potem so se aplikacije zataknjene in sem jih zhodil downloadat, ne vem kaj.
+
+00:35:03.302 --> 00:35:12.174
+<v Mark Bizilj>In potem sem mogel formatirati telefon, ki ga še enkrat začel downloadati in potem šlo spet ful počas in potem sem obupal nad vsem tem.
+
+00:35:12.174 --> 00:35:20.192
+<v Mark Bizilj>Oziroma ni res, potem spet ni bilo GS-el posega in ker imam jaz tu GS-el, se mi ni dalo poset, so ga še enkrat formatiral.
+
+00:35:20.192 --> 00:35:30.378
+<v Mark Bizilj>Povezal na iTunes, mislim, ta starega povezal na iTunes, naredil backup, restoral na tega novega, ker je bilo hitrej, kot ko sem dvakrat dal dol z iClouda.
+
+00:35:30.378 --> 00:35:34.190
+<v Mark Bizilj>In potem je bilo vse super, niso bilo vsak GS-el čez in...
+
+00:36:03.620 --> 00:36:06.752
+<v Nejc Žorga Dulmin>Alja, ti si imela kakšne take scene z iPhone-om?
+
+00:36:06.752 --> 00:36:07.600
+<v Nejc Žorga Dulmin>Backup pa to?
+
+00:36:08.200 --> 00:36:23.166
+<v Alja Isaković>Mislim, ja, načeloma moj iCloud restore je šel dokaj v redu, je bilo pa par takih cvetk, tudi pač z Passwordi, pa še ene par takih zadev.
+
+00:36:23.166 --> 00:36:40.099
+<v Alja Isaković>Aha, Ringtone, z Ringtone sem imela težave, tiste, ki sem, ali, ne vem, mislim, da sem tiste, ki sem sama delala, mi je pojela enostavno ni telefon zvonil.
+
+00:36:40.099 --> 00:36:52.880
+<v Alja Isaković>Ja, Rando je ena čist najnovejša aplikacija za iPhone, ki se ne more odločiti, da je čist briljantna ali čist neumna.
+
+00:36:52.880 --> 00:36:54.628
+<v Alja Isaković>Tako nekje vmes.
+
+00:36:54.628 --> 00:37:05.771
+<v Alja Isaković>V bistvu je pa zelo preprosta in sicer tako, da pač posnameš naključno sliko in jo pošleš neznano kam.
+
+00:37:05.771 --> 00:37:20.409
+<v Alja Isaković>...en naključni osebi na svetu in potem dobiš v zameno eno nazaj eno naključno sliko od naključne osebe iz naključnega kraja po svetu.
+
+00:37:20.409 --> 00:37:22.703
+<v Alja Isaković>In to je v bistvu to.
+
+00:37:22.703 --> 00:37:46.409
+<v Alja Isaković>Zelo preprosto uporabniški vmesnik, zelo tak minimalističen videz, ampak je kar tako, te sčasoma kar tako malo zasvoji, ne, kaj gledaš, pač kje boš dobil naslednjo sliko, pa kaj bo gor, ker je res vedno nepričakovano.
+
+00:37:46.409 --> 00:37:54.930
+<v Alja Isaković>Tako da taka anti-social network, no, zadeva, ker pač nimaš nobenih imen, nič.
+
+00:37:55.680 --> 00:38:00.994
+<v Mark Bizilj>Kako bi rekel, koliko nezaželjenih stvari si že videla?
+
+00:38:00.994 --> 00:38:01.494
+<v Mark Bizilj>Nič.
+
+00:38:02.000 --> 00:38:02.500
+<v Alja Isaković>Dobro.
+
+00:38:02.437 --> 00:38:03.746
+<v Alja Isaković>Ja, presenetljivo.
+
+00:38:03.746 --> 00:38:10.440
+<v Alja Isaković>Pa druga slika je bila tako, je slika enega mačka, tako da sem zelo zadovoljna s aplikacijo.
+
+00:38:11.600 --> 00:38:18.340
+<v Mark Bizilj>Ker mislim, bi si predstavljal, da ko bo ta stvar ratala popularna, bo tak Chatroulette moment, ki bo.
+
+00:38:18.200 --> 00:38:18.712
+<v Alja Isaković>Ja, ja.
+
+00:38:18.712 --> 00:38:25.366
+<v Alja Isaković>Maš pa sicer opcijo pri sliki, da je pač, če dobiš kaj neprimernega, da pa to reportaš, no.
+
+00:38:25.366 --> 00:38:26.610
+<v Alja Isaković>To je ena opcija.
+
+00:38:26.610 --> 00:38:34.581
+<v Alja Isaković>Ampak do zdaj je res pač presenečeno nad slikami, ne, pa vsakič je pač nekaj res novega in tisto naključnega.
+
+00:38:34.581 --> 00:38:37.140
+<v Alja Isaković>Ker pač nimaš nobenega stika, pa...
+
+00:38:38.260 --> 00:38:43.740
+<v Mark Bizilj>A vsakič, ko pržgeš eno novo sliko, lahko pritisneš en gumbek, da dobiš eno novo sliko ali nekče?
+
+00:38:43.700 --> 00:38:47.899
+<v Alja Isaković>Ti jo moreš poslati in potem čakaš, da jo nekdo prejme.
+
+00:38:47.899 --> 00:38:49.197
+<v Alja Isaković>Tako je zmenjava.
+
+00:38:49.197 --> 00:38:57.900
+<v Alja Isaković>Tako menjate slike, samo čisto naključno, nikoli ne moreš vstopiti v kontakt s človekom, ki je ti poslal res tako.
+
+00:38:57.900 --> 00:38:58.740
+<v Alja Isaković>Malo hecno.
+
+00:38:59.500 --> 00:39:02.200
+<v Mark Bizilj>Razen če slikaš sliko s svojim e-mailom?
+
+00:39:03.200 --> 00:39:04.495
+<v Alja Isaković>Ja, recimo, ja.
+
+00:39:04.495 --> 00:39:19.350
+<v Alja Isaković>Ampak ni ti, mislim, tako zelo zanimivo, tako da tudi povezavo, ko bomo dali zraven podcasta je na blog, ki predstavlja koncept in je tako zelo tako malo filozofsko ozadje.
+
+00:39:19.350 --> 00:39:26.949
+<v Alja Isaković>Je pa to od ekipe, ki so naredili zelo fino igrco, Whale Trail, če poznata, taka zelo...
+
+00:39:26.949 --> 00:39:44.740
+<v Alja Isaković>No, tudi eno mogoče priporočilo, čisto taka odštekana, ampak zelo prijetna za igrat, tako zelo dodelana, taka zanimiva grafika, glasba, tako da, taka zanimiva, no, ekipa, ki dela tako malo odštekane stvari.
+
+00:39:45.450 --> 00:39:46.298
+<v Nejc Žorga Dulmin>Ok, the best.
+
+00:39:46.298 --> 00:39:53.540
+<v Nejc Žorga Dulmin>Vidim, da bomo tudi tokrat imeli štir priporočila v treh priporočilih, tako, ko prejšnjič, če to zdaj že trend.
+
+00:39:53.540 --> 00:39:54.910
+<v Nejc Žorga Dulmin>Mark, kaj imaš pa ti?
+
+00:39:55.200 --> 00:39:55.901
+<v Mark Bizilj>Kam jaz?
+
+00:39:55.901 --> 00:40:05.715
+<v Mark Bizilj>Ok, no da malo nadaljujemo z Markdown temo, sicer zelo tako poševno, ampak to verjetno ne bo nobeno prišlo prav.
+
+00:40:05.715 --> 00:40:08.344
+<v Mark Bizilj>Če bo komu prišlo prav, super.
+
+00:40:08.344 --> 00:40:12.462
+<v Mark Bizilj>Highland, ok, Highland je orodje za scenariste.
+
+00:40:12.462 --> 00:40:22.978
+<v Mark Bizilj>Zdaj, če kdo dva scenarist, zakon, sicer uporablja nekaj, kar se imenuje Fountain, ki je v bistvu markdown za scenarije.
+
+00:40:22.978 --> 00:40:29.900
+<v Mark Bizilj>Torej, je markdown z ene parimi dodatki, zato da lahko delati scenarije z njim.
+
+00:40:29.900 --> 00:40:34.106
+<v Mark Bizilj>Zdaj, ker za scenariste v bistvu sta dve stvari.
+
+00:40:34.106 --> 00:40:38.400
+<v Mark Bizilj>Ena glavna aplikacija, ki se imenuje Final Draft.
+
+00:41:00.750 --> 00:41:05.811
+<v Mark Bizilj>Lahko pišeš v kjerikoli zadevi scenarije, kar je super.
+
+00:41:05.811 --> 00:41:20.442
+<v Mark Bizilj>In potem za aplikacijo Highland to lahko spremeniš v PDF ali v uraden Final Draft dokument, zato da ga lahko deliš s drugimi ne tako razsvetljenimi scenaristi.
+
+00:41:20.442 --> 00:41:22.559
+<v Mark Bizilj>Če smo zelo neprijazni.
+
+00:41:22.559 --> 00:41:39.030
+<v Mark Bizilj>To plus tisto, kar je zelo vredno, če dobiš scenarij enga drugega k PDF-u, ki lahko ta stvar stopi in ga da nazaj v tekst, ali pa v Final Draft dokument, kar je tudi ful uporabno.
+
+00:41:38.740 --> 00:41:41.440
+<v Nejc Žorga Dulmin>A se rekel, da se stvar stopi?
+
+00:41:41.200 --> 00:41:41.720
+<v Mark Bizilj>Ja, no.
+
+00:41:41.720 --> 00:41:45.059
+<v Mark Bizilj>Pač PDF-i niso lih nekaj, kar lahko ponavadi.
+
+00:41:45.059 --> 00:41:46.470
+<v Mark Bizilj>Pač spreminjaš, ne?
+
+00:41:46.470 --> 00:41:50.032
+<v Mark Bizilj>Tako pa potem dobiš v bistvu originalno nazajst.
+
+00:41:50.032 --> 00:42:00.720
+<v Mark Bizilj>Tukaj pač scenariji so res narejeni, če je preminjen scenarij, je res narejen, pa zelo, zelo strogi sintaksi in je to v bistvu ne težko navzeti.
+
+00:42:00.740 --> 00:42:04.093
+<v Nejc Žorga Dulmin>Pa tudi cena je dobra, vidim, ne?
+
+00:42:04.093 --> 00:42:05.515
+<v Nejc Žorga Dulmin>1999 dolarjev.
+
+00:42:05.515 --> 00:42:06.015
+<v Nejc Žorga Dulmin>Ja.
+
+00:42:05.700 --> 00:42:11.356
+<v Mark Bizilj>Proti recimo Final Draftu, ker je proti Wordu, je kar v redu.
+
+00:42:11.356 --> 00:42:19.422
+<v Mark Bizilj>Mislim, plus, pač, aja, tale Marked tudi podpira v bistvu konversijo v in iz Highlanda.
+
+00:42:19.422 --> 00:42:21.369
+<v Mark Bizilj>Mislim, to je samo...
+
+00:42:21.369 --> 00:42:23.223
+<v Mark Bizilj>Mislim, iz Fountain.
+
+00:42:23.223 --> 00:42:28.693
+<v Mark Bizilj>Fountain je format, Highland je orodje, je tako kot Marked.
+
+00:42:28.693 --> 00:42:33.236
+<v Mark Bizilj>Tako kot je Marked za Markdown, je Fountain za...
+
+00:42:33.236 --> 00:42:42.322
+<v Mark Bizilj>Tako kot je Marked za Markdown, torej nekaj, kar spremeniš iz teksta v nek oblikovano stilo, je...
+
+00:42:42.322 --> 00:42:44.269
+<v Mark Bizilj>Highland za fountain.
+
+00:42:44.269 --> 00:43:06.336
+<v Mark Bizilj>V smislu, da lahko iz tega teksta scenarija, ki je človeško berljivo, ampak je pač samo tekst, datoteka, spromeniš v PDF dejanskega oblikovanega scenarija ali pa v Final Draft dokument, ki je pač uraden način za pošiljanje scenarija okol.
+
+00:43:06.336 --> 00:43:09.581
+<v Mark Bizilj>Upam, da sem vse eni osebi pomagal.
+
+00:43:09.581 --> 00:43:13.660
+<v Mark Bizilj>Al pa upam, da sem mogoče eni osebi pomagal.
+
+00:43:13.700 --> 00:43:14.557
+<v Nejc Žorga Dulmin>Več, več.
+
+00:43:14.557 --> 00:43:15.604
+<v Nejc Žorga Dulmin>Ok, še jaz.
+
+00:43:15.604 --> 00:43:33.029
+<v Nejc Žorga Dulmin>Nekaj čist simple app za iOS, imenuje se Bluefire, ki ga uporablja več knjižnic tudi po svetu in ta app pač podpira Adobe ID, to pa je ta ID, ki ga potrebujete za izposojo knjig na...
+
+00:43:33.029 --> 00:43:44.075
+<v Nejc Žorga Dulmin>Slovenski digitalni knjižnici Biblos, prejšnjič smo govorili z ustvarjalci, če niste slišali, pa pejte poslušati 26.
+
+00:43:44.075 --> 00:43:44.837
+<v Nejc Žorga Dulmin>epizodo.
+
+00:43:44.837 --> 00:43:54.930
+<v Nejc Žorga Dulmin>Čisto simpelno, ložiš na iOS, ga odpreš, se vpišeš za Adobe ID-jem, v bistvu tudi niste treba kaj opisati.
+
+00:43:54.930 --> 00:44:07.403
+<v Nejc Žorga Dulmin>Lahko greš kar na Safari, greš na biblos.si, se tam vpišeš najprej z Adobe ID-jem, sposodiš knjigo, sedaj takrat iPhone vpraša, ej.
+
+00:44:07.403 --> 00:44:11.307
+<v Nejc Žorga Dulmin>S kjerim programom bi pa ti rad to odprl?
+
+00:44:11.307 --> 00:44:15.116
+<v Nejc Žorga Dulmin>In te tako že predlaga ta app, Bluefire.
+
+00:44:15.116 --> 00:44:18.353
+<v Nejc Žorga Dulmin>Rečeš, jaz bi pa to v Bluefire-ju.
+
+00:44:18.353 --> 00:44:41.873
+<v Nejc Žorga Dulmin>In takrat, ko Bluefire zažene oziroma hoče odpret to datoteko, vidi, da je to z Adobe ID-jem zaklenen in takrat vpraša za tvoje porabniško ime in geslo, se vpišeš, potegne knjigo dol v par sekundah in se ti odpreje slovenska knjiga na iOS napravi.
+
+00:44:41.873 --> 00:44:54.917
+<v Nejc Žorga Dulmin>Tudi tam ti lepo odšteva, koliko časa je še na voljo izposoja, tako da danes sem si nekaj testno izposodil, piše še 14 dni oziroma do 25.
+
+00:44:54.917 --> 00:44:57.393
+<v Nejc Žorga Dulmin>aprila, pol bo pa zginila.
+
+00:44:57.393 --> 00:45:08.534
+<v Nejc Žorga Dulmin>Tako da dokler ne pride tale uradan app od Biblos-a ven za iOS, si lahko pomagamo z appom Bluefire, Je zastonj v iOS.
+
+00:45:08.534 --> 00:45:17.580
+<v Nejc Žorga Dulmin>za iPad nisem zihar, je univerzalen app, ampak Alja Isaković, Nejc Žorga Dulmin, Alja Isaković.
+
+00:45:17.580 --> 00:45:19.960
+<v Nejc Žorga Dulmin>To je moja domača strana.
+
+00:45:21.880 --> 00:45:26.960
+<v Mark Bizilj>Mislim, bolj sem šel na tvoj zelo izvrstno pripravljeni.
+
+00:45:26.960 --> 00:45:28.502
+<v Mark Bizilj>Kaj koli se delo.
+
+00:45:28.502 --> 00:45:35.760
+<v Mark Bizilj>Ja, kjer okoli škatlo s tekstom, ki je povezana, ne, ki pišete na trpizmar in...
+
+00:45:36.020 --> 00:45:39.900
+<v Nejc Žorga Dulmin>Zdaj si spet rekel škatlo s tekstom, zato ga ne morem več uporabiti za naslov.
+
+00:45:39.900 --> 00:45:41.120
+<v Mark Bizilj>Ja, se vem.
+
+00:45:42.200 --> 00:45:42.870
+<v Nejc Žorga Dulmin>Ok, hvala.
+
+00:45:42.870 --> 00:45:53.052
+<v Nejc Žorga Dulmin>Moje ime je pa Nejc, na Twitteru me najde tako tudi z vzdevkom Nejc D, sicer se ukvarjam z izobraževanjem, gradim e-tečaje in pišem tudi za jabolko.org.
+
+00:45:53.052 --> 00:46:06.049
+<v Nejc Žorga Dulmin>Zdaj pa še na hiter, povezave do stvari, ki smo jih danes omenili, kar jih je bilo kar velik, najdete na bitni.dulmin.si, na Twitteru smo na bitnipogovori, e-pošta pa je bitnipogovori@gmail.com.
+
+00:46:06.049 --> 00:46:08.929
+<v Nejc Žorga Dulmin>Lepo se majte do naslednjič in lep pozdrav.
+
+00:46:08.929 --> 00:46:09.800
+<v Nejc Žorga Dulmin>Pozdravljeni.
+
+00:46:10.780 --> 00:46:12.902
+<v Mark Bizilj>Adio.
+
+00:46:12.902 --> 00:46:15.025
+<v Mark Bizilj>Adio.
+
+00:46:15.025 --> 00:46:25.638
+<v Mark Bizilj>Ne, ok, ta je bil grozen.
+
+00:46:25.638 --> 00:46:27.760
+<v Mark Bizilj>Adio.

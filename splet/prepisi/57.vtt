@@ -1,0 +1,1368 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.840 --> 00:00:06.789
+<v Alan Rener>Dobar dan in lepo pozdravljeni v 57.
+
+00:00:06.789 --> 00:00:08.837
+<v Alan Rener>epizodi Bitnih pogovorov.
+
+00:00:08.837 --> 00:00:09.738
+<v Alan Rener>Danes je 4.
+
+00:00:09.738 --> 00:00:14.980
+<v Alan Rener>april 2014, moje ime je Alan Rener, z mano pa je še Mark Bizilj.
+
+00:00:15.060 --> 00:00:18.460
+<v Mark Bizilj>Živjo in pozdravljen tudi poslušalec Nejc.
+
+00:00:18.700 --> 00:00:21.635
+<v Alan Rener>O, živjo Nejc, nekam znano ime.
+
+00:00:21.635 --> 00:00:30.440
+<v Alan Rener>Ja, našega Nejca danes ni z nami, ni mogu priti, se bova z Markom potrudila, da izpeljeva to.
+
+00:00:30.940 --> 00:00:33.380
+<v Mark Bizilj>Ja, zapolniti njegove ogromne čevlje.
+
+00:00:35.540 --> 00:00:36.500
+<v Alan Rener>Tako je.
+
+00:00:55.700 --> 00:01:24.648
+<v Mark Bizilj>Ja, pač je tam oznanil bo nove zadeve, ne, pač neč ne vemo kaj, mogoče kakšne zadeve za nosit tako ali pa kaj tazga, pa pač priz konference bo povredno pokazano operacijski sistem, ki je zdaj daleno vsako leto, ne, in tisto, kar so letos spremenili, je v bistvu razvijalci, ki se prijavijo, pač sprejmejo sam približno, ne vem, se mi zdi okoli 5000 razvijalcev tja, ne.
+
+00:01:24.648 --> 00:01:31.865
+<v Mark Bizilj>S tem, ki je Apple v popularnosti rasla skozi leta, so se te karte skozi hitreje razprodale.
+
+00:01:31.865 --> 00:01:44.887
+<v Mark Bizilj>Letos so naredili to, da je štir dni čas, da se ljudje prijavijo in potem bojo naredili loterijo in bojo pač 5000 ali ne vem kako ljudi naključno zbrali z teh prijav.
+
+00:01:44.887 --> 00:01:51.163
+<v Mark Bizilj>Tukaj sem pa naredil statistiko, leta 2009 so se karte razprodale v enem mesecu.
+
+00:01:51.163 --> 00:02:01.519
+<v Mark Bizilj>Leta 2010 se je razprodali v osmih dnevih, 2011 v danesnih urah, 2012 v dveh urah in lansko leto so se je razprodali v dveh minutah.
+
+00:02:01.519 --> 00:02:02.460
+<v Mark Bizilj>Torej, prav.
+
+00:02:01.760 --> 00:02:07.440
+<v Alan Rener>da prav ni graf strmo navzdol pikira proti x osi.
+
+00:02:07.700 --> 00:02:17.885
+<v Mark Bizilj>Ja, sej, in plus lansko leto pač v teh dveh minutah so vsi serveri sesuli, vse je bilo grozno, pač, vsi so samo reloadal strani in upali, da bo čez prišli, ne.
+
+00:02:17.885 --> 00:02:24.226
+<v Mark Bizilj>In zato so pač, in tudi lansko leto je bilo pol poziv k temu, da ne bo drugo leto pač loterija, ne.
+
+00:02:24.226 --> 00:02:33.707
+<v Mark Bizilj>Mislim, to je več kot manj vsi so to rekli, ne, edin zdaj, ko pa se letos so dejansko zvili, pa zdaj, o ne, loterija, pač, to ni fair, whatever, ne.
+
+00:02:33.707 --> 00:02:35.180
+<v Mark Bizilj>Tako da je malo smešno.
+
+00:02:35.200 --> 00:02:39.800
+<v Alan Rener>Kako pa bo, a je kaj se kaj ve, kako bo to delovalo na kakšen način?
+
+00:02:39.800 --> 00:02:47.180
+<v Mark Bizilj>Ja, pač je 4-5 dni, da se prijavaš in potem vsi prijavljeni loterija in bojo naključno zbrali to kartko, kar imajo.
+
+00:02:47.080 --> 00:02:52.260
+<v Alan Rener>Ja, v bistvu ne bojo rabili hiteti, važno, da se v tistem časovnem oknu prijavijo.
+
+00:02:52.260 --> 00:03:00.000
+<v Mark Bizilj>Ja, ker pač do zdaj bo tako, da je, a veš, nekateri ljudi so se odprle pač za prijaviti ob 3 zjutri, ne?
+
+00:03:00.000 --> 00:03:03.060
+<v Alan Rener>Ja, in pa se si čakal po noči.
+
+00:03:02.700 --> 00:03:12.935
+<v Mark Bizilj>Ja, mislim, lansko leto so dejansko dva, če se prav spomno, so oznanili dva dni prej od sobote, recimo, se bodo dal prijavit, ob te pa te uri.
+
+00:03:12.935 --> 00:03:16.683
+<v Mark Bizilj>Prejšnja leta so pa dejansko niso nič povedali prej.
+
+00:03:16.683 --> 00:03:30.450
+<v Mark Bizilj>Tako da so pač bogi razvijalci si naredili neke serverje, ki so gledali spletno stran, kdaj se bo updatelo, zdaj so mi poslali mail, pač jel piska telefoni, da se ponoči budil, ker pač oni...
+
+00:03:30.450 --> 00:03:33.478
+<v Mark Bizilj>Objavijo ob nekem cajtu v Kaliforniji, ne?
+
+00:03:33.478 --> 00:03:42.199
+<v Mark Bizilj>Zdaj pa v Evropi, v Avstraliji, pa tudi v kakšnih drugih delih Amerike je pa to, pač zjutraj, zvečer ali pa kdajkoli, ne?
+
+00:03:42.199 --> 00:03:48.326
+<v Mark Bizilj>In že takrat, ki se je v dveh urah razprodalo, je bil problem s nekaj razvijalce, ne?
+
+00:03:48.326 --> 00:03:49.767
+<v Mark Bizilj>Da pač niso slišali.
+
+00:03:49.767 --> 00:03:50.993
+<v Mark Bizilj>V glavnem, ja no.
+
+00:03:50.993 --> 00:03:52.939
+<v Mark Bizilj>Tako da v WWDC upamo, da...
+
+00:03:52.939 --> 00:03:58.561
+<v Mark Bizilj>Sveti, skoraj je ful zanimivo, če bojo, to je nekak na polovici leta juni, ne?
+
+00:03:58.561 --> 00:03:59.061
+<v Mark Bizilj>Ja.
+
+00:03:58.777 --> 00:04:09.157
+<v Mark Bizilj>In do takrat, če ne bojo nač objavili, to zelo, kot bi rekel, prvič se mislim, da se je to zgodilo skoraj, da niso v polovici leta nač objavili.
+
+00:04:09.157 --> 00:04:11.751
+<v Mark Bizilj>Pač nobene nove stvari naredili, ne?
+
+00:04:11.751 --> 00:04:14.130
+<v Mark Bizilj>Mislim, nobene nove stvari izdal.
+
+00:04:15.090 --> 00:04:17.790
+<v Alan Rener>Niti nobenih namigov, kaj bi lahko bilo.
+
+00:04:17.700 --> 00:04:26.862
+<v Mark Bizilj>Ja, tako da in potem, da bojo pač vse, ampak večino svojih produktov nadgradili v drugi polovici 2014 je tudi kot čun.
+
+00:04:26.862 --> 00:04:29.734
+<v Mark Bizilj>Pač ponavad so zmeram skozi leto, ne.
+
+00:04:29.734 --> 00:04:42.235
+<v Mark Bizilj>Plus se mi zdi tudi z nekaj vidika, pač čist zaslužka ali pač čist karkoli ni dober, da vdaš vse naenkrat ven, ne, ker če nekdo varčuje za x, ne, potem pa vidiš.
+
+00:04:42.235 --> 00:04:45.107
+<v Mark Bizilj>Tri različne stvari, ki bih rad imel.
+
+00:04:45.107 --> 00:04:47.825
+<v Mark Bizilj>Se mislim, da je zato boljš prik...
+
+00:04:47.825 --> 00:04:48.368
+<v Mark Bizilj>ne vem.
+
+00:04:48.368 --> 00:04:50.620
+<v Mark Bizilj>Tako da to je zanimivo letos.
+
+00:04:50.700 --> 00:04:55.645
+<v Alan Rener>Vse bomo videli, kaj bojo dali ven, kaj bojo pokazali.
+
+00:04:55.645 --> 00:04:58.941
+<v Alan Rener>Dalje, Office za iPad je prišel ven.
+
+00:04:58.941 --> 00:05:00.681
+<v Alan Rener>Ja, glup si mislil.
+
+00:05:00.681 --> 00:05:01.963
+<v Alan Rener>Ja, ok, zakaj?
+
+00:05:01.963 --> 00:05:06.907
+<v Alan Rener>Ker, dobro, zakaj ne, to je bilo malo čudno vprašanje.
+
+00:05:06.907 --> 00:05:18.719
+<v Alan Rener>Vprašanje je bilo tako, mišljen iz tega vidika, ker za gledat je zastonj, ampak nekako smo lahko že gledali Office-ove dokumente.
+
+00:05:18.719 --> 00:05:19.360
+<v Alan Rener>Ali ne?
+
+00:05:19.470 --> 00:05:23.164
+<v Mark Bizilj>Ja, če niso bli preveč komplicirani, potem sem delal.
+
+00:05:23.164 --> 00:05:32.364
+<v Mark Bizilj>Jaz sem neskončne probleme s tem, da večino likovameka, vam verjeti, neskončne probleme s tem, da večino sveta funkcionira na Wordu.
+
+00:05:32.364 --> 00:05:33.339
+<v Mark Bizilj>Ja, to je res.
+
+00:05:33.339 --> 00:05:35.639
+<v Mark Bizilj>In potem, če ti samo dobiš nek...
+
+00:05:35.639 --> 00:05:40.797
+<v Mark Bizilj>Normalni dokumenti, to vse je v redu, odpira v redu, shraniš, vse je cool.
+
+00:05:40.797 --> 00:05:46.930
+<v Mark Bizilj>Kaj pa ti pač dobiš neko vlogo, ki ima notri tabele, pa slike, pa vzadje, pa ne vem kaj.
+
+00:05:46.930 --> 00:05:48.210
+<v Alan Rener>No, potem se pa...
+
+00:05:48.210 --> 00:05:52.847
+<v Mark Bizilj>Potem se pa stvari začnejo poderati in ne delajo več.
+
+00:05:52.847 --> 00:05:54.335
+<v Mark Bizilj>In potem rabiš...
+
+00:05:54.335 --> 00:05:57.922
+<v Mark Bizilj>Potem pa še Word za Mac, kaj ima v utast.
+
+00:05:57.922 --> 00:06:04.485
+<v Mark Bizilj>In potem rabiš virtualno mašino ali pa en računalnik posebni, samo za Word.
+
+00:06:04.485 --> 00:06:05.972
+<v Mark Bizilj>In zdaj prišel...
+
+00:06:05.972 --> 00:06:16.998
+<v Mark Bizilj>Office za iPad in je ta najnovejša verzija z najnovejšim uporabniškim vmesnikom, ki je bil prilagojen za iPad in zgleda super.
+
+00:06:16.998 --> 00:06:24.610
+<v Mark Bizilj>Vse dela tako, kar bi človek mislil, vse je nativno iPadasto in jaz sem kar zadovoljen.
+
+00:06:24.700 --> 00:06:31.420
+<v Alan Rener>Ja, jaz sem videl samo zaslonske posnetke in vzgleda v redu.
+
+00:06:31.180 --> 00:06:44.426
+<v Mark Bizilj>Zdaj morda sem v bistvu samo Word, ker PowerPoint in Excel me ne zanima to tako zelo, ker pač jih ne rabim za nič, ker pač rabim slajdšov potem je Keynote 100x boljše.
+
+00:06:44.426 --> 00:07:15.280
+<v Mark Bizilj>z financami se pa tudi ne ukvarjam tako zelo, da bi rabo liki Excel Word zgleda super, dela super vse in tukaj je zdaj ena male zadeva, ne torej free with in-app purchase načeloma so zastonj, ne kakor si že omenil ampak potem moraš pa plačati lahko odpreš dokument, pa ga gledaš Pa hodiš okol po Wordu, pa vidiš, kako je fajn, če pa hočeš dejansko kej napisat, to pa ne moreš, prezaplačaš.
+
+00:07:18.820 --> 00:07:24.840
+<v Alan Rener>Moraš imeti tisto članarino, kaj za Office, kako se imenuje, Uniserv.
+
+00:07:25.200 --> 00:07:25.700
+<v Mark Bizilj>365?
+
+00:07:25.613 --> 00:07:27.990
+<v Mark Bizilj>To je nek njihov cloud.
+
+00:07:27.990 --> 00:07:47.104
+<v Mark Bizilj>V bistvu je tako, da dobiš, mislim, si, torej, stane 100 evrov na leto, kar je veliko, ampak kar dobiš je to, pet računalnikov, torej, Word, mislim, cel Office suite, cel Office z nebo.
+
+00:07:47.104 --> 00:07:47.724
+<v Mark Bizilj>Suito.
+
+00:07:47.724 --> 00:07:49.170
+<v Mark Bizilj>Za pet, suito.
+
+00:07:49.170 --> 00:07:52.580
+<v Mark Bizilj>Ko bi se to spravil, slovenščino.
+
+00:07:52.700 --> 00:07:55.460
+<v Alan Rener>So, paket, ne vem.
+
+00:07:56.060 --> 00:07:57.229
+<v Mark Bizilj>Paket, ja, ok.
+
+00:07:57.229 --> 00:08:04.574
+<v Mark Bizilj>V glavnem, za pet računalnikov, za iPad, ki je tudi za pet računalnikov in na internetu.
+
+00:08:04.574 --> 00:08:08.080
+<v Mark Bizilj>Na internetu je tako, kot Google Docs, ne.
+
+00:08:08.080 --> 00:08:15.425
+<v Mark Bizilj>In, mislim, pa če si nek normalno, mislim, če si, ne vem, no, meni se to zdi ok ponudba.
+
+00:08:15.425 --> 00:08:18.764
+<v Mark Bizilj>Pač za vse, kar dobiš, ni to grozen, ne?
+
+00:08:18.764 --> 00:08:32.202
+<v Mark Bizilj>A pa ob enem pa, ne vem, no, jaz načeloma, ko rabim Office trikrat na leto, zato da se neki šolo obadam in tako ga bom še kar lepo naprej piratiziral, se mi zdi.
+
+00:08:32.202 --> 00:08:35.040
+<v Mark Bizilj>In pač bom tudi brez iPada prišel.
+
+00:08:34.700 --> 00:08:56.620
+<v Alan Rener>Ja, sej, jaz tudi sem nehal uporabljati za lastno rabo Office, pač tale Microsoft Office že še z mojih časov na Linuxu, tako da, presenečenje, čeprav, čeprav, ja, to je bilo liho čas, ko sem pisal diplomo in ne vem, zakaj se mora v Wordu narediti, jo, in...
+
+00:08:56.700 --> 00:08:59.193
+<v Mark Bizilj>No sej, ja, jaz sem isti problem.
+
+00:08:59.193 --> 00:09:10.976
+<v Mark Bizilj>Izgleda, ker delam diploma vse v Markdownu in potem samo zadnji korak, ki moram poslati mentorjem in dati lektorirati in tako naprej pa pa prestavam v Word.
+
+00:09:10.976 --> 00:09:12.940
+<v Mark Bizilj>In takrat naprej je peklo.
+
+00:09:13.400 --> 00:09:18.124
+<v Alan Rener>Ja, jaz sem imel takrat Office na Wineu, pač s tistim.
+
+00:09:18.124 --> 00:09:19.261
+<v Alan Rener>In je delalo.
+
+00:09:19.261 --> 00:09:21.360
+<v Alan Rener>Nevrjetno, ampak delalo.
+
+00:09:21.700 --> 00:09:28.131
+<v Mark Bizilj>Ja, sej, na Macu lahko tudi prikaži CrossOver, ki je plačljiva verzija Wine.
+
+00:09:28.131 --> 00:09:32.785
+<v Mark Bizilj>Lahko isto Windows Mac, isto naložiš Office, dela fajn.
+
+00:09:32.785 --> 00:09:34.900
+<v Mark Bizilj>Sem še zmeram Office, ne?
+
+00:09:34.900 --> 00:09:36.140
+<v Alan Rener>Ja, pač, meni.
+
+00:09:36.140 --> 00:09:38.520
+<v Mark Bizilj>A gremo na sorodno temo?
+
+00:09:38.200 --> 00:09:40.063
+<v Alan Rener>Sorodno tema, ja.
+
+00:09:40.063 --> 00:09:40.720
+<v Alan Rener>iWork.
+
+00:09:40.720 --> 00:09:44.336
+<v Alan Rener>Jaz je doživel nekaj posodobitev.
+
+00:09:44.336 --> 00:09:45.980
+<v Alan Rener>Kakšnih recimo?
+
+00:09:45.640 --> 00:09:47.580
+<v Mark Bizilj>Ni mrtv, zanimivo, ne?
+
+00:09:47.200 --> 00:09:49.037
+<v Alan Rener>Ni mrtvo, ja, ne, gre naprej.
+
+00:09:49.037 --> 00:09:57.840
+<v Alan Rener>V bistvu sta nova verzija šla malo čak nazaj v funkcionalnostih in zdaj dodajajo po malem, kaj, nazaj kar je bilo, pa še mogoče kaj novega.
+
+00:09:57.700 --> 00:09:59.561
+<v Mark Bizilj>Ja, celo kaj novega, ja.
+
+00:09:59.561 --> 00:10:12.431
+<v Mark Bizilj>Tisti, kar se mi najbolj šokirjena, da so, pač, torej, ena stvar, ki meni osebno ni zelo pomembna, ampak prejšnji Office je lahko zelo skripteril z AppleScriptom, ne?
+
+00:10:12.431 --> 00:10:15.068
+<v Mark Bizilj>Mislim, Office iWork, iWork paket.
+
+00:10:15.068 --> 00:10:18.479
+<v Mark Bizilj>Si lahko zelo skripteril in to je bilo fajn.
+
+00:10:18.479 --> 00:10:24.294
+<v Mark Bizilj>Za nekateri ali ki so hoteli bolj zahtevne stvari delati, da se ne imi z...
+
+00:10:24.294 --> 00:10:30.497
+<v Mark Bizilj>In potem pač avtomatsko izstavijo račun, ki je bilo pooblikovane in tako naprej.
+
+00:10:30.497 --> 00:10:33.210
+<v Mark Bizilj>In potem v prvi verziji je vse šlo.
+
+00:10:33.210 --> 00:10:42.437
+<v Mark Bizilj>In zdaj so počas začeli dajati nazaj te stvari in zdaj dejansko v tej verziji je celo več stvari, kot jih je bilo prej.
+
+00:10:42.437 --> 00:10:44.530
+<v Mark Bizilj>Tako da, ja, to so poprave.
+
+00:10:44.530 --> 00:10:55.540
+<v Mark Bizilj>Mislim, jaz sem kar presenečen in vesel, da vse dela, ampak še zmeram ne odpira Word file, kot jih bi mogel in jih tudi verjetno nikoli ne bo.
+
+00:10:55.220 --> 00:11:02.028
+<v Alan Rener>Ja, to po mojem tudi, mislim, pogod, če se bojo približili tako 90%, ima kaj več.
+
+00:11:02.028 --> 00:11:09.256
+<v Alan Rener>Ja, v bistvu lahko ga odpreš, da na hitro vidi, ampak za kaj kakšno resno stvar še ni.
+
+00:11:09.256 --> 00:11:27.747
+<v Alan Rener>Meni je všeč ena taka malenkost v Numbers, ki sem delal enkrat ten dokument, nisem mogel dati iz svojega datuma, se pravi slovenskega, tako kot imamo po našem pravopisu dan, pika, presledek, mesec, pika, presledek, leto.
+
+00:11:27.747 --> 00:11:31.865
+<v Alan Rener>In bilo samo tisto njihovo prednastavljene notri.
+
+00:11:31.865 --> 00:11:38.169
+<v Alan Rener>In zdaj so dodali, lahko si pač narediš tak format datuma, kot si ga želiš.
+
+00:11:38.169 --> 00:11:41.110
+<v Alan Rener>Dan, vejca, mesec, minus, leto, sl.
+
+00:11:41.110 --> 00:11:42.623
+<v Alan Rener>tedni, kaj takega.
+
+00:11:42.623 --> 00:11:45.817
+<v Alan Rener>Ne vem, zakaj bi kdo to rabil, recimo.
+
+00:11:45.817 --> 00:11:46.741
+<v Alan Rener>Zdaj se da.
+
+00:11:46.741 --> 00:11:47.246
+<v Alan Rener>Super.
+
+00:11:47.246 --> 00:11:51.280
+<v Alan Rener>Naslednja novost, Fantastical za iPad je prišel.
+
+00:11:51.100 --> 00:11:55.260
+<v Mark Bizilj>Končno ena dobra iPad koledar zadeva.
+
+00:11:55.200 --> 00:11:59.634
+<v Alan Rener>Ja, vidiš, jaz nimam tablice, pa ne vem, da ga sploh ni bilo.
+
+00:11:59.634 --> 00:12:01.670
+<v Alan Rener>Sploh ne vem, da ga ni bilo.
+
+00:12:01.670 --> 00:12:02.170
+<v Alan Rener>Ja.
+
+00:12:01.888 --> 00:12:06.104
+<v Alan Rener>Jaz ga imam na Macu in telefonu in sem živel v nevednosti.
+
+00:12:06.104 --> 00:12:06.604
+<v Alan Rener>No ja.
+
+00:12:06.200 --> 00:12:26.664
+<v Mark Bizilj>Ja, mislim, vsej, pač še enkrat ga moraš kupiti, zelo pač fajni narejen vse na večje, ampak ni sam povečan, ampak zdaj tako vse stvari naenkrat videš, na vrhu imaš un tedenski pregled ali dnevni pregled ali še un Day Ticker, ob strani imaš cel mesec in na tej drugi strani imaš...
+
+00:12:26.664 --> 00:12:29.587
+<v Mark Bizilj>Samo napisano eno za drugim vse dogodke.
+
+00:12:29.587 --> 00:12:30.391
+<v Mark Bizilj>Teno listo.
+
+00:12:30.391 --> 00:12:35.288
+<v Mark Bizilj>Ja, in je kot tako, da dobiš nek pregled prihodnosti, je zelo fajn.
+
+00:12:35.288 --> 00:12:39.746
+<v Mark Bizilj>Pač super, pač samo pogledaš in vidiš vse, kar se je zgodilo.
+
+00:12:39.746 --> 00:12:43.400
+<v Mark Bizilj>Tako da kot nek nej dashboard skoraj je ful dober.
+
+00:12:43.150 --> 00:12:46.030
+<v Alan Rener>Ja, vidim, gledam slike.
+
+00:12:46.700 --> 00:12:51.653
+<v Mark Bizilj>To in isto se integrira z temi reminderji in listi in temi zadevami.
+
+00:12:51.653 --> 00:12:59.300
+<v Mark Bizilj>Vse drug teda je tako kot drugač, mislim, se ni ful velik za rečt, razen to, da je obstaja in da je fajn.
+
+00:12:59.300 --> 00:13:01.711
+<v Alan Rener>Ok, kaj imamo tukaj?
+
+00:13:01.711 --> 00:13:02.916
+<v Alan Rener>Tuneblade.
+
+00:13:02.916 --> 00:13:04.965
+<v Alan Rener>Kaj je ta zadeva?
+
+00:13:04.965 --> 00:13:05.808
+<v Alan Rener>Ne vem.
+
+00:13:05.808 --> 00:13:07.857
+<v Alan Rener>Neki za streamat?
+
+00:13:07.857 --> 00:13:08.460
+<v Alan Rener>A je.
+
+00:13:08.240 --> 00:13:10.440
+<v Mark Bizilj>Čaki, kdo je to kliknul?
+
+00:13:10.480 --> 00:13:11.125
+<v Alan Rener>zanotr?
+
+00:13:11.125 --> 00:13:12.600
+<v Alan Rener>Ne, nisi ti dal.
+
+00:13:12.600 --> 00:13:14.540
+<v Mark Bizilj>Ne, nisem dal, jaz tu je verjetno Nejc dal notr.
+
+00:13:14.200 --> 00:13:15.540
+<v Alan Rener>To je dal Nejc, ok.
+
+00:13:15.580 --> 00:13:16.857
+<v Mark Bizilj>No, ne vem, kaj je.
+
+00:13:16.857 --> 00:13:20.620
+<v Mark Bizilj>Dajmo zdaj se delati, kako da vemo, pa klikniti na link.
+
+00:13:45.300 --> 00:13:49.568
+<v Alan Rener>TV, AirPlay, pač zvočnike in XBMC.
+
+00:13:49.568 --> 00:13:52.580
+<v Alan Rener>Ja, ki pač voče AirPlay.
+
+00:13:52.810 --> 00:13:55.290
+<v Mark Bizilj>je Android verzi AirPlay?
+
+00:13:56.690 --> 00:14:01.730
+<v Alan Rener>Skratka, lahko tudi zdaj z Windows mašin pošiljate tja dobro glasbo.
+
+00:14:01.910 --> 00:14:06.555
+<v Mark Bizilj>Ja, tisto, kar je kool je, da lahko več naprav naenkrat povežeš.
+
+00:14:06.555 --> 00:14:11.490
+<v Mark Bizilj>Kod da imaš lahko glasbo po celem stanovanju z različnimi napravami.
+
+00:14:11.700 --> 00:14:18.260
+<v Alan Rener>Sicer so pa tukaj ene variante, kaj je zastonje, kaj pa je treba doplačati.
+
+00:14:18.380 --> 00:14:22.693
+<v Mark Bizilj>Ja, očitno lahko iz zastonjeva verzija pa plačljiva verzija.
+
+00:14:22.693 --> 00:14:27.940
+<v Mark Bizilj>Če pa plačljiva stane 7,5 evrov, tako da ni take velike panike, ampak ja.
+
+00:14:28.640 --> 00:14:37.360
+<v Alan Rener>Ja, ok, fajn zadeva, več podrobnosti v zapiskih, kjer je povezava do spletne strani.
+
+00:14:37.700 --> 00:14:40.526
+<v Mark Bizilj>In Alan, ko že govorimo o zapiskih.
+
+00:14:40.526 --> 00:14:44.240
+<v Mark Bizilj>Ki lahko naši poslušalci najdejo naše zapiske?
+
+00:14:44.700 --> 00:15:02.172
+<v Alan Rener>Od danes, v navednicah danes naprej, je to veliko lažje, kaj ti nejci je zrihtal fajn URL, tako da ne bo treba čakati na ime epizode ali pa gledati zapiske.
+
+00:15:02.172 --> 00:15:08.108
+<v Alan Rener>Lahko zapišete v vrstico z naslovom bitnipogovori.si.
+
+00:15:08.108 --> 00:15:13.596
+<v Alan Rener>Poševnica, številka epizode, brez vodilnih ničel.
+
+00:15:13.596 --> 00:15:19.868
+<v Alan Rener>Se pravi, za to epizodo, bitnipogovori.si, poševnica 57.
+
+00:15:19.868 --> 00:15:26.812
+<v Alan Rener>Za kašno staro, recimo prvo, pa bitnipogovori.si, poševnica 1.
+
+00:15:26.812 --> 00:15:30.732
+<v Alan Rener>In ste na zapiskih dotične epizode.
+
+00:15:30.732 --> 00:15:33.980
+<v Alan Rener>Joho, to je res veliko lažje.
+
+00:15:34.760 --> 00:15:42.940
+<v Mark Bizilj>Oziroma, če imate bolj pametni predvajalnik podcastov, potem greste v zadevo in so zapiski že kr tam.
+
+00:15:42.740 --> 00:15:44.504
+<v Alan Rener>To je pa najlažje.
+
+00:15:44.504 --> 00:15:48.620
+<v Alan Rener>Uredu, kaj zdaj tle nekaj s tem iPhone-om?
+
+00:15:48.700 --> 00:15:49.648
+<v Mark Bizilj>Ja, še to.
+
+00:15:49.648 --> 00:15:55.051
+<v Mark Bizilj>Ja, še ena taka majhna napakica v iOS 7, ki se je najdla.
+
+00:15:55.051 --> 00:16:05.195
+<v Mark Bizilj>No, ni lih tko mala, ker pač na hitrce povedan lahko izklopiš ta Find My iPhone oziroma Activation Lock-it.
+
+00:16:05.195 --> 00:16:12.874
+<v Mark Bizilj>Na iPhone je ena funkcionalnost, ki se imenuje Find My iPhone, ki je enko klopoč.
+
+00:16:12.874 --> 00:16:18.941
+<v Mark Bizilj>Pa če je to, da če ti kdo ukrade telefon, ga potem lahko najdeš.
+
+00:16:18.941 --> 00:16:29.937
+<v Mark Bizilj>In del tega je tudi Activation Lock, ki prepreči, da bi nekdo resetiral telefon, zato da Find My iPhone ne bi delal.
+
+00:16:29.937 --> 00:16:40.934
+<v Mark Bizilj>In eno malo napakico so najdeli, mislim ta napakico je tako mala, zato ker pa kar lahko narediš je to, da resetiraš.
+
+00:16:40.934 --> 00:16:42.261
+<v Mark Bizilj>O, to je grdo.
+
+00:16:42.261 --> 00:16:49.181
+<v Mark Bizilj>In sicer to narediš na tako butast način, pač v tistem meniju, ki imaš...
+
+00:16:49.181 --> 00:16:59.325
+<v Mark Bizilj>Ko imaš Find My iPhone, imaš en gumb pod spodaj Reset All Settings, promateranje, mislim pač Factory Reset.
+
+00:16:59.325 --> 00:17:09.279
+<v Mark Bizilj>In če ti hočeš pritisniti Factory Reset, ti reče namreč, da ko imaš Find My iPhone vklopljen, izklopi ga.
+
+00:17:09.279 --> 00:17:14.113
+<v Mark Bizilj>Če ga hočeš izklopiti, moraš upisati svoj Apple ID.
+
+00:17:14.113 --> 00:17:14.967
+<v Mark Bizilj>Tako, ja.
+
+00:17:14.967 --> 00:17:37.339
+<v Mark Bizilj>Torej prideš do tja in kar v bistvu narediš je to, da pritisneš Find my iPhone in Factory Reset na enkrat in potem se oba dva okna na enkrat odpreta, torej za geslo in za Factory Reset in potem samo pritisneš tam Confirm in ga resetira.
+
+00:17:37.339 --> 00:17:37.839
+<v Mark Bizilj>Wow.
+
+00:17:37.718 --> 00:17:45.776
+<v Mark Bizilj>In potem ga ugasneš in prižgeš in imaš nov iPhone, ki je Mobile Me, mislim Mobile Me.
+
+00:17:45.776 --> 00:17:48.241
+<v Mark Bizilj>Find My iPhone izklopljen.
+
+00:17:48.241 --> 00:17:48.741
+<v Mark Bizilj>Ups.
+
+00:17:48.620 --> 00:17:58.710
+<v Alan Rener>Ja, v bistvu zanimivo, ki ima, kot smo kdaj par epizod nazaj govorili o tem, kašnih kašne varnosti ima vse.
+
+00:17:58.710 --> 00:18:05.033
+<v Mark Bizilj>Ja, ti si jo še zmeram vse, sam pač, ki jih z uporabniškim vmesnikom lahko preprečiš.
+
+00:18:05.033 --> 00:18:07.190
+<v Mark Bizilj>Vse še zmeram dela perfektno.
+
+00:18:07.200 --> 00:18:17.685
+<v Alan Rener>Ja, ja, sej, sej, lih to sem hotel reči, v bistvu vse štima, je narjeno tako, pa ena taka majhna stvar, ki lahko ti vse uniči.
+
+00:18:17.685 --> 00:18:20.681
+<v Alan Rener>V bistvu pa že to, da si brez gesla.
+
+00:18:20.681 --> 00:18:23.760
+<v Alan Rener>Praviš, da z geslom pač bi se vse to.
+
+00:18:23.700 --> 00:18:28.953
+<v Mark Bizilj>Ja, mislim, če si brez gesla, brez passcode locka, potem biti tako tako.
+
+00:18:28.953 --> 00:18:43.034
+<v Mark Bizilj>Sicer nekdo ne more dol podatkov s tvojega telefona pobrati na ta način, da bi ga priklopil na nekje, ampak lahko preprosto pač kredi do tvojega imenika in prepiši vse ali pa si pošle po mailu.
+
+00:18:43.034 --> 00:18:47.630
+<v Mark Bizilj>Ko je telefon odklenjen, predvideva, da ga ima v rokah lastnik.
+
+00:18:47.630 --> 00:18:50.914
+<v Mark Bizilj>Tako da upemo, da bojo to čim prej popravili.
+
+00:18:50.914 --> 00:19:00.544
+<v Mark Bizilj>In do takrat, če ima nekdo pomembne podatke in se boji ali karkoli, priporočam pa passcode lock, kot ga v vsakem primeru priporočam.
+
+00:19:00.544 --> 00:19:01.784
+<v Mark Bizilj>In če nimaš 5S...
+
+00:19:01.784 --> 00:19:14.042
+<v Mark Bizilj>Potem, recimo, kar jaz naredim, je to, da namest da dam, da se takoj zaklene, kar je sicer najboljš, naredim, da se zaklene, ne vem, čez eno uro ali pa čez deset minut.
+
+00:19:14.042 --> 00:19:20.973
+<v Mark Bizilj>Ali pač, lih to tako, da če redno uporabljaš telefon, potem se v bistvu zelo malo krat zaklene.
+
+00:19:20.973 --> 00:19:21.483
+<v Mark Bizilj>Ja, ja.
+
+00:19:21.483 --> 00:19:27.320
+<v Mark Bizilj>Tako da, mislim, spet nek izurjen tat, bo pač takoj šel reseterati to stvar, ne.
+
+00:19:27.680 --> 00:19:29.920
+<v Alan Rener>Ja, tako kot dobiš iPhone v rok.
+
+00:19:30.780 --> 00:19:33.280
+<v Mark Bizilj>Izurjen tatič, ki spremlja novice.
+
+00:19:33.280 --> 00:19:34.720
+<v Alan Rener>Ja, še kaj.
+
+00:19:34.720 --> 00:19:36.140
+<v Mark Bizilj>Ja, sebi zato to.
+
+00:19:36.200 --> 00:19:42.476
+<v Alan Rener>Ok, in že ki smo pri geslih in varnosti, imava eno priporočilo.
+
+00:19:42.476 --> 00:19:56.025
+<v Alan Rener>In sicer na Courseri, spletna učilnica, spletna univerza, kjer so tečaji iz raznih stvari, na Courseri se začel tečaj o kriptografiji 1.
+
+00:19:56.025 --> 00:19:57.320
+<v Alan Rener>aprila letos.
+
+00:19:57.320 --> 00:19:58.814
+<v Alan Rener>Mislim, zdaj 1.
+
+00:19:58.814 --> 00:20:02.102
+<v Alan Rener>aprila je začel, trajal bo do 13.
+
+00:20:02.102 --> 00:20:06.883
+<v Alan Rener>maja je prvi del in potem je drugi del začne 21.
+
+00:20:06.883 --> 00:20:09.773
+<v Alan Rener>julija, pa tudi nekaj tednov.
+
+00:20:09.773 --> 00:20:18.340
+<v Alan Rener>Tako malo si ali poglobite, verjetno, tisti, ki obvladajo kriptografijo, boč ne ti ne.
+
+00:20:18.340 --> 00:20:19.650
+<v Mark Bizilj>To so začetniški tečaj.
+
+00:20:19.650 --> 00:20:22.069
+<v Alan Rener>Ja, to so začetniški tečaj.
+
+00:20:22.069 --> 00:20:23.950
+<v Alan Rener>Dober uvod, verjetno.
+
+00:20:23.950 --> 00:20:27.143
+<v Mark Bizilj>jaz ga bi tudi šel čez, po pravici povedano.
+
+00:20:27.143 --> 00:20:39.770
+<v Mark Bizilj>Ker pač vem nekaj in berem, ampak nimam nekega globokega znanja, ker pač me to tako bežno zanima in vsak rekta, ki jo preberem, ali pa poslušam kakšen podcast o tem, ampak...
+
+00:20:39.770 --> 00:20:55.881
+<v Mark Bizilj>Ne vem pa nekega globoke, tako da bi ful rad rečel sem, se mislim, da zdaj že dvakrat se prijavo in potem nikoli nisem šel čez, ker pač ne vem, nisem imel časa, ampak mislim, če si vzameš par ur na teden, lahko prideš čez.
+
+00:20:55.881 --> 00:20:57.768
+<v Mark Bizilj>Sam jaz sem grozni človek.
+
+00:20:57.768 --> 00:21:03.210
+<v Mark Bizilj>In je zaston, kar je tudi super in pač so, če še kdo ni se skorsiro, to je.
+
+00:21:03.210 --> 00:21:15.402
+<v Mark Bizilj>Pač vsak teden, ne vem točno kako, pridejo pač nove, nove tečaje in potem imaš teste za rešovati in moraš stvari napisati in tako in potem jih nekdo dejansko oceni, ne?
+
+00:21:15.402 --> 00:21:15.902
+<v Mark Bizilj>Ja.
+
+00:21:15.700 --> 00:21:31.872
+<v Alan Rener>Tako je vse pregledano, tako da postopoma potem se veča tudi verjetno težavnost in to, znaš, leko do enega tedna, mi se zdi, da nisem prišel nikoli v nobenem tečaju.
+
+00:21:31.872 --> 00:21:34.714
+<v Alan Rener>Na tega se še nisem prijavil.
+
+00:21:34.714 --> 00:21:44.123
+<v Alan Rener>Mislim, prej, zdaj sem se, tako da upam, da bom prišel vsaj do nekje, bom znal kaj več povedati.
+
+00:21:44.123 --> 00:21:49.023
+<v Alan Rener>Mogoče bom bolj razumel, kaj govori Steven Gibson.
+
+00:21:49.023 --> 00:22:03.235
+<v Alan Rener>Imajo tudi app za iOS pa za Android, tako da ni nujno več spremljati to samo preko brskalnika na spletni strani, tako da imajo tudi to porihteno.
+
+00:22:03.235 --> 00:22:10.782
+<v Alan Rener>Ok, zdaj smo, ne vem, pol ure ali manj not globoko v podcastu, v tej epizodi.
+
+00:22:10.782 --> 00:22:15.780
+<v Alan Rener>In zdaj lahko začnemo s temo, če lahko tako rečemo.
+
+00:22:15.800 --> 00:22:17.740
+<v Mark Bizilj>Ja, igrce.
+
+00:22:17.420 --> 00:22:20.100
+<v Alan Rener>Z današnjo tematiko, igrce.
+
+00:22:19.900 --> 00:22:21.160
+<v Mark Bizilj>Zdaj imamo igre.
+
+00:22:21.200 --> 00:22:24.745
+<v Alan Rener>Da, delih se hote obediti, igre, igrice, špili.
+
+00:22:24.745 --> 00:22:27.235
+<v Alan Rener>Čeprav zame so bile vedno igrice.
+
+00:22:27.235 --> 00:22:41.340
+<v Alan Rener>Tako, mimo grede, nisem pa nikoli, ne vem, saj v mojem okolju, s temi prijatelji, ko smo odraščali, so bile vedno igrice, ampak nikoli v smislu, ne vem, da so tam kar neke take preproste.
+
+00:22:41.340 --> 00:22:43.000
+<v Alan Rener>Pa tako se je prijelo.
+
+00:22:42.700 --> 00:22:50.340
+<v Mark Bizilj>Nimate vi primorski ljudje, nek čudni izraz za igre, ali to sam tam okolo Nove Gorice?
+
+00:22:50.300 --> 00:22:51.200
+<v Alan Rener>Kateri?
+
+00:22:51.740 --> 00:22:53.111
+<v Mark Bizilj>Žokce, nekaj tazga.
+
+00:22:53.111 --> 00:22:53.611
+<v Mark Bizilj>Žokce?
+
+00:22:53.544 --> 00:22:54.483
+<v Mark Bizilj>Mislite, žok?
+
+00:22:54.483 --> 00:22:54.983
+<v Mark Bizilj>Žok.
+
+00:22:54.771 --> 00:22:56.143
+<v Mark Bizilj>Ne kot žog, ne vem.
+
+00:22:56.143 --> 00:23:01.700
+<v Mark Bizilj>Pa če nekaj časa sem živel v Novi Gorici in sem slišal mnogo zanimivih besed.
+
+00:23:01.700 --> 00:23:03.900
+<v Alan Rener>Pa si upal razumeti vse te besede.
+
+00:23:04.260 --> 00:23:05.480
+<v Mark Bizilj>Sem, ja.
+
+00:23:05.700 --> 00:23:07.060
+<v Alan Rener>Na šprevo.
+
+00:23:07.200 --> 00:23:14.842
+<v Mark Bizilj>Ej, s tem sem rabil vsaj en mesec, da sem razumel, kaj se ljudi hoti reči, ko so rekli, da si upal.
+
+00:23:14.842 --> 00:23:15.342
+<v Mark Bizilj>Ja.
+
+00:23:15.073 --> 00:23:16.540
+<v Mark Bizilj>Glavno, v bistvu...
+
+00:23:16.800 --> 00:23:18.391
+<v Alan Rener>No, da ti odgovorim.
+
+00:23:18.391 --> 00:23:20.858
+<v Alan Rener>Ne, mi tega tle ne uporabljamo.
+
+00:23:20.858 --> 00:23:24.280
+<v Alan Rener>To je verjetno res, kašna novogoriška fora.
+
+00:23:24.700 --> 00:23:25.741
+<v Mark Bizilj>Igre je igrce.
+
+00:23:25.741 --> 00:23:33.104
+<v Mark Bizilj>Čeprav se strinjam, da tudi jaz nikoli zdaj nisem tako razmišljal, ampak se mi zdi uredu ta primer.
+
+00:23:33.104 --> 00:23:36.972
+<v Mark Bizilj>Igrce so, recimo, Angry Birds, ta je že kar globoka.
+
+00:23:36.972 --> 00:23:47.756
+<v Mark Bizilj>Iz iOS smisla, ne vem, Threes ali Dots ali pa ki tazga, kakšen Candy Crush, pač kaj, ker si tako vzameš tri sekunde, tudi saj, tko čakaš v vrsti.
+
+00:23:47.756 --> 00:23:49.244
+<v Mark Bizilj>Ali pa ki tazga, ne?
+
+00:23:49.244 --> 00:23:53.781
+<v Mark Bizilj>Kaj neka taka simple, samo neka mehanika, ki je zanimiva, ne?
+
+00:23:53.781 --> 00:24:02.334
+<v Mark Bizilj>Pol maš pa igre, ki pa recimo so mogoče malo bolj globoke, malo bolj zanimive, malo kakšen zgodbo, pa ki tazga, ne?
+
+00:24:02.334 --> 00:24:05.160
+<v Mark Bizilj>Tako da, s tebi bomo govorili o igrah.
+
+00:24:05.830 --> 00:24:07.470
+<v Alan Rener>In začnemo s prvo.
+
+00:24:07.200 --> 00:24:09.355
+<v Mark Bizilj>Ok, FTL, zato pa Faster Than Light.
+
+00:24:09.355 --> 00:24:15.760
+<v Mark Bizilj>To sem mislil, da smo že omenili, čeprav nisem čisto ziher in sem prelen, da bi šel pogledati v zapiske.
+
+00:24:15.860 --> 00:24:16.980
+<v Alan Rener>Jaz tudi.
+
+00:24:16.980 --> 00:24:24.697
+<v Mark Bizilj>Ja, ampak do zdaj je bila za PC in Mac, to je taka, in zdaj tudi za iPad, no, to je ta pomemben del.
+
+00:24:24.697 --> 00:24:30.176
+<v Mark Bizilj>In je taka, obrneš lahko v dvajsetih minutah, če ti gre vse zelo dobro.
+
+00:24:30.176 --> 00:24:48.080
+<v Mark Bizilj>Ampak je, tudi pa če ti imaš vesoljsko ladjo in potem moraš neko misijo opraviti in iti čez neke teritorije in se boriti proti drugim ladjam in potem ljudje napadajo tvojo ladjo, jo probajo zavzeti in ti pa še vodeš stričke v igrci.
+
+00:24:49.090 --> 00:24:53.470
+<v Alan Rener>To je v bistvu tako Star Trekovsko, je malo.
+
+00:24:53.200 --> 00:25:10.080
+<v Mark Bizilj>Ja, recimo, pač ti imaš tako zgornji pogled svoje ladje, v bistvu pač grafika je zelo preprosta, ti v bistvu, zelo je tako, da ti samo napiše kaj videš, ne, ti v bistvu vse kar videš je tvoja ladja, pa samo napiše ti prišla je ta pa ta ladja, ta pa ta, kako orožje ima, to pa to so rekel, pa mogoče ti pokaže slikco, ne.
+
+00:25:10.260 --> 00:25:13.516
+<v Alan Rener>V bistvu vidiš nadzorno ploščo ladje.
+
+00:25:13.516 --> 00:25:14.016
+<v Alan Rener>Ja.
+
+00:25:13.700 --> 00:25:26.389
+<v Mark Bizilj>Ti vidiš schematiko od zgori ladijo, kje so tvoji strički in potem imaš naloge in ti v bistvu vodeš ladijo in potem se boriš proti drugim ladjem, te napadajo in moraš neko stvar.
+
+00:25:26.389 --> 00:25:34.587
+<v Mark Bizilj>Rit in FTL je tako igrca, ki jo vidiš, jaz sem si tako, kot se je videl, sem rekel, to bi moglo biti za iPad igrca.
+
+00:25:34.587 --> 00:25:59.111
+<v Mark Bizilj>In zdaj je, ker zelo preprosti kontrole ima, samo gumbe pritiskaš, pa stričkom rečeš, kam mora biti in to in je tudi taka, ki pač jo lahko 20 minut naenkrat igraš, ker čeprav pač da jo obrneš, jo sicer pač jo moraš veliko več kot enkrat 20 minut igrati, pa naključno generirano, kar pomeni, da vsakič, ko igraš, je malo drugač, ne, kar je fajn.
+
+00:25:59.111 --> 00:26:00.180
+<v Mark Bizilj>Tudi da je FTL.
+
+00:26:01.200 --> 00:26:06.860
+<v Alan Rener>Ja, pa se zgleda tako veliko zgoščenih informacij, da bi to na telefonu mogoče...
+
+00:26:06.500 --> 00:26:07.778
+<v Mark Bizilj>Ja, na telefonu ne.
+
+00:26:07.778 --> 00:26:08.719
+<v Mark Bizilj>Je malo težko.
+
+00:26:08.719 --> 00:26:10.400
+<v Mark Bizilj>Ja, na telefonu so težko.
+
+00:26:10.040 --> 00:26:12.257
+<v Alan Rener>Le pa na iPadu na veliko.
+
+00:26:12.257 --> 00:26:16.160
+<v Alan Rener>Zdaj pa iz vesolja, iz realnega vesolja v...
+
+00:26:16.860 --> 00:26:17.360
+<v Mark Bizilj>V dolino.
+
+00:26:17.344 --> 00:26:18.580
+<v Mark Bizilj>Kako bi te morali reko?
+
+00:26:18.540 --> 00:26:19.712
+<v Alan Rener>V dolino.
+
+00:26:19.712 --> 00:26:25.180
+<v Alan Rener>V dolino, kaj so to, monumenti, spomeniki?
+
+00:26:25.200 --> 00:26:33.638
+<v Mark Bizilj>Ja, čeprav to je dejanski kraj v Ameriki, ki sem mislil v igrci podati, ko sem ugotovil, da je to dejanski kraj v Ameriki.
+
+00:26:33.638 --> 00:26:34.260
+<v Mark Bizilj>Jaz tudi.
+
+00:26:34.160 --> 00:26:44.140
+<v Alan Rener>Ampak Monument Valley, to ni igrica o istoimenskem kraju v Ameriki, ampak o nekem drugem kraju, ki je...
+
+00:26:44.330 --> 00:26:46.090
+<v Mark Bizilj>Domišljijskem svetu.
+
+00:26:46.200 --> 00:26:48.864
+<v Alan Rener>Domišljijski svet, ja, nemogoči svet.
+
+00:26:48.864 --> 00:26:53.904
+<v Alan Rener>V bistvu je igrica, tako preprost puzzle, a je igrica ali to ali igra?
+
+00:26:53.904 --> 00:26:54.480
+<v Alan Rener>Igra je.
+
+00:26:55.540 --> 00:26:56.720
+<v Mark Bizilj>Ja, no, mislim...
+
+00:26:56.720 --> 00:26:58.360
+<v Alan Rener>Ta je že, ta je na meji.
+
+00:26:58.260 --> 00:27:02.540
+<v Mark Bizilj>Ja, ta, mislim, si zame je bolj na meji med igro in umetnostjo, no.
+
+00:27:03.400 --> 00:27:05.060
+<v Alan Rener>Celo to, ta je še boljša.
+
+00:27:04.700 --> 00:27:18.160
+<v Mark Bizilj>Ja, ker je, pač spet, igra je zelo preprosta, ni zelo globoka, mislim, pač ni globoka v smislu, da bi imela neko kompleksno zgodbo ali pa da bi zelo včasih igral, ne?
+
+00:27:18.300 --> 00:27:20.780
+<v Alan Rener>Ja, ali pa sporočilnost.
+
+00:27:20.500 --> 00:27:22.859
+<v Mark Bizilj>Ja, je pa nemogoče lepa.
+
+00:27:22.859 --> 00:27:23.940
+<v Mark Bizilj>Tukaj lepa.
+
+00:27:23.700 --> 00:27:24.827
+<v Alan Rener>Da, to je res.
+
+00:27:24.827 --> 00:27:35.931
+<v Alan Rener>To je tako lepa, naš prijatelj je dal povezavo na enih teh internetih, ne vem katerih že, ne vem, Facebook, Twitter, kaj zvem, kje je dal.
+
+00:27:35.931 --> 00:27:47.680
+<v Alan Rener>Sem zagledal, tako kot sem videl tiste stavbe, ki so v bistvu stavbe po navdihu, ne vem, se mi je imel jaz to vse v zapiskih, zdaj moram poiskati.
+
+00:27:47.520 --> 00:27:48.020
+<v Mark Bizilj>M.
+
+00:27:47.665 --> 00:27:48.165
+<v Mark Bizilj>C.
+
+00:27:47.811 --> 00:27:48.320
+<v Mark Bizilj>Escher.
+
+00:27:48.700 --> 00:27:51.392
+<v Alan Rener>Ja, pač nemogočih objektov.
+
+00:27:51.392 --> 00:28:08.240
+<v Alan Rener>Tega, ki si ti omenil, to je umetnik, ki je risal slike na podlagi tega Penrosovega trikotnika ali pa Penrosovih stopnic, ta nemogoči objekt, ki ga ne znam niti opisati.
+
+00:28:08.240 --> 00:28:10.860
+<v Mark Bizilj>Z besedami upiši optično iluzijo.
+
+00:28:10.700 --> 00:28:14.489
+<v Alan Rener>Ja, bolijo možgani zdaj, ko to poskušam.
+
+00:28:14.489 --> 00:28:26.991
+<v Alan Rener>Ampak ja, in tale, to ime, ki si ga ti omenil, Mark, ga ne znam ponoviti, MC Escher, je pa on pač naredil znano sliko s to tematiko.
+
+00:28:26.991 --> 00:28:28.223
+<v Alan Rener>Ki ni rapper.
+
+00:28:28.223 --> 00:28:29.833
+<v Alan Rener>Ni re, MC Escher.
+
+00:28:29.833 --> 00:28:38.262
+<v Alan Rener>Bodo povezave v zapiskih, tako da si gre, se lahko pogleda ta slap, ime slike, waterfall.
+
+00:28:38.262 --> 00:28:46.692
+<v Alan Rener>No, in če se vrnem minuto nazaj, tako kot sem videl na tisti sliki, da je to to, sem jav.
+
+00:28:46.692 --> 00:28:48.492
+<v Alan Rener>To bo super igrica.
+
+00:28:48.492 --> 00:29:01.847
+<v Alan Rener>Nisem vedel, kaj se bo dogajalo, nisem pričakoval nekaj kompleksne zgodbe, sem videl po slikih, da je lepa in res sem jo takoj vzel in super.
+
+00:29:01.847 --> 00:29:03.457
+<v Alan Rener>Sem jo že končal.
+
+00:29:03.457 --> 00:29:19.180
+<v Alan Rener>Maja bom še igral, samo zato, ker je vse tako, že tako se, pač moraš imeti eno, rečmo dobro, prostorsko predstavo za premikat lik, pol pa je še to vse tako surrealno.
+
+00:29:19.070 --> 00:29:22.770
+<v Mark Bizilj>Torej, če li na hitrcu opišem, moram samo, kaj zdaj to je, ne?
+
+00:29:23.250 --> 00:29:24.550
+<v Alan Rener>Tako je, kar nismo.
+
+00:29:24.700 --> 00:29:25.724
+<v Mark Bizilj>Ti si nek...
+
+00:29:25.724 --> 00:29:26.491
+<v Mark Bizilj>Princesa.
+
+00:29:26.491 --> 00:29:34.082
+<v Mark Bizilj>Princesa, ja, tako, mislim, zelo abstraktno lik, ki pač hodiš čez te puzle, te labirinte.
+
+00:29:34.082 --> 00:29:51.141
+<v Mark Bizilj>ki pa niso prostorsko povezani, ampak grejo pač stopnice levo, desno, gor, dol in potem v bistvu obračaš prostor in perspektivo in pač, če se pač, kakor sem enkrat se že omenil, Fezu je podobna ideja.
+
+00:29:51.141 --> 00:30:04.958
+<v Mark Bizilj>Kako obrneš perspektivo, čeprav je prostor narobe, ampak če zgleda prav, potem lahko greš tam mim, kar je zelo težko razložiti, priporočam, gledajte videa, resno.
+
+00:30:04.958 --> 00:30:18.520
+<v Mark Bizilj>In je pač, tako je zanimive, sicer dokaj preproste, ampak še zmeram zanimive uganke, tisto, kar je pri te igrci posebnega, je ta njen stil, ker je res izjemen.
+
+00:30:18.700 --> 00:30:33.000
+<v Alan Rener>Po meni tudi je sam lik tak, pač preprost lik, pač tale, princesa je tako vse omeni na začetku, potem srečo nekaj ljudi, ki nekaj povejo, nič globokega, nič takega.
+
+00:30:32.680 --> 00:30:37.654
+<v Mark Bizilj>Skoraj kot neka pesem, zelo manj nek tak, v verzih ti nekaj dobro.
+
+00:30:37.654 --> 00:30:38.154
+<v Mark Bizilj>Ja.
+
+00:30:37.700 --> 00:30:39.976
+<v Alan Rener>V bistvu je pesem, ja.
+
+00:30:39.976 --> 00:30:41.735
+<v Alan Rener>Super se to dobi.
+
+00:30:41.735 --> 00:30:44.114
+<v Alan Rener>Ni zgodba, ma je pesem.
+
+00:30:44.114 --> 00:30:49.908
+<v Alan Rener>Pa potem so ptiči, tisti krokari ali kaj so, kot krokar.
+
+00:30:49.908 --> 00:30:53.839
+<v Alan Rener>Vse ne pove, kaj so, ampak spominjajo.
+
+00:30:53.839 --> 00:30:55.391
+<v Alan Rener>Zelo ponarjeni.
+
+00:30:55.391 --> 00:30:57.667
+<v Alan Rener>Jaz sem zelo navdušen.
+
+00:30:57.667 --> 00:31:04.495
+<v Alan Rener>Ne vem, če sem bil nad katero igro za iOS tako navdušen kot na to.
+
+00:31:04.495 --> 00:31:05.840
+<v Alan Rener>Tako iz prve.
+
+00:31:06.200 --> 00:31:12.233
+<v Mark Bizilj>Če to stvar opišeš samo kot igrca, se mi zdi, da izgubiš en velik del pomena, no.
+
+00:31:12.233 --> 00:31:19.755
+<v Mark Bizilj>Jaz sem še eno tukaj dodal, ki je podobna te, čeprav ni niti malo tako lepa, ki se imenuje Windosill.
+
+00:31:19.755 --> 00:31:22.212
+<v Mark Bizilj>Je opisan kot neka otroška igrca.
+
+00:31:22.212 --> 00:31:28.171
+<v Mark Bizilj>S tem, da so puzli mogoče malo težki za otroke, ampak v bistvu kar moraš delati.
+
+00:31:28.171 --> 00:31:38.821
+<v Mark Bizilj>Je spet taka lepa igrca, ki nima neke posebne zgodbice ali pa nič, ampak ti samo moraš tako en avtoček pripeljati z leve skozi serijo enih sob.
+
+00:31:38.821 --> 00:31:45.821
+<v Mark Bizilj>In ti sobe so take uganke, kjer se pritiskaš različne dele zaslona in različne stvari zgodijo.
+
+00:31:45.821 --> 00:31:50.216
+<v Mark Bizilj>Spet nekdo si vzel zelo veliko časa, da je tist zanimive...
+
+00:31:50.216 --> 00:32:01.089
+<v Mark Bizilj>Interakcije in dogodke naredil pač nič ne pomenijo načeloma, ful so zanimivi, lepo zgledajo, ampak ni spet neki, kar bi rekel tradicionalna igrca.
+
+00:32:01.089 --> 00:32:03.472
+<v Mark Bizilj>Je neki, dajte ga, samo svojega.
+
+00:32:03.472 --> 00:32:07.122
+<v Mark Bizilj>Mislim, mogoče pač najlažje bi opisal kot neka...
+
+00:32:07.122 --> 00:32:16.133
+<v Mark Bizilj>Otroška igrca, kjer pritiska stvari in, ampak spet, če bi je dal, jaz to, ne vem, petletnikov se mislim, ne bi pogruntal.
+
+00:32:16.133 --> 00:32:21.570
+<v Mark Bizilj>Pač pritiska stvari in ugotoviš, kaj kaj dela in potem počas rešiš level.
+
+00:32:21.570 --> 00:32:31.550
+<v Mark Bizilj>Mislim, da ja, pač spet ni zelo dolgo, ampak je, in še zdaj tako vsake, ne vem, pol leta jo malo odprem in pogledam in se veselim nad.
+
+00:32:31.210 --> 00:32:31.710
+<v Alan Rener>da...
+
+00:32:31.501 --> 00:32:33.130
+<v Alan Rener>Ma ja, jaz se ne miru, lepa.
+
+00:32:33.200 --> 00:32:43.080
+<v Mark Bizilj>Spet ni ta tradicionalna igra, seboj kot nek tak zanimiv objekt, kako imaš na omari in vsak drug teden tega pogledaš in se smejiš, ker ti prinaša veselje.
+
+00:32:43.960 --> 00:32:49.059
+<v Alan Rener>Sicer je namenjena naj bi bla za otroke od 6 do 8 let.
+
+00:32:49.059 --> 00:32:51.420
+<v Alan Rener>A je, pa to samo za iPad?
+
+00:32:51.960 --> 00:32:53.820
+<v Mark Bizilj>Pokor je mi samo za iPad, ja.
+
+00:32:55.060 --> 00:33:01.206
+<v Alan Rener>Ok, tista je pa za oboje, če se ne motim.
+
+00:33:01.206 --> 00:33:10.200
+<v Alan Rener>Windosill je 2,69 EUR, Monument Valley, pa je tudi tu nekje.
+
+00:33:11.000 --> 00:33:12.480
+<v Mark Bizilj>Ja, 2,3 EUR.
+
+00:33:13.080 --> 00:33:16.140
+<v Alan Rener>Zelo smo upravljeni, 3,59 EUR.
+
+00:33:16.700 --> 00:33:39.420
+<v Mark Bizilj>Ja, mislim se, pač do neke mere cena, mislim se je pomembna, mislim, če ti je pomembna cena, potem jo ne iti kupiti, ker pač tukaj, ne vem, doživetje bolj kot, potem da je rajš, ne vem, pač 3 euro za recimo 30 ali pa kaj tega, ker boš pač veliko več časa lahko z njo preživel, ne.
+
+00:33:40.700 --> 00:33:46.901
+<v Alan Rener>Ker v bistvu je komod lahko to v kakšni uri končaš, če se ne motim.
+
+00:33:46.901 --> 00:33:47.549
+<v Alan Rener>Ali ne?
+
+00:33:47.549 --> 00:33:50.140
+<v Alan Rener>In ena bolj kompleksna igra.
+
+00:33:50.140 --> 00:33:55.020
+<v Mark Bizilj>Pa ja, to je približno ta najbolj, ko bi rekel, ta prava igra od vseh teh, ne?
+
+00:33:55.020 --> 00:33:56.617
+<v Alan Rener>Ja, sem taj huda.
+
+00:33:56.617 --> 00:33:57.181
+<v Alan Rener>No ja.
+
+00:33:57.181 --> 00:33:58.684
+<v Alan Rener>Prvo sem gledal.
+
+00:33:58.684 --> 00:33:59.184
+<v Alan Rener>Wow.
+
+00:33:59.700 --> 00:34:09.420
+<v Mark Bizilj>Ta je pač taka proper iPad igra, ki je razvita za iPad in funkcionira zelo fajn in ima pač dost zgodbe.
+
+00:34:10.160 --> 00:34:12.020
+<v Alan Rener>Tudi na telefonu, je.
+
+00:34:12.020 --> 00:34:18.361
+<v Mark Bizilj>Tudi na telefonu, čeprav, maja, no, si to bi se še nekako približno šlo.
+
+00:34:18.361 --> 00:34:27.520
+<v Mark Bizilj>Torej, Republique se imenuje, si neka punca, ki jo je ugrabla neka zlobna, ne vem, država, organizacija.
+
+00:34:27.200 --> 00:34:29.780
+<v Alan Rener>Ampak si res, ker v bistvu ti...
+
+00:34:29.520 --> 00:34:31.360
+<v Mark Bizilj>Mislim, ja, ti nisi, ti...
+
+00:34:31.360 --> 00:34:33.020
+<v Alan Rener>Ti nisi ona.
+
+00:34:33.020 --> 00:34:37.621
+<v Mark Bizilj>Ti si nekdo, ki njej preko interneta nekako pomaga in ji...
+
+00:34:37.621 --> 00:34:39.024
+<v Mark Bizilj>V bistvu ti si ti.
+
+00:34:39.024 --> 00:34:39.960
+<v Mark Bizilj>Ja, ti si...
+
+00:34:39.960 --> 00:34:42.020
+<v Alan Rener>Samo si za kamero.
+
+00:34:41.700 --> 00:34:52.162
+<v Mark Bizilj>Ti si nekdo, ki preko varnostnih kamer gleda punco in ji proba pomagati videti in potem ji dajaš navodila, kam mora iti in kaj naj naredi.
+
+00:34:52.162 --> 00:35:10.054
+<v Mark Bizilj>Tako da v bistvu ni prvoosebne, ampak je tretjeosebne na tako zanimiv način in tudi funkcionira, ker večino interakcij samo neko klikanje, ni prvoosebne igrce na iOS napravo, oziroma na mobilnih napravo, nasplošno bolj ne funkcionirajo.
+
+00:35:10.054 --> 00:35:19.986
+<v Mark Bizilj>Tako da je dost promišljeno to in trenutno je prvo poglavje, jaz sem ne vem, slabe 3-4 ure noter, tako da ne vem kakšna gre zgodba.
+
+00:35:19.986 --> 00:35:24.080
+<v Mark Bizilj>Potem bo še dodatna poglavja kot in ne prče si enkrat.
+
+00:35:24.700 --> 00:35:30.324
+<v Alan Rener>Ja, se v bistvu, ene imajo že zdaj za prednaročilo neki.
+
+00:35:30.324 --> 00:35:30.824
+<v Alan Rener>Aha.
+
+00:35:30.725 --> 00:35:34.341
+<v Alan Rener>So, imajo že, poglavja, dva do šest.
+
+00:35:34.341 --> 00:35:40.266
+<v Alan Rener>Pač, imajo akcijo notri, za, če naročiš pred, dobiš ceneje.
+
+00:35:40.266 --> 00:35:40.766
+<v Alan Rener>Aha.
+
+00:35:40.667 --> 00:35:41.471
+<v Alan Rener>Tako da.
+
+00:35:41.471 --> 00:35:49.103
+<v Alan Rener>Ja, ampak, ja, meni je v bistvu, mi je všeč ta pristop, ki se te v bistvu...
+
+00:35:49.103 --> 00:35:58.744
+<v Alan Rener>Se res postaviš v vlogo, ti imaš neko tehnologijo in gledaš skozi kamere in nekaj se not dogaja.
+
+00:35:58.744 --> 00:36:06.778
+<v Alan Rener>Če v bistvu že citat na začetku se začne ti da ta nadzorni feeling, bi se reklo.
+
+00:36:06.778 --> 00:36:17.523
+<v Alan Rener>Ne kaj v eni citat, najprej sem se jezil, da me vlada ne posluša, zdaj se pa jezim, ker vem, da me posluša.
+
+00:36:17.523 --> 00:36:18.023
+<v Alan Rener>Ne.
+
+00:36:17.824 --> 00:36:20.335
+<v Alan Rener>Pač pionir, ne vlada, ja.
+
+00:36:20.335 --> 00:36:27.264
+<v Alan Rener>Ja in v bistvu si ta nadzornik, ki pomagaš ti punci in se dejansko...
+
+00:36:27.264 --> 00:36:39.215
+<v Alan Rener>In lahko premikaš od kamere do kamere, pa imaš razne možnosti kontrolirati, odpirati, zapirati vrata in podobne stvari.
+
+00:36:39.215 --> 00:36:47.550
+<v Alan Rener>Pa dejansko ti njej, glede na zgodbo, sugeriraš, kam naj ona gre in kaj naj naredi.
+
+00:36:47.700 --> 00:36:50.242
+<v Mark Bizilj>Še ena zanimljiva stvar.
+
+00:36:50.242 --> 00:36:59.880
+<v Mark Bizilj>Če zdaj iščete kakšno novo igrco začeti igrati, delati se mi na vesu, so to dobri predlogi.
+
+00:36:59.580 --> 00:37:04.582
+<v Alan Rener>Pa če vam to ni dovolj, še vse tiste prej, kar smo predlagali v ne igre.
+
+00:37:04.582 --> 00:37:07.500
+<v Alan Rener>Jaz nekaterih še nisem igral, tako da bom.
+
+00:37:07.700 --> 00:37:11.246
+<v Mark Bizilj>Ja, peti pa vse vse oddaje in boste videli.
+
+00:37:11.246 --> 00:37:32.520
+<v Mark Bizilj>Oziroma, mogoče še boljše ideja, lahko se gremo bitni pogovori ruleto in pač napište bitni pogovori črtica in potem si zmislite eno številko med ena in 57 in ugotovite, kaj je igrco, smo tako priporočali in če ni nobene igrce, pač napište eno drugo številko.
+
+00:37:33.180 --> 00:37:34.720
+<v Alan Rener>To dajo, jo.
+
+00:37:34.700 --> 00:37:37.745
+<v Mark Bizilj>poloje vajo in ko priješče ne igrati, se tisto začne igrati.
+
+00:37:37.745 --> 00:37:39.420
+<v Mark Bizilj>To pa zdi, kaj te je, lepo, lepo.
+
+00:37:40.160 --> 00:37:42.800
+<v Alan Rener>Kaj Mark, čeva to zapakirat, ali?
+
+00:37:42.560 --> 00:37:43.299
+<v Mark Bizilj>Ja, treba.
+
+00:37:43.299 --> 00:37:45.000
+<v Mark Bizilj>A ja, uj, še ena stvar.
+
+00:37:45.300 --> 00:37:47.420
+<v Alan Rener>Še ena, no daj, odpakiranje.
+
+00:37:47.420 --> 00:37:52.787
+<v Mark Bizilj>Prejšnjič sem jaz omenil Grega, da ni šel pogledati tistega filmčka.
+
+00:37:52.787 --> 00:37:57.206
+<v Mark Bizilj>Ne vem, če blo to prejšnjič ali predprejšnjič, ampak ja.
+
+00:37:57.206 --> 00:37:57.837
+<v Mark Bizilj>Bilo jo.
+
+00:37:57.837 --> 00:38:00.126
+<v Mark Bizilj>In ta Grega dejansko obstaja.
+
+00:38:00.126 --> 00:38:02.099
+<v Mark Bizilj>Ja, dobro, jaz sem videl.
+
+00:38:02.099 --> 00:38:05.414
+<v Mark Bizilj>Sebi Grega, sebi Grega, upam, da bi Grega.
+
+00:38:05.414 --> 00:38:11.017
+<v Mark Bizilj>Smo dobili tweet, da ni imel interneta in pa tokrat ni mogel poslušati.
+
+00:38:11.017 --> 00:38:18.120
+<v Mark Bizilj>Tako da, Grega, hvala, polepšal si mi dan, tako da zdaj pa lahko nadaljujemo z pakiranjem.
+
+00:38:19.900 --> 00:38:21.620
+<v Alan Rener>Ok, targ z...
+
+00:38:23.100 --> 00:38:24.080
+<v Mark Bizilj>Senzib.
+
+00:38:24.200 --> 00:38:32.000
+<v Alan Rener>Kako že gre, zdaj te moram vprašati, Mark, kje te lahko najdemo na internetu?
+
+00:38:31.720 --> 00:38:38.860
+<v Mark Bizilj>Najdete me lahko na Twitterju, afna.bizmar in posod drugje svojo najljubšo iskalno škatlo napišite bizmar.
+
+00:38:38.700 --> 00:38:43.946
+<v Alan Rener>Moje ime pa je Alan, na Twitterju me najdete pod vzdevkom Areneran.
+
+00:38:43.946 --> 00:38:52.247
+<v Alan Rener>Sicer se ukvarjam s knjigami, če se želite sposoditi kakšno knjigo, lahko prijete do mene in imamo posodo.
+
+00:38:52.247 --> 00:38:58.511
+<v Alan Rener>Vse, kar smo danes omenili, najdete na bitnipogovori.si, poševnica 57, številko.
+
+00:38:58.511 --> 00:39:04.384
+<v Alan Rener>Na Twitterju smo Bitni Pogovori, e-pošta je Bitni Pogovori, afna gmail.com.
+
+00:39:04.384 --> 00:39:09.630
+<v Alan Rener>Če se slučajno znajdete v iTunesih, nam lahko pustite kakšno oceno.
+
+00:39:09.630 --> 00:39:13.780
+<v Alan Rener>Sicer se pa lepo imejte do naslednjič in lep pozdrav.
+
+00:39:13.510 --> 00:39:15.270
+<v Mark Bizilj>Na svidenje.
+
+00:39:24.700 --> 00:39:27.290
+<v Alan Rener>Sicer se ukvarjam s knjigami.
+
+00:39:27.290 --> 00:39:34.972
+<v Alan Rener>Če se želite sposoditi kakšno knjigo, lahko prijete do mene in bom vam posodil knjige.
+
+00:39:34.972 --> 00:39:36.848
+<v Alan Rener>Zdaj mi dokaj manjka.
+
+00:39:36.848 --> 00:39:40.600
+<v Alan Rener>Vse povezave, no, no, to si nisem napisal.
+
+00:39:40.660 --> 00:39:48.568
+<v Mark Bizilj>Vse povezave omenjene v naši oddaji lahko najdete na bitnipogovori.si.
+
+00:39:48.568 --> 00:39:51.732
+<v Mark Bizilj>In potem je še en del tukaj.
+
+00:39:51.732 --> 00:39:52.232
+<v Mark Bizilj>Jo.
+
+00:39:52.070 --> 00:40:08.000
+<v Mark Bizilj>Ja, neki neki iTunes zvezdice, prosim, prosim dejte mi tudi zvezdic, hvala in s tem zaključujemo našo našo oddajo, hvala od mene, nasvidenje.
+
+00:40:09.480 --> 00:40:10.294
+<v Alan Rener>Nasvidenje.
+
+00:40:10.294 --> 00:40:11.700
+<v Alan Rener>A to je to ali kaj?
+
+00:40:11.540 --> 00:40:12.660
+<v Mark Bizilj>Recimo.

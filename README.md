@@ -39,7 +39,8 @@ Na domeni in na Fireside se še ni nič spremenilo; preklop čaka na december.
 - [ ] 9. Odpoved Fireside po 3 mesecih
 
 **Prepisi (dodatno):** strojni, samodejno popravljeni prepisi 213 epizod so v
-`viri/prepisi/`. Na strani še niso; navodila za objavo: `PREPISI-OBJAVA.md`.
+`viri/prepisi/` in od 26. 12. 2026 na strani: ob vsaki epizodi, kot WebVTT in v
+iskanju po vseh epizodah. Izklopi jih `prepisi_na_strani` v `nastavitve.json`.
 
 ## Kaj je kje
 
@@ -152,10 +153,9 @@ dostop imata oba.
 - **Opisi epizod (shownotes).** Nekatere zgodnje epizode nimajo opisa. Vsaka
   epizoda lahko dobi datoteko `epizode/<oznaka>.md`, ki dopolni ali zamenja
   opis iz feeda. Sprememba opisa ne vpliva na naročnine, ker `guid` ostane.
-- **Prepisi (transcripts).** 217 ur zvoka se da prepisati strojno. Prepisi bi
-  omogočili iskanje po vsebini epizod na strani, v feed pa gredo z oznako
-  `podcast:transcript`. Odprto: kakovost prepisa slovenščine, pregled pred
-  objavo in soglasje gostov, ker postane njihov govor iskljiv po imenu.
+- **Prepisi v feedu.** Na strani so že. V feed gredo lahko z oznako
+  `podcast:transcript`, a šele po selitvi, ker je novi feed do takrat enak
+  staremu.
 - **Poglavja** za epizode, ki jih še nimajo; lahko nastanejo iz prepisov.
 - **Opozorilo, če kopija zvoka odpove.** Tedensko samodejno preverjanje
   (`skripte/preveri_kopije.py`), ki ob napaki pošlje e-pošto. Možnosti:

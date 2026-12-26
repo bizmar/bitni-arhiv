@@ -1,0 +1,1977 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:00.200 --> 00:00:02.860
+<v Mark Bizilj>Ok, to bom še enkrat naredil.
+
+00:00:06.420 --> 00:00:09.416
+<v Alan Rener>Dobar dan in lepo pozdravljeni v 125.
+
+00:00:09.416 --> 00:00:11.440
+<v Alan Rener>epizodi bitnih pogovorov.
+
+00:00:11.440 --> 00:00:12.979
+<v Alan Rener>Danes je torek, 23.
+
+00:00:12.979 --> 00:00:18.080
+<v Alan Rener>februar 2016, moje ime je Alan Rener, z mano pa je Mark Bizilj.
+
+00:00:17.820 --> 00:00:18.543
+<v Mark Bizilj>Živjo, Alan!
+
+00:00:18.543 --> 00:00:19.626
+<v Mark Bizilj>Pozdravljen, Mark!
+
+00:00:19.626 --> 00:00:23.540
+<v Mark Bizilj>In pozdravljen tudi naša navidezna, potencialna poslušalka Tjaša.
+
+00:00:23.200 --> 00:00:24.512
+<v Alan Rener>Pozdravljen, Tjaša.
+
+00:00:24.512 --> 00:00:33.560
+<v Alan Rener>Ne veš, kaj sem skoraj rekel, ker imam tle v zapiskih, ko začnemo govoriti, no Mark, kako te lahko najdemo, ampak to je za kasneje.
+
+00:00:33.260 --> 00:00:34.520
+<v Mark Bizilj>Za kasneje, ja.
+
+00:00:34.700 --> 00:00:49.515
+<v Alan Rener>V našem nabiralniku, poštnem, tistem virtualnem, smo našli eno pismo poslušalca, verjetno lahko ne povemo ime, nas sprašuje o varnosti NAS naprav, se pravi NAS naprav.
+
+00:00:49.515 --> 00:00:50.846
+<v Alan Rener>Pravi, da bo...
+
+00:00:50.846 --> 00:01:01.403
+<v Alan Rener>V osnovi namenjene osebne uporabi bo imel gor bazo različnih zadev na dveh fizično ločenih diskih, še rejtjena bo imel.
+
+00:01:01.403 --> 00:01:05.218
+<v Alan Rener>V domače omrežje bo povezan preko routerja.
+
+00:01:05.218 --> 00:01:15.952
+<v Alan Rener>Zdaj ga zanima, kako je kaj z varnostjo od takšnega privatnega oblaka, ker bo to stalno mrežil, na kaj mora biti pozoren.
+
+00:01:15.952 --> 00:01:18.968
+<v Alan Rener>Kako otežiti dostop nepovabljenim?
+
+00:01:18.968 --> 00:01:20.920
+<v Alan Rener>Mark, imaš ti odgovor?
+
+00:01:22.200 --> 00:01:26.187
+<v Mark Bizilj>odgovor, niti ne tako zelo, imam pa priporočila recimo temu.
+
+00:01:26.187 --> 00:01:27.184
+<v Mark Bizilj>Ok, kje začeti.
+
+00:01:27.184 --> 00:01:44.127
+<v Mark Bizilj>Pač napravi ljudi, katerih ni njihova primarna dejavnost, da so varnostno usmerjeni, ampak da so pač recimo v tem primeru njegovo pač Western Digital My Cloud disk, pa z Western Digital ni firma, ki dela varnostno, pa je firma, ki dela diske in potem tim.
+
+00:01:44.127 --> 00:01:52.101
+<v Mark Bizilj>Pred časom so začeli delati še te cloud povezane diske, prariti zadeve, tako da niso tih čisto malo bolj usmerjeni v to.
+
+00:01:52.101 --> 00:02:06.520
+<v Mark Bizilj>Zato je že taka pač mala zastavca, ki pač pravi, mogoče bod malo pozorna na to, ker dosti ljudje, ki pač imajo to samo še ena škatljica za obkljukati, imamo varnost, koli niso mogoče toliko zelo previdni na te zadeve.
+
+00:02:06.520 --> 00:02:21.803
+<v Mark Bizilj>Kar v bistvu pol narediš je to, da poguglaš, kaj imaš in poskrolaš čez vse vne reklamne zadeve od te firme in vidiš, če je kakšen varnostni raziskovalec pogledal to stvar in če je mogoče najdel kej in če je to potem poročal firmi.
+
+00:02:21.803 --> 00:02:29.577
+<v Mark Bizilj>In zaradi recimo ta določen disk, peti rezultat je bil, tako da je en varnostni raziskovalec oziroma firma VerSprite.
+
+00:02:29.577 --> 00:02:41.803
+<v Mark Bizilj>Maja v bistvu en blogpost, ko so najdli eno lukno v tem WD Cloud spletnemu vmesniku, pač lokalnem spletnemu vmesniku, kjer se lahko noter usiljo podatke in potem dobu dostop v glavnem.
+
+00:02:41.803 --> 00:02:48.515
+<v Mark Bizilj>Ampak si je mogel biti na omrežju oziroma preko trikov bi mogoče lahko tudi zunaj omrežja to naredil.
+
+00:02:48.515 --> 00:02:55.292
+<v Mark Bizilj>No ampak tisto, kar je tukaj veliko bolj pomembno, je to, da so oni napisali, da so to, da so to po...
+
+00:02:55.292 --> 00:03:08.116
+<v Mark Bizilj>da so poročali to WD-ju, da so bili iz Western Digital zelo odzivni in da so zelo hitro, da so razumeli napako, da so zelo hitro odpravili in da so napisali o tem in da so dali ven posodobitev.
+
+00:03:08.116 --> 00:03:15.293
+<v Mark Bizilj>Te varnostni raziskovalci veseli z njihovim odzivom je meni skoraj bolj pomembno, kot da nekdo najde napako.
+
+00:03:15.293 --> 00:03:17.818
+<v Mark Bizilj>Ker to pomeni, da so dejansko pozorni.
+
+00:03:17.818 --> 00:03:23.997
+<v Mark Bizilj>Ker zelo veliko teh firm pa ne ljubijo poročila od varnostnih raziskovalcev in neče naredijo.
+
+00:03:23.997 --> 00:03:29.180
+<v Mark Bizilj>In potem varnostni raziskovalci napišejo jezen blog in čez mene neče naredijo.
+
+00:03:29.200 --> 00:03:32.686
+<v Mark Bizilj>Ali pa mogoče, ker je to že javno, nekaj naredijo.
+
+00:03:32.686 --> 00:03:37.009
+<v Mark Bizilj>Ali pa samo pač onemogočijo spletni dostop rečejo, ok, rešeno.
+
+00:03:37.009 --> 00:03:42.866
+<v Mark Bizilj>Mislim, rečejo ne enmi spletnega dostopa in pač rečejo, da je pol so rešili problem.
+
+00:03:42.866 --> 00:03:45.445
+<v Mark Bizilj>No, ogledam, ta stvar mi daje upanje.
+
+00:03:45.445 --> 00:03:50.466
+<v Mark Bizilj>Tako da definitivno, tako kot pri vseh teh zadevah, glej za posodobitve.
+
+00:03:50.466 --> 00:03:52.348
+<v Mark Bizilj>To je nekak splošna zadeva.
+
+00:03:52.348 --> 00:03:54.649
+<v Mark Bizilj>Ljudi, posodobite svoje routerje.
+
+00:03:54.649 --> 00:04:03.364
+<v Mark Bizilj>Zdaj veliko routerjev je treba iti downloadati iz spletne strani, nekaj datoteko, jo potem uploadati na router in posodobiti.
+
+00:04:03.364 --> 00:04:06.781
+<v Mark Bizilj>Nekateri routerji imajo pa gumb za posodabljanje.
+
+00:04:06.781 --> 00:04:12.010
+<v Mark Bizilj>To je zdaj eno tako opomnik, vzami se pet minut, posodobiti svojo routerje.
+
+00:04:12.010 --> 00:04:14.250
+<v Alan Rener>Ja, ker načeloma nima je avtomatsko.
+
+00:04:14.200 --> 00:04:15.935
+<v Mark Bizilj>Mojga dejansko ima.
+
+00:04:15.935 --> 00:04:18.218
+<v Mark Bizilj>To sem bil ful presnečen.
+
+00:04:18.218 --> 00:04:21.140
+<v Mark Bizilj>Ta Fritzbox CDV ima auto update.
+
+00:04:20.840 --> 00:04:21.829
+<v Alan Rener>Ja, vidiš, Fritzbox.
+
+00:04:21.829 --> 00:04:23.263
+<v Alan Rener>Premalo časa sem bil z njima.
+
+00:04:23.263 --> 00:04:24.400
+<v Alan Rener>To mi je bilo res kolo.
+
+00:04:24.200 --> 00:04:24.700
+<v Mark Bizilj>router.
+
+00:04:24.629 --> 00:04:25.732
+<v Mark Bizilj>Ja, je kar v redu.
+
+00:04:25.732 --> 00:04:28.488
+<v Mark Bizilj>Kdaj se mi zdi, da je DNS malo čudniji ampak.
+
+00:04:28.488 --> 00:04:28.988
+<v Mark Bizilj>Dobro.
+
+00:04:28.856 --> 00:04:34.431
+<v Mark Bizilj>V glavnem, no, to je ena stvar in potem pač druga spet isto, pač na splošno pogled v firmo.
+
+00:04:34.431 --> 00:04:43.558
+<v Mark Bizilj>Pač žalost, ko če ima firma neko stran, ki je v bistvu tam za raziskovalce, zato da jim dajo poročila, če imajo nek tako imenovan bug bounty program.
+
+00:04:43.558 --> 00:04:44.967
+<v Mark Bizilj>Nejc ne posluša v živo.
+
+00:04:44.967 --> 00:04:45.580
+<v Mark Bizilj>Ok, super.
+
+00:04:47.400 --> 00:04:48.920
+<v Alan Rener>Dobro, je na misiji.
+
+00:04:48.700 --> 00:04:52.336
+<v Mark Bizilj>Če ima nek program in tako naprej, pa vse to so plusi.
+
+00:04:52.336 --> 00:05:08.426
+<v Mark Bizilj>Pa čisto, kar je zelo, zelo, zelo, zelo pomembno, je to, da stvari, ki so dostopne na internet, naj imajo varna, močna gesla, ki niso gesla, ki si jih dobil zraven, ker za vsako napravo lahko googlaš, kaj je default geslo in dobiš odgovor.
+
+00:05:08.426 --> 00:05:09.975
+<v Mark Bizilj>Zato je pač tudi gesla.
+
+00:05:09.975 --> 00:05:12.129
+<v Mark Bizilj>Na splošno in da je močno geslo.
+
+00:05:12.129 --> 00:05:19.603
+<v Mark Bizilj>Sploh so stvari, ki so direkt lukna za tvoj računalnik, ki lahko nekdo iz interneta direkt v tvojo mrežo pride.
+
+00:05:19.603 --> 00:05:31.587
+<v Mark Bizilj>Dost krat te stvari tudi, recimo, recimo SMB, si potem tvoj računalnik zapomne tvoje geslo, tako da ti ga ne treba vsakič vpisati, tako da lahko daš komoti 20 znakov dolgo geslo.
+
+00:05:31.587 --> 00:05:33.202
+<v Mark Bizilj>Ni tako veliko problema.
+
+00:05:33.202 --> 00:05:37.040
+<v Mark Bizilj>Tako da jaz bi tukaj res priporočil čim bolj močno geslo.
+
+00:05:37.200 --> 00:05:46.060
+<v Alan Rener>Ja, recimo tudi Raspberry Pi ima eno default, vsaj če inštaliraš tisti Raspbian, moraš tudi takoj zamenjati.
+
+00:05:46.060 --> 00:05:47.814
+<v Mark Bizilj>Ja, pač po vseh teh napravah, ne?
+
+00:05:47.814 --> 00:05:52.280
+<v Mark Bizilj>Zelo, mislim, sploh routerji, zelo veliko routerjev, pač ostane vse po defaultu, ne?
+
+00:05:52.280 --> 00:05:54.040
+<v Alan Rener>Ja, routerji pa tudi sploh, ja.
+
+00:05:53.700 --> 00:06:04.274
+<v Mark Bizilj>Mislim, sploh pač, ruterji so problem, no, ker dejansko največji, trenutno največji DDoS sistemi, sistemi, da lahko ti najameš ekologijo DDoS-a, pač stran, ne.
+
+00:06:04.274 --> 00:06:26.420
+<v Mark Bizilj>To dela na hekanih ruterjih, ker je tako veliko ruterjev, ko ma lukne in oni so pač opisali nek program, ki se lepo razširjuje med ruterje, ruterji so skozi prižgani, noben jih ne gleda, pač so v bistvu full simple Linux računalniki in potem to tam funkcionira in čaka, da jim dajo ukaze in potem pač pošilja pakete na njihove tarče.
+
+00:06:26.420 --> 00:06:29.280
+<v Mark Bizilj>No sej v ruterjih smo še tudi kar velikrat.
+
+00:06:29.280 --> 00:06:31.650
+<v Alan Rener>Zlobno, zlobno, ampak tudi.
+
+00:06:31.200 --> 00:06:47.571
+<v Mark Bizilj>Za routerje na stran, ki se nam je RouterPwn, RouterPwn, ne vem kaj, ne veš kaj, točno, ampak tam imajo agregat vseh napak za routerje, tako da lahko modno napišiš svoj model noter in vidiš, če ima kakšno veliko lukno.
+
+00:06:47.571 --> 00:06:54.930
+<v Mark Bizilj>To no, ok, zdaj pa še ena stvar, kako zdaj, najboljše je, če sam sebe poskeniraš, da vidiš kaj je.
+
+00:06:54.930 --> 00:07:01.088
+<v Mark Bizilj>Profilino se bi rekel, ne vem, površina napada in zato je ful dobro orodje Shodan.
+
+00:07:01.088 --> 00:07:06.720
+<v Mark Bizilj>Zdaj, še boljše, če imaš ti recimo, zdaj se ne morem enkaj nekaj razpaviti.
+
+00:07:06.430 --> 00:07:11.810
+<v Alan Rener>Kaj pa, se verjetno ne očiš tega povedati, kaj pa je Shields Up, bi tukaj pomagal?
+
+00:07:11.810 --> 00:07:12.310
+<v Alan Rener>Ja.
+
+00:07:12.007 --> 00:07:15.090
+<v Alan Rener>In scan lih to tako, da vidiš, kaj imaš odprto.
+
+00:07:14.770 --> 00:07:16.610
+<v Mark Bizilj>Ja, BBB, dobro.
+
+00:07:16.290 --> 00:07:18.470
+<v Alan Rener>Tudi, ko deje na stopnje, še ena stopnja.
+
+00:07:18.700 --> 00:07:23.666
+<v Mark Bizilj>Ja, Shields Up, pač tvoji IP poskenira in ti pove, kjer je port odprt.
+
+00:07:23.666 --> 00:07:27.213
+<v Mark Bizilj>Ampak ne da ti ful velik podatkov za te porte, ne?
+
+00:07:27.213 --> 00:07:29.625
+<v Mark Bizilj>Potem recimo Netmap, Nmap, ja, ok.
+
+00:07:29.625 --> 00:07:37.003
+<v Mark Bizilj>Potem imaš recimo Linux Nmap orodje, ker lahko spet svoj lastni IP poskeniraš in tista stvar ti potem...
+
+00:07:37.003 --> 00:07:51.334
+<v Mark Bizilj>Pač pove ne samo, kjeri porti so odprti, ampak tudi, kaj je tam, kaj se na trenutno, ker pač Shields Up, ti pove, kjeri porti so odprti in potem ti da mini poročilo, kaj se tipično na teh portih dogaja.
+
+00:07:51.334 --> 00:07:57.080
+<v Mark Bizilj>Nmap pa dejansko poskene odprte porte in potem da različne pakete tja v te porte.
+
+00:07:57.080 --> 00:08:00.911
+<v Mark Bizilj>Pošlje zato, da ugotovi, kaj se dejansko v tem nahaja.
+
+00:08:00.911 --> 00:08:04.316
+<v Mark Bizilj>Je to strežnik ali je to naprava, je to printer.
+
+00:08:04.316 --> 00:08:08.715
+<v Mark Bizilj>Tako prej, če kaj vzite, printer ga vpraša za njegove podatke.
+
+00:08:08.715 --> 00:08:15.029
+<v Mark Bizilj>In v bistvu ti zgradi poročilo tega, ne samo, kjeri porti odprti, ampak tudi, kaj je tam.
+
+00:08:15.029 --> 00:08:16.661
+<v Mark Bizilj>Nmap je zato najboljši.
+
+00:08:16.661 --> 00:08:22.407
+<v Mark Bizilj>In potem pa v bistvu obstaja taka spletna verzija Nmapa, ki se imenuje Shodan.io.
+
+00:08:22.407 --> 00:08:25.245
+<v Mark Bizilj>Je v bistvu spletni iskalnik za naprave.
+
+00:08:25.245 --> 00:08:39.008
+<v Mark Bizilj>Torej tako, ko Google v bistvu išče strežnike, ampak išče samo port 80, pa port 400, kaj 33 za HTTPS, ne, 400 nekje, in pogleda, če je tam spletni strežnik in potem prebere, ka mu strežnik pove.
+
+00:08:39.008 --> 00:08:41.065
+<v Mark Bizilj>Shodan pa v bistvu skenera...
+
+00:08:41.065 --> 00:08:48.372
+<v Mark Bizilj>Veliko številov portov za vse in pogleda kaj to in potem pač pobere vse te header podatke iz tem vzame.
+
+00:08:48.372 --> 00:08:56.814
+<v Mark Bizilj>Tako da vidi, če strežnik, vidi, če je recimo SMB dostop, vidi, če je VNC odprt, vidi, če je SSH dostop in tako naprej.
+
+00:08:56.814 --> 00:08:58.659
+<v Mark Bizilj>In potem, če recimo SSH...
+
+00:08:58.659 --> 00:09:09.797
+<v Mark Bizilj>Pač pobere javan ključ, če je VNC, to je ful dober, če je VNC brez gesla, naredi screenshot, če je SMB brez gesla, pobere, pač root folder je in tako naprej.
+
+00:09:09.797 --> 00:09:19.587
+<v Mark Bizilj>Tako da pač v bistvu imaš milijone in milijone in milijone naprav na internetu in če so stvari odprte, imaš tam lepo pregled tega, kaj je.
+
+00:09:19.587 --> 00:09:23.560
+<v Mark Bizilj>Ne, imaš lepo kje kaj, pa in kjeri servis so tam odprti.
+
+00:09:23.240 --> 00:09:26.128
+<v Mark Bizilj>Tako da lahko za svoje recimo mesto pogledaš.
+
+00:09:26.128 --> 00:09:27.540
+<v Mark Bizilj>Pač ne, v Sloveniji...
+
+00:09:27.540 --> 00:09:30.941
+<v Mark Bizilj>Je 20 My Cloud naprav, ki so dostopne prek interneta.
+
+00:09:30.941 --> 00:09:35.240
+<v Mark Bizilj>S tem, da nobena od teh v bistvu ni čist brez gesla, vse so v redu.
+
+00:09:35.240 --> 00:09:41.144
+<v Mark Bizilj>Čeprav pa, ko sem malo okoli pogledal, sem najdel kar veliko, ki imajo SMB odprt brez gesla.
+
+00:09:41.144 --> 00:09:46.342
+<v Mark Bizilj>In pač v bistvu že preko Shodana videš vse root folderje, torej pač osnovne mape.
+
+00:09:46.342 --> 00:09:47.754
+<v Mark Bizilj>ki so na tistem disku.
+
+00:09:47.754 --> 00:09:54.685
+<v Mark Bizilj>Vršo, da noh tudi svoj lastni IP vržeš in ti da pač ta njihov pregled, kaj je oni vidijo še svoj računalnik.
+
+00:09:54.685 --> 00:10:00.140
+<v Mark Bizilj>Ne, to ni čisto toliko podatkov, kot tega da recimo Nmap, ampak še zmeram zelo vredo.
+
+00:10:00.140 --> 00:10:02.707
+<v Mark Bizilj>Tako da jaz bi to so nekako priporočila.
+
+00:10:02.707 --> 00:10:11.627
+<v Mark Bizilj>Torej, pogugli firme, stvari, katerih uporabljaš, pogledaj, če so odzivni na napake, imej čim bolj močno gesla in pogledaj, kaj je tvoja...
+
+00:10:11.627 --> 00:10:15.349
+<v Mark Bizilj>Pač kaj dejansko ldi iz odzuni tvojega računalnika vidijo.
+
+00:10:15.349 --> 00:10:26.900
+<v Mark Bizilj>In tretja stvar pač, če si neka privatna oseba, jaz se jaz ne bi ful bav, da bo nekdo pač šel na tvoj računalnik in ti krado podatke, ker pač to načeloma ni, mislim, imnečen pomen.
+
+00:10:26.900 --> 00:10:35.435
+<v Mark Bizilj>Ne, tist, kar se je ful bolj za bati je pač CryptoLocker štil zadeva, pač virus, ki ti zaklena v hiskop in potem ti izsiljuje in pač.
+
+00:10:35.435 --> 00:10:39.029
+<v Mark Bizilj>Stvari pač v bistvu, kako lahko ljudi naredijo tebe, ne?
+
+00:10:39.029 --> 00:10:43.136
+<v Mark Bizilj>In druga stvar so pač te, virusi, botneti, ki delajo DDOS napad.
+
+00:10:43.136 --> 00:10:48.206
+<v Mark Bizilj>In ti se pač, kot sem rekel, da širijo preko naprav, ne, sam prek računalnikov.
+
+00:10:48.206 --> 00:10:51.350
+<v Mark Bizilj>Zdaj se bolj širijo prek naprav kot računalnikov.
+
+00:10:51.300 --> 00:10:59.239
+<v Alan Rener>Ja, torej sej, ko si tako v razmeru ma ne znana vse, pa se do ene mere ne rabiš, pa tako si povedal, ker te morajo pač usmeriti.
+
+00:10:59.239 --> 00:11:00.542
+<v Alan Rener>Ja, ampak v drugem...
+
+00:11:00.542 --> 00:11:01.720
+<v Alan Rener>Da si prav napaden.
+
+00:11:01.700 --> 00:11:03.807
+<v Mark Bizilj>Karkoli na internetu je vidno.
+
+00:11:03.807 --> 00:11:09.144
+<v Mark Bizilj>Zato, ker je pač tudi nek random IP, to ne pomeni, da te ne bo nekdo najdel.
+
+00:11:09.144 --> 00:11:11.672
+<v Mark Bizilj>V bistvu te najde izjemno enostavno.
+
+00:11:11.672 --> 00:11:17.079
+<v Mark Bizilj>Preko Shodana ti napišeš noter keyword, kaj iščeš in lahko mi iščeš na mesto.
+
+00:11:17.079 --> 00:11:20.520
+<v Mark Bizilj>Včasih je bilo zelo drago skenerati cel internet.
+
+00:11:20.520 --> 00:11:27.402
+<v Mark Bizilj>Zdaj skenerati cel internet za recimo en določen port preko recimo Amazona traja ne vem, 40 minut.
+
+00:11:27.402 --> 00:11:28.455
+<v Mark Bizilj>Cel vsej pa je.
+
+00:11:28.455 --> 00:11:33.160
+<v Mark Bizilj>Res ni več to težko in pa če je nekaj na internetu, bolj je najdli.
+
+00:11:33.030 --> 00:11:39.495
+<v Alan Rener>Sej recimo sem gledal zdaj za Raspberry Pi v Sloveniji, pa naš od tlenega.
+
+00:11:39.495 --> 00:11:42.290
+<v Alan Rener>Ja, OpenSSH, kar ključ je tukaj?
+
+00:11:42.010 --> 00:11:47.510
+<v Mark Bizilj>Ja, ne, ti si javn ključ, ne, pač vsak SSH, ki se gore, povežeš ti, da je njihov javn ključ.
+
+00:11:47.510 --> 00:11:50.970
+<v Alan Rener>No, Mark, in, če ti skaniraš sebe, dobiš No Results Found.
+
+00:11:50.700 --> 00:12:10.520
+<v Mark Bizilj>Ne, dobim, dobim, dam SSH in potem pa dobim nek, še nekaj odprt, ja, enkrat sem odprl vrata za, za, za port 80, ker sem imel nek spet domač, testni strežnik doma, pa pač pove, da so odprta vrata, ampak ni neč tam, ker ni več tega strežnika, tako da jih imam zaprt na routerju, ampak.
+
+00:12:10.520 --> 00:12:16.920
+<v Alan Rener>Ne, smo z enkrat vse zaprto, tako da je no results, ni nič ne gre ven, mislim, noter.
+
+00:12:17.200 --> 00:12:20.624
+<v Mark Bizilj>Ampak si to, mislim, to je dobro poskenirati.
+
+00:12:20.624 --> 00:12:35.539
+<v Mark Bizilj>Ne vem, jaz sem enkrat skeneril pri nekem delodajalcu in sem najdel en kup torrent stvari, ne, in tako naprej, pa sem rekel, ej, mogoče to je zoprne zadeve, če dejate to v službi, ker pač, ja, ne.
+
+00:12:35.539 --> 00:12:39.192
+<v Mark Bizilj>Tako da, ja, v glavnem, mislim, da smo obdelali.
+
+00:12:39.192 --> 00:12:39.692
+<v Mark Bizilj>Ja.
+
+00:12:39.200 --> 00:12:42.630
+<v Alan Rener>Ok, zdaj sem spet čakal Nejca, da najavi.
+
+00:12:42.630 --> 00:12:47.732
+<v Alan Rener>Pridimo, prejdiva na novice, potem, potem izčrknemo dogovoru.
+
+00:12:47.732 --> 00:12:51.663
+<v Alan Rener>Apple je izdal posodobitev za slavno napako 53.
+
+00:12:51.663 --> 00:12:56.850
+<v Alan Rener>Pravi, da, sem da jaz odprem, vidiš, ki nimam odprtani tijast.
+
+00:12:56.850 --> 00:12:59.192
+<v Alan Rener>Čaki, tle, evo, tukaj, našu.
+
+00:12:59.192 --> 00:13:03.541
+<v Alan Rener>Skrzi, zdaj je tukaj nekaj, nisem razumel, naj bi...
+
+00:13:03.541 --> 00:13:13.830
+<v Alan Rener>To, ta update, ki je za ljudi, ki jih je doletel error 53, ja, itak samo preko iTunes, iTunes dobijo ta, to pa posodobitev.
+
+00:13:13.830 --> 00:13:14.930
+<v Mark Bizilj>Ja, zato ker očitno...
+
+00:13:14.670 --> 00:13:16.964
+<v Alan Rener>Ja, ker itak ne morejo drugače, ja.
+
+00:13:16.964 --> 00:13:17.464
+<v Alan Rener>Ja, ja.
+
+00:13:17.423 --> 00:13:21.750
+<v Alan Rener>Ja, sveda, ker ni, ker se telefon ne prižge in ne more priti do...
+
+00:13:21.750 --> 00:13:28.030
+<v Mark Bizilj>Ja, v bistvu, jaz sem narobe iz članka prebral, tako se nam malo narobno točko, oporno točko naštimo.
+
+00:13:27.700 --> 00:13:38.660
+<v Alan Rener>Ja, sej tle nekje, razumem, kaj te je lahko zmedlo, ker piše, da update ni za tiste uporabnike, ki updatejo preko klauda.
+
+00:13:38.340 --> 00:13:54.860
+<v Mark Bizilj>Ja, tako v sensu originalno mislim, da pač, da dejansko ljudje, ki updatejo preko klauda in so imeli home zamenjan, niso imeli sploh nikoli tega problema, ne, ampak to verjetno je, mi res je, sam tako slabo napisan, res je pač to, da če si imel ta problem, moraš updateat priko iTunesa, ker preko ne iTunesa ide krat, ne moreš.
+
+00:13:54.700 --> 00:13:57.400
+<v Alan Rener>Ja, no, to je bilo v mojem razumevanju zdaj.
+
+00:13:57.380 --> 00:13:58.820
+<v Mark Bizilj>Ja, naslednji je.
+
+00:13:58.860 --> 00:14:00.820
+<v Alan Rener>čisto praktično, ker če imaš ono...
+
+00:14:00.820 --> 00:14:08.316
+<v Mark Bizilj>Je, je, je, je, ker če, pač over the air ti pa te posodobitve spoh ne da na voljo, ker jo ne rabeš, ne?
+
+00:14:08.316 --> 00:14:10.863
+<v Mark Bizilj>Ker v bistvu ni 9,2, 2,4 ali kar...
+
+00:14:10.863 --> 00:14:15.302
+<v Mark Bizilj>V glavnem, ni nobene nove funkcije, samo ta bug je rešen, ne?
+
+00:14:15.302 --> 00:14:22.580
+<v Mark Bizilj>Ker očitno naj bi bilo, pač zaradi nekega tovarniškega testiranja to noter in so pozabili ven vzeti.
+
+00:14:22.200 --> 00:14:28.895
+<v Alan Rener>Ampak ta update, zres nisem sledil verzije, ker sem tudi tukaj malo zmeden.
+
+00:14:28.895 --> 00:14:38.000
+<v Alan Rener>Se pravi, ta 9.2.1, ko je prišel ven, mi smo imeli prej 9.2 in je 1 bil za vse ali je to 9.2.1 ekstra?
+
+00:14:37.800 --> 00:14:42.543
+<v Mark Bizilj>Ne, je ista številka, samo na prejšnji build.
+
+00:14:42.543 --> 00:14:45.600
+<v Mark Bizilj>Številka sistema je ista, ja.
+
+00:14:45.700 --> 00:14:52.180
+<v Alan Rener>No in zdaj smo navezali na danes, na en moj dogodek danes, ki ne vem, če je povezan s tem.
+
+00:14:52.180 --> 00:14:53.188
+<v Alan Rener>Mislim, da je.
+
+00:14:53.188 --> 00:14:55.564
+<v Alan Rener>Ma se sprašujem, da bi lahko bil.
+
+00:14:55.564 --> 00:15:02.691
+<v Alan Rener>Ker namreč občasno povežem telefon tudi na iTunes, tako da dam lokalni backup kompletnega telefona.
+
+00:15:02.691 --> 00:15:04.851
+<v Alan Rener>Večino imam pa itak v iCloudu.
+
+00:15:04.851 --> 00:15:06.651
+<v Alan Rener>In seveda jaz imam 9.2.1.
+
+00:15:06.651 --> 00:15:07.151
+<v Alan Rener>gor.
+
+00:15:06.939 --> 00:15:16.083
+<v Alan Rener>Telefon mi poveda, da je to zadnja verzija, iTunes pa pravi, hej, imaš, veš, da je nova verzija, 9.2.1 je nova, a boš updateal.
+
+00:15:16.083 --> 00:15:27.530
+<v Alan Rener>Mark mi je najprej svetoval, ne, ne, ampak jaz, ker rad živim nevarno, sem naredil lokalni backup in takoj updateal in sem držal pesti in upal, da bo vse okej.
+
+00:15:27.530 --> 00:15:28.970
+<v Alan Rener>In je bilo vse okej.
+
+00:15:28.970 --> 00:15:35.738
+<v Alan Rener>Sebi prvo sem razmišljal, da je to bilo še kaj v povezavi z Beto, kako naj rečem pred devetko.
+
+00:15:35.738 --> 00:15:48.193
+<v Alan Rener>Ko sem imel še osemko, sem dal beto o devetko gor in edini način za neki restore narediti je bilo neki kompliciranje preko iTunesa, seveda če si hotel restore nazaj na osem.
+
+00:15:48.193 --> 00:15:53.521
+<v Alan Rener>In so prvo mislili, da je ok povezati s tem, potem so pa videli to novico.
+
+00:15:53.521 --> 00:15:55.753
+<v Alan Rener>A, mogoče pa je bolj ta novica.
+
+00:15:55.753 --> 00:15:56.545
+<v Alan Rener>Da, zadeva.
+
+00:15:56.545 --> 00:16:00.217
+<v Alan Rener>Ampak so vse skupaj ugibanja in ne vem kaj je bilo.
+
+00:16:00.217 --> 00:16:05.689
+<v Alan Rener>Važno, da se zdaj telefoni najti in se razumete, da imate na zadnjo verzijo.
+
+00:16:05.689 --> 00:16:06.189
+<v Alan Rener>iOS-a.
+
+00:16:06.121 --> 00:16:06.621
+<v Alan Rener>Jep.
+
+00:16:06.409 --> 00:16:10.225
+<v Alan Rener>Ok, če smo že pri iOS-u, gremo še na četrto beto 9.3.
+
+00:16:10.225 --> 00:16:13.032
+<v Alan Rener>Novega v tej beti, čeprav je jaz nimam.
+
+00:16:13.032 --> 00:16:14.616
+<v Alan Rener>Pa vem, kaj je novega.
+
+00:16:14.616 --> 00:16:22.320
+<v Alan Rener>Nova Night Shift ikona, ki je zelo lepa, oziroma pač lepa, lepša, boljša, bolj prijetna kot tista prejšnja.
+
+00:16:22.060 --> 00:16:24.094
+<v Mark Bizilj>Sej tak sonček malunca noter.
+
+00:16:24.094 --> 00:16:25.146
+<v Mark Bizilj>Tak sonček, ja.
+
+00:16:25.146 --> 00:16:27.460
+<v Mark Bizilj>Prej pa učke te konstantno gledo.
+
+00:16:28.680 --> 00:16:33.682
+<v Alan Rener>A ja, zato je bil komentar nič več Big Brotherja.
+
+00:16:33.682 --> 00:16:34.182
+<v Alan Rener>Ja.
+
+00:16:33.988 --> 00:16:50.220
+<v Alan Rener>Ok, pa v Music Appu se pojavlja neka zvezdica pred pesmi, pred komadom, ko bi se reklo, imaš albumski pogled, imaš seznam pesmi in pred nekaterimi je zvezdica.
+
+00:16:50.220 --> 00:16:51.497
+<v Mark Bizilj>No, nikče ne ve, zakaj.
+
+00:16:51.497 --> 00:16:52.440
+<v Mark Bizilj>Ne vemo, ne vemo.
+
+00:16:52.440 --> 00:16:58.480
+<v Alan Rener>Morda je to single, morda je to bolj popularen komad, kdo ve.
+
+00:16:59.380 --> 00:17:00.012
+<v Mark Bizilj>skrivnost.
+
+00:17:00.012 --> 00:17:11.394
+<v Mark Bizilj>Ni povezano s tem, da si ti to pesem lajkal ali da si, mislim, da si dal srček ali kar koli tega, kar si ti naredil, ni povezano s tem, ampak je ločeno tega, da se zvezdica pojavi.
+
+00:17:11.394 --> 00:17:13.670
+<v Mark Bizilj>In se zdaj še ne vem, a to če nekaj.
+
+00:17:13.670 --> 00:17:14.170
+<v Mark Bizilj>Ja.
+
+00:17:14.560 --> 00:17:16.080
+<v Alan Rener>Upamo, da bomo ugotovili.
+
+00:17:15.860 --> 00:17:16.360
+<v Mark Bizilj>Ja.
+
+00:17:16.195 --> 00:17:22.220
+<v Mark Bizilj>Te exciting posodobitve, bet, nove ikonce in zvezdica.
+
+00:17:22.700 --> 00:17:27.425
+<v Alan Rener>To mi je, še ena beta je naprej, ampak preden gremo na ono.
+
+00:17:27.425 --> 00:17:31.590
+<v Alan Rener>Mi je zanimivo to o betah, ker je tako, je vse tako.
+
+00:17:31.590 --> 00:17:35.595
+<v Alan Rener>Beta je beta, ni končno, mi pa ful govorimo o tem.
+
+00:17:35.595 --> 00:17:37.357
+<v Alan Rener>Tle na našem podcastu.
+
+00:17:37.357 --> 00:17:39.359
+<v Alan Rener>Mislim, sej vem, sej vem.
+
+00:17:39.359 --> 00:17:40.320
+<v Alan Rener>Je zanimivo.
+
+00:17:40.200 --> 00:17:40.700
+<v Mark Bizilj>svojo.
+
+00:17:40.528 --> 00:17:57.367
+<v Mark Bizilj>Imamo zanimive novice, recimo, ki se jaz tudi pač, ne vem, se mi zdi, da smo malo šli iz tega, da poročujemo čisto vsako stvar iz čisto vsake bete, zato ker v bistvu časa so bile bete tudi za televizijo, pa za uro, pa za Mac, ampak neč od tega nismo dejansko poročali, ker je pač so stvari toliko mejhne, ne?
+
+00:17:57.367 --> 00:17:58.023
+<v Mark Bizilj>Ja, ja, vse.
+
+00:17:58.023 --> 00:18:04.420
+<v Mark Bizilj>Več ali manj manj poročujemo samo zadeve, ki so nam zanimive, ker drugače preveč tega in v bistvu ni toliko zanimivo.
+
+00:18:04.700 --> 00:18:09.856
+<v Alan Rener>Seveda tukaj nismo hoteli biti kritični, zanimivo se mi je zdelo.
+
+00:18:09.856 --> 00:18:16.203
+<v Alan Rener>Naslednja beta je beta Google-ovega API-ja za prepoznavanje vsebine fotografiji.
+
+00:18:16.203 --> 00:18:18.900
+<v Alan Rener>To je tisto, ki ima Google Photos.
+
+00:18:19.280 --> 00:18:22.791
+<v Mark Bizilj>Ki ti reče, da je Google Pes mačka.
+
+00:18:22.791 --> 00:18:25.800
+<v Mark Bizilj>Tista stvar je res noro dobra.
+
+00:18:25.800 --> 00:18:31.020
+<v Alan Rener>Ja, no jaz imam ene tako čudne primere, ampak verjetno se uči, je tudi to sistem, ki se uči.
+
+00:18:30.700 --> 00:18:35.911
+<v Mark Bizilj>Ma tudi definitivno je ful, mislim, je kar neko število narobnih stvari.
+
+00:18:35.911 --> 00:18:44.525
+<v Mark Bizilj>Moja najljubša pri naših fotografijah, kaj greš, pač imaš psi in potem so psi, psi, psi in potem je šest slik kurentov.
+
+00:18:44.525 --> 00:18:45.393
+<v Mark Bizilj>Kurenti pas.
+
+00:18:45.393 --> 00:18:47.709
+<v Mark Bizilj>Ja, ne moreš im reči, to ni pes.
+
+00:18:47.709 --> 00:18:51.328
+<v Mark Bizilj>Ampak pač malo lako, če po oblikah ni psu podobno.
+
+00:18:51.328 --> 00:19:08.845
+<v Mark Bizilj>Ja, na to, v glavnem, ta cela stvar, torej, ko v bistvu se boje OCR, pač prepoznavanje predmetov, prepoznavanje obrazov, prepoznavanje čustev obrazov, vse to pač lahko zdaj v bistvu preko API-a pokličeš Google, mu daš fotko in Google ti pove.
+
+00:19:08.845 --> 00:19:14.780
+<v Mark Bizilj>In lahko dejaš tudi realno časovno, tako da oni so demonstrirali, kako imaš lahko.
+
+00:19:14.780 --> 00:19:24.117
+<v Mark Bizilj>Robota, ki ga vodi Raspberry Pi in potem, ko mu pokažeš eno stvar, naredi nekaj, ko mu pokažeš drugo stvar, naredi nekaj drugega.
+
+00:19:24.117 --> 00:19:29.835
+<v Mark Bizilj>Ali pa ve, kdaj si smiš na njega, pa ve, kdaj si jezen na njega in tako naprej.
+
+00:19:29.835 --> 00:19:30.486
+<v Mark Bizilj>O, dobro.
+
+00:19:30.486 --> 00:19:32.730
+<v Mark Bizilj>In za 20.000, ali čekaj, moram.
+
+00:19:32.730 --> 00:19:44.745
+<v Mark Bizilj>V glavnem, se mi zdi, da dva tavžent ali dveset tavžent teh vprašanj na mesec je zaston in potem za naprej treba plačati in vse do dveset milijonov vprašanj na mesec.
+
+00:19:44.745 --> 00:19:47.930
+<v Mark Bizilj>Trenutno si tam omejen za to testno obdobje.
+
+00:19:47.750 --> 00:19:50.470
+<v Alan Rener>Eno vprašanje je praktično ena slika.
+
+00:19:50.470 --> 00:19:51.178
+<v Mark Bizilj>Ja, točno to.
+
+00:19:51.178 --> 00:19:59.450
+<v Mark Bizilj>Tako da, ja, ful zanimivo in vesel sem, da so odprli to stvar, čeprav je to v bistvu Googleva neka super velika konkurenčna prednost pred vsemi drugimi.
+
+00:19:59.200 --> 00:20:06.700
+<v Alan Rener>Ja, ja, v bistvu zanimivo, ker lahko bi, ampak ja, pa moraš nocoj, da gre razvoj naprej še bolj zaradi tega.
+
+00:20:06.400 --> 00:20:17.663
+<v Mark Bizilj>Mislim, da so svoje sisteme, ki so zadi, zato so tudi open sourcali, tako da načeloma ni take, mislim pač Google je odprt, kar se tega tiče, no.
+
+00:20:17.663 --> 00:20:24.076
+<v Mark Bizilj>Ja, no, tako da že kar čakam, kaj se bomo dobili od tega, ker definitivno bo cool.
+
+00:20:24.076 --> 00:20:24.780
+<v Mark Bizilj>Cool, ja.
+
+00:20:24.700 --> 00:20:29.860
+<v Alan Rener>Pa se je bil pomeni, da se še izboljša, da bolje prepoznava.
+
+00:20:30.760 --> 00:20:33.433
+<v Mark Bizilj>Več slik, ki jim damo, bolj bo delal, ne?
+
+00:20:33.433 --> 00:20:34.020
+<v Mark Bizilj>Načeloma.
+
+00:20:33.720 --> 00:20:42.400
+<v Alan Rener>Ja, ja, jaz sem jim pred kratkim dal nekaj, kar eno število lepo, 30 nekaj takega.
+
+00:20:42.400 --> 00:20:43.882
+<v Alan Rener>Tisoč, seveda.
+
+00:20:43.882 --> 00:20:44.382
+<v Alan Rener>Ja.
+
+00:20:45.360 --> 00:20:47.080
+<v Mark Bizilj>Celih 30 slik.
+
+00:20:47.200 --> 00:20:50.948
+<v Alan Rener>To bi bilo nekako tako, ja, to smo bilo.
+
+00:20:50.948 --> 00:20:51.448
+<v Alan Rener>Ja.
+
+00:20:51.229 --> 00:20:59.101
+<v Alan Rener>Ok, v nek način bi lahko že zdaj začel v paranojični kotiček, ampak to je samo uvod.
+
+00:20:59.101 --> 00:21:00.600
+<v Alan Rener>To je samo uvod.
+
+00:21:00.280 --> 00:21:01.811
+<v Mark Bizilj>Uvod je še bil v bistvu.
+
+00:21:01.811 --> 00:21:07.360
+<v Mark Bizilj>Najprej je bilo prvo dejanje, potem je bilo malo pauze in zdaj je uvod v drugo dejanje.
+
+00:21:07.200 --> 00:21:08.774
+<v Alan Rener>Ja, tako, to je uvod.
+
+00:21:08.774 --> 00:21:12.597
+<v Alan Rener>Drugo dejanje je glibc, da je ena varnostna luknja.
+
+00:21:12.597 --> 00:21:17.920
+<v Alan Rener>To je, ba je zelo, kako naj rečem, strašno, zelo velik problem, je res?
+
+00:21:17.700 --> 00:21:34.649
+<v Mark Bizilj>Je kar strašno, ampak torej kar ta stvar je v bistvu napaka v DNS-u, torej to je tist, kaj, a veš, ti napišeš noter Google in potem te DNS dejansko pošlje do IP-ja, na katerem Google dejansko je, ne, ali pa kjera koli druga spletna strana na svetu.
+
+00:21:34.649 --> 00:21:39.228
+<v Mark Bizilj>No in zato ti naredi DNS strežnik, katerega ti vpraša po imenu pač.
+
+00:21:39.228 --> 00:21:51.120
+<v Mark Bizilj>In tukaj noter v tem sistemu je napaka, da če dobiš odgovor, ki je zlonamerno narejen, lahko pač oseba, ki ti je dala ta odgovor, sproža kjerokoli kodo na tvojem računalniku.
+
+00:21:51.120 --> 00:21:54.650
+<v Alan Rener>Kar je malo problematično, Ja, bi rekel.
+
+00:21:54.450 --> 00:22:05.149
+<v Mark Bizilj>Sicer ta oseba more prideti, pač more biti nekje na omrežju, da ti lahko odgovori in da ti odgovori hitrej kot pravi strežnik, katerega ti sprašuješ.
+
+00:22:05.149 --> 00:22:06.226
+<v Mark Bizilj>nekuda ni čist.
+
+00:22:06.226 --> 00:22:11.397
+<v Mark Bizilj>Nekaj zelo zlonamerna spletna stran, ni tista, ki v bistvu skrbi za DNS.
+
+00:22:11.397 --> 00:22:14.484
+<v Mark Bizilj>DNS strežnik je posebej od spletnih strani.
+
+00:22:14.484 --> 00:22:16.710
+<v Mark Bizilj>Ponavadi je to od ISP strežnik.
+
+00:22:16.710 --> 00:22:25.830
+<v Mark Bizilj>Ampak nekdo, ki je na tvojem omrežju ali pa nekdo, ki je napadalec na nivoju ISP ali pa karkoli, pa lahko bi zelo veliko škodo.
+
+00:22:25.830 --> 00:22:26.850
+<v Alan Rener>Man in the middle.
+
+00:22:50.640 --> 00:22:51.581
+<v Mark Bizilj>Oseba v sredini.
+
+00:22:51.581 --> 00:22:55.344
+<v Mark Bizilj>Ampak več al manj vse naprave, ki temeljijo na Linuxu, pa imajo.
+
+00:22:55.344 --> 00:23:02.223
+<v Mark Bizilj>Android tudi nima, ki ima spet svoje vrjanto, ampak mislim, da tudi nima problema, ki svoje vrjanto vse drugo pa ima.
+
+00:23:02.223 --> 00:23:09.807
+<v Mark Bizilj>Pa tudi se mi zdi, da je en kup aplikacij, ki so bili pač programeri leni in so svojo lastno verzijo knjižnice le ponovno trdali.
+
+00:23:09.807 --> 00:23:12.453
+<v Mark Bizilj>Zato, da pač ni bilo treba klicati nekam, ne.
+
+00:23:12.453 --> 00:23:21.449
+<v Mark Bizilj>Tako da ja, update je to vse naprave, ker so routeri in zadeve, ki ne bojo nikoli bili posodobljeni in bojo skozi na to, pač na to lukno bile odprte, ne.
+
+00:23:21.449 --> 00:23:24.624
+<v Mark Bizilj>Ker spet, pač ta lukno ni nekaj, kar bo načel, mislim.
+
+00:23:24.624 --> 00:23:28.269
+<v Mark Bizilj>Ker se bo, imam samo občutek, da se ne bo nekaj ful splošnega.
+
+00:23:28.269 --> 00:23:32.973
+<v Mark Bizilj>Tako dogajajo dve nezvedovnih lukenj, ki jih vidi NSA in re, uu, haha, fajn, ne?
+
+00:23:32.973 --> 00:23:42.968
+<v Mark Bizilj>Ker pa če moraš biti v bistvu nekdo na nivoju NSA-ja, da imaš tako veliko kontroli na tom mreži, mislim, na celim internetu, da lahko dejansko veliko škode s tem narediš.
+
+00:23:42.968 --> 00:23:43.468
+<v Mark Bizilj>Ja, to.
+
+00:23:43.200 --> 00:23:46.809
+<v Alan Rener>Ja, sudo apt get update in sudo apt get upgrade.
+
+00:23:46.809 --> 00:23:47.309
+<v Alan Rener>Jep.
+
+00:23:47.110 --> 00:23:53.051
+<v Alan Rener>To je v bistvu prišla ta novica ven, ko je bilo že popravljeno, če se ne motim.
+
+00:23:53.051 --> 00:23:53.577
+<v Alan Rener>Ja, ja.
+
+00:23:53.577 --> 00:23:54.630
+<v Alan Rener>Ali je bilo...
+
+00:23:54.630 --> 00:23:56.660
+<v Alan Rener>Ja, je bilo že popravljeno.
+
+00:23:55.700 --> 00:24:20.460
+<v Mark Bizilj>Je pa pisalo tri različne firme, Google, Red Hat, pa še nekdo, so v istem času najdli to napako in so vsi poročali in tudi vni sami razvijalci so tudi vedeli za napako že od julija in pa so dejansko odstranili dol iz njihovega javnega bug trackerja, zato da je slučajno ne bi kdo videl, ker je pač to kritična in zdaj je pa zrihtan in zdaj so šele pač objavlja javno.
+
+00:24:20.700 --> 00:24:24.720
+<v Alan Rener>To je lepo na tak način, da če malo vidi potem.
+
+00:24:24.720 --> 00:24:33.460
+<v Mark Bizilj>Ja, no mislim, pač varnost priko skrivanja ni lihta najboljša ideja, ampak tukaj pač ni bilo nič druzga za naredit.
+
+00:24:33.460 --> 00:24:38.780
+<v Alan Rener>Ja, sej, sej, bi se itak se niso zadrževali pa zavlačevali z popravki.
+
+00:24:38.700 --> 00:24:45.658
+<v Mark Bizilj>Plus, če so tri različne ekipe v isti čas to ugotovili, potem pač je velika možnost, da je še kdo drug to naredil, ne?
+
+00:24:45.658 --> 00:24:48.960
+<v Mark Bizilj>Nekdo drug, ki pač konstantno gleda za lukne v varnosti.
+
+00:24:49.200 --> 00:24:52.691
+<v Alan Rener>Ok, torej še enkrat updatejate vse Linux stvari.
+
+00:24:52.691 --> 00:25:03.020
+<v Alan Rener>Ok, in če to ni bilo dovolj paranoje, je seveda tema, ki v kateri bi morali govoriti, če ne, ne bi bili bitni pogovori o Applu in tako naprej.
+
+00:25:03.020 --> 00:25:06.802
+<v Alan Rener>Kar je to najbolj odmevalo, to je koliko, dva tedna?
+
+00:25:06.802 --> 00:25:07.820
+<v Alan Rener>Ne, dva tedna.
+
+00:25:07.820 --> 00:25:10.100
+<v Mark Bizilj>Ne, od prejšnje epizode, ni še toliko časa.
+
+00:25:10.200 --> 00:25:12.623
+<v Alan Rener>Praksi še malo v poprejšnji epizodi.
+
+00:25:12.623 --> 00:25:13.296
+<v Alan Rener>Kje začet?
+
+00:25:13.296 --> 00:25:19.960
+<v Alan Rener>Verjetno na začetku, ko je rekel FBI, čuj Apple, daj ti odpri ta telefon, da mi vidimo, kaj je gor.
+
+00:25:20.440 --> 00:25:22.404
+<v Mark Bizilj>Možda še ni bil najboljši uvod.
+
+00:25:22.404 --> 00:25:34.696
+<v Mark Bizilj>In potem Apple ni bil super vesel in je Tim Cook napisal javno pismo, da ameriška sodišča primorajo, da odkljenijo ta telefon in da oni niso veseli s tem in da bi radi malo diskusije v javnosti.
+
+00:25:34.696 --> 00:25:35.900
+<v Mark Bizilj>In potem so dobili.
+
+00:25:36.700 --> 00:25:41.580
+<v Alan Rener>Moram reči, meni je ful dobro ta pismo, zelo dobro napisano tako.
+
+00:25:41.280 --> 00:25:51.520
+<v Mark Bizilj>Ja, čeprav vsaka stran malo pretirava dejstva v njihov prid.
+
+00:25:51.200 --> 00:25:57.567
+<v Alan Rener>Ja, ok, ampak sem mislil bolj o tega, kako v bistvu stojijo za svojimi stvarmi, no.
+
+00:25:57.567 --> 00:25:58.067
+<v Alan Rener>Ja.
+
+00:25:57.797 --> 00:26:00.098
+<v Alan Rener>To, to mi je bilo najbolj šeč.
+
+00:26:00.098 --> 00:26:03.243
+<v Alan Rener>Ja, oboje potem pa pretiravajo, normalno.
+
+00:26:03.243 --> 00:26:06.158
+<v Alan Rener>Morajo malo napihniti, da zgleda bolj.
+
+00:26:06.158 --> 00:26:16.360
+<v Alan Rener>No, bolj pa mogoče dobro, da povejo o čem, čem se gre mogoče malo bolj točno, o čem pa pretiravajo, kaj je bolj res, kaj je manj res.
+
+00:26:16.200 --> 00:26:40.767
+<v Mark Bizilj>Ja, ok, torej, pač lansko leto se je zgodilo nek terorističen napad v Ameriki, kjer so dva pač mož in žena v neki, kako ker, v bistvu nisem, pač jaz se zelo ne spremljam tih stvari, tako, nisem 100% na tekočem točno, kaj se je zgodilo, ampak, pač, ja, mož in žena sta v neki, kolikor razumem, državni zgradbi, pač, strelja ljudi in tako naprej in potem so tudi njiho dva ustrelili, pač.
+
+00:26:40.767 --> 00:26:57.888
+<v Mark Bizilj>šča pač policija in ne vem kaj, ne, in v bistvu pač obada, ko rejsta, v bistvu že mrtva in to gre o telefonu od Strelca, ki je tehnično last države, ker je v bistvu njegov služben telefon, ker je bil on zaposlen v te državni pač ustanovi, ker ne vem, kje je da je bila.
+
+00:26:57.888 --> 00:27:08.580
+<v Mark Bizilj>Ja, no, in oni bi zdaj radi, da pač ta telefon je zavarovan z geslom, mislim, z pač verjetno šterimestno kodo, koliko je mestno, niso nič povedali, ne, in je iPhone 5c.
+
+00:27:08.700 --> 00:27:14.320
+<v Alan Rener>Pa sej itak, si koliko je mestna, samo vidiš ali je številska ali je tudi ABCD.
+
+00:27:16.200 --> 00:27:41.840
+<v Mark Bizilj>In zdaj pač FBI bi želel, da Apple naredi nek program, oziroma, dajmo najprej tako, kaj je zdaj problem s tem, ne, pač, ki imaš četiri ali pa večmestno geslo, pač ti ga lahko vpišeš, se mi zdi, da če ga štirkrat vpišeš, ga pač lahko zaporedimo in potem je najprej deset minut čakanja in potem po devetim je eno uro čakanja, pač sko se daljša do devetih, ne, in po devetem narobni potem vsakič je eno uro čakanja.
+
+00:27:41.700 --> 00:27:44.680
+<v Alan Rener>Se pravi, to govorimo, ko ne veš, pa uganjuješ.
+
+00:27:44.680 --> 00:27:46.075
+<v Mark Bizilj>Ja, ko uganjuješ, ja.
+
+00:27:46.075 --> 00:27:52.319
+<v Mark Bizilj>Oziroma, če je v nastavitvah izbrano, da se telefon po desetih probah zbriše, potem se zbriše.
+
+00:27:52.319 --> 00:28:01.485
+<v Mark Bizilj>Zdaj, po defoltu to ni izbrano, ampak je odklukano, da se zbriše, ampak ko je telefon zaklenjen, ti ne moreš vedeti, a je naštiman ali ni.
+
+00:28:01.485 --> 00:28:05.138
+<v Mark Bizilj>Ker te po devetem te ne upozori, zdaj se bo pa zbrisal.
+
+00:28:05.138 --> 00:28:07.994
+<v Mark Bizilj>Ampak je isto, če je naštimen ali pa če ni.
+
+00:28:07.994 --> 00:28:09.190
+<v Mark Bizilj>Tako da FBI ne ve.
+
+00:28:09.190 --> 00:28:23.936
+<v Mark Bizilj>Zdaj, ta telefon je sicer last državne ustanove, ki ima vse svoje telefone preko tega sistema Apple-a, ampak niso pravilno skonfigurirani, ker če bi bili, bi značilno oni lahko komod preko enega sistema passcode izklopili.
+
+00:28:23.936 --> 00:28:26.792
+<v Mark Bizilj>Ampak niso pravilno štimen, tako da ne gre.
+
+00:28:26.792 --> 00:28:37.088
+<v Mark Bizilj>druga stvar, ki je, je to, da je ta telefon iCloud zdaj Apple v bistvu Podatki v iCloudu niso kriptirani, vsaj ne na ta način, da jih Apple ne more videti.
+
+00:28:37.088 --> 00:28:45.590
+<v Mark Bizilj>So kriptirani nasplošno, ampak Apple ima dostop do njih in če oblasti pride do Apple in jih zahtevajo podatki, jih bo Apple dal.
+
+00:28:45.590 --> 00:28:49.309
+<v Mark Bizilj>In tudi v tem primeru jim je dal vse podatke iz iClouda.
+
+00:28:49.309 --> 00:28:54.955
+<v Mark Bizilj>V tem tipu datki so Telefon se je nazadnje backupiral na iCloud oktobera nekaj tazga.
+
+00:28:54.955 --> 00:28:58.144
+<v Mark Bizilj>To je bilo že v lansko leto, se je vse dogajalo.
+
+00:28:58.144 --> 00:29:02.860
+<v Mark Bizilj>Ampak backup se je dva tedna prednje zgodilo, ali pač nekaj časa nazaj.
+
+00:29:02.860 --> 00:29:05.317
+<v Mark Bizilj>Tako da niso bili najnovejši podatki.
+
+00:29:05.317 --> 00:29:11.096
+<v Mark Bizilj>In pač FBI bi to rad zato, da bi vedeli, s kom je ta oseba komunicirala, bla, bla, bla.
+
+00:29:11.096 --> 00:29:22.720
+<v Mark Bizilj>Ta človek, kot sem razumel, imel še dva druga telefona, katera je oba dva uničil, iPhone je pa pustil neuničen, torej mogoče je komuniciral z onimi telefoni, kateri je uničil.
+
+00:29:23.140 --> 00:29:27.200
+<v Alan Rener>Ja, lahko da je bil vsaj malo tako varnostno.
+
+00:29:27.200 --> 00:29:35.960
+<v Mark Bizilj>Mislim, če greš uničiti telefon, preden greš narediti nekaj tega, potem mogoče pač vsi ga uničijo zaradi tega, ker so gor podatke.
+
+00:29:35.960 --> 00:29:54.086
+<v Mark Bizilj>Ja, no to in potem še druga stvar, ki je Apple priporočil, dajte pač telefon na eno, pač želite ga počkati, ampak če je prav zaklenjen, ga dejte na eno omrežje, katerega pozna in se bo povezan na Wi-Fi in potem s časoma, če je v elektriku štekan, bo naredil nov backup.
+
+00:29:54.086 --> 00:29:55.097
+<v Mark Bizilj>na iCloud back.
+
+00:29:55.097 --> 00:30:05.204
+<v Mark Bizilj>Ampak iz nekega razloga so pa FBI šli resetirati geslo do iClouda, ker pomeni, da telefon nima več, pač ta pravga gesla in se ne more več backupirati.
+
+00:30:05.204 --> 00:30:07.563
+<v Mark Bizilj>Tako da to tudi ne funkcionira več.
+
+00:30:07.563 --> 00:30:17.940
+<v Mark Bizilj>In zdaj FBI njim reku, da ne naredijo neko posebno versijo iOS-a, ki jo bo naložil gor na telefon, ki v bistvu izklopi ta časovni zamik med probavo gesla.
+
+00:30:18.200 --> 00:30:21.160
+<v Alan Rener>da bi jo ne lahko v nedogled preizkušali.
+
+00:30:21.160 --> 00:30:21.660
+<v Mark Bizilj>Ja.
+
+00:30:21.355 --> 00:30:28.892
+<v Mark Bizilj>Še zmeram je 80 milisekund zamik, zato ker tok časa pač dejansko procesor rabi, da sprocesira pač kriptografijo, ne?
+
+00:30:28.892 --> 00:30:31.426
+<v Mark Bizilj>Ampak ni pa tega skozi daljšega zamika.
+
+00:30:31.426 --> 00:30:36.754
+<v Mark Bizilj>In radi bi pač, da se ta gesla da vnašati elektronsko noter, ne pač preko zaslona.
+
+00:30:36.754 --> 00:30:40.848
+<v Mark Bizilj>Ker vse to so bila sposobnosti, ki jih je v bistvu iPhone imel.
+
+00:30:40.848 --> 00:30:43.641
+<v Mark Bizilj>Kaj jih je policija lahko imela pred iOS 8?
+
+00:30:43.641 --> 00:30:45.331
+<v Mark Bizilj>Oziroma mogoče do iOS 8.2.
+
+00:30:45.331 --> 00:30:52.413
+<v Mark Bizilj>Pač oni od iOS 8 naprej konstantno večajo varnostne sposobnosti iPhona, kot smo tudi dost govorili na oddaji.
+
+00:30:52.413 --> 00:30:54.297
+<v Mark Bizilj>Pol so pa še take dve stvari.
+
+00:30:54.297 --> 00:31:02.419
+<v Mark Bizilj>Novejši iPhone je od 5S naprej, v bistvu vsi, ki imajo Touch ID, ima v bistvu posebej procesor gor, ki skrbi samo za varnost.
+
+00:31:02.419 --> 00:31:09.632
+<v Mark Bizilj>In on procesor ima noter vso kriptografijo in v bistvu iPhone ga vpraša, a je vse cool in on mu reče ja ali ne.
+
+00:31:09.632 --> 00:31:13.530
+<v Mark Bizilj>In v bistvu cel sistem ne more neč prijati na tist procesor.
+
+00:31:13.530 --> 00:31:25.226
+<v Mark Bizilj>Pač v takih telefonih je veliko, veliko težji zhekat, kot tega procesora nima, ampak še zmeraj ima Apple možnost, da tudi ta koprocesor posodobi, ker pač ni tak, da ga ne bi mogel.
+
+00:31:25.226 --> 00:31:34.452
+<v Mark Bizilj>Zdaj, mogoče v prihodnosti bojo naredili verzije, ki se jih ne da posodobiti, pač zdaj, hit s tega je tudi, da pač Apple je edini, ki lahko...
+
+00:31:34.452 --> 00:31:50.111
+<v Mark Bizilj>Inštalira software gor na iPhone, ker oni imajo v bistvu privatni ključ, iPhone ima vsi v ROM-u javan ključ od Apple, Apple ima privatni ključ, z katerim podpiše svoj software in samo software podpisan s tem ključem je spoh lahko inštaleran.
+
+00:31:50.111 --> 00:31:51.021
+<v Mark Bizilj>Na iPhone, ne?
+
+00:31:51.021 --> 00:31:56.219
+<v Mark Bizilj>In zato je Apple jedini, ki bi se lahko naredil program, ki potem pač updata so.
+
+00:31:56.219 --> 00:32:03.626
+<v Mark Bizilj>Stej, jaz sem pred, mislim, ena stvar, ki je Apple lahko naredil v prihodnosti, da pač to reši, ne, ker jaz sem...
+
+00:32:03.626 --> 00:32:25.523
+<v Mark Bizilj>Predvsem zihr, da Apple, tudi če bo zdaj mogli to narediti, bojo pač novejše verzije iOS-a naredili tako, pač oni so jih zdaj naredili tako, da jih noben druh ne more noter prijeti, zdaj jih bo pa verjetno začeli delati tako, niti oni sami ne more noter prijeti, kar je pa malo problematično čisto iz vidika uporabnikov, ker če se pač...
+
+00:32:25.523 --> 00:32:32.670
+<v Mark Bizilj>Potem bo tako, da če se boste zaklenili iz telefona, če so pozabili svoje geslo, ne bo mogo več nobeno odpril.
+
+00:32:32.770 --> 00:32:40.330
+<v Mark Bizilj>Ker pač vsa varnost je taka, da če lahko, takoj, kaj ti pač varnost zaupaš nekomu drugmu, pa lahko na vseboj nob pril.
+
+00:32:40.330 --> 00:32:53.905
+<v Alan Rener>Ampak, a ni to, ok, to je seveda problematično, se strinjam, ampak, a ni glede na to, da se večajo te napade na zasebnost in varnost, da gre trend v to, da to moraš sam skrbeti ti.
+
+00:32:53.905 --> 00:32:59.260
+<v Alan Rener>Ja, si je, ampak obene smo, čeprav, ja, vem, vse je tako naivno mogoče.
+
+00:32:58.980 --> 00:33:04.992
+<v Mark Bizilj>Pač vsi smo navajena, ni na, ali si pozabil geslo, klikni ta link in te ga bomo reseterali, ne?
+
+00:33:04.992 --> 00:33:10.814
+<v Mark Bizilj>Pač to je status quo vsega na spletu, ne, in ljudje so pač navajeni, da se tako funkcionira.
+
+00:33:10.814 --> 00:33:18.852
+<v Mark Bizilj>In zdaj, ena stvar, ki bo zelo verjetno naredili, je to, da bo še mogel preden boš šel updateat telefon dati noter svojo geslo.
+
+00:33:18.852 --> 00:33:21.130
+<v Mark Bizilj>S pač ta passcode, ki si ga naštimo.
+
+00:33:21.130 --> 00:33:30.306
+<v Mark Bizilj>A veš, ker trenutno, trenutno kar lahko narediš je to, da če ti pozabiš svoj passcode, lahko preprosto formatiraš telefon, pa ga na novo narediš.
+
+00:33:30.306 --> 00:33:36.951
+<v Mark Bizilj>In jaz imam počutek, da napred telefoni pač boš mogel pridnjega všab dajte, boš mogel dat notri passcode.
+
+00:33:36.951 --> 00:33:40.432
+<v Mark Bizilj>To je pač en tak dober način, ko to celo lukno zaprejo.
+
+00:33:40.432 --> 00:33:45.495
+<v Mark Bizilj>Eden problem tega je, da če pozabiš svoj passcode, ne boš mogel update telefona.
+
+00:33:45.495 --> 00:33:52.709
+<v Mark Bizilj>Ali pa mogoče, mislim, še zmeram bi bilo lahko tako, da ga pač Ne moreš update-ati, ampak ga moraš nujno zbrisati.
+
+00:33:52.709 --> 00:34:00.367
+<v Mark Bizilj>Pol še zmeram ne bi brickal telefona s tem, ampak ga bi pa še mogel biti prisiljen zbrisati, če bi pozabil svoj passcode.
+
+00:34:00.367 --> 00:34:05.999
+<v Mark Bizilj>Tako da, če im Apple da to stvar, da bo lahko pač hitrej del, potem lahko bi so šterem...
+
+00:34:05.999 --> 00:34:18.213
+<v Mark Bizilj>Številčno geslo v petih minutah, ker je to deset tisoč skusov in potem številčno v eni uri ali nekaj tasga in alfanumerično geslo, ki so dolga še sedem znakov, pa še zmeram treba recimo en let.
+
+00:34:18.213 --> 00:34:19.289
+<v Mark Bizilj>Brute force-anje.
+
+00:34:19.289 --> 00:34:27.453
+<v Mark Bizilj>V preteklih verzijah iOS-a od osam nazaj je Apple imel nek software, ki so ga oni dali na te telefoni in je odstranil lockscreen.
+
+00:34:27.453 --> 00:34:48.210
+<v Mark Bizilj>Ker pač nič tako ni bilo skriptiranega, tako da ne zdaj v modernih telefonih, potem so šli iz tega, da so bili samo nekateri deli aplikacij skriptirani, zato zdaj, ker v bistvu cela stvar, cel disk je, pač če je telefon ugasnen, je cel disk skriptiran, ker pa od klienta so pa še zmeram deli aplikacij skriptirani, deli pa niso.
+
+00:34:48.210 --> 00:34:59.222
+<v Mark Bizilj>Tako da pač za ljudi, ki pač zajamejo nek telefon in hočejo podatke dobiti iz njega, je najslabša stvar, ki lahko sploh narediš, to, da ga ugasneš, kar je seveda FBI naredil.
+
+00:34:59.222 --> 00:35:00.424
+<v Mark Bizilj>To so teh problemi.
+
+00:35:00.424 --> 00:35:05.930
+<v Mark Bizilj>Zdaj pa če pridemo še do neke zadnje točke, pač FBI pravi, da je to samo za ta telefon.
+
+00:35:05.890 --> 00:35:07.350
+<v Mark Bizilj>Na razvoj.
+
+00:35:06.430 --> 00:35:06.930
+<v Alan Rener>Nič.
+
+00:35:06.697 --> 00:35:08.230
+<v Alan Rener>To sem te hotel prašal.
+
+00:35:07.700 --> 00:35:13.277
+<v Mark Bizilj>Da bi Apple v software naredil, da bo software vezan na UID tega telefona.
+
+00:35:13.277 --> 00:35:24.506
+<v Mark Bizilj>Največji problem tega je, da v vseh teh sodnih zadevah imaš ti, če se to enkrat odobri, se lahko vse zadeve naprej sklicujejo, da so takrat odobrili.
+
+00:35:24.506 --> 00:35:31.289
+<v Mark Bizilj>Če ena država to odobri, lahko se druge države sklicujejo, ampak sej ste Ameriki dovolili.
+
+00:35:31.289 --> 00:35:34.907
+<v Mark Bizilj>In pač vse to, tudi samo za zdaj, nič ne pomeni.
+
+00:35:34.907 --> 00:35:38.449
+<v Mark Bizilj>Ker bo, če bo zdaj, bo definitivno kasneje, ne?
+
+00:35:38.449 --> 00:35:39.730
+<v Mark Bizilj>In pač, kar bo...
+
+00:35:39.730 --> 00:35:46.364
+<v Alan Rener>Ja, prosti, pa tudi z tehničnega vidika, kar je enkrat narejeno digitalno, to pride ven.
+
+00:35:46.364 --> 00:35:46.864
+<v Alan Rener>Ja.
+
+00:35:46.364 --> 00:35:47.230
+<v Mark Bizilj>In ne moreš več.
+
+00:35:47.230 --> 00:36:05.697
+<v Mark Bizilj>Mislim, Apple ne bo nikoli tega dal drugim ljudem, ker mora biti podpisano z njihovim privatnim ključom in pač načeloma, če bojo oni, ki je naredili, mogli vsak telefon fizično, ki ni prinesli, oni bodo to naredili in potem bodo imeli, ne vem, disk za kopijo telefona, ne, z podatki pač.
+
+00:36:05.697 --> 00:36:36.003
+<v Mark Bizilj>Kaj to, da ga bojo v bistvu odklenili, mislim, če ti to delaš pravilno forenzično, potem ti nikoli ne odklenjaš telefon, nekaj ti narediš, da odklenjaš telefon in potem narediš sliko telefona in samo na sliki delaš stvari, na fizičnem telefonu nič ne narediš, ne, zato, ker lahko pač pridejo, če ti pač greš telefon, pa recimo odpreš, ne vem, aplikacijo, lahko ta aplikacija če ne downloada stvari, da jo z interneta in pobriše stare keše in tako naprej in si zgubil pač.
+
+00:36:36.003 --> 00:36:37.097
+<v Mark Bizilj>si zgubil dokaze.
+
+00:36:37.097 --> 00:36:45.204
+<v Mark Bizilj>Tako da ti, kar moraš narediti, je v bistvu narediti sam čim bolj pristno kopijo sistema in potem analizirati stvari z orodji.
+
+00:36:45.204 --> 00:36:50.995
+<v Mark Bizilj>Ne zdaj, da boš štiv tukaj na telefon in pa boš šel, ha, vidiš, ja, zadnji klic je bil ta.
+
+00:36:50.995 --> 00:36:52.218
+<v Mark Bizilj>Direkt na telefonu.
+
+00:36:52.218 --> 00:37:03.864
+<v Mark Bizilj>To no, v zapiske bom dal pač en link, ki je tako zelo dober splošen pregled tega, pa en, ki je malo bil tehnični pregled, ki je mogoče še malo več detaljev, ki smo jih ste povedali.
+
+00:37:03.864 --> 00:37:07.596
+<v Mark Bizilj>In pol še ta pač, ljudje blizu Apple so rekli, da Apple...
+
+00:37:07.596 --> 00:37:16.219
+<v Mark Bizilj>Zelo razmišljam, da bi tudi iCloud na nek način zaklenili tako, da ga oni ne morejo dobiti, ampak to je nekako vezen na tvoje podatke.
+
+00:37:16.219 --> 00:37:17.956
+<v Mark Bizilj>Mislim, pač na tvoje geslo.
+
+00:37:17.956 --> 00:37:24.648
+<v Mark Bizilj>Ker zdaj je tako, da pač, če ti hočeš svoje podatke čim bolj zavarovati, delati lokalne backup v iTunes.
+
+00:37:24.648 --> 00:37:32.755
+<v Mark Bizilj>Veliko bolj varno kot jih daje v iCloud, ker v iCloudu pač je lahko Apple jih da okolj in lahko pač Applovi uslužbenci vidijo.
+
+00:37:32.755 --> 00:37:36.230
+<v Mark Bizilj>Zdaj pa pač vsakemu posebi, koliko jim je to pomembno.
+
+00:37:36.230 --> 00:37:38.870
+<v Alan Rener>Ja, zelo odvisno, kaj počneš.
+
+00:37:38.700 --> 00:37:47.341
+<v Mark Bizilj>In pač, če pride do nekega momenta, ki zgleda, da bo nekdo hotel kaj s tvojega telefona dol potegniti, ga vgasim.
+
+00:37:47.341 --> 00:37:56.212
+<v Mark Bizilj>Ne, pač nekaj ga vgasim, oziroma pač vsaj zaklenem do te mere, da pač prstni v tisto, kar gori daji, da ne rabi več.
+
+00:37:56.212 --> 00:37:58.659
+<v Mark Bizilj>Mislim, da nujno rabi geslo, ne?
+
+00:37:58.659 --> 00:38:07.759
+<v Mark Bizilj>Zato pač prstni je ta velik problem, da ga lahko ljudje uporabijo tudi potem, ko si mrtvo ali pa ko nimaš več roke, ne?
+
+00:38:07.759 --> 00:38:09.900
+<v Mark Bizilj>Ja, kakor geslo je pa pač...
+
+00:38:09.900 --> 00:38:11.160
+<v Alan Rener>Zelo nazorno povedan.
+
+00:38:11.160 --> 00:38:15.998
+<v Mark Bizilj>Ja, geslo je pa pač nekaj, kar je malo bolj težko dobiti.
+
+00:38:15.998 --> 00:38:21.259
+<v Mark Bizilj>Mislim, okej, pač je on XKCD, zelo dober XKCD strip pač v tem.
+
+00:38:21.259 --> 00:38:36.705
+<v Mark Bizilj>kako kajdi pač, ono, ja, jaz sem toliko močno, da jaz se lahko ono drugo, tretje, ne, in potem pač pride nekdo z palco in pač, ja, ne, saj tvoja kriptografija šla, ker pač, boljšina.
+
+00:38:36.705 --> 00:38:37.205
+<v Mark Bizilj>Ok.
+
+00:38:36.960 --> 00:38:39.020
+<v Alan Rener>In v bistvu si šel skozi vse točke.
+
+00:38:38.840 --> 00:38:40.500
+<v Mark Bizilj>A pa še kakšno vprašanje, ne.
+
+00:38:40.200 --> 00:38:46.321
+<v Alan Rener>Ne, eno vprašanje se mi je porodilo vmes, ma, si ga že odgovoril, še prej sem vprašal.
+
+00:38:46.321 --> 00:38:47.602
+<v Alan Rener>Lih tisto je bilo.
+
+00:38:47.602 --> 00:38:52.086
+<v Alan Rener>Se gre samo za en telefon, zakaj je potem to problem za naprej?
+
+00:38:52.086 --> 00:38:52.586
+<v Alan Rener>Ker si.
+
+00:38:52.585 --> 00:38:53.581
+<v Alan Rener>On še povedal.
+
+00:38:53.581 --> 00:39:11.660
+<v Alan Rener>Ampak zanimivo, da jim svoje eno novico, ko sem na zadnje jaz to videl, ne vem, če je to zadnje, ampak kar sem jaz na zadnje videl, je podpora tako nekje tam 50-50 z, pa če ameriški državljani niso, ne vem, kako ne pošali na tem, da se Apple upira FBI-a.
+
+00:39:11.200 --> 00:39:11.976
+<v Mark Bizilj>Ja, ne, niso.
+
+00:39:11.976 --> 00:39:17.466
+<v Mark Bizilj>Jaz sem čutil tako, da če bi dejansko ti nekdo razložil celo stvar, bi bilo večino ljudi za.
+
+00:39:17.466 --> 00:39:28.567
+<v Mark Bizilj>Ampak, ker je pa čisto, tudi sodišča, ker oni so do zdaj od Appla dobili te podatke, ne, in zdaj mi je čudno, ja, zakaj nam pa zdaj sistem jih lahko predal, mislim, ker je en kup, pa če.
+
+00:39:28.567 --> 00:39:40.324
+<v Mark Bizilj>En kup ljudi preko Twitterja pač malo daje te transkripte iz raznih stvari, iz različnih sodišč, in so pač en kup ljudi, mislim, teh sodnikov zmedenih, zakaj pa zdaj Apple kar ne more dati podatko.
+
+00:39:40.324 --> 00:39:46.829
+<v Mark Bizilj>Vsi mislijo, da jim Apple jih ne daje, samo zato, ker jih noče, ampak ne pa zato, ker jih dejansko ne morejo.
+
+00:39:46.829 --> 00:39:52.200
+<v Mark Bizilj>In zato, da bi jih nekako dodatno vrodi, bi dejansko imel zelo dost časa in energije tudi.
+
+00:39:52.200 --> 00:39:56.070
+<v Alan Rener>V bistvu torej ne razumejo, zakaj ne dobivajo.
+
+00:39:56.200 --> 00:40:12.940
+<v Mark Bizilj>Ja, ne, to vse zelo ne razumejo, pač ker ne vejo, da je šlo iz tega, da je bil telefon več ali manj zaklenjen samo kozmetično, do tega, da je dejansko popolnoma kriptiran zdaj, ne, tega ne razumejo, ker pač niso tehnični ljudje, ki pač razumejo te koncepte, ne.
+
+00:40:13.200 --> 00:40:17.204
+<v Alan Rener>Super, bo zanimivo videti, kako se bo to razvilo.
+
+00:40:17.204 --> 00:40:22.352
+<v Alan Rener>In kaj misliš, jim bo odsedl Apple in bo dal te podatke, ne bo?
+
+00:40:22.352 --> 00:40:25.620
+<v Alan Rener>Sicer to je ful nehvaležno napovedovati.
+
+00:40:25.320 --> 00:40:25.960
+<v Mark Bizilj>Ja, vem.
+
+00:40:25.960 --> 00:40:29.562
+<v Mark Bizilj>Izbrali so si zelo dobro, mislim, zdaj je to.
+
+00:40:29.562 --> 00:40:33.324
+<v Mark Bizilj>Bilo je teroristična napada in kup jih je umrl.
+
+00:40:33.324 --> 00:40:36.686
+<v Mark Bizilj>Definitivno teroristična napada niso fajn.
+
+00:40:36.686 --> 00:40:59.418
+<v Mark Bizilj>In ampak, če tako, ne sarkastično, ampak če cinično gledaš, so si pač zbrali, zato da so hoteli Apple silit v to, čeprav iOS obstaje, vse, iOS, iOS, ki se ga ne da odprt obstaje, pač vilepi, da so si zbrali en tak primer, ki pač je zelo težko Apple reči ne, ker pač izpadajo ne dobro.
+
+00:40:59.418 --> 00:41:04.060
+<v Mark Bizilj>Če cinično gledaš, je pač to zelo dobro premišljen primer.
+
+00:41:04.200 --> 00:41:08.520
+<v Alan Rener>So bili primeri gotovo že prej, ko so to zahtevali na enak način.
+
+00:41:08.520 --> 00:41:20.118
+<v Mark Bizilj>Ja, v glavnom, tisto, kar meni je v bistvu vse en, kako se bo to končalo, pač ker Apple bo itak, itak naslednjo verzijo naredil tako, da se tega ne bo več dal narediti.
+
+00:41:20.118 --> 00:41:21.844
+<v Mark Bizilj>Ja, jaz tudi mislim tako.
+
+00:41:21.844 --> 00:41:26.815
+<v Mark Bizilj>In da ta čas, ki ima Apple možnost narediti naslednjo verzijo, katero...
+
+00:41:26.815 --> 00:41:32.131
+<v Mark Bizilj>Z katero se spoh ne da več, tudi oni ne more več not v root, potem je vse ok.
+
+00:41:32.131 --> 00:41:40.347
+<v Mark Bizilj>Kukor jim pa nekdo reče, da ne smejo spoh narediti verzijo, v kateri se ne da v root noter, potem imamo resne probleme.
+
+00:41:40.347 --> 00:41:43.246
+<v Mark Bizilj>In tudi imam občutek, da bo šlo v to smer.
+
+00:41:43.246 --> 00:41:54.568
+<v Mark Bizilj>Ker pač tem ljudem se ne da dopovedati, da vse to je matematika in če tega ne dela Apple, bo pa nekdo drug, oziroma itak, itak je lahko aplikacija znotraj telefona.
+
+00:41:54.568 --> 00:41:55.259
+<v Mark Bizilj>Zaščitena.
+
+00:41:55.259 --> 00:42:02.439
+<v Mark Bizilj>Če imaš ti geslo znotraj aplikacije, znotraj telefona, to, da si vdrl vnotraj telefon, nisi nič naredil.
+
+00:42:02.439 --> 00:42:03.060
+<v Mark Bizilj>Točno to.
+
+00:42:03.060 --> 00:42:09.020
+<v Alan Rener>In takih aplikacij bo vedno dovolj, ali je zakonsko dovoljeno ali ne.
+
+00:42:08.800 --> 00:42:13.980
+<v Mark Bizilj>Mislim spet, lahko jih benajo iz stora in potem moraš uporabljati Android.
+
+00:42:13.980 --> 00:42:17.220
+<v Alan Rener>Ali pa si kaj, brikaš.
+
+00:42:17.200 --> 00:42:25.040
+<v Mark Bizilj>Al pa uporabljati spletne storitve, ker pač tudi lahko imaš varno spletno pogovorno aplikacijo preko spleta komod.
+
+00:42:25.040 --> 00:42:33.912
+<v Mark Bizilj>Mislim, no, ok, ni lahko komod, pač, ki je moglo biti nekaj, kaj tam lahko pet zadeva, kaj je lokalno, ja, to rada je komplicira.
+
+00:42:33.912 --> 00:42:35.700
+<v Mark Bizilj>No, ampak, vglavnem, pač …
+
+00:42:36.320 --> 00:42:37.880
+<v Alan Rener>Ampak so rešitve.
+
+00:42:37.700 --> 00:42:42.265
+<v Mark Bizilj>Teroristi, noben, pač ni nujno za terorista, da uporablja iPhone.
+
+00:42:42.265 --> 00:42:48.585
+<v Mark Bizilj>Lahko imajo komod Android telefone, po katerih sideload-aš aplikacije, ki niso v trgovini.
+
+00:42:48.585 --> 00:42:50.200
+<v Mark Bizilj>Pač to je čist, ne vem.
+
+00:42:50.560 --> 00:42:53.200
+<v Alan Rener>Šifriranje je zunaj in ga ne morejo več ustaviti.
+
+00:42:53.200 --> 00:42:54.740
+<v Mark Bizilj>Ja, ni važno, koliko se kondijo.
+
+00:42:54.740 --> 00:42:56.989
+<v Alan Rener>Je v dejini je šlo zvajeti.
+
+00:42:56.989 --> 00:42:57.489
+<v Alan Rener>Jep.
+
+00:42:57.322 --> 00:43:04.820
+<v Alan Rener>Pa še en čas je bilo to šifriranje, kaj je v to spadalo neke pod vojaške zadeve v Ameriki.
+
+00:43:04.700 --> 00:43:06.042
+<v Mark Bizilj>Ja, to je bilo v devetdesetih.
+
+00:43:06.042 --> 00:43:08.860
+<v Mark Bizilj>Mislim, da se je cela stvar iz devetdesetih še enkrat ponavlja.
+
+00:43:09.520 --> 00:43:17.540
+<v Alan Rener>Misliš, da se mi je mogoče sanjalo, da ko enkrat to ujde, da ne morejo več kontrolirati, da so to držali kot vojaško zadevo.
+
+00:43:17.200 --> 00:43:34.627
+<v Mark Bizilj>Ja, jaz mislim, da ljudi, ki jim je jasno, kako funkcionira, pač ne moreš razmišljati način, da boš to zadržal, ker pač, mislim, ja, edin način je, da prepoveš, ampak potem v bistvu nisi še zmeram nič naredil, ker še enkrat je matematika, ne, in je pač.
+
+00:43:34.627 --> 00:43:36.693
+<v Mark Bizilj>Koda, ni to fizična stvar, ne?
+
+00:43:36.693 --> 00:43:40.413
+<v Mark Bizilj>Mislim, vse koda, vse ideje so v bistvu fizična stvar.
+
+00:43:40.413 --> 00:43:47.714
+<v Mark Bizilj>Če ima nekdo neko genialno delo, ga ti lahko zapreš v eno sobo in te ideje ne bo povedal drugi v sebi, ne?
+
+00:43:47.714 --> 00:43:50.469
+<v Mark Bizilj>Na ta način pač lahko stvar ustavaš, ja.
+
+00:43:50.469 --> 00:43:51.020
+<v Mark Bizilj>Ampak...
+
+00:43:52.030 --> 00:43:54.430
+<v Alan Rener>Ampak narava vedno najde pot.
+
+00:43:54.200 --> 00:44:03.231
+<v Mark Bizilj>Ja, ampak mislim, prav zdaj je že prepozno, ker so, ker so, pač vse te ideje so že zunji in so že, so že pač odprtokodne in lahko downloadaš, ne?
+
+00:44:03.231 --> 00:44:03.731
+<v Mark Bizilj>Ja.
+
+00:44:03.418 --> 00:44:06.843
+<v Mark Bizilj>In zdaj je pač tu vse to skup je že apsolutno prepozno.
+
+00:44:06.843 --> 00:44:14.504
+<v Mark Bizilj>In te prvič, ki je bilo to, so pač se nekaj časa upirali, dokler niso videli, da je brez veze, ne, in zdaj se spet upirajo.
+
+00:44:14.504 --> 00:44:17.057
+<v Mark Bizilj>In bomo videli, kaj se bo z njim zgodilo.
+
+00:44:17.057 --> 00:44:23.970
+<v Mark Bizilj>Edina razlika je v tem, da dvajset let nazaj ljudje, ki so pač uporabljali varne zadeve, jih je bilo zelo malo.
+
+00:44:23.970 --> 00:44:28.143
+<v Mark Bizilj>Zdaj pa, iPhone-i so najbolj razširjene varnostne naprave na svetu.
+
+00:44:28.143 --> 00:44:34.870
+<v Mark Bizilj>In to ne, pač, nebena druga stvar nima toliko varnosti noter in je toliko razširjena za magnitude vrednosti.
+
+00:44:34.870 --> 00:44:35.742
+<v Mark Bizilj>Neželj zganil.
+
+00:44:35.742 --> 00:44:38.233
+<v Mark Bizilj>Vse druge naprave jih je mogoče, ne vem.
+
+00:44:38.233 --> 00:44:39.977
+<v Mark Bizilj>30 tisoč na celem svetu, ne?
+
+00:44:39.977 --> 00:44:42.281
+<v Mark Bizilj>iPhone-ov je pa pač več 100 milijona.
+
+00:44:42.281 --> 00:44:42.842
+<v Mark Bizilj>Malo več.
+
+00:44:42.842 --> 00:44:46.952
+<v Mark Bizilj>Ja, tako da definitivno, kar se tega tiče, pač ta najboljša stvar.
+
+00:44:46.952 --> 00:44:52.931
+<v Mark Bizilj>Še zmeraj ma lukne, še zmeraj ma stvari, ampak do zdaj še nikoli ni bilo to tako razširjeno, no?
+
+00:44:52.931 --> 00:44:54.488
+<v Mark Bizilj>In skozi bolj še širjeno.
+
+00:44:54.488 --> 00:45:04.142
+<v Mark Bizilj>In se to pač ljudi, ki so takrat, ki je to 30 ljudi uporabljali, če je spustil, zdaj jih je spet malo bolj strah, ker zdaj dejansko to več ljudi uporablja.
+
+00:45:04.142 --> 00:45:06.820
+<v Mark Bizilj>Mislim, znatno, znatno več ljudi uporablja.
+
+00:45:06.700 --> 00:45:17.300
+<v Alan Rener>Ja, jaz tudi upam, da se bo še več uporabljalo, pa da za enkrat recimo PGP si lahko samo s tabo maile pošiljam.
+
+00:45:17.300 --> 00:45:18.229
+<v Mark Bizilj>Ja, no, bi bilo.
+
+00:45:18.229 --> 00:45:32.395
+<v Mark Bizilj>Po vseh tih zadevah, ok, da še malo podaljšam, po vseh tih zadevah je problem uporabnost, ne, in iPhone je dejansko, vsa ta varnost je za uporabnika dokaj skrita, pač v bistvu ti ne veš, da je to cela stvar, 100% kriptiranje in tako naprej, ne.
+
+00:45:32.395 --> 00:45:33.092
+<v Mark Bizilj>V bistvu so.
+
+00:45:33.092 --> 00:45:35.240
+<v Mark Bizilj>PGP uporabljat je pa kar nekaj drugo.
+
+00:45:34.700 --> 00:45:35.615
+<v Alan Rener>Ja, ja, sveda.
+
+00:45:35.615 --> 00:45:45.094
+<v Alan Rener>Ker pri varnosti, ki moraš dati trud, no to v iPhoneu je dobro to narediti, da je lahko uporabo, kar se mi zdi, da sem v bistvu ponovil za teboj.
+
+00:45:45.094 --> 00:45:48.820
+<v Alan Rener>Nemam se mi zdelo, kaj da sem hotel še kaj dodati, pa ni.
+
+00:45:50.980 --> 00:45:52.920
+<v Mark Bizilj>Mislim, da je super čas, da.
+
+00:45:54.200 --> 00:46:09.688
+<v Alan Rener>Ja, hotev sem pa povedal to, da seveda bomo na bitnih pogovorjih to spremljali, kaj se bo dogajalo z Apple-om in ameriškimi pravosodnimi organi in seveda tudi z varnostjo.
+
+00:46:09.688 --> 00:46:12.587
+<v Alan Rener>Mark, dve stvari nam zdaj povej.
+
+00:46:12.587 --> 00:46:19.380
+<v Alan Rener>En kup zadev si omenil danes, kje naši poslušalci lahko najdejo te zapiske.
+
+00:46:19.700 --> 00:46:21.933
+<v Mark Bizilj>na bitnipogovori.si Poševnica 125.
+
+00:46:21.933 --> 00:46:22.433
+<v Mark Bizilj>Super.
+
+00:46:22.327 --> 00:46:33.558
+<v Mark Bizilj>Tukaj Mark si prihodil, ste jale, ni rekel, da bomo zapakirali epizodo, tako pa nisem mogel jaz muziko, tako da zdaj sem to dal tukaj noter, zdaj lahko zapakiramo epizodo.
+
+00:46:33.558 --> 00:46:35.660
+<v Mark Bizilj>In zdaj bomo zapakirali epizodo.
+
+00:46:38.120 --> 00:46:44.900
+<v Alan Rener>Kje pa lahko tebe najde, da te še kaj vprašajo ali pošlijo kajšno šifrirano pismo.
+
+00:46:45.200 --> 00:46:49.362
+<v Mark Bizilj>Ok, komu ste pošli vse moje PGP pisma na (e-naslov)?
+
+00:46:49.362 --> 00:46:53.843
+<v Mark Bizilj>V bistvu, če vas zanima PGP, bo v začetku nas oziroma...
+
+00:46:53.843 --> 00:47:08.409
+<v Mark Bizilj>Sredi naslednjega meseca bo mjesto in delavnica o PGP-ju skupaj z cryptoparty.si, tako da če koga zanima to, ko PGP pač metin uporabljati, se lahko prijavljati na delavnico, če hoče.
+
+00:47:08.409 --> 00:47:13.692
+<v Mark Bizilj>To sem se dejansko spomnil plugat, ker do zdaj sem zmeraj pozabil.
+
+00:47:13.692 --> 00:47:14.652
+<v Mark Bizilj>No, pravilo.
+
+00:47:14.652 --> 00:47:16.893
+<v Mark Bizilj>Hedim sem grozen v pluganju.
+
+00:47:16.893 --> 00:47:21.455
+<v Mark Bizilj>Cryptoparty.si in tam bi mogli biti povezave z delavnice.
+
+00:47:21.455 --> 00:47:27.617
+<v Mark Bizilj>Nisem čisto zihar, če so za naslednji mesec objavljene, ampak verjetno ne so.
+
+00:47:27.617 --> 00:47:31.299
+<v Mark Bizilj>To je proste ok, off the cuff, tako da ne vem.
+
+00:47:31.299 --> 00:47:34.660
+<v Mark Bizilj>Mogoče bo ta cela stvar zginila v montaži.
+
+00:47:34.700 --> 00:47:35.200
+<v Alan Rener>Ok.
+
+00:47:34.978 --> 00:47:43.397
+<v Alan Rener>Jaz sem pa na Twitterju, areneran je moj vzdevek, če želite slediti mojim občasnim tweetom.
+
+00:47:43.397 --> 00:47:54.038
+<v Alan Rener>Drugače pa je vse, kar smo danes omenili na že prej, na malo prej omenjeni povezavi bitnipogovori.si poševnica 125.
+
+00:47:54.038 --> 00:47:58.017
+<v Alan Rener>Kolektivno smo na Twitterju bitni pogovori.
+
+00:47:58.017 --> 00:48:12.173
+<v Alan Rener>Naša e-pošta je bitnipogovori@gmail.com, smo tudi v Slacku, nas najdete na (Slack) ali pa greste na našo stran in tam najdi en gumb, kliknete in ste not.
+
+00:48:12.173 --> 00:48:22.628
+<v Alan Rener>Če kdaj na računalnikih odprete iTunes, lahko greste na stran od Bitnih pogovorov in nam tam postite kašno oceno.
+
+00:48:22.628 --> 00:48:28.180
+<v Alan Rener>Drugače pa se zelo lepo imejte do naslednjič in lep pozdrav.
+
+00:48:28.280 --> 00:48:32.240
+<v Mark Bizilj>Nasvidenje.
+
+00:48:32.240 --> 00:48:41.600
+<v Mark Bizilj>To je na pač umej snodati.
+
+00:48:41.200 --> 00:48:43.640
+<v Alan Rener>Ja, ok, da, vrtova že ti izmutiral.
+
+00:48:43.460 --> 00:48:52.500
+<v Mark Bizilj>Ja, to je pač moja fiks ideja, da kaj rečeš zapakirali epizodo, se začne muzika in če ni besedil zapakirali, pa ne vem, kje je muzika.
+
+00:48:52.500 --> 00:49:01.488
+<v Alan Rener>No vidiš, pa pol mi je to manjkalo, ker nisem vedel končat ali ne, sem hotel nekaj povezati in nekaj mi je manjkalo, nisem vedel zapakirati.
+
+00:49:01.488 --> 00:49:02.707
+<v Alan Rener>Ja, zapakirati, ok.
+
+00:49:02.707 --> 00:49:03.207
+<v Alan Rener>Ja.
+
+00:49:02.707 --> 00:49:15.766
+<v Mark Bizilj>Jaz se ti dodam in tem, na kje sem ti šel, in Alan, kaj imamo pa zdaj narediti v tem smislu, ki se misliš, pa ti je naprej šel, da bomo zapakirali, ampak tamo ni čisto srat, ali?
+
+00:49:15.766 --> 00:49:16.266
+<v Mark Bizilj>Ja.
+
+00:49:15.986 --> 00:49:16.500
+<v Mark Bizilj>Ok, no.
+
+00:49:16.500 --> 00:49:18.240
+<v Alan Rener>Ampak dobro, ne bo slovo.
+
+00:49:18.240 --> 00:49:24.160
+<v Mark Bizilj>Načeloma, imamo še eni cilj časa v epizodi, tako da če imaš kakšno željo, se kakšni temi vdaj pogovarjati.
+
+00:49:23.840 --> 00:49:25.940
+<v Alan Rener>Aha, imamo, after show, ja.
+
+00:49:25.640 --> 00:49:28.260
+<v Mark Bizilj>Sure, če imaš kakšno idejo.
+
+00:49:28.200 --> 00:49:31.584
+<v Alan Rener>Gledam mitološke epizode od X-Files.
+
+00:49:31.584 --> 00:49:32.336
+<v Alan Rener>Ta nove?
+
+00:49:32.336 --> 00:49:44.840
+<v Alan Rener>Ne, ne, ta nove še ni gor, nisem še prišel, ampak preden sem hodil gledati nove, sem pogledal še enkrat te mitološke, kako naj rečem.
+
+00:49:44.980 --> 00:49:46.695
+<v Mark Bizilj>Kaj te pojente dobre?
+
+00:49:46.695 --> 00:49:47.195
+<v Mark Bizilj>Ne.
+
+00:49:46.700 --> 00:49:57.111
+<v Alan Rener>To so tiste, ki govorijo zgodbo o X-Filesu, tisto zaroto, ker se temu reče mythology of X-Files, ker imaš točno določene epizode.
+
+00:49:57.111 --> 00:49:59.048
+<v Alan Rener>Aha, ki so v bistvu Ark.
+
+00:49:59.048 --> 00:50:01.228
+<v Alan Rener>Ja, Ark, si gledal X-Files?
+
+00:50:01.228 --> 00:50:01.793
+<v Alan Rener>Ne, ne.
+
+00:50:01.793 --> 00:50:03.891
+<v Alan Rener>A, ni, okej, X-Files je...
+
+00:50:03.891 --> 00:50:22.454
+<v Alan Rener>V bistvu je devet, zelo ima zdaj ta deseta sezona in format nadaljevanke, oziroma nanizanke je bil tak, da so bile nekatere epizode, ki so, kot si rekel, ark, so neka zgodba, ki se je nadaljevala in hkrati je bilo ta pošast tedna.
+
+00:50:22.454 --> 00:50:26.167
+<v Alan Rener>Tako da sta se ta dva tipa epizod izmenjavala.
+
+00:50:26.167 --> 00:50:36.013
+<v Alan Rener>Včasih je bilo tudi v pošasti tedna tudi kaj iz mitologije, kaj je omenjeno, oziroma liki bili prisotni, ki so kaj počeli.
+
+00:50:36.013 --> 00:50:39.483
+<v Alan Rener>Tako da zdaj, preden pogledam zdaj to nove.
+
+00:50:39.483 --> 00:50:41.501
+<v Alan Rener>Sem se pogledal te, ki...
+
+00:50:41.501 --> 00:50:46.021
+<v Alan Rener>Lih včeraj sem končal peto sezono, tako da zdaj je film.
+
+00:50:46.021 --> 00:51:01.356
+<v Alan Rener>Na vrsti in potem je še sedem, osem, devet in potem je to drugi film, ki sicer ni del te mitologije, ampak bo in potem lahko se spet vrnem na, oziroma polako pogledam desetko, deseto sezono.
+
+00:51:01.356 --> 00:51:06.117
+<v Alan Rener>Veš, ena ful taka zanimiva stvar, že ko govorimo o X-Files.
+
+00:51:06.117 --> 00:51:18.789
+<v Alan Rener>Prvič, ko sem gledal lete nazaj, vse veš to osnovno premiso, ki je Mulder, ki verjame v nadnaravno in je potem njegovo nasprotje s Scully, ona pa je skeptik.
+
+00:51:18.789 --> 00:51:28.958
+<v Alan Rener>Skeptičarka je, verjame v znanosti in je nekako kontra Mulderju in potem ta njihova dinamika, ko raziskojejo te razne primere.
+
+00:51:28.958 --> 00:51:33.881
+<v Alan Rener>In ko sem pred leti gledal, sem bil vedno na strani Mulderja.
+
+00:51:33.881 --> 00:51:38.239
+<v Alan Rener>Ja, ja, to je vse res, to je vse res, Mulder ima prav.
+
+00:51:38.239 --> 00:51:40.822
+<v Alan Rener>Ste so pa bolj na Scully strani.
+
+00:51:40.822 --> 00:51:41.791
+<v Alan Rener>Evo, kje si?
+
+00:51:41.791 --> 00:51:50.830
+<v Alan Rener>Nadaljevanka je tako narejeno, da je tako pride ta pol skupaj in vse ono, kar je verjel Mulder je bilo normalno.
+
+00:51:50.540 --> 00:51:55.580
+<v Alan Rener>Res, to je bil nek spoiler, ampak ne moreš spoilerti X-Files, a lahko.
+
+00:51:55.340 --> 00:51:56.855
+<v Mark Bizilj>Ne, jaz mislim, da lahko.
+
+00:51:56.855 --> 00:51:59.400
+<v Mark Bizilj>Mislim, je bilo to vprašanje, a jaz lahko.
+
+00:51:59.120 --> 00:52:01.758
+<v Alan Rener>Ja, to je bilo tako malo retorično, malo zate.
+
+00:52:01.758 --> 00:52:05.600
+<v Alan Rener>Veš, kot ne moreš spoilerti, ne vem, da je Darth Vader v Lukov oče.
+
+00:52:05.700 --> 00:52:21.525
+<v Mark Bizilj>To lahko spojljaš, sam mislim, nekdo mora biti res izolirani od sveta, da to ni bilo že prej spojljeno, ampak za X-Files recimo meni bi lahko spojljal vse zaradi tega, ker v bistvu ne vem praktično nač.
+
+00:52:21.525 --> 00:52:29.124
+<v Mark Bizilj>Pač jaz sem bil še premlad, da bi tisto aktivno spremljal in je bilo pač toliko, da ni bilo zame.
+
+00:52:29.124 --> 00:52:32.258
+<v Mark Bizilj>In potem kasneje nisem nikoli spremljal.
+
+00:52:32.258 --> 00:52:33.276
+<v Mark Bizilj>Nimam TV, ne?
+
+00:52:33.276 --> 00:52:48.004
+<v Mark Bizilj>In ja, tako da v bistvu ne imam apsolutno nič o tem, razen tudi, razen pač te neke splošne stvari, pač ja, Scully pa Mulder, pač skeptično, pa neskeptično, pa vesoljci, pa tako naprej, ne?
+
+00:52:48.004 --> 00:52:50.903
+<v Mark Bizilj>Pač to je pa približno vse, kar vemo.
+
+00:52:50.903 --> 00:52:54.820
+<v Mark Bizilj>Kul, jaz sem pa ta, da Expanse sem zdaj zaključil.
+
+00:52:54.820 --> 00:52:56.930
+<v Alan Rener>Ja, sem te hotel vprašati, kaj pa ti.
+
+00:52:56.610 --> 00:52:59.090
+<v Mark Bizilj>Ja, Expanse sem zaključil.
+
+00:52:59.200 --> 00:53:02.180
+<v Alan Rener>Serijo ali si audio knjige?
+
+00:53:01.840 --> 00:53:02.371
+<v Mark Bizilj>Serijo.
+
+00:53:02.371 --> 00:53:13.303
+<v Mark Bizilj>Sposobno sem razmišljal o tem, da bi šel audio knjige poslušati, ampak sem potem začel brati mojo najljubšo tako space opera zadevo na mestizka.
+
+00:53:13.303 --> 00:53:23.020
+<v Mark Bizilj>Preč nekako bom se priporočil Pandora's Star, nekak pač ta serija, Commonwealth Saga je nekak moja najljubša space opera zadeva.
+
+00:53:22.680 --> 00:53:24.640
+<v Alan Rener>Ma to si namaznec.
+
+00:53:24.700 --> 00:53:25.616
+<v Mark Bizilj>Ja, tudi vama.
+
+00:53:25.616 --> 00:53:26.337
+<v Mark Bizilj>Že večkrat.
+
+00:53:26.337 --> 00:53:27.318
+<v Mark Bizilj>Že večkrat, ja.
+
+00:53:27.318 --> 00:53:40.084
+<v Mark Bizilj>No in nazadnje sem nekomu priporočil in potem mi je oseba rekla, daj povej mi, kje se dobi te knjige in potem sem jaz izgledal in potem sem še en začel poslušati ogledno in sem te porodil knjigo.
+
+00:53:40.084 --> 00:53:42.899
+<v Mark Bizilj>Prebrali se na drugi knjigi in tako naprej.
+
+00:53:42.899 --> 00:53:45.059
+<v Mark Bizilj>Malo že je reval moj podcast čas.
+
+00:53:45.059 --> 00:54:04.370
+<v Mark Bizilj>Ampak na zadnje sem to poslušal tako, ko sem bil konec srednje šole, tako da je zdaj že tako let minilo, da dejansko, eno me je zanimalo, če je dejansko tako dobro, zdaj, ko sem malo bolj star, imam malo razvite poglede na svet, recimo temu, če je še tako v redu in je kar še zmerom tako v redu.
+
+00:54:04.370 --> 00:54:04.870
+<v Mark Bizilj>Super.
+
+00:54:04.763 --> 00:54:19.557
+<v Mark Bizilj>Tako da ja, mislim se, da ni to tako stara stvar, pač ni to, je z 2004, no, tako da pač en kup unih, a veš ni tako, kako ljudje, ki so v 50-ih pisali in so ful stvari, ki so zdaj trenutno aktualne, nekako znali napovedati, ne.
+
+00:54:19.557 --> 00:54:25.580
+<v Mark Bizilj>Ampak je še, je cool in meni je premiselnost odlično in ima AI, ki je prijazen, kar je tudi.
+
+00:54:25.700 --> 00:54:26.882
+<v Alan Rener>Ja, prijazen.
+
+00:54:26.882 --> 00:54:38.427
+<v Alan Rener>Zdaj tudi sočasno berem na Kindle Superintelligence, ker verjetno sem omenil, da je tisti bralec na Audiblu, nisem ga prenesel.
+
+00:54:38.427 --> 00:54:39.609
+<v Alan Rener>Toliko slabo?
+
+00:54:39.609 --> 00:54:49.064
+<v Alan Rener>Ne, v bistvu ne bere slabo, ampak kot oceno branja bi mu dal v redu, ampak meni ni ustrezal njegov glas.
+
+00:54:49.064 --> 00:54:52.700
+<v Alan Rener>To je čisto tako subjektivno, ni mi šlo.
+
+00:54:52.700 --> 00:54:56.900
+<v Mark Bizilj>Ok, to se teje zbojim to knjigo, pa bom probal.
+
+00:54:58.200 --> 00:54:59.656
+<v Alan Rener>Pravim, bere v redu.
+
+00:54:59.656 --> 00:55:03.877
+<v Alan Rener>Sej ti, če mu boš dal povečal hitrost, bi mogli biti okej.
+
+00:55:03.877 --> 00:55:05.478
+<v Alan Rener>Mal je počasen, ampak.
+
+00:55:05.478 --> 00:55:13.848
+<v Alan Rener>Pa veš kaj, pa ta knjiga ima dosti preglednic, pa slik, opomb ogromno, tako da je malo čudno izpade v audioformatu.
+
+00:55:13.848 --> 00:55:17.705
+<v Alan Rener>Vsaj prvi del, zdaj tisti drugi del, ne vem kako gre.
+
+00:55:17.705 --> 00:55:19.015
+<v Alan Rener>Kar veš, ko sta...
+
+00:55:19.015 --> 00:55:22.727
+<v Alan Rener>Na Hello Internet te knjige govorila Grey in Brady.
+
+00:55:22.727 --> 00:55:40.558
+<v Alan Rener>Grey je kako omenil, da ne rabiš brati, da ti ni potrebno brati vse knjige, ker je prvi del, da dejansko nagovarja, nagovarja, poskuša prepričati, da se umetna inteligenca bo zgodila na en način ali drug in ta drugi del se ukvarja z posledicami.
+
+00:55:40.558 --> 00:55:48.419
+<v Alan Rener>Tega, da se, ko se umetna inteligenca bodisi zave same sebe ali pa samo tako deluje, ni nujno, da se zaveda.
+
+00:55:48.419 --> 00:55:50.456
+<v Alan Rener>To je tudi en od scenarijev.
+
+00:55:50.456 --> 00:55:56.497
+<v Alan Rener>In ja, jaz sem še zmeraj na prvem delu, zato ker se moram prepričati, da bo prišlo.
+
+00:55:56.497 --> 00:56:10.180
+<v Alan Rener>Ker vedno je ta, z umetno inteligenco je hec, včasih se mi zdi, ja, sigurno, nujno, a potem se mi je v enkrat umes, ma ne, ma sej ni nujno, da bi se, da bo, ampak zdaj spet, ja, pa bo, pa.
+
+00:56:10.200 --> 00:56:24.120
+<v Mark Bizilj>Ne, jaz sem definitivno, je, itak, da je, ampak pač ni, pač ni pa nujno, da je človeška, pač da je stvar, ki je človekom podobna, ne, lahko je čisto nekaj veliko bolj mehanskega, ne.
+
+00:56:24.700 --> 00:56:30.966
+<v Alan Rener>To, kar si prej omenil, je, kar je mene vedno motilo, je ta, da se nek tak stroj zave.
+
+00:56:30.966 --> 00:56:48.160
+<v Alan Rener>Ni nujno, da se zaveda sam sebe, lahko samo se tisti program izpolnjuje in je, kako bi rekel, ker tudi meni se tle v tej knjigi omeni, da se ono v to ne bo spuščal, kaj je zavest, kaj ne, ampak to niti ni pomembno, kako bi temu povedal.
+
+00:56:48.200 --> 00:56:56.202
+<v Mark Bizilj>da se izpolnjuje zato, da svoj cilj naredi, ampak to, da naredi svoj cilj, v bistvu, bolj ko je pameten boljše izpolnjuje svoj lasten cilj.
+
+00:56:56.202 --> 00:56:56.702
+<v Mark Bizilj>Eko.
+
+00:56:56.432 --> 00:57:00.980
+<v Mark Bizilj>Torej v bistvu rata superinteligenca samo zato, da svoj cilj čim boljše naredi.
+
+00:57:00.980 --> 00:57:02.700
+<v Alan Rener>E, tu si super povedal, to.
+
+00:57:02.600 --> 00:57:13.021
+<v Mark Bizilj>Ja, ker pa recimo v Pandora's Star njihova superinteligenca funkcionira na tem, da je v bistvu narejena iz spominov ljudi, mislim, iz pač downloadenih možganov.
+
+00:57:13.021 --> 00:57:14.324
+<v Mark Bizilj>Pač več al manj, ne?
+
+00:57:14.324 --> 00:57:30.607
+<v Mark Bizilj>Pač dalj so, najprej so bili pač kukor, ja, pač virtualni ljudje in potem se je to nekako skupaj združilo v neko stvar, ki je pač v bistvu umetna, super umetna inteligenca, ki ima še zmeram Pač, ki je v bistvu združek vseh teh downloadanih ljudi, no.
+
+00:57:30.607 --> 00:57:40.963
+<v Mark Bizilj>In vsako teh ljudi v bistvu živi svojo virtualno življenje, ampak v istem času je v bistvu neka skupnost, ki je kukor neka skupna misel, bla, bla, bla, ne vem.
+
+00:57:40.963 --> 00:57:51.580
+<v Mark Bizilj>Sej, nikoli, v te knjigi v bistvu nikoli ni ful dobro razloženo, kako ta stvar funkcionira, ampak samo, da je pač bila narejena s tem, da so pač, da je spominjeno.
+
+00:57:51.800 --> 00:57:53.980
+<v Alan Rener>Pa je, je, je.
+
+00:57:53.840 --> 00:57:54.851
+<v Mark Bizilj>Kako je to pomeni?
+
+00:57:54.851 --> 00:57:55.351
+<v Mark Bizilj>Ja.
+
+00:57:54.851 --> 00:58:01.360
+<v Alan Rener>Pa se ti zdi pomembno, da bi moral razložiti, ali to je tisti primer, ko, ok, dobro, da ne razložiš, samo gremo naprej.
+
+00:58:01.200 --> 00:58:12.289
+<v Mark Bizilj>Ma ne, jaz bi hotel njegovo idejo, kako to funkcionira, ker pač ta pisatelj je zelo dober v izgradnji sveta in njegov svet je velik, široki in zanimiv, vsaj zame.
+
+00:58:12.289 --> 00:58:23.036
+<v Mark Bizilj>In načel imam potem ta umetna inteligenca dela druge umetne, pač ta je kako kar sentient intelligence in stvari, ki jih ona naredi, zato da dela, pač stvari.
+
+00:58:23.036 --> 00:58:31.045
+<v Mark Bizilj>Potem naredi kaj o restricted intelligence zadeve, ki v bistvu potem upravljajo programe, zadeve, železnice, karkoli.
+
+00:58:31.045 --> 00:58:33.577
+<v Mark Bizilj>Ko imaš ti neko potrebo, kontroliraj.
+
+00:58:33.577 --> 00:58:50.005
+<v Mark Bizilj>Pač avte v tem mestu, ne, pač v bistvu ta, sentient intelligence naredi, pač, mini verzijo restricted intelligence, ki je, pač, ki je samo za to narejen in dela v teh omejitvah, zato da, pač, ne rata še en dodatni sentient intelligence, ne.
+
+00:58:50.005 --> 00:58:53.770
+<v Mark Bizilj>In tako da je sentient intelligence v bistvu samo eden.
+
+00:58:53.770 --> 00:59:01.231
+<v Mark Bizilj>Načeloma, pač v vse probleme tega se on niti ne spušča, pač sem naredil tak sistem, ki relativno funkcionira.
+
+00:59:01.231 --> 00:59:10.267
+<v Mark Bizilj>Ker bojska knjiga sploh ni v tem, ampak je čisto nečem drugem in je to samo pač še ena zanimivost tega širokega in zanimivega sveta.
+
+00:59:10.267 --> 00:59:14.990
+<v Mark Bizilj>In pač ta sentient intelligence je, kako še en karakter v tej knjigi.
+
+00:59:15.700 --> 00:59:18.109
+<v Alan Rener>To je tako zanimivo tako stvar.
+
+00:59:18.109 --> 00:59:27.354
+<v Alan Rener>To je skoraj super heroj, ki nekaj nekoč nekaj naredil, ampak o tem ni ta zgodba, mi je nekaj še zgodbe o nečem drugem.
+
+00:59:27.354 --> 00:59:35.124
+<v Alan Rener>Evo še eno stvar, ki berem že, ki si omenjal izgradnjo svetov in ki sem jaz omenjal različne bravce.
+
+00:59:35.124 --> 00:59:38.620
+<v Alan Rener>Poslušam pa še tole Silmarillion od Tolkiena.
+
+00:59:38.620 --> 00:59:42.860
+<v Mark Bizilj>Vem, da obstaja Hvala, da ste tudi z nami.
+
+00:59:42.700 --> 01:00:02.067
+<v Alan Rener>Ker sem že prebral to knjigo, tako čisto, ker to je kot neka zgodovina tega izmišljenega sveta, oziroma ne zgodovina, mitologija, ampak to prava mitologija, kot da bi bral, vem, časih Sveto pismo ali kaj takega, ali kakšne te stare, vem, skandinavske sage in podobno.
+
+01:00:02.067 --> 01:00:05.476
+<v Alan Rener>Na tak način je napisano tako, vzdignjen jezik.
+
+01:00:05.476 --> 01:00:09.031
+<v Alan Rener>Ampak je ful dober bralec in ful rad ga poslušam.
+
+01:00:09.031 --> 01:00:16.212
+<v Alan Rener>Gre tak, ne vem, nastopa toliko likov noter in toliko dogodkov, da skoraj si ga ne moreš zapomniti.
+
+01:00:16.212 --> 01:00:17.808
+<v Alan Rener>Ampak grem samo skozi.
+
+01:00:17.808 --> 01:00:19.621
+<v Alan Rener>Sej nekaj se še spomnimo.
+
+01:00:19.621 --> 01:00:24.989
+<v Alan Rener>Takrat, ko sem bral, tako da se niti sekiram, če kaj spustim, kaj pozabim.
+
+01:00:24.989 --> 01:00:32.460
+<v Alan Rener>Ta bralec mi pa je prav všeč, ga, raz poslušam, koda bi poslušal kakšno glasbo, pa zraven je še zgodba.

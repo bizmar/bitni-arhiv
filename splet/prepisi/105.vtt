@@ -1,0 +1,2259 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.300 --> 00:00:05.896
+<v Nejc Žorga Dulmin>Dobro dan in dobrodošli v 105.
+
+00:00:05.896 --> 00:00:08.060
+<v Nejc Žorga Dulmin>epizodu Bitnih pogovorov.
+
+00:00:08.060 --> 00:00:09.012
+<v Nejc Žorga Dulmin>Danes je 3.
+
+00:00:09.012 --> 00:00:10.051
+<v Nejc Žorga Dulmin>august 2015.
+
+00:00:10.051 --> 00:00:15.763
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa sta tokrat Alja Isaković.
+
+00:00:15.763 --> 00:00:16.282
+<v Nejc Žorga Dulmin>Živjo.
+
+00:00:16.282 --> 00:00:17.580
+<v Nejc Žorga Dulmin>In Mark Bizilj.
+
+00:00:17.920 --> 00:00:18.813
+<v Mark Bizilj>Živjo Nejc.
+
+00:00:18.813 --> 00:00:19.313
+<v Mark Bizilj>Živjo.
+
+00:00:19.300 --> 00:00:24.660
+<v Mark Bizilj>In pozdravljamo tudi naša navidezna, potencialna poslušalka Irena.
+
+00:00:26.280 --> 00:00:27.818
+<v Nejc Žorga Dulmin>Irina, fantastično.
+
+00:00:27.818 --> 00:00:29.842
+<v Nejc Žorga Dulmin>No, tukaj ti z nami Alja.
+
+00:00:29.842 --> 00:00:31.542
+<v Nejc Žorga Dulmin>Živjo Alja še enkrat.
+
+00:00:31.542 --> 00:00:32.042
+<v Nejc Žorga Dulmin>Živjo.
+
+00:00:32.028 --> 00:00:40.933
+<v Nejc Žorga Dulmin>Ti si testirala 1500 wearable trekerjev, zato smo te povabili, da boš malo povedala o svojih izkušnjah s njim.
+
+00:00:40.933 --> 00:00:47.652
+<v Nejc Žorga Dulmin>But first, imamo še nadaljevanje, pa govorice, pa nekaj novic, pa pa skočimo na to.
+
+00:00:47.652 --> 00:00:49.757
+<v Nejc Žorga Dulmin>Treking temu, recimo temu.
+
+00:00:49.757 --> 00:00:56.800
+<v Nejc Žorga Dulmin>Čisto majhno nadaljevanje je v zvezi z iOS 9 beta 2, torej public beta, ta zadnja beta.
+
+00:00:56.800 --> 00:01:03.600
+<v Nejc Žorga Dulmin>Oba z Markom so ugotovili, da je malo menj stabilna, kot je bila prva beta v bistvu.
+
+00:01:03.600 --> 00:01:05.705
+<v Nejc Žorga Dulmin>Tako, search malo ne dela.
+
+00:01:05.705 --> 00:01:18.900
+<v Nejc Žorga Dulmin>Meni občasno kar malo frizne, Appe moram ubijati, vse poznano, ne vem, nekje drugače v glavnem, menj stabilne, kajtenkano, saj za mene, saj mislim, da se strinjaš.
+
+00:01:18.700 --> 00:01:23.912
+<v Mark Bizilj>Jaz verjam, da je isto nestabilna, samo na druge načine.
+
+00:01:23.912 --> 00:01:34.521
+<v Mark Bizilj>Ker z enko sem imel tudi probleme, v bistvu sem imel še večje probleme, ampak ne iste, kot jih imam zdaj z dvojko.
+
+00:01:34.521 --> 00:01:39.267
+<v Mark Bizilj>Tako da ja, the exciting world of testing software.
+
+00:01:39.267 --> 00:01:41.780
+<v Mark Bizilj>Vsakič nekaj novega narobe.
+
+00:01:42.200 --> 00:01:51.660
+<v Nejc Žorga Dulmin>Ej, a se ti je zgodil, meni se je zgodil, da mi je začel telefon zvoniti, nekdo me je klical in je tako zvonil tri sekunde, potem pa kar nehal, pač mute.
+
+00:01:52.400 --> 00:01:58.229
+<v Mark Bizilj>Ne, mislim, zdaj devetka beta pa osemka beta sta bila, sta ful stabilna, kar se tiče klicov.
+
+00:01:58.229 --> 00:02:13.880
+<v Mark Bizilj>Ker jaz vem, da sem bil sedemko beta, se mi je tako redno dogajal med eno beta, da spodnji se je mogel prijeti čez telefonski klic, da je telefon zaštekal, ko sem klicil, da je zaštekal, ko sem se javl, da se je resetiral med klicom, pač, ono, ah.
+
+00:02:13.700 --> 00:02:28.340
+<v Nejc Žorga Dulmin>To je groza, ne, to ni bilo, ampak meni je bilo tako par kat, gledam, ja, pismo, kako sem zgrešil telefonski klic, pa sej imam ja na glas, pa v bližini telefon in je kar malo tako na mute, ne vem, beta WTF, ja.
+
+00:02:29.100 --> 00:02:31.520
+<v Mark Bizilj>To je, to be expected, no.
+
+00:02:31.700 --> 00:02:45.189
+<v Nejc Žorga Dulmin>Pa to, to, to, kar smo že v zadnjih dveh betah pozabljali, če to je enki in dvojki, tisto premikanje kurzorja, ne, s dvema prstoma, ki naj bi delali tudi na iPhoneu, ne dela v teh betah.
+
+00:02:45.189 --> 00:02:54.400
+<v Nejc Žorga Dulmin>Tako da, jaz sem tukaj, zdaj ne vemo več, a so ziher rekli, da bo tudi v iPhoneu, ali smo nekje prebrali, da bo tudi v iPhoneu.
+
+00:02:54.200 --> 00:03:15.760
+<v Mark Bizilj>Jaz sem za bratranca gledal, ko me vprašal, če naj da beta gor na 4S, sem gledal en kup video na YouTube in tam sem videl, kako je nekdo demonstriral na 4S 9 beta 1 z developerje in tista beta je imela dvojno scrollanje z Cursorjo.
+
+00:03:16.300 --> 00:03:17.657
+<v Nejc Žorga Dulmin>Torej z dvema prstoma, ne?
+
+00:03:17.657 --> 00:03:18.440
+<v Nejc Žorga Dulmin>ne ti sta prej.
+
+00:03:18.200 --> 00:03:29.247
+<v Mark Bizilj>Ja, in je delal na 4S, tako da enkrat je to bilo, zdi pa ne, mogoče so ven vzel za public beto, I don't know, ampak v beti ena je bilo.
+
+00:03:29.247 --> 00:03:32.520
+<v Mark Bizilj>Tako da predvidevam, da je prišlo nazaj.
+
+00:03:32.700 --> 00:03:39.633
+<v Nejc Žorga Dulmin>Mora prideti, no, toto res hočem imeti, to premikanje kurzorja je kar zakon.
+
+00:03:39.633 --> 00:03:46.020
+<v Nejc Žorga Dulmin>Ok, mislim, da je to to, kar smo imeli nadaljevanje o tej zadnji beti.
+
+00:03:46.020 --> 00:03:57.606
+<v Nejc Žorga Dulmin>Zdaj pa nekaj govoric, cel kup v glih zadnjih par dni pred našim snemanjem so jih pojavljali par zanimivih informacij za jesen.
+
+00:03:57.606 --> 00:04:08.645
+<v Nejc Žorga Dulmin>iPad Air Ta nov, pardon, iPad mini, novi iPad mini, ki pride jeseni, naj bi imel notranjosti in v bistvu dizajn od Air 2.
+
+00:04:08.645 --> 00:04:19.501
+<v Nejc Žorga Dulmin>Kar sliši smiselno, ne, se mi zdi, da kar pod tale mini, kar nekako podedoje vse te lastnosti, ki jih Air dobi najprej.
+
+00:04:19.501 --> 00:04:20.413
+<v Nejc Žorga Dulmin>In tudi...
+
+00:04:20.413 --> 00:04:30.540
+<v Nejc Žorga Dulmin>Če bi dobil procesor, ki ga ima Air 2, ki je A8X, se mi ne bi zdelo nič čudno, da bi bilo lanskoletni procesor.
+
+00:04:30.540 --> 00:04:37.291
+<v Nejc Žorga Dulmin>A veš, pač cenejši produkt, mečken slabši proc, ampak še vedno dost dober.
+
+00:04:37.291 --> 00:04:40.210
+<v Nejc Žorga Dulmin>In imam feeling, da tista prv...
+
+00:04:40.210 --> 00:04:57.909
+<v Nejc Žorga Dulmin>Tisti, torej iPad mini retina, ta prv, ne, ki ima čisto isti proc, ko kar Air, da je bila taka mala anomalija, da ne bojo imeli istih procesorjev v prihodnje, da bojo imeli malo boljšo procesor.
+
+00:04:57.909 --> 00:04:59.369
+<v Nejc Žorga Dulmin>Kaj še ne misli?
+
+00:04:59.369 --> 00:05:04.660
+<v Nejc Žorga Dulmin>Bo mini na istih procesorjih ali bo, kot bi rekel, slabši?
+
+00:05:05.700 --> 00:05:13.575
+<v Mark Bizilj>Ne vem, mislim, Air 2 je ful močna tablica, ki 99% softverja ne izkorišča moči, ne.
+
+00:05:13.575 --> 00:05:26.954
+<v Mark Bizilj>Tako da če to prestavljaš na manjši ekran, ki ima manj pikselov, v bistvu lahko izmoreš še več, ne, kar se tiče grafične sposobnosti in tega.
+
+00:05:26.954 --> 00:05:36.252
+<v Mark Bizilj>In plus ima pač, če bo imela isto rama, kot ima zdaj Air 2, potem bo podpirala vse funkcije iOS 9.
+
+00:05:36.252 --> 00:05:47.543
+<v Mark Bizilj>In ja, mislim, pač meni se zdi smiselno, ampak mislim, ob enem ne vem, zdaj ne vem, če je to čisto tako šparanje stvar.
+
+00:05:47.543 --> 00:06:06.520
+<v Mark Bizilj>Al kaj, ampak, ja, no, ne vem, smiselno in tudi jaz sem feeling, da pač Air 3 ali korkoli si bo imel, ne bo tak velik preskok, kot je bil Air 2, ki je bil presenetljivo velik, kar se tiče sposobnosti.
+
+00:06:07.200 --> 00:06:19.325
+<v Nejc Žorga Dulmin>Ja, pa mislim, kar imamo, tudi če ima pogledaš zanazaj, v bistvu od treh iPadov mini sta bila dva taka, da sta bila v bistvu generacija vzadi.
+
+00:06:19.325 --> 00:06:20.948
+<v Nejc Žorga Dulmin>Ta prva pa ta tret.
+
+00:06:20.948 --> 00:06:24.619
+<v Nejc Žorga Dulmin>Sam ta drug je ujel tisto, isto generacijo.
+
+00:06:24.619 --> 00:06:28.120
+<v Nejc Žorga Dulmin>Tako da me res zanima, kaj bo zdej jesen.
+
+00:06:28.120 --> 00:06:31.024
+<v Nejc Žorga Dulmin>Poleg seveda tistega ta velkega...
+
+00:06:31.024 --> 00:06:31.963
+<v Nejc Žorga Dulmin>iPad Proja.
+
+00:06:31.963 --> 00:06:46.479
+<v Nejc Žorga Dulmin>Med drugimi govoricom Apple TV, torej novi Apple TV, pa ne televizor, ampak nova škatljca, manjša škatljca, hitrejša škatljca, naj bi tudi bila potem oznanjena septembra.
+
+00:06:46.479 --> 00:07:04.496
+<v Nejc Žorga Dulmin>Pri čemer bo pa seveda najbolj zanimivo to, da ne gre samo za to, da bo zdaj nekaj hitrejši procesor tam not, ampak da bo podpora za App Store in aplikacije, kar odpre cel čist nov svet tega, kar zmore Apple TV.
+
+00:07:04.496 --> 00:07:11.840
+<v Nejc Žorga Dulmin>Tako da tole jaz kot reden uporabnik me zelo zanima, kaj bo na tem področju se odprlo.
+
+00:07:12.200 --> 00:07:13.446
+<v Alja Isaković>Bil bi že čas.
+
+00:07:13.446 --> 00:07:15.493
+<v Alja Isaković>V časi že čakamo dolgo.
+
+00:07:15.493 --> 00:07:28.400
+<v Alja Isaković>Ja, mende so tudi v Xcode-u že reference na Apple TV, tako da pa HomeKit imajo, zakar se bo tudi uporabljal Apple TV, mende, tako da bomo videli.
+
+00:07:28.700 --> 00:07:45.546
+<v Mark Bizilj>Po vseh govoricah so ga že, so ga kao nekaj potisnili nazaj, pač, dajmo še eno leto počakati, ne, ker so, pa skozi so imeli pač to željo, da bi pač imeli svoj, pač, da bi lahko sodelovanje z televizijskimi.
+
+00:07:45.546 --> 00:07:49.798
+<v Mark Bizilj>Mrežami, je pač gor nudila televizijske vsebine, ne?
+
+00:07:49.798 --> 00:07:56.995
+<v Mark Bizilj>S tem, da, kakor pač po govoricah nimajo lih velike uspešnosti s tem, da se zmenijo, ne?
+
+00:07:56.995 --> 00:07:59.039
+<v Mark Bizilj>Splo, mislim, ne vem, no.
+
+00:07:59.039 --> 00:08:00.675
+<v Mark Bizilj>Jaz posebno nimam...
+
+00:08:00.675 --> 00:08:03.619
+<v Mark Bizilj>Praktično nič interesov za Apple TV.
+
+00:08:03.619 --> 00:08:05.009
+<v Mark Bizilj>Ja, ker ga nimaš.
+
+00:08:05.009 --> 00:08:07.053
+<v Mark Bizilj>Ker nimaš televizijo, ja.
+
+00:08:07.053 --> 00:08:08.689
+<v Mark Bizilj>To zna biti problem.
+
+00:08:08.689 --> 00:08:22.427
+<v Mark Bizilj>Mislim, v bistvu, jaz sem en 30-inčen monitor, ki ga tako občasno, mislim, ki ga uporabljam, ki delam, ampak drugače pač imam lepo pogolj po hiši, ne, in če bi lahko...
+
+00:08:22.427 --> 00:08:39.355
+<v Mark Bizilj>To sem že razmišljal, da bi Chromecast kupil samo zato, da bi lahko pač, v bistvu, imel brezžično povezavo do tega monitorja, da bi lahko kakšen YouTube video gor vrgu, ced, kaj jem večerjo ali pa nekje, ne.
+
+00:08:39.355 --> 00:08:43.198
+<v Mark Bizilj>Pa nisem pač, ono, ne sedim uradno za mizo, ne.
+
+00:08:43.198 --> 00:08:46.960
+<v Mark Bizilj>Ampak zato Apple TV ni pač nekaj, kaj rešitev.
+
+00:08:46.960 --> 00:08:52.521
+<v Mark Bizilj>Zanimivo mi je bil tist nekav pilot, ki bo mogoče imel touch screen.
+
+00:08:52.521 --> 00:08:58.654
+<v Mark Bizilj>Ampak definitivno ne bi bil na touch, multitouch, ala Apple miška sposoben.
+
+00:08:58.654 --> 00:09:06.750
+<v Mark Bizilj>To mi je bilo zanimivo, ker pač on, default Apple remote je izjemno okrnen, če hočeš delati stvari.
+
+00:09:07.200 --> 00:09:17.000
+<v Nejc Žorga Dulmin>Ja, gotovi, gotovi, mislim, če se bodo dali na te stvari kaj več, kot samo gor, pa dol, pa levo, pa desno premikati, ne, rabi še en drug kontrolnik.
+
+00:09:17.000 --> 00:09:24.813
+<v Nejc Žorga Dulmin>Bi bilo fajn, imeti tako en tako poceni konzolo, je si tak njim encaj te špilat, ampak uno, občasno tu in tam bi pa...
+
+00:09:24.813 --> 00:09:26.270
+<v Nejc Žorga Dulmin>Za Angry Bird, saj ne?
+
+00:09:26.270 --> 00:09:27.660
+<v Nejc Žorga Dulmin>Točno to, Angry Bird.
+
+00:09:27.660 --> 00:09:28.860
+<v Alja Isaković>Na velikem zaslonu.
+
+00:09:28.860 --> 00:09:30.160
+<v Nejc Žorga Dulmin>To, kot gospod.
+
+00:09:29.700 --> 00:09:30.200
+<v Mark Bizilj>pota.
+
+00:09:29.999 --> 00:09:30.896
+<v Mark Bizilj>Minuje se iPad.
+
+00:09:30.896 --> 00:09:36.340
+<v Mark Bizilj>Mislim, sej, če imaš Apple TV, lahko bi si mirroral to, kar imaš na iPadu že na televizijo.
+
+00:09:36.340 --> 00:09:36.840
+<v Nejc Žorga Dulmin>To je res.
+
+00:09:36.809 --> 00:09:37.700
+<v Nejc Žorga Dulmin>Se to veliko delam.
+
+00:09:38.200 --> 00:09:55.105
+<v Mark Bizilj>In tudi so igre, ki v bistvu že to podpirejo, da pač ne vem, da imaš racing igro, kjer imaš ali pa kar koli, da imaš na TV-ju, pač viewport od tega, kar gledaš in na iPadu imaš samo gumbe in ni pač dupliciranje, ampak imaš dejansko dva različna zaslona.
+
+00:09:55.105 --> 00:09:59.715
+<v Mark Bizilj>To zdajšnji TV že podpira, ampak je pač vsa logika dela gor na iPadu.
+
+00:09:59.715 --> 00:10:03.858
+<v Mark Bizilj>Jaz dvomim, da bo kdaj Apple TV bolj močen, kot je iPad močen.
+
+00:10:03.858 --> 00:10:11.409
+<v Mark Bizilj>Zato, ko če bi hoteli res dobre igre, bi mogli imeti isto močen ali pa bolj močen procesor, kako ima recimo iPad.
+
+00:10:11.409 --> 00:10:17.489
+<v Mark Bizilj>Ampak ob enem je pa Apple TV minimalno draga stvar, tako da si ne morejo nikoli privoščati.
+
+00:10:17.489 --> 00:10:23.035
+<v Mark Bizilj>Tako da jaz ful ne vidim neke aplikacije za igre, ki bi v bistvu tekle na Apple TV.
+
+00:10:23.035 --> 00:10:30.920
+<v Mark Bizilj>Mislim, ko bi bile pač konkurirale, recimo, ko bi bile boljše, kako lahko narediš, če preprosto strimaš dolj iz iPada.
+
+00:10:30.920 --> 00:10:31.420
+<v Mark Bizilj>Hm.
+
+00:10:32.060 --> 00:10:39.929
+<v Nejc Žorga Dulmin>Ja, ne vem, ne vem, kje so majja, ne, ampak čeprav, drgač, kaj zgleda, reku, da bi moglo biti več kot je na iPadu.
+
+00:10:39.929 --> 00:10:40.757
+<v Nejc Žorga Dulmin>No in zakaj?
+
+00:10:40.757 --> 00:10:43.587
+<v Nejc Žorga Dulmin>iPad ima hudo ločljivost, TV ima full HD.
+
+00:10:43.587 --> 00:10:44.087
+<v Nejc Žorga Dulmin>Ja, no.
+
+00:10:44.070 --> 00:10:45.520
+<v Nejc Žorga Dulmin>Kar je menj od iPada.
+
+00:10:45.140 --> 00:10:46.817
+<v Mark Bizilj>To je res.
+
+00:10:46.817 --> 00:10:47.320
+<v Mark Bizilj>Ne?
+
+00:10:47.680 --> 00:10:53.980
+<v Nejc Žorga Dulmin>Mislim, pri ločljivosti si takoj v prednosti tam, ne, da lahko prišpareš na moči, ker ne rabeš tako veliko.
+
+00:10:53.980 --> 00:10:55.440
+<v Mark Bizilj>To je res, ja.
+
+00:10:55.700 --> 00:11:01.740
+<v Nejc Žorga Dulmin>Mors pa vse zračunati za tiste senčenje, pa vse tiste druga grafična jajca.
+
+00:11:01.420 --> 00:11:11.880
+<v Mark Bizilj>Ja, se še zmeram, pač minimalna cena iPad, mislim, ok, iPada moraš pol še, moraš še cena ekrana pa baterije tudi nekaj šteje, ne?
+
+00:11:11.880 --> 00:11:12.380
+<v Mark Bizilj>Ja.
+
+00:11:12.124 --> 00:11:20.800
+<v Mark Bizilj>Ampak še zmeram, Apple TV se mislim 99 dolarju, ali pa dvom, da bo kdaj več kot 199, tud če ga bo podražal.
+
+00:11:20.800 --> 00:11:23.000
+<v Nejc Žorga Dulmin>Ne, ampak kaj, oni so znižili na 69, ne?
+
+00:11:22.700 --> 00:11:26.500
+<v Mark Bizilj>Ja, vem, vem, ampak se mi zdi, da je to zdaj odpisna verzija trenutne.
+
+00:11:26.200 --> 00:11:29.020
+<v Nejc Žorga Dulmin>A, jaz imam v feeling, da bo, no ja, kaj pa vem.
+
+00:11:29.920 --> 00:11:31.940
+<v Alja Isaković>S Chromecastom morajo tekmovati, ne?
+
+00:11:32.040 --> 00:11:34.380
+<v Nejc Žorga Dulmin>Ja, ja, s temi palčkami, ja.
+
+00:11:34.200 --> 00:11:53.740
+<v Mark Bizilj>Ja, sem, oni imajo tako manj sposobnosti, ne, če mi hočemo biti Apple TV, ki je ob enem igralna konzola in streaming in ne vem kaj in ima aplikacije, ne, potem more imeti veliko več sposobnosti in moči kot Chromecast, ki v bistvu vse kar dela je tudi da streamaš stvari gor, ne, in nima nobene pametnosti, ne.
+
+00:11:53.700 --> 00:11:55.713
+<v Nejc Žorga Dulmin>Ne, ne, se strinjam.
+
+00:11:55.713 --> 00:12:00.747
+<v Nejc Žorga Dulmin>Ne, cena je po malo več od tega, kar je bila zdaj.
+
+00:12:00.747 --> 00:12:02.760
+<v Nejc Žorga Dulmin>Rečemo, ne vem, 129.
+
+00:12:04.620 --> 00:12:12.648
+<v Mark Bizilj>Odvisno kaj bo, jaz bi čisto videl, da bi lahko šli pač Chromecast stil, ker odvisno kaj bo.
+
+00:12:12.648 --> 00:12:18.757
+<v Mark Bizilj>Ker če samo gledaš televizijo, razen to, da lahko poganja full HD, ne.
+
+00:12:18.757 --> 00:12:22.160
+<v Mark Bizilj>Ne rabiš, mislim, to lahko vse poganja.
+
+00:12:22.160 --> 00:12:23.940
+<v Nejc Žorga Dulmin>Dobro, ampak Appi so point.
+
+00:12:24.200 --> 00:12:43.628
+<v Mark Bizilj>Ja, sam, zdaj kaj so Appi, ne, ker tako kot zdajšnji Apple TV delajo v bistvu vse en App, ne, tako če hoče, ne vem, RTV Slovenija dati RTV 4D gor, ne, morajo v bistvu kontakterati Apple in morajo z njimi delati in v bistvu Apple, oni samo dajo streme Apple in Apple sprogramira aplikacijo in jo vrže gor.
+
+00:12:43.628 --> 00:12:47.718
+<v Mark Bizilj>V bistvu updata tisto eno aplikacijo, ki teče na Apple TV-u, ne?
+
+00:12:47.718 --> 00:12:57.048
+<v Mark Bizilj>Če pa to nek App Store, ki lahko vsaka televizijska postaja naredi svoj app, ki je pač okrnen in lahko predvaja zadevo, ampak razumeš, kaj mislim?
+
+00:12:57.048 --> 00:13:02.800
+<v Mark Bizilj>Če so to sam tako aplikacije, rabiš veliko menj moči, kot če so to neke hardcore igre, ne?
+
+00:13:03.200 --> 00:13:08.885
+<v Nejc Žorga Dulmin>Ja, ampak mislim, da bo nekaj več kot samo tist basic.
+
+00:13:08.885 --> 00:13:12.780
+<v Nejc Žorga Dulmin>Drugače ne vidim nekega smisla v tem.
+
+00:13:13.180 --> 00:13:14.528
+<v Mark Bizilj>No, bo videl.
+
+00:13:14.528 --> 00:13:18.260
+<v Mark Bizilj>No, videl smo radi lepo TV zanimili.
+
+00:13:21.200 --> 00:13:42.961
+<v Nejc Žorga Dulmin>Ej, 6S s force touchom, kao, spet rumor na 9to5Mac, torej odprli so nek, kao en del zaslona in je nekje ena lukna in tja bi verjetno Taptic Feedback Engine lahko šel, tako da, uuu, mogoče dobimo, oziroma da naslednji iPhone 6.
+
+00:13:42.961 --> 00:13:44.983
+<v Nejc Žorga Dulmin>To be ta force touch.
+
+00:13:44.983 --> 00:13:50.279
+<v Nejc Žorga Dulmin>In pa celo hišo naj bi bilo za nič cela 2 mm debelejši.
+
+00:13:50.279 --> 00:13:54.227
+<v Nejc Žorga Dulmin>Zdaj vsi v luft, tako pa kot pri iPadu 3.
+
+00:13:54.227 --> 00:14:07.900
+<v Nejc Žorga Dulmin>Ampak, a si predstavljaš zdaj, da da, malo povečajo hiše, pa malo zmanjšajo lečo in potem glih naredijo flash, tisto lečo, ki se je ven štrli.
+
+00:14:08.100 --> 00:14:19.900
+<v Mark Bizilj>Ja, tisto, kar me je najbolj smešno, kar se tega tiče, je, da v istem času, to novica je z 9to5Mac, ne, in v istem času je na MacRumors prišla leakana baterija, ki ima manjšo kapaciteto, kot kar...
+
+00:14:19.900 --> 00:14:22.060
+<v Nejc Žorga Dulmin>Kot kar zdaj, ne?
+
+00:14:22.060 --> 00:14:24.982
+<v Mark Bizilj>Kot kar zdaj, ja, ki bo za nekaj drugega.
+
+00:14:24.982 --> 00:14:35.101
+<v Mark Bizilj>Ampak, in potem je ful smešno videti Twitter, kako polovica ljudi pravi, da bo boljša baterija in polovica ljudi pravi, da bo slabša baterija.
+
+00:14:35.101 --> 00:14:39.520
+<v Mark Bizilj>Odvisno, kjer je novica pogleda, okoli je pač, ja, rumori, ne.
+
+00:14:39.520 --> 00:14:45.933
+<v Mark Bizilj>Ena stvar s tem zaslonom, Apple Watch ima senzor za svetlost in oddaljenost, un IR senzor.
+
+00:14:45.933 --> 00:14:47.287
+<v Mark Bizilj>ki ima pod ekranom.
+
+00:14:47.287 --> 00:15:04.533
+<v Mark Bizilj>Zato ker je en del ekrana, pač en del ekrana ima točno tako oknček, čez katerega, ne vem, infrardeča svetloba gre čez, ne vem točno kako to dela, ampak tam odspod je senzor, ki pač meri to, kar se nekjer naštel, ne, in mogoče je to ta oknček.
+
+00:15:04.533 --> 00:15:21.280
+<v Mark Bizilj>Če mogoče hočejo imeti tak senzor, da ne bo pač grdih luken za senzori, ker to je Apple je definitivno firma, ki pač noče, da so grde, pač črne, mislim, že tako, če imaš črn zaslon, moraš pod soncem pogledati, da vidiš, kje so lukence.
+
+00:15:24.360 --> 00:15:32.403
+<v Mark Bizilj>ampak je že to prečitoj močne, až pa bi bil zaslon, pa imaš v ene črne pikce okoli, ti si je v svojo grozo, ne.
+
+00:15:32.403 --> 00:15:40.880
+<v Mark Bizilj>Tako da mogoče je zato, ne vem, ker ful mi ni jasno, zakaj rabiš lukno do ekrana, zato da lahko dela force touch, ne.
+
+00:15:41.700 --> 00:15:52.600
+<v Nejc Žorga Dulmin>Sej, veš kaj, mogoče je tist nad ali pa tik pod ekranom, zdaj, kaj še malo bolj gledam tole sliko, tako da, mislim, da tukaj se napiše, da je, ja, veš kaj, kaj.
+
+00:15:52.600 --> 00:15:58.282
+<v Mark Bizilj>Zdaj, kaj tukaj pravi, da se mora kaj dotikati ekrano zato, da bo vibracija bolj občutna, ne?
+
+00:15:58.282 --> 00:15:59.260
+<v Mark Bizilj>Ker je smiselno.
+
+00:15:59.260 --> 00:16:02.960
+<v Nejc Žorga Dulmin>Ja, sej, res čisto, mnogo navrh, ja, če, če prav vidim.
+
+00:16:02.780 --> 00:16:06.500
+<v Mark Bizilj>Ampak jih bi potem mislil, da bi bilo tako čim bolj na sredini nekje, ne vem, no.
+
+00:16:05.700 --> 00:16:11.860
+<v Nejc Žorga Dulmin>A ne, ja, ali pa v bistvu, ja, pa v bistvu moglo bi tam dol, ne, kamo ješ prste večino, ima tam spodje, ne, palc.
+
+00:16:12.520 --> 00:16:14.029
+<v Mark Bizilj>Ja, ne, ne.
+
+00:16:14.029 --> 00:16:14.529
+<v Mark Bizilj>Ja.
+
+00:16:14.820 --> 00:16:19.800
+<v Nejc Žorga Dulmin>Pa tudi ne vem, ali to sploh mogoče z enim motorčkom narediti, a ne bravo se.
+
+00:16:19.700 --> 00:16:20.926
+<v Mark Bizilj>Kaj hočeš?
+
+00:16:20.926 --> 00:16:27.546
+<v Mark Bizilj>Če hočeš watch style feedback, pa li je zanim, mogoče.
+
+00:16:27.546 --> 00:16:35.760
+<v Mark Bizilj>Če pa hočeš trackpad style feedback, pa pa rabiš jih distribuirane.
+
+00:16:36.800 --> 00:16:37.880
+<v Nejc Žorga Dulmin>Vse to.
+
+00:16:40.200 --> 00:16:40.700
+<v Mark Bizilj>Ja.
+
+00:16:40.442 --> 00:16:49.958
+<v Mark Bizilj>Jaz, ker nimam pojma o tem, sem takoj pomislil na to, da ima pač ura isti tak oknček, za kateri je senzor za svetlobo.
+
+00:16:49.958 --> 00:16:59.394
+<v Mark Bizilj>Zdaj, ne vem, kako na 9to5Mac-u niso to pomislili, verjetno imajo več podatkov, kot jaz, pa zato niso tega ne pisali.
+
+00:16:59.394 --> 00:17:00.120
+<v Mark Bizilj>Ampak ja.
+
+00:17:00.700 --> 00:17:02.765
+<v Nejc Žorga Dulmin>Dobro, smo zmagali.
+
+00:17:02.765 --> 00:17:03.265
+<v Nejc Žorga Dulmin>Not.
+
+00:17:03.200 --> 00:17:07.439
+<v Nejc Žorga Dulmin>Ej, novi iMaci menda pridejo tudi kmal.
+
+00:17:07.439 --> 00:17:12.004
+<v Nejc Žorga Dulmin>Jaz sem ful vesel, spet ga nam mogo vzeti.
+
+00:17:12.004 --> 00:17:20.699
+<v Nejc Žorga Dulmin>Ja, torej, updaten zaslon, mečken naj bi bil zboljšan kontrast pa barve in pa...
+
+00:17:20.699 --> 00:17:30.589
+<v Nejc Žorga Dulmin>Ne vem kako rečeš, posodobljen CPU, novi generaciji še ni, to je samo zbrušen trenuten CPU.
+
+00:17:30.589 --> 00:17:40.154
+<v Nejc Žorga Dulmin>Tako da ne bi bilo šlo od slov v tem četrtletju, kar je, ne vem, do oktobra, nekaj tega.
+
+00:17:40.154 --> 00:17:42.437
+<v Nejc Žorga Dulmin>Ja, mislim, da je to.
+
+00:17:42.437 --> 00:17:49.610
+<v Nejc Žorga Dulmin>čisto jema, da bi bilo tam z iPad dogodkom, da še iMac-e porinajo.
+
+00:17:49.700 --> 00:17:55.560
+<v Mark Bizilj>Maja bi rekel, da jih bojo enkrat v tem času sam dal na stran in bo to to ne bojo nič.
+
+00:17:55.400 --> 00:18:01.800
+<v Nejc Žorga Dulmin>Ja, tudi to seveda, tudi to seveda, to se že zgodilo, ker tisti najši model pa šel recimo.
+
+00:18:03.620 --> 00:18:05.880
+<v Alja Isaković>Ja, pa za El Capitana bo.
+
+00:18:07.860 --> 00:18:10.540
+<v Nejc Žorga Dulmin>A ja, da me na rožen gor misliš.
+
+00:18:10.240 --> 00:18:11.500
+<v Alja Isaković>Ja, seveda, ne.
+
+00:18:11.500 --> 00:18:13.260
+<v Nejc Žorga Dulmin>Ja, to je res, to je res, ja.
+
+00:18:13.260 --> 00:18:14.740
+<v Alja Isaković>Da se bo lepše vidlo vse skupaj.
+
+00:18:15.200 --> 00:18:22.280
+<v Nejc Žorga Dulmin>Pa tudi tole ja, ker manjka še vedno 21 inčen in pol retina iMac.
+
+00:18:23.860 --> 00:18:25.620
+<v Mark Bizilj>Ne vem, če pa kdaj.
+
+00:18:25.700 --> 00:18:26.940
+<v Nejc Žorga Dulmin>Zakaj pa ne.
+
+00:18:27.700 --> 00:18:38.224
+<v Mark Bizilj>V bistvu bi bil lahko lažji naredi, ampak ne vem, če bi bilo v interesu, pa bi ga že naredili, kako bi lahko naredili pred 27.
+
+00:18:38.224 --> 00:18:49.751
+<v Mark Bizilj>Ampak se mi zdi, da retina iMac je the best computer ever in zato pač pocen majhna verzija best computer ever se mi zdi tako proti logiki.
+
+00:18:49.751 --> 00:18:52.006
+<v Mark Bizilj>Htimo bi ga sploh hotu, ne?
+
+00:18:52.006 --> 00:19:00.025
+<v Mark Bizilj>Zato ker če imaš ti denar, da začne s računalnikom, ki se začne pri nekem 20.000 evrih, potem...
+
+00:19:00.025 --> 00:19:01.445
+<v Mark Bizilj>Al pa še več, ne?
+
+00:19:01.445 --> 00:19:04.869
+<v Mark Bizilj>A bi potem hotel, da ima 21-inčni zaslon.
+
+00:19:04.869 --> 00:19:07.542
+<v Mark Bizilj>Ne razumem, kdo bi ga hotel, no.
+
+00:19:07.542 --> 00:19:24.915
+<v Mark Bizilj>Prej, pač, okej, potem, ko bo pač retina stock, mislim, ko bo retina zamenil normalno verzijo in bo isto stock in bo pocen, okej, ampak zdaj pa ne vidim, kdo bi hotel imeti desktop, ki je manjši za več narja.
+
+00:19:24.915 --> 00:19:26.920
+<v Mark Bizilj>Ali, mislim, ne vem, no.
+
+00:19:27.420 --> 00:19:35.200
+<v Nejc Žorga Dulmin>Jaz, ne vem, ne sledim čisto temu argumentu, ker isto bi lahko rekel, da je bilo prej, preden je bila retina, sta bila tudi dva.
+
+00:19:35.700 --> 00:19:39.340
+<v Mark Bizilj>Ja, ampak ta mali ga večinoma prodajo v šole, ne?
+
+00:19:39.340 --> 00:19:42.080
+<v Nejc Žorga Dulmin>In v trgovinah, mislim.
+
+00:19:42.600 --> 00:19:47.942
+<v Mark Bizilj>Ja, ampak to so stvari, kjer pač kupijo najcenejši Mac računalnik, ki ga lahko kupijo.
+
+00:19:47.942 --> 00:19:52.166
+<v Mark Bizilj>Večinoma ne kupiš 21-inčnega, zato ker nimaš prostora za 27-inčnega.
+
+00:19:52.166 --> 00:19:54.340
+<v Mark Bizilj>Ne vem, če sem to vreden zelo malo.
+
+00:19:54.300 --> 00:19:56.040
+<v Nejc Žorga Dulmin>Ne, zato je 500 euro razlike.
+
+00:19:56.700 --> 00:20:06.320
+<v Mark Bizilj>Ja, torej ti lahko za ceno, ti bi v retin lahko za ceno 21-inčnega retina kupil 27-inčnega normalnega.
+
+00:20:06.320 --> 00:20:07.340
+<v Nejc Žorga Dulmin>Ja, sure, zakaj pa ne.
+
+00:20:07.480 --> 00:20:07.980
+<v Mark Bizilj>In?
+
+00:20:07.790 --> 00:20:18.860
+<v Mark Bizilj>No, mislim, ne vem, ok, pač jaz ne vidim, kdo bi se odločil za manjši ekran za več narja, no, pač ne vidim.
+
+00:20:18.500 --> 00:20:21.380
+<v Nejc Žorga Dulmin>Ja, to je še vedno cenejš od 27-inčnega.
+
+00:20:23.700 --> 00:20:26.779
+<v Mark Bizilj>Ja, ampak ne bo toliko, ne vem, no.
+
+00:20:26.779 --> 00:20:27.922
+<v Mark Bizilj>Ja, sveda bo.
+
+00:20:27.922 --> 00:20:34.080
+<v Mark Bizilj>Ok, lej, bomo videli, jaz mislim, da se to ne bo zgodilo, bomo videli.
+
+00:20:36.780 --> 00:20:39.158
+<v Nejc Žorga Dulmin>Ok, jaz mislim, da se bo.
+
+00:20:39.158 --> 00:20:41.442
+<v Nejc Žorga Dulmin>Follow up čez 30 epizod.
+
+00:20:41.442 --> 00:21:01.420
+<v Nejc Žorga Dulmin>Ej, drgač, pa ki si rekel, da 27-inč je najboljši kompjuter ever, ej, se strinjam, jaz sem svojega kupil 2010 in zadnjič sploh ugotovil, da to je model late 2009 in je še vedno tlele pred mano in ga uporabljam.
+
+00:21:01.420 --> 00:21:04.084
+<v Nejc Žorga Dulmin>In sam SSD mi še manjka, no.
+
+00:21:04.084 --> 00:21:06.748
+<v Nejc Žorga Dulmin>tog, da ga še malo napumpam.
+
+00:21:06.748 --> 00:21:09.697
+<v Nejc Žorga Dulmin>Ampak, ej, res je dober kompon.
+
+00:21:09.697 --> 00:21:14.263
+<v Nejc Žorga Dulmin>Naslednji bo pa itak tale, 27-inčen retina iMac.
+
+00:21:14.263 --> 00:21:16.546
+<v Nejc Žorga Dulmin>Bo treba malo našparati.
+
+00:21:16.546 --> 00:21:19.305
+<v Nejc Žorga Dulmin>In kaj imamo še zadnjo stvar?
+
+00:21:19.305 --> 00:21:21.208
+<v Nejc Žorga Dulmin>Aha, Siri voicemail.
+
+00:21:21.208 --> 00:21:22.540
+<v Nejc Žorga Dulmin>Mark prevzemi.
+
+00:21:23.200 --> 00:21:26.345
+<v Mark Bizilj>Ja, to sem videl tudi zdaj.
+
+00:21:26.345 --> 00:21:29.024
+<v Mark Bizilj>Torej, a veš voicemail?
+
+00:21:29.024 --> 00:21:37.060
+<v Mark Bizilj>To je spet nekaj, kar jaz ne razumem, kdo to sploh uporablja, ne vem.
+
+00:21:36.760 --> 00:21:40.940
+<v Nejc Žorga Dulmin>Vsi američani, pa noben v Sloveniji.
+
+00:21:40.200 --> 00:21:46.598
+<v Mark Bizilj>Ja, slišam, da ima nekdo voicemail vklopljen na telefonu, jaz sam prekinem ponavad.
+
+00:21:46.598 --> 00:21:54.769
+<v Mark Bizilj>Ko sem bil na Simobilu, sem je po defoltu vklopljen in sem se mogel boriti z njimi, da so mi ga izklopili.
+
+00:21:54.769 --> 00:21:57.313
+<v Mark Bizilj>Kaj res, pač ne razumem tega ful.
+
+00:21:57.313 --> 00:22:14.040
+<v Mark Bizilj>Ampak ok, američani super in potem namest, da uporabljaš pač unga, ki je ugrajen v tvojega operaterje, ki v Ameriki je tako boljši, ker je nekako ugrajen od iPhone in imaš tam poseben menik, a v Sloveniji nič ne dela.
+
+00:22:14.040 --> 00:22:16.892
+<v Mark Bizilj>Imaš en gumb, zato da pokličeš cifro.
+
+00:22:16.892 --> 00:22:34.159
+<v Mark Bizilj>No, zdaj, no, varianta, pač lahko izklopiš od operaterja in se bo Siri javila zate, če se ti ne boš javljal po toliko, po toliko klicih, ne, torej tvoj telefon, ki bo, če bo prižgan, se bo javljal samo od sebe, Siri in bo...
+
+00:22:34.159 --> 00:22:48.806
+<v Mark Bizilj>Pa če pa oseba lahko rekla svojo sporočijo noter in potem bo Siri to probala prevesti v črke in potem boš imel lahko pač napisano in boš lahko prebral, namesto da ti nemoj zaoč poslušal, ne?
+
+00:22:48.806 --> 00:22:54.124
+<v Mark Bizilj>Kar je nekaj, kar je imel Google, to še obstaja, je bil Google Voice?
+
+00:22:54.124 --> 00:22:58.210
+<v Mark Bizilj>To je bilo v Ameriki, si lahko dobil Google številko.
+
+00:22:57.910 --> 00:22:59.510
+<v Nejc Žorga Dulmin>Ja, mislim, da je Google Voice, ja.
+
+00:22:59.200 --> 00:23:01.119
+<v Mark Bizilj>Ja, mislim, da še imajo to.
+
+00:23:01.119 --> 00:23:05.028
+<v Mark Bizilj>So ti pač avtomatsko prepisali vse voice message-e, ne?
+
+00:23:05.028 --> 00:23:11.069
+<v Mark Bizilj>To je bilo tudi del njihovega secret projekta, kako pač čim boljše voice recognition.
+
+00:23:11.069 --> 00:23:28.339
+<v Mark Bizilj>In, mislim, ja, cool, mislim, definitivno je boljš med listo, ki zgleda, kako kar SMS-i, ki so, ki so, ki je tako vsaka peta beseda narobe, zato, ker se oni osebi ni dal pisati SMS-a, ali pa ti poslati voice message-a, ali pa ne vem, neki, ne.
+
+00:23:28.339 --> 00:23:54.421
+<v Mark Bizilj>emm mislim to v Sloveniji toliko neuporabno zato ker dvom da boš lahko Siri prepričal da bo Slovenščini kar koli rekla in kdo si bo naštimo to v angliščini plus tist kar te rečejo če ti rečejo Slovenščini ne bomo mogli enoče narediti s tem ne ampak okej pa če bi se meni bilo smešno zdostno za noter in to ne bi najprej v iOS 10 prišlo tako da Ja, ja, ni zazdala, ja.
+
+00:23:54.421 --> 00:23:56.340
+<v Mark Bizilj>Ampak, ja, očitno prijemno.
+
+00:23:56.340 --> 00:24:09.233
+<v Nejc Žorga Dulmin>E, en od komentarjev je bil, je bil čist, pač čist normalen, a ne, on je nek busy guy, ki je v mitingu, ima devet zgrešenih klicov, oziroma devet voicemailov, ne, in mu je pač zoprno vse tistih devet poslušati.
+
+00:24:09.233 --> 00:24:20.100
+<v Nejc Žorga Dulmin>Če hit lahko poskrolaš, kdo je kaj, kdo reku, pa videš, kaj pomembno, pa kaj ni, ne, je boljš kaj čakati na telefonu, naslednje sporočilo, poslušajte, te dalalala, ne, škod, to.
+
+00:24:20.200 --> 00:24:28.178
+<v Mark Bizilj>Vse to se da rešiti, s tem, da, ko to nekdo kliče, ne, da se glih mu, napišeš SMS, tem, ki si hote napisati, bum, rešeno.
+
+00:24:28.178 --> 00:24:28.969
+<v Mark Bizilj>Se strinjam.
+
+00:24:28.969 --> 00:24:35.760
+<v Mark Bizilj>In so črke, ki si jih ti hote napisati, ki jih ni nek inteligenca prevedla, ki je ponovno rahno narobe.
+
+00:24:36.200 --> 00:24:38.316
+<v Nejc Žorga Dulmin>Slišim, to bi mogel biti bonton.
+
+00:24:38.316 --> 00:24:41.557
+<v Nejc Žorga Dulmin>Če ti kličeš, pa nekdo ne dvigne, pošlje message.
+
+00:24:41.557 --> 00:24:54.388
+<v Nejc Žorga Dulmin>Ker potem običajno v tem času on že sam reši, kar koli je bilo in potem kličeš nazaj in potem oba zgubljata ta cajt s tem, da jaz se v bistvu ne rabim več in že v redu se ni treba, sem že rešil.
+
+00:24:54.388 --> 00:24:56.240
+<v Nejc Žorga Dulmin>Super, dobro, da si povedal.
+
+00:24:59.260 --> 00:25:03.660
+<v Alja Isaković>Ampak, gotovo bo ful zanimivih prepisov, ne, ki se ne bomo potem smejali.
+
+00:25:04.200 --> 00:25:06.660
+<v Mark Bizilj>To bo zdaj novo auto-korekt.
+
+00:25:06.240 --> 00:25:07.580
+<v Alja Isaković>Auto-komplet, ja.
+
+00:25:12.520 --> 00:25:14.642
+<v Nejc Žorga Dulmin>In izgovorit skočimo na novice.
+
+00:25:14.642 --> 00:25:18.132
+<v Nejc Žorga Dulmin>Intel in Micron sta naredila novo vrsto pomnilnika.
+
+00:25:18.132 --> 00:25:21.211
+<v Nejc Žorga Dulmin>Zdaj pa v oklepaju imamo mi napisan Big Deal.
+
+00:25:21.211 --> 00:25:25.797
+<v Nejc Žorga Dulmin>Jaz sem najprej prebral jaz to ful sarkastično, kako, aj, Big Deal.
+
+00:25:25.797 --> 00:25:31.340
+<v Nejc Žorga Dulmin>Pozri pa zdaj, ne, čak, Mark tega ne bi napisal, tako da, aj, to je res Big Deal?
+
+00:25:31.200 --> 00:25:32.364
+<v Mark Bizilj>Da, ja, recimo.
+
+00:25:32.364 --> 00:25:43.305
+<v Mark Bizilj>V bistvu je, pač, ok, tisto, kar mi je najbolj smešno tukaj, da pač ne more, pač, stvar se imenuje CrossPoint, ne samo CrossPoint, ne samo X.
+
+00:25:43.305 --> 00:25:53.624
+<v Mark Bizilj>s črtica point, ampak se imenuje 3D XPoint, zato ker je pač marketing ekipa to dobila in naredila ta najbolj America stvar možno, ne.
+
+00:25:53.624 --> 00:26:03.944
+<v Mark Bizilj>Ampak v bistvu je zanimivo, v bistvu je kakor vmes med, a veš, tvoj računalnik ima RAM, ki je super hiter, ampak ga ni ful velik, ne.
+
+00:26:03.944 --> 00:26:08.755
+<v Mark Bizilj>In potem ima, če pač imaš v redu računalnik, flash spomin, ne.
+
+00:26:08.755 --> 00:26:22.334
+<v Mark Bizilj>Am, ki je še kar hiter, ampak ima dokaj, mislim, nima ful dolgo življenjske dobe, čeprav je kar okej, ne, ampak ni pa pač, je, ne vem, deset tisočkrat bolj počasno DRAM-a, ne.
+
+00:26:22.334 --> 00:26:26.679
+<v Mark Bizilj>Am, in cross, XPoint tehnologija je v bistvu nekje vmes.
+
+00:26:26.679 --> 00:26:27.179
+<v Mark Bizilj>Am.
+
+00:26:26.912 --> 00:26:33.197
+<v Mark Bizilj>Je tisočkrat hitrejša recimo od Flash spomina in ima praktično neomejeno število.
+
+00:26:33.197 --> 00:26:34.516
+<v Mark Bizilj>Življenjsko dobo?
+
+00:26:34.516 --> 00:26:36.146
+<v Mark Bizilj>Ja, življenjsko dobo.
+
+00:26:36.146 --> 00:26:36.922
+<v Mark Bizilj>Very nice.
+
+00:26:36.922 --> 00:26:41.732
+<v Mark Bizilj>Mislim, nima toliko neomejeno življenjsko dobo, ki jo ima RAM.
+
+00:26:41.732 --> 00:26:43.750
+<v Mark Bizilj>Pač vmes je v glavnem, no?
+
+00:26:43.750 --> 00:26:48.949
+<v Mark Bizilj>In pa tudi poceni nekje vmes med RAM-om in NAND flash spominom, ne?
+
+00:26:48.949 --> 00:26:56.165
+<v Mark Bizilj>Zato ker pač iz RAM-a, če bi hotel niti 250 giga disk, bi dal, ne vem, 5000 evrov vreden, ne?
+
+00:26:56.165 --> 00:27:00.665
+<v Mark Bizilj>Se pravi, zdaj verjetno že cne, zdaj verjetno že dost cne.
+
+00:27:00.665 --> 00:27:05.864
+<v Mark Bizilj>Ampak še zbrž vglavnem diski z rama niso nekaj, kar se da narediti.
+
+00:27:05.864 --> 00:27:16.261
+<v Mark Bizilj>Mislim, največji problem tega je to, da kaj bi gasil računalnik, bi se disk spraznil, zato ker rama rabi skozi med elektriko, da dela.
+
+00:27:16.261 --> 00:27:28.521
+<v Mark Bizilj>Tukaj pa crosspoint spomin, ne rabi elektriko, da dela in hrani stvari na drugačen način kot NAND flash, ker pomeni, da nima tega problema, da zgubila spomin.
+
+00:27:28.521 --> 00:27:46.290
+<v Mark Bizilj>Plus zato, ker NAND flash v bistvu moraš cel sektor zbrisati, zato da ga še enkrat napišeš, kar pomeni, da moraš v bistvu najprej ga prebrati, shraniti nekam drugom in potem narediti eno malo spremembo in potem ga zapisati nazaj.
+
+00:27:46.850 --> 00:27:48.695
+<v Mark Bizilj>In to je jemne čas, ne?
+
+00:27:48.695 --> 00:27:54.632
+<v Mark Bizilj>Tam pa pa, če v bistvu lahko vsako točko, vsak bit direktno pač spremeniš.
+
+00:27:54.632 --> 00:27:56.557
+<v Mark Bizilj>Tako da, to je vse cool.
+
+00:27:56.557 --> 00:28:10.114
+<v Mark Bizilj>Aplikacije niso ful jasne še zdaj, pač oni, tisto, kar najbolj izpostavljajo, so pač, ne vem, če imaš tudi neko face recognition bazo podatkov, ki je velika 4 terabajte.
+
+00:28:10.114 --> 00:28:17.976
+<v Mark Bizilj>In hočeš imeti hitrost, ki je kot hitrost rama, ampak je tako velika, da ne moreš imeti tako rama.
+
+00:28:17.976 --> 00:28:23.913
+<v Mark Bizilj>In ta spomin je super za tako stvar, ker je ful hiter, pa loga imaš velik.
+
+00:28:23.913 --> 00:28:36.829
+<v Mark Bizilj>Do zdaj je bilo ene par firm, ki so to razvijale, ampak pač tisti testni čipki, ki so jih imeli, so imeli en megabajt spomina gor, ne, kar ni lih super uporabno.
+
+00:28:36.829 --> 00:28:47.418
+<v Mark Bizilj>Intel pač skupaj z Micronom, ki jo one dva, oni, ti dve firmi že sodelujeta za Intelovo NAND, torej Flash spomin, ne, in v bistvu...
+
+00:28:47.418 --> 00:28:54.477
+<v Mark Bizilj>So že eno tovarno začeli predelovati in so že naredili prve dejanske delujoče čipe tega.
+
+00:28:54.477 --> 00:28:57.526
+<v Mark Bizilj>In 2016 bo to v bistvu že komercialno.
+
+00:28:57.526 --> 00:29:11.083
+<v Mark Bizilj>2002 skupaj sta Intel pa Micron skupaj pač naredila licenco, da bojo začeli to razvijati in od 2002 to tehnologijo razvijajo, ker je pač v bistvu dokaj crazy, kako dela.
+
+00:29:11.083 --> 00:29:24.802
+<v Mark Bizilj>Ful specifik niso v bistvu pokazali, v bistvu jih niso nič pokazali, ampak pač v zapiskih je link do AnandTech članka, ki predvideva, kako naj bi delal in je precej crazy.
+
+00:29:24.802 --> 00:29:30.658
+<v Mark Bizilj>Zdaj, pač, ko bo to novo, bo verjetno stal štirikrat več, kot vse spomin.
+
+00:29:30.658 --> 00:29:34.508
+<v Mark Bizilj>Mislim, trenutno ni ful neke, kam bi to vštekal.
+
+00:29:34.508 --> 00:29:44.536
+<v Mark Bizilj>Jaz bi rekel, da bo tako prva stvar, da bo nek za strežnike, ki bo imeli velike baze podatkov, ali pač, ja no, baze podatkov.
+
+00:29:44.536 --> 00:29:53.120
+<v Mark Bizilj>In bo šlo, da v tja not ta čip in bo potem cela baza podatkov tam lepo not shranjena in bo delal ful hiter.
+
+00:29:53.850 --> 00:30:10.367
+<v Mark Bizilj>Ali pa lahko bi bilo za, če imaš igre, pa če bi bilo lahko tja notna, naložiš celo igro, pa če dan nimaš ungo, a veš, narediš 300 metrov v igri in potem moraš 10 sekund čaka, da ti novi level zloada.
+
+00:30:10.367 --> 00:30:30.371
+<v Mark Bizilj>Za take stvari recimo, ali pa mogoče v malo daljni prihodnosti, ko bo to cenej za telefone, ker pač telefoni v bistvu imajo zdaj dve vrste spomina, lahko bi potem to skupaj združil v eno v bistvu, ki ni pač ne eno, ne drugo, ampak je pač to.
+
+00:30:30.371 --> 00:30:38.837
+<v Mark Bizilj>Zato ker je ta stvar narejena v bistvu, je zelo, zelo se da optimizirati še od zdaj, vsaj potencialno.
+
+00:30:38.837 --> 00:30:50.457
+<v Mark Bizilj>Mislim pač, Intel je taka firma, ki je dokaj, Pa Micron tudi, so dokaj take resne firme, ki grejo v stvari, samo če resno funkcionirajo, ne.
+
+00:30:50.457 --> 00:31:01.330
+<v Mark Bizilj>Tako da, ja, zanimivo, jaz imam feeling, da ne vem, da bo čez pet let to še le prišlo v karkoli komercialnega, ampak bom videl, no.
+
+00:31:02.210 --> 00:31:06.210
+<v Nejc Žorga Dulmin>No, čepol, pri 250 imamo follow-up, ne.
+
+00:31:08.380 --> 00:31:09.580
+<v Mark Bizilj>tam nekje.
+
+00:31:10.360 --> 00:31:11.120
+<v Nejc Žorga Dulmin>Nauč.
+
+00:31:12.020 --> 00:31:17.808
+<v Mark Bizilj>No ne, mislim, če bo druh let že komercialne stvari, bomo verjetno že pač druh let videli nekaj, ne.
+
+00:31:17.808 --> 00:31:19.892
+<v Mark Bizilj>Ne vem, čipe za strežnike nekaj, ne.
+
+00:31:19.892 --> 00:31:23.712
+<v Mark Bizilj>Kdaj bo pa v telefona ali pa v računalnike prišlo pa, ne, pet let.
+
+00:31:23.712 --> 00:31:26.780
+<v Mark Bizilj>To je v nekih pet letih, ki se nikoli ne zgodijo, ne.
+
+00:31:26.780 --> 00:31:28.749
+<v Nejc Žorga Dulmin>Sam še pet let, pa pa bojo.
+
+00:31:28.749 --> 00:31:29.260
+<v Nejc Žorga Dulmin>Ja, no.
+
+00:31:29.260 --> 00:31:32.180
+<v Mark Bizilj>Mislim, ta stvar se zna, no.
+
+00:31:32.200 --> 00:31:41.285
+<v Nejc Žorga Dulmin>Ja, mislim, ta stvar se vsaj razvija že en čas, ni tako, da je nekdo napovedal neki, čisto neki novga, in zdaj pa rab še pet let.
+
+00:31:41.285 --> 00:31:45.300
+<v Nejc Žorga Dulmin>Ne, to pač je napredek že bil, ampak zaključiti je treba.
+
+00:31:45.200 --> 00:32:08.220
+<v Mark Bizilj>Ja, mislim, oni že imajo čipe, ki delajo, zdaj mora samo še, mislim, že imajo tudi tovarno, ki je delno zgrajena, jo mora samo dokončiti in potem je množična produkcija, je za konc tega leta napovedana, ne, in to leto je že dokaj blizu konca, tako da pač ni to nekaj, ki je, ki je pač je ono, ja, rabimo še investicije, zato da bomo ono radili, ne.
+
+00:32:08.220 --> 00:32:12.780
+<v Nejc Žorga Dulmin>Nora, kako v avgustu rečemo, da je že blizu konca leta, ne, čisto trgen.
+
+00:32:13.520 --> 00:32:15.280
+<v Mark Bizilj>Ja, ok, v bistvu.
+
+00:32:15.420 --> 00:32:18.260
+<v Nejc Žorga Dulmin>Svet, koliko imaš doma, je feeling, da je nov let, a veš.
+
+00:32:19.800 --> 00:32:20.780
+<v Mark Bizilj>Ja.
+
+00:32:22.880 --> 00:32:26.897
+<v Nejc Žorga Dulmin>Daj skočimo še na tole zadnjo zadevo, razlaga.
+
+00:32:26.897 --> 00:32:29.080
+<v Nejc Žorga Dulmin>Ti povej, kakšna razlaga?
+
+00:32:29.200 --> 00:32:50.234
+<v Mark Bizilj>Ja, to, en blog post je od nekega pisatelja, ki je v bistvu nekako ugotovil velik razlog, zakaj imajo ljudje problem z Apple Musicom, oziroma s tem, kako, da pač imaš ti neke pesmi v knjižnici, ki potem hočeš dati na Apple Music in recimo, da imaš nekaj live verzi ali pa pač...
+
+00:32:50.234 --> 00:33:02.793
+<v Mark Bizilj>Karkoli in potem ti v Apple Musicu, pač na telefonu, pride čisto nekaj drugega ali pa narobna verzija ali pa če imaš ti recimo live, pa je potem album ali pa karkoli.
+
+00:33:02.793 --> 00:33:04.080
+<v Mark Bizilj>Zato ker Apple...
+
+00:33:04.080 --> 00:33:20.573
+<v Mark Bizilj>iTunes Match, ne, je delal na ta način, da je v bistvu ne ignoriral, kaj je, kako je pesem tagana, ampak poslušal pač sam waveform, mislim, samo zvok analiziral in potem jo matchal z pač verzijo, ki je na trgovini, ne.
+
+00:33:20.573 --> 00:33:21.179
+<v Mark Bizilj>Oho, do.
+
+00:33:21.179 --> 00:33:21.708
+<v Mark Bizilj>Ja, no.
+
+00:33:21.708 --> 00:33:52.805
+<v Mark Bizilj>Apple Music pa tega ne dela zaradi nekega razloga, ker pomeni, da če imaš ti, pač ne vem, pač v njegovem primeru je bila, ne vem, Bach pesem, ki je dvej minut dolga in je tekst zamenil v neke rap pesmi in pač, ki je delal, pač, daj mi na Apple Music in potem je bil, pač, potem je bila tem rap pesem, ne, ki je bila tri minuta dolga, ne, tako da ne ignorira, pač drugače vse ignorira, razen kaj piše, da je, ne.
+
+00:33:52.805 --> 00:34:03.700
+<v Mark Bizilj>In če nimaš pravilno označeno, pa če ni čisto pravilno označeno in isto kot je v trgovini napisano, potem zna narobe interpretirati kino muziko.
+
+00:34:03.700 --> 00:34:06.355
+<v Nejc Žorga Dulmin>Čak, čist nač ne gleda razen imena.
+
+00:34:06.355 --> 00:34:12.272
+<v Nejc Žorga Dulmin>To pomeni, da se slovo zmislim MP3-e in jih dam v knjižnico in dobim te fajle.
+
+00:34:12.272 --> 00:34:12.772
+<v Nejc Žorga Dulmin>Ja.
+
+00:34:14.540 --> 00:34:15.912
+<v Mark Bizilj>Načeloma ja, ja.
+
+00:34:15.912 --> 00:34:27.744
+<v Mark Bizilj>Če je tag ta prav, bi to treba testirati, ampak mislim, kar je on naredil in pokazal, da dela, je to, kar si ti rekel, bi mogel to delati.
+
+00:34:27.744 --> 00:34:35.375
+<v Mark Bizilj>Meni je ful čudno, da oni že imajo tehnologijo, kako to rešiti, ampak njo ne uporabljajo.
+
+00:34:35.375 --> 00:34:41.377
+<v Mark Bizilj>Pa če verjetno, zato, ker so to dve ekipe, ki so to posebej razvijale.
+
+00:34:41.377 --> 00:34:41.977
+<v Mark Bizilj>Ja, no.
+
+00:34:41.977 --> 00:34:42.920
+<v Mark Bizilj>Tako da to.
+
+00:34:45.740 --> 00:34:51.893
+<v Nejc Žorga Dulmin>Ej, spomniš, ki sem jaz baterijo v Macbooku menjal tam okolj novega leta?
+
+00:34:51.893 --> 00:34:52.393
+<v Nejc Žorga Dulmin>Mhm.
+
+00:34:52.230 --> 00:35:00.659
+<v Nejc Žorga Dulmin>No in potem sem jaz nekaj težav, ker se je full hit praznila, kar sva se tudi midva pogovarjala, ne?
+
+00:35:00.659 --> 00:35:01.159
+<v Nejc Žorga Dulmin>Mhm.
+
+00:35:00.996 --> 00:35:12.123
+<v Nejc Žorga Dulmin>In kupil sem jo pri iFixit in potem zadn test, ki sem ga naredil, je tako, laptop je spal, torej odklopljen z štroma, je spal 24 ur.
+
+00:35:12.123 --> 00:35:17.770
+<v Nejc Žorga Dulmin>Približen, minuta gor dol in odprem in tako 25% baterije je že šlo.
+
+00:35:17.770 --> 00:35:38.421
+<v Nejc Žorga Dulmin>No in potem sva midva počasi ugotovili, da to je pa nekaj čudan in dal sem še one iStats menu gor, ki sem pisl na iFixit, da tole pa nekaj smrdi in tam v iStats je pisal, da je health 60%, torej po pol leta, pa da je bila narejena januarja 2013.
+
+00:35:38.421 --> 00:35:49.294
+<v Nejc Žorga Dulmin>Tisti, tisto glede teh električnih specifikacij se je ful, je že bodo tako že ful manj, ne vem kolik 40% manj, kot bi mogel biti.
+
+00:35:49.294 --> 00:35:54.436
+<v Nejc Žorga Dulmin>V glavnem, iFixit se je izkazal za the best, poslali so mi...
+
+00:35:54.436 --> 00:36:10.619
+<v Nejc Žorga Dulmin>Baterijo novo takoj in sem dal noter in je bila narejena maja letos in 100% je Health in zadnji test je bil spanje po 25 urah je bilo 9% porabe, kar se mi zdi dost normalno, da ti stran držat.
+
+00:36:10.619 --> 00:36:12.727
+<v Nejc Žorga Dulmin>Tako da ej, zakon iFixit.
+
+00:36:12.727 --> 00:36:20.481
+<v Nejc Žorga Dulmin>Verjamo, da lahko dobiš baterijo cenej neki na ebayu, ampak ne bojo ti takole še ne poslali.
+
+00:36:20.481 --> 00:36:22.420
+<v Nejc Žorga Dulmin>dober servis cool, Kul.
+
+00:36:22.400 --> 00:36:25.440
+<v Mark Bizilj>Tudi šloh v falo, ampak možno si.
+
+00:36:26.420 --> 00:36:43.417
+<v Nejc Žorga Dulmin>ne bom to sem se vmes spomnil, ko si govoril o RAM-u in post na kak mi je prišel tam na na Macbooka ej Alja ja welcome back still here ja Super, že zaspala.
+
+00:36:43.417 --> 00:36:55.620
+<v Nejc Žorga Dulmin>Ja, no, ti si testirala cel kup zapesnic, teh wearable trackerev, se spomni, ne vem, kakšni so slovenski izrazi.
+
+00:36:55.620 --> 00:36:58.689
+<v Alja Isaković>Mislim, da si jih moramo zmisliti.
+
+00:36:58.689 --> 00:36:59.189
+<v Alja Isaković>A ne?
+
+00:36:58.840 --> 00:37:01.460
+<v Nejc Žorga Dulmin>A si že naletela na kakšnega?
+
+00:37:01.780 --> 00:37:04.219
+<v Alja Isaković>Ne vem če, pa ne upam si prevajati.
+
+00:37:04.219 --> 00:37:06.380
+<v Alja Isaković>Tako da bo malo napol po mojem.
+
+00:37:07.700 --> 00:37:15.860
+<v Nejc Žorga Dulmin>In kako je preden gremo na specifike, kako si spoh prišla do tega, je to hobi, da testiraš vse, kar pride ali?
+
+00:37:17.500 --> 00:37:42.160
+<v Alja Isaković>Moj izgovor je, da je to profesionalna deformacija, kar pač delam pri CubeSensors, hardware startupu, tako da me zelo zanima tale povezava med hardwarem in potem aplikacijo in kako v bistvu interpretirati podatke takšne in drugače, sploh take, ki se skozi zbirajo, tako da to je moj izgovor, nekako uraden.
+
+00:37:43.700 --> 00:37:48.160
+<v Nejc Žorga Dulmin>Je pa služba častila kaj še nakupali, to vse je Alja kupla?
+
+00:37:48.600 --> 00:37:53.642
+<v Alja Isaković>Kaj še nekaj, tudi ja, ampak večinoma so po moji.
+
+00:37:53.642 --> 00:37:56.420
+<v Alja Isaković>Tako začnejo se z enim, ne.
+
+00:37:57.260 --> 00:38:04.060
+<v Mark Bizilj>A boš zdaj tako na roki, tako šest naenkrat jih gor, pa vsi utripajo, pa delajo stvari.
+
+00:38:04.200 --> 00:38:18.980
+<v Alja Isaković>Ne, na zapestju imam samo dva, ponavadi, ker se na srečo lahko nosijo tudi drugje, kot zapesnica ali pa kot klipi, tako da na zapestju so ponavadi največ dva.
+
+00:38:19.300 --> 00:38:21.305
+<v Nejc Žorga Dulmin>A na enem zapestju, ne?
+
+00:38:21.305 --> 00:38:22.700
+<v Nejc Žorga Dulmin>Torej štiri pol.
+
+00:38:22.500 --> 00:38:23.640
+<v Alja Isaković>Tako je, ne, ne.
+
+00:38:27.480 --> 00:38:31.913
+<v Nejc Žorga Dulmin>Ja, no, lej, jaz sem imel, jaz sem imel Jawbone UP 2.
+
+00:38:31.913 --> 00:38:36.764
+<v Nejc Žorga Dulmin>Zdaj, prej sem rekel, da sem ga menjal pol, zato ker ta...
+
+00:38:36.764 --> 00:38:49.058
+<v Nejc Žorga Dulmin>Ta gibljivost, to, kar moraš malo raztegniti, da daš gor, je tako malo švoh in v bistvu sem videl, da sem jaz polomil tisto plastiko, kjer je gumb.
+
+00:38:49.058 --> 00:38:54.076
+<v Nejc Žorga Dulmin>To pomeni, da sem gumb čisto ločil od ostalega dela naprave.
+
+00:38:54.076 --> 00:39:06.789
+<v Nejc Žorga Dulmin>In mi je še delal, samo gumba nisem mogel pritiskati, kar je bilo zelo zoprno zutraj, kaj je zadeva vibrirala, da sem se zbudil, kaj nisem mogel gasiti.
+
+00:39:06.789 --> 00:39:13.062
+<v Nejc Žorga Dulmin>Je pa pač Bluetooth, pa to je pa še delal, da sem lahko na telefonu gledal.
+
+00:39:13.062 --> 00:39:17.578
+<v Nejc Žorga Dulmin>Ampak kaže, da na iOS beta 9 pa cel app sploh ne dela.
+
+00:39:17.578 --> 00:39:20.840
+<v Nejc Žorga Dulmin>In zato ta trenutek je zadeva na holdu.
+
+00:39:21.200 --> 00:39:32.720
+<v Alja Isaković>Ja, sicer te je priporočeno, da kontaktiraš suport, ker se je, ne boš verjel, ampak po mojem čisto ista zadeva zgodila kolegu.
+
+00:39:32.720 --> 00:39:35.829
+<v Alja Isaković>Tudi je nekako gumb odletel stran.
+
+00:39:35.829 --> 00:39:40.400
+<v Alja Isaković>Tako da zdaj mislim, da je celo zamenjava na poti.
+
+00:39:40.280 --> 00:39:43.600
+<v Nejc Žorga Dulmin>Ampak ta zadeva je že izven garancije.
+
+00:39:43.700 --> 00:39:44.849
+<v Alja Isaković>Ja, to pa zna.
+
+00:39:44.849 --> 00:39:50.511
+<v Alja Isaković>Ja pa Fitbit ima odličen suport, če smo že na temi tre krelb podpore.
+
+00:39:50.511 --> 00:39:59.620
+<v Alja Isaković>Jaz sem imela recimo tudi težave, naenkrat se mi je začela hitro prazen baterija in sred noči je dejansko umrl.
+
+00:39:59.620 --> 00:40:04.544
+<v Alja Isaković>In sem pisala na suport in kljub temu, da je bil že star že.
+
+00:40:04.544 --> 00:40:18.084
+<v Alja Isaković>Več kot leto so mi v bistvu brez težav poslali zamenjava in tudi v bistvu poznam že kar nekaj kolegov, ki so tudi dobili novega, pa tudi ne komplicirajo z garancijo.
+
+00:40:18.084 --> 00:40:22.680
+<v Alja Isaković>Tako da to je definitivno zelo pozitivna točka Fitbit-a.
+
+00:40:22.330 --> 00:40:23.770
+<v Nejc Žorga Dulmin>Aha, the best, ja.
+
+00:40:23.700 --> 00:40:41.380
+<v Alja Isaković>Ja, tako da vsem priporočam, ker v bistvu te trekeri so malo občutljive, nekaj jih imamo v bistvu večinoma cel dan gor, tako da se obrablejo in so občutljivi, no, tako da kar pisati na podporo.
+
+00:40:41.700 --> 00:40:56.291
+<v Nejc Žorga Dulmin>Torej ti si imela, saj tako glede na super zapiske, ki si jih ti dala noter, tako da tokat imamo najlepše zapiske, ki jih je večinoma naredil gost.
+
+00:40:56.291 --> 00:40:57.979
+<v Nejc Žorga Dulmin>Oziroma gost, ja.
+
+00:40:57.979 --> 00:41:05.026
+<v Nejc Žorga Dulmin>Torej ti si imela Fitbit One, Jawbone Up, Misfit Shine, Bellabeat Leaf.
+
+00:41:05.026 --> 00:41:05.820
+<v Nejc Žorga Dulmin>Tako je.
+
+00:41:09.200 --> 00:41:10.824
+<v Alja Isaković>To je pa nekaj tozga.
+
+00:41:10.824 --> 00:41:16.083
+<v Alja Isaković>Mislim, trenutno aktivno uporabljam te štirke, ki si jih naštel, ne?
+
+00:41:16.083 --> 00:41:21.343
+<v Alja Isaković>Se pravi One, Jawbone UP, Misfit Shine pa najnovejši Bellabeat Leaf.
+
+00:41:21.343 --> 00:41:23.972
+<v Alja Isaković>Sem pa v bistvu malo menjala še...
+
+00:41:23.972 --> 00:41:26.370
+<v Alja Isaković>Kaj še ne druge dodatne stvari?
+
+00:41:26.370 --> 00:41:42.147
+<v Alja Isaković>Jaz se recimo s tekom ukvarjam, tako da imam tudi Moov, ki nekako spremlja formo, pri teku pa frekvenco, tako da ti med tekom daje nasvete, kako se bolj držati, pa če mora zmanjšati dolžino koraka recimo.
+
+00:41:42.147 --> 00:41:50.732
+<v Alja Isaković>Pa za merilec srčnega utripa imam recimo od Wahooja, Tickr X, ki je tudi dela, ki se je na biciklu, tudi noter.
+
+00:41:50.732 --> 00:41:51.892
+<v Alja Isaković>Zanimiva stvar.
+
+00:41:51.892 --> 00:42:12.310
+<v Alja Isaković>V mednasem tudi imam pametno tehtnico od Withingsa, ki se na Wi-Fi priključi in v bistvu mi je zelo všeč, ker se poveže na IFTTT in potem lahko podatke o teži nekako zberem tudi v drugih aplikacijah, se pravi v aplikacijah od Fitbit-a, od Jawbone-a in tako naprej.
+
+00:42:12.310 --> 00:42:14.940
+<v Alja Isaković>Tako da se vse zelo lepo povezuje.
+
+00:42:40.590 --> 00:42:41.630
+<v Nejc Žorga Dulmin>Tako je.
+
+00:42:40.700 --> 00:42:45.322
+<v Alja Isaković>Ni problem, samo aplikacija je pa dost neuporabna.
+
+00:42:45.322 --> 00:42:53.272
+<v Alja Isaković>V bistvu so zelo preprosti grafi, neke inteligence, tako da ne vem, kako dobro deluje.
+
+00:42:53.272 --> 00:43:02.701
+<v Alja Isaković>Meni se IFTTT recimo zelo dobro obnese, zato da se podatki iz Withings tehnice prenašajo v Fitbit app.
+
+00:43:02.701 --> 00:43:04.180
+<v Alja Isaković>To deluje super.
+
+00:43:04.200 --> 00:43:22.275
+<v Mark Bizilj>Ok, to mene, jaz sem tudi Withings s tehtnico in nisem zato vedel, da se da z IFTTT-jem integrirati, ker jaz sem Withings z aplikacijo na telefonu in potem Withings z aplikacijo, da podatke notri v Health App in potem si druge appi jemljejo iz Health Appa.
+
+00:43:22.275 --> 00:43:24.040
+<v Mark Bizilj>Tako to zame funkcionira?
+
+00:43:24.900 --> 00:43:26.480
+<v Alja Isaković>Ja, jaz sem mislil, da to začnejo.
+
+00:43:26.700 --> 00:43:30.023
+<v Mark Bizilj>Kaj bi sploh narediš z IFTTT in Withingsom?
+
+00:43:30.023 --> 00:43:31.800
+<v Mark Bizilj>Sej moram sam pogledat.
+
+00:43:31.800 --> 00:43:48.566
+<v Alja Isaković>V bistvu vsi ti večji provideri, Fitbit, Jawbone, Misfit, so povezani na IFTTT, tako da se tam samo naklikaš recept, hočem, da se mi teža prenaša v tole aplikacijo in to se dost dobro laufa.
+
+00:43:48.566 --> 00:44:02.420
+<v Alja Isaković>Ker je v bistvu to se je vse začelo prav še preden je prišel ven HealthKit, tako da večina aplikacij takrat če tega ni podpirala, ampak IFTTT to super počne.
+
+00:44:02.420 --> 00:44:05.678
+<v Mark Bizilj>Ja, nikoli nisem pomislil na IFTTT, da lahko tako je.
+
+00:44:05.678 --> 00:44:12.626
+<v Mark Bizilj>Ko jaz sem zmeram, ne vem, če bi jaz pomislil, bi pomislil, da mora potem to pisati v nek Dropbox file ali nekje.
+
+00:44:12.626 --> 00:44:15.761
+<v Mark Bizilj>Ampak v vsakič, ko ne, ha, nisem vedel, da to dela.
+
+00:44:15.761 --> 00:44:16.261
+<v Mark Bizilj>Ja, ok.
+
+00:44:16.192 --> 00:44:16.868
+<v Mark Bizilj>Ja, seveda.
+
+00:44:16.868 --> 00:44:17.790
+<v Mark Bizilj>Moram pogledat.
+
+00:44:17.700 --> 00:44:24.869
+<v Alja Isaković>Ja, lahko si, ne vem, lučko posveteš, če imaš od recimo tisto Philips Hue.
+
+00:44:24.869 --> 00:44:25.547
+<v Alja Isaković>Ja, ja.
+
+00:44:25.547 --> 00:44:28.260
+<v Alja Isaković>Ja, ja, mislim, vse tako je.
+
+00:44:27.700 --> 00:44:51.800
+<v Mark Bizilj>Za take stvari, ja, nisem vedel, da lahko pač, da lahko ga uporabljaš kot sync servis, ne samo zato, da neke notificatione okol pošiljaš, ne, kot sem zdaj mislil, ampak, da ga lahko uporabljaš kot sync servis za neke take bolj napredne podatke, kot je recimo, ne vem, srčni trip ali pa kaj tazga, ne.
+
+00:44:51.700 --> 00:44:52.530
+<v Alja Isaković>Ja, lahko.
+
+00:44:52.530 --> 00:45:00.825
+<v Alja Isaković>Ker v bistvu vsi ti provajderi nekako na dolgi rok tekmujejo o tem, kdo bo največ naredil s podatki.
+
+00:45:00.825 --> 00:45:05.803
+<v Alja Isaković>Tako da dejansko je njim dost vseeno iz kje podatki pridajo.
+
+00:45:05.803 --> 00:45:11.527
+<v Alja Isaković>Idealno je seveda, če kupiš tudi njihovo hardware, verjetno, ampak...
+
+00:45:11.527 --> 00:45:24.136
+<v Alja Isaković>Dočinova pa hoče, da čim več časa preživiš v njihovi aplikaciji, nekateri, recimo, Fitbit ima tudi premium servise, za katere zaračunava in tako naprej.
+
+00:45:24.136 --> 00:45:29.860
+<v Alja Isaković>Tako da, ja, stališča teh podjetij je čisto vseeno, odkje so podatke.
+
+00:45:30.200 --> 00:45:32.929
+<v Nejc Žorga Dulmin>Torej, kako gremo mi zdaj tole?
+
+00:45:32.929 --> 00:45:36.275
+<v Nejc Žorga Dulmin>Vsakega posebej, pa malo poveš o njem?
+
+00:45:36.275 --> 00:45:36.803
+<v Nejc Žorga Dulmin>Lahko.
+
+00:45:36.803 --> 00:45:40.589
+<v Nejc Žorga Dulmin>Po mojem, na ta način, vsaj malo strukture.
+
+00:45:40.589 --> 00:45:45.960
+<v Nejc Žorga Dulmin>Pa gremo potem lahko dol na tiste dodatke, ki si še napisala.
+
+00:45:45.900 --> 00:45:49.140
+<v Alja Isaković>Ja, se ni veliko, lahko sem počinoma to.
+
+00:45:49.320 --> 00:45:50.440
+<v Nejc Žorga Dulmin>Fitbit One.
+
+00:45:51.200 --> 00:46:04.135
+<v Alja Isaković>Ja, Fitbit je v bistvu zanimiv, verjetno je tudi najbolj poznan, tudi največ prijateljev imam v Fitbitu, tako da največkrat gledam lestvico v Fitbit aplikaciji.
+
+00:46:04.135 --> 00:46:08.420
+<v Alja Isaković>One je bil moj prvi treker, ker mi je všeč, ker je...
+
+00:46:08.420 --> 00:46:21.194
+<v Alja Isaković>v bistvu kot klip naren, tako da ni tako očiten, kot so zdaj te zapestnice zelo popularne, ampak se ga lahko zataknem za žep hlač recimo in nekako ni na poti.
+
+00:46:21.194 --> 00:46:25.075
+<v Alja Isaković>Je pa slaba stran, da se potem zelo rad zgublja.
+
+00:46:25.075 --> 00:46:27.258
+<v Alja Isaković>Tudi meni se je že zgodilo.
+
+00:46:27.258 --> 00:46:35.181
+<v Alja Isaković>Ponuje pa Fitbit zadnje čase tudi precejšnjo izbiro zapesnic, pa tudi zelo napredne športno urama.
+
+00:46:35.181 --> 00:46:46.014
+<v Alja Isaković>Je pa v bistvu moja skušnja s Fitbitom je taka, da podpora je recimo odlično, kar se pa tega trekinga tiče, je čist spodobna napravca.
+
+00:46:46.014 --> 00:46:46.903
+<v Alja Isaković>Po mojem...
+
+00:46:46.903 --> 00:46:54.341
+<v Alja Isaković>Čisto natančno meri, ampak ne ponujejo pa zares veliko, kar se tiče interpretacije podatkov.
+
+00:46:54.341 --> 00:47:02.507
+<v Alja Isaković>Tako da zelo dober je za merjenje stvari, merim recimo tudi tako nadstropja, prehodim in take stvari.
+
+00:47:02.507 --> 00:47:12.693
+<v Alja Isaković>Nove imajo tudi verzijo recimo za merjenje srčnega utripa, ampak zaenkrat pa vsaj po mojem mnenju še premalo delajo s podatki.
+
+00:47:12.693 --> 00:47:15.200
+<v Alja Isaković>Tako da vsaj z mojega vidika...
+
+00:47:15.200 --> 00:47:39.049
+<v Alja Isaković>Stališče aplikacije mi je veliko bolj všeč Jawbone UP, trenutno porabljam UP24, ki je v bistvu prejšnja verzija in je v bistvu Jawbone, se mi zdi, da so največ naredili na področju tega, da nekako interpretirajo podatke in ti dajo, skozi poskušajo dajati nekaj nasvete, kaj lahko boljše narediš.
+
+00:47:39.049 --> 00:47:40.505
+<v Alja Isaković>Da recimo, ne vem.
+
+00:47:40.505 --> 00:47:44.304
+<v Alja Isaković>Tudi z take splošne nasvete z področja zdravja.
+
+00:47:44.304 --> 00:47:52.470
+<v Alja Isaković>Tako da mi je vedno zanimivo malo aplikacijo odpreti pa malo pogledati, kaj mi je aplikacija svetuje.
+
+00:47:53.250 --> 00:47:59.707
+<v Alja Isaković>Hkrati mi je zelo šeč funkcija, ki je ima Jawbone UP, ki se reče Smart Nap.
+
+00:47:59.707 --> 00:48:03.064
+<v Alja Isaković>Se pravi, če hočeš popovdne, se malo...
+
+00:48:03.064 --> 00:48:17.527
+<v Alja Isaković>B3 je napolnit s kratkim spancem, te v bistvu počaka, da zaspiš in te po približno 25 minutah, ko se začneš že malo premikati, te zbudi, tako da prepreči tiste dolge...
+
+00:48:17.527 --> 00:48:21.659
+<v Alja Isaković>Urne spance in je v bistvu dejansko zelo pomaga.
+
+00:48:21.659 --> 00:48:28.632
+<v Alja Isaković>Če imam tak naporen dan, pa moram za hitro spati, se vedno na Jawbone UP zanesem.
+
+00:48:28.632 --> 00:48:37.930
+<v Alja Isaković>To je v bistvu tudi funkcija, ki je, ko govorimo o trekerji z drugimi, ko to omenim, so vsi čisto navdušeni.
+
+00:48:39.020 --> 00:48:47.461
+<v Nejc Žorga Dulmin>Meni je bilo zakon pri Jawbonu na bujenje zutraj, kaj tudi tisto okno, kaj te zbudi v nekem lahkem spancu.
+
+00:48:47.461 --> 00:48:50.169
+<v Nejc Žorga Dulmin>Meni se zdi, da je vedno zadevalo.
+
+00:48:50.169 --> 00:48:52.160
+<v Nejc Žorga Dulmin>Prav dobro sem se zbudil.
+
+00:48:52.160 --> 00:48:52.842
+<v Alja Isaković>Ja, res je.
+
+00:48:52.842 --> 00:49:00.400
+<v Alja Isaković>Čeprav jaz sem zdaj v bistvu že malo lena glede tega ratala in potem ga ignoriram, pa čakam, da na druga alarm od Fitbita.
+
+00:49:02.140 --> 00:49:04.240
+<v Nejc Žorga Dulmin>Zakon, daj za pesence in za beka.
+
+00:49:05.440 --> 00:49:20.180
+<v Alja Isaković>Ne, vsej vem, da bi bilo zame veliko boljše, če bi se zbudila takrat, ko mi Jawbone UP reče, ne, ker se že malo premikam, tako da potem, vsej vem, malo sem se razvadila in potem nazaj zaspim in potem sem se spet zalima, nekaj me Fitbit zbudi.
+
+00:49:21.000 --> 00:49:24.020
+<v Nejc Žorga Dulmin>Fitbit pa nima tega, mogoče novejše več.
+
+00:49:23.700 --> 00:49:26.369
+<v Alja Isaković>Novejše verzije mislim, da imajo, ja.
+
+00:49:26.369 --> 00:49:44.400
+<v Alja Isaković>Tako da tale moj One nima še tega, ima fiksne alarme in ima pa malo močnejši alarm, tako vibro, tako da zdaj sem se nekako navadila, da ima Jawbone app tisto malo diskreten alarm, ki so malo zbudim rečem, aha, okej, pa me pol Fitbit malo bolj strese.
+
+00:49:49.540 --> 00:49:54.040
+<v Nejc Žorga Dulmin>Misfit Shine, tega sem pa jaz tudi gledal, ker me je bilo zanimivo zaradi baterije.
+
+00:49:53.720 --> 00:50:11.085
+<v Alja Isaković>Misfit Shine je zelo zanimiv, ker je v bistvu tak mali gumbek, ker je ni dost večje od te gumbnih baterij, zato je tudi baterija bistveno dlje traja, recimo pri Fitbit One mi traja dober teden, Jawbone UP.
+
+00:50:11.085 --> 00:50:13.287
+<v Alja Isaković>Tam recimo do dveh tednov.
+
+00:50:13.287 --> 00:50:19.132
+<v Alja Isaković>Misfit Shine ima recimo dobo tam štir meseca, tako da je kar razlika.
+
+00:50:19.132 --> 00:50:22.520
+<v Alja Isaković>Nima recimo vibracije, nima tih alarmov.
+
+00:50:22.520 --> 00:50:23.537
+<v Alja Isaković>To je škoda.
+
+00:50:23.537 --> 00:50:50.220
+<v Alja Isaković>To je škoda, ampak je pa meni super, ker je izredno majhen, tudi veliko bolj fleksibilen glede nošenja, tako da lahko ga imaš na zapestju, kot ogrlico, jaz imam recimo eno tako malo bolj fancy ogrlico, na katero vedno dobim zelo veliko vprašanj, kaj je to in potem, ko razložim, da je to treker, so vsi presenečeni.
+
+00:50:50.220 --> 00:50:52.592
+<v Alja Isaković>Tako da to je tudi zanimivo.
+
+00:50:52.592 --> 00:51:00.046
+<v Alja Isaković>Mi je pa zelo všeč, da tudi je popolnoma vodoodporen, tako da greš lahko plavati z njim.
+
+00:51:00.046 --> 00:51:01.147
+<v Alja Isaković>To je nekako.
+
+00:51:01.147 --> 00:51:08.940
+<v Alja Isaković>Zdaj poletje, sem šela po morje, z Misfit Shine, me z ostalimi ostale sem pustila na kopnem.
+
+00:51:10.090 --> 00:51:13.130
+<v Nejc Žorga Dulmin>In zamenati, koliko težko je baterijo zamenati?
+
+00:51:13.200 --> 00:51:19.361
+<v Alja Isaković>Pride zraven tako orodje kot pri iPhoneu, ki se odpira za simko.
+
+00:51:19.361 --> 00:51:26.389
+<v Alja Isaković>Je tukaj tako mali tool, ki ga daš v bistvu narazen in zamenjaš baterijo.
+
+00:51:26.389 --> 00:51:30.336
+<v Alja Isaković>Malo časa traja, ni pa zelo komplicirano.
+
+00:51:30.336 --> 00:51:35.534
+<v Alja Isaković>Bolj je problem to, da moraš nabaviti gumbno baterijo.
+
+00:51:35.534 --> 00:51:39.000
+<v Alja Isaković>Zdaj imam sicer na rezervi, ampak...
+
+00:51:38.960 --> 00:51:41.000
+<v Nejc Žorga Dulmin>Kaj, ki jo moraš nabaviti?
+
+00:51:40.700 --> 00:51:41.989
+<v Alja Isaković>Gumbno baterijo, ne?
+
+00:51:41.989 --> 00:51:43.084
+<v Alja Isaković>Kaj je ponovajce?
+
+00:51:43.084 --> 00:51:44.244
+<v Alja Isaković>A, gumbno, gumbno.
+
+00:51:44.244 --> 00:51:46.307
+<v Alja Isaković>Ja, nisem jih imela le doma, ne?
+
+00:51:46.307 --> 00:51:47.080
+<v Alja Isaković>Za razlikov.
+
+00:51:47.020 --> 00:51:48.125
+<v Nejc Žorga Dulmin>Ej, namig dneva.
+
+00:51:48.125 --> 00:51:51.853
+<v Nejc Žorga Dulmin>Jaz sem na DealExtremu enkrat jih kupil, tako enih 30.
+
+00:51:51.853 --> 00:51:55.030
+<v Nejc Žorga Dulmin>In jih imam že leta in je bil poceni ko svina.
+
+00:51:55.030 --> 00:52:02.003
+<v Nejc Žorga Dulmin>Je pa res, da so trenutki, ki tudi ne dela za avto, odklepanje recimo ni prijeli, očitno premal moči.
+
+00:52:02.003 --> 00:52:04.420
+<v Nejc Žorga Dulmin>Mogoče pa za treker je čisto dosta.
+
+00:52:04.200 --> 00:52:10.400
+<v Alja Isaković>Ja, malo so razlike, ene so malo debelejše, ene tanjše, tako da treba gledati na te oznake.
+
+00:52:10.540 --> 00:52:13.300
+<v Nejc Žorga Dulmin>Ja, pa ene so kitajske, ene so pa malo manj kitajske.
+
+00:52:12.700 --> 00:52:16.828
+<v Alja Isaković>Ja, vse so tudi med baterijami, kar nekaj, ne?
+
+00:52:16.828 --> 00:52:19.341
+<v Alja Isaković>Med vsemi, tudi s tebečjimi.
+
+00:52:19.341 --> 00:52:34.507
+<v Alja Isaković>Tako da mi je pa Misfit Shine nekako glede ocenjevanja aktivnosti najbolj všeč, ker ostali se večinoma osredotočijo na korake, pri Misfit Shine pa dobiš nekako nek skor.
+
+00:52:34.507 --> 00:52:35.494
+<v Alja Isaković>Za cel dan.
+
+00:52:35.494 --> 00:52:43.660
+<v Alja Isaković>Tako da, mislim, več točk dobiš, recimo, če greš tekat, kaj pa če malo hodeš po stanovanju.
+
+00:52:44.310 --> 00:52:52.630
+<v Nejc Žorga Dulmin>Torej, se pravi, da Misfit Shine ima tele, ne ima, sem ne vem, če si rekla, tele ledice, ki ti kaže, koliko verjetno procentov si naredil svojega cilja.
+
+00:52:52.200 --> 00:52:56.142
+<v Alja Isaković>Ja, v bistvu mislim, da je Shine zelo zanimljiv.
+
+00:52:56.142 --> 00:53:03.288
+<v Alja Isaković>S stališča izdelave je najbolj fascinantne, ker je Shine v bistvu verzija iz aluminija.
+
+00:53:03.288 --> 00:53:10.434
+<v Alja Isaković>Imajo tudi bolj poceni verzijo Flash, ki je plastičen, da se ga upravlja tudi kot gumb.
+
+00:53:10.434 --> 00:53:20.044
+<v Alja Isaković>Ampak pri tem aluminiju so zelo zvito naredili, podobno kot pri Applevih napravah, veš ko ledica utripa iz aluminija.
+
+00:53:20.044 --> 00:53:21.440
+<v Alja Isaković>Majhne, v bistvu.
+
+00:53:21.430 --> 00:53:22.795
+<v Nejc Žorga Dulmin>Ki so drobne, drobne lukence.
+
+00:53:22.795 --> 00:53:23.295
+<v Nejc Žorga Dulmin>Tako.
+
+00:53:22.850 --> 00:53:32.085
+<v Alja Isaković>In isto je tukaj, tako da v bistvu je okol krogec z ledicami, ki ti lahko pokaže aktivnost, pa tudi ura.
+
+00:53:32.085 --> 00:53:35.105
+<v Alja Isaković>Sicer tako, na pet minut natančno.
+
+00:53:35.105 --> 00:53:37.147
+<v Alja Isaković>Malo se moraš navaditi.
+
+00:53:37.147 --> 00:54:03.610
+<v Alja Isaković>Recimo zunaj na soncu se ne vidi najboljše, ampak mi je pa z tega stališča tako zanimivo, ker recimo Jawbone UP sploh nima zaslone, tako da moraš v bistvu v aplikacijo pogledati stanje, feedback, nekateri imajo, nekateri nimajo, ampak je pa ta misfit, ima nekako najbolj zanimivo prikazovanje tega.
+
+00:54:03.700 --> 00:54:11.264
+<v Nejc Žorga Dulmin>Mest par teli slikc vrgo kar v zapiske, tako da lahko že poslušalci spod pogledajo tole.
+
+00:54:11.264 --> 00:54:14.358
+<v Nejc Žorga Dulmin>Ja, mislite, ima res všeč mi dizajn.
+
+00:54:14.358 --> 00:54:14.858
+<v Nejc Žorga Dulmin>Ja.
+
+00:54:14.616 --> 00:54:19.000
+<v Nejc Žorga Dulmin>In ene deset dni nazaj si pa dobila Bellabeat Leaf.
+
+00:54:19.000 --> 00:54:19.500
+<v Nejc Žorga Dulmin>Tako.
+
+00:54:19.429 --> 00:54:22.180
+<v Nejc Žorga Dulmin>Ki je en zelo simpatičen treker.
+
+00:54:23.200 --> 00:54:27.922
+<v Alja Isaković>Na pol slovenskega startupa, kot se temu ponavadi reči.
+
+00:54:27.922 --> 00:54:32.817
+<v Alja Isaković>Bellabeat Leaf in zanimiv zaradi tega, ker se dejansko...
+
+00:54:32.817 --> 00:55:01.323
+<v Alja Isaković>Primarno se osredotočijo na ženske, tako da ne samo z dizajnom produkta, ki je, mislim, dejansko je, kot imena kazuje, ne, tak listek, izdelanje iz lesa, kar je tudi dokaj nenavadno, ampak tudi recimo v aplikaciji imam možnost, da upisujem svoj menstrualni cikl in podobne zadeve, kar je v bistvu nobena druga aplikacija ne podpira.
+
+00:55:01.323 --> 00:55:05.788
+<v Alja Isaković>In tudi Apple v HealthKit še ne podpira, šele v iOS.
+
+00:55:05.788 --> 00:55:07.076
+<v Alja Isaković>Še ne, zelo ne.
+
+00:55:07.076 --> 00:55:08.106
+<v Alja Isaković>Ja, tako je.
+
+00:55:08.106 --> 00:55:11.197
+<v Alja Isaković>V novem iOS-u bo je to končno dodal.
+
+00:55:11.197 --> 00:55:14.718
+<v Alja Isaković>Tako da, s tega stališča je še zanimljiv.
+
+00:55:14.718 --> 00:55:35.840
+<v Alja Isaković>Ma ga sicer še testiram, bili so že prvi updateji aplikacije, ampak zaenkrat skor uredu deluje, glede na to, da je čisto nov trekar, sem precej zadovoljna, pa v bistvu razlikuje se tudi zaradi tega, ker ponuja dihalne vaje, tako da za sproščanje.
+
+00:55:37.350 --> 00:55:39.354
+<v Nejc Žorga Dulmin>Torej v appu ali da sam trekar?
+
+00:55:39.354 --> 00:55:39.871
+<v Nejc Žorga Dulmin>Tako je.
+
+00:55:39.871 --> 00:55:44.330
+<v Nejc Žorga Dulmin>Ne vem, če imaš ti to za bluzo zatakniti, kaj je to spremlja dihanje?
+
+00:55:44.200 --> 00:55:54.360
+<v Alja Isaković>Ne, v bistvu v appu, tako da si ga mora zatakniti za pas in potem imaš take sproščujoče, vaje, malo meditacija, kar se mi zdi kar zanimivo.
+
+00:55:55.940 --> 00:55:58.968
+<v Nejc Žorga Dulmin>Koga si pa ubila, da si dobila tole?
+
+00:55:58.968 --> 00:56:02.500
+<v Nejc Žorga Dulmin>Ker tlele piše Join the waitlist na pejžu.
+
+00:56:03.060 --> 00:56:04.800
+<v Alja Isaković>Prijavila sem se dost hiter.
+
+00:56:06.000 --> 00:56:10.380
+<v Nejc Žorga Dulmin>A, torej, ok, to pa ni nek early, ne vem.
+
+00:56:10.200 --> 00:56:14.320
+<v Alja Isaković>Niso veze in poznanstva, čisto regularna pot.
+
+00:56:15.800 --> 00:56:19.700
+<v Nejc Žorga Dulmin>In je tako waitlista, kaj še kar, da tole ni v proizvodni?
+
+00:56:19.700 --> 00:56:29.204
+<v Alja Isaković>Ja, v bistvu so šele, mislim, da prejšnji mesec začeli pošiljati, tako da zdaj nekaj časa traja, da bojo se razposlali.
+
+00:56:29.204 --> 00:56:31.600
+<v Alja Isaković>Tako da ja, čisto nova zadeva.
+
+00:56:31.700 --> 00:56:43.980
+<v Nejc Žorga Dulmin>In kaj primerjaš te podatke, ki pridajo ven med, mislim, kaj je kaj še hudo odstopanje ali po preču se ujemajo koraki in ta aktivnost?
+
+00:56:44.200 --> 00:56:46.414
+<v Alja Isaković>Ja, primerjam podatke.
+
+00:56:46.414 --> 00:56:53.357
+<v Alja Isaković>Recimo, ravno preden smo začeli snemat, sem malo pogledal aplikacije.
+
+00:56:53.357 --> 00:57:04.224
+<v Alja Isaković>Največ korakov mi je danes naštel Jawbone UP, 9900, sledi Fitbit z 9300, Misfit Shine z 8600 in Leaf z 8300.
+
+00:57:04.224 --> 00:57:06.840
+<v Alja Isaković>Tako da, recimo 1000 do...
+
+00:57:06.840 --> 00:57:08.320
+<v Nejc Žorga Dulmin>Leaf hoče, da se najbolj potrudiš.
+
+00:57:08.200 --> 00:57:18.160
+<v Alja Isaković>Ja, je v bistvu pa iPhone 5S, pa 6, imate tudi oba dva tale motion coprocesor in kako se to prevaja.
+
+00:57:18.700 --> 00:57:20.560
+<v Nejc Žorga Dulmin>Tako, kaj si rekla, točno tako je.
+
+00:57:20.320 --> 00:57:34.360
+<v Alja Isaković>Ja, in recimo danes jih je iPhone štel 7000 korakov, ker ga v bistvu nimam skozi sabo, tako da je vsekakor neka prednost to, da je treker skozi na tebi.
+
+00:57:34.700 --> 00:57:44.294
+<v Nejc Žorga Dulmin>Ja, to sem jaz videl pri Applu, da pa ta feedback z vibracijami, če si pol ure pri miru, da ti pove.
+
+00:57:44.294 --> 00:57:45.925
+<v Nejc Žorga Dulmin>Res skozi je gor.
+
+00:57:45.925 --> 00:57:54.560
+<v Nejc Žorga Dulmin>Ko procesor je zelo, če nimaš način, tisto super, ampak so prednosti, če je skozi na tebi.
+
+00:57:54.700 --> 00:58:01.398
+<v Alja Isaković>Ja, mislim, čas je tudi, ne vem, grem na sprehod, pa pozabim iPhone doma recimo.
+
+00:58:01.398 --> 00:58:03.072
+<v Alja Isaković>Ja, pa maš jo vedno.
+
+00:58:03.072 --> 00:58:06.672
+<v Alja Isaković>Ja, oziroma ali pa ga moram seveda čaržati.
+
+00:58:06.672 --> 00:58:09.603
+<v Alja Isaković>Zadnje čase je pogosto na čaržanje.
+
+00:58:09.603 --> 00:58:13.621
+<v Alja Isaković>Recimo, če pa zapesnica je, jaz imam špejte gor.
+
+00:58:13.621 --> 00:58:15.966
+<v Alja Isaković>V bistvu si sploh ne snemeš.
+
+00:58:15.966 --> 00:58:26.515
+<v Alja Isaković>Sploh pri takem trekerju, kater recimo Misfit Shine ali pa Bellabeat Leaf, ki traja baterija po par mesecev, to čisto pozabiš.
+
+00:58:26.515 --> 00:58:29.110
+<v Alja Isaković>Tako da to definitivno dejstvo.
+
+00:58:29.110 --> 00:58:31.870
+<v Nejc Žorga Dulmin>Torej, tale Leaf ima tudi kaj gumbno?
+
+00:58:32.170 --> 00:58:32.796
+<v Alja Isaković>Tako je.
+
+00:58:32.796 --> 00:58:38.975
+<v Alja Isaković>Nisem ga še odpirala, menda dobim tudi tool za odpiranje, ker ima vzade šravke.
+
+00:58:38.975 --> 00:58:40.930
+<v Alja Isaković>Tako da to bo še zabavno.
+
+00:58:43.060 --> 00:58:48.701
+<v Mark Bizilj>Eno vprašanje, a so zdaj, ki zdaj že par let imamo te zapestnice, ne?
+
+00:58:48.701 --> 00:58:55.486
+<v Mark Bizilj>A so kaj popravili to, da ne vem, če si greš z obeljmi zapesnico gor in imaš pol...
+
+00:58:55.486 --> 00:59:16.577
+<v Mark Bizilj>ali pa ne vem, šesto korakov, ali še to ne verjetno, ampak nekaj sto korakov več, ali to kaj boljš, ali mislim, tukaj vidim, kako bi bile zapestnice, ki so, ne vem, kaj daš, mislim, te, ki jih lahko pripneš nekam drugom na telo uporabni, ne, ali pa kot je...
+
+00:59:16.577 --> 00:59:20.174
+<v Mark Bizilj>V prejšnjih, jaz jaz ne mogu spomniti imena.
+
+00:59:20.174 --> 00:59:21.563
+<v Mark Bizilj>Kaj je res stvar?
+
+00:59:21.563 --> 00:59:27.368
+<v Mark Bizilj>Ko smo v prejšnjih govorili o Apple Watchu, pa je rekel, Matejc pomagi.
+
+00:59:27.368 --> 00:59:27.940
+<v Mark Bizilj>Matejš?
+
+00:59:27.940 --> 00:59:30.965
+<v Mark Bizilj>Matejš, ja, ok, hodno se reči Matjaž.
+
+00:59:30.965 --> 00:59:33.090
+<v Mark Bizilj>To bo naj zven zbriso, ne?
+
+00:59:33.090 --> 00:59:34.071
+<v Mark Bizilj>Ja, je tveč.
+
+00:59:34.071 --> 00:59:37.259
+<v Mark Bizilj>Pa v prejšnjih smo govorili z Matjažom.
+
+00:59:37.259 --> 00:59:37.913
+<v Mark Bizilj>Matevžo.
+
+00:59:37.913 --> 00:59:38.567
+<v Mark Bizilj>Matevžo.
+
+00:59:38.567 --> 00:59:39.067
+<v Mark Bizilj>Kaj?
+
+00:59:38.894 --> 00:59:41.755
+<v Mark Bizilj>Poprejšnjič smo govorili z Matevžo.
+
+00:59:41.755 --> 00:59:43.881
+<v Mark Bizilj>Ja, ok, zdaj bi bilo prav.
+
+00:59:43.881 --> 00:59:45.352
+<v Mark Bizilj>Ok, tri, dva, ena.
+
+00:59:45.352 --> 00:59:56.470
+<v Mark Bizilj>Poprejšnjič, ko smo govorili z Matevžom o Apple Watchu, je rekel, da če se pele z avtom, ma kdaj tako par tisoč korakov več zaradi tega.
+
+00:59:56.230 --> 00:59:59.390
+<v Nejc Žorga Dulmin>Ja, zaradi ravnih slovenskih cest.
+
+00:59:59.700 --> 01:00:09.400
+<v Mark Bizilj>Ja, a si upazila kaj tazga, no, oziroma, a kaj misliš, da so to že, da so, prav če zdaj kaj par generacij teh zapesnice so to malo popravili?
+
+01:00:10.760 --> 01:00:29.017
+<v Alja Isaković>Ja, vsekakor, mislim, probaj recimo pri Fitbitu nastaviš, sploh če so zapesnice, a ga noseš na dominantni roke ali ne, tako da če označiš, da je dominantna roka malo bolj kompenziran, pa malo manj korakov našteje, tako da recimo...
+
+01:00:29.017 --> 01:00:37.632
+<v Alja Isaković>Ponavad zjutraj se zbudim na fitbitu s kakšnimi stotimi koraki, recimo ponavad ne, kaj hodim v spanju očitno.
+
+01:00:37.632 --> 01:00:44.033
+<v Alja Isaković>Če recimo se dovozim z avtobusem, mogoče kakšen korak, ampak ni pa tako hudo, no.
+
+01:00:44.033 --> 01:00:45.456
+<v Alja Isaković>Vse nisem opazila.
+
+01:00:45.456 --> 01:00:51.621
+<v Alja Isaković>Je pa definitivno razlika med tistimi, ki jih nosim na zapestju ali po telesu.
+
+01:00:51.621 --> 01:00:58.734
+<v Alja Isaković>Ponavadi je, v bistvu Jawbone UP mi ponavadi največ našteje, ki ga imam vedno na zapestju.
+
+01:00:58.734 --> 01:01:02.132
+<v Alja Isaković>Ampak niso take razlike, kot bi pričakoval.
+
+01:01:02.132 --> 01:01:07.823
+<v Alja Isaković>Tisoč, maksimalno dva tisoč korakov več, recimo, če ga imaš na zapestju.
+
+01:01:07.823 --> 01:01:12.960
+<v Alja Isaković>Jaz drugače veliko maham z rokami, tako da se mi zdi to čisto ok.
+
+01:01:13.210 --> 01:01:13.710
+<v Mark Bizilj>…
+
+01:01:13.274 --> 01:01:18.490
+<v Mark Bizilj>mislim, tisoč korakov, ali pa spomni dva tisoč korakov, je že kar veliko korakov.
+
+01:01:18.370 --> 01:01:20.950
+<v Alja Isaković>Ja, ampak pri dvajset tisoč, če veš.
+
+01:01:21.810 --> 01:01:27.541
+<v Mark Bizilj>Mislim, če jih narediš dvajset tisoč na dan, potem čestitke in tako naprej.
+
+01:01:27.541 --> 01:01:28.041
+<v Mark Bizilj>Ja.
+
+01:01:30.700 --> 01:01:44.075
+<v Nejc Žorga Dulmin>Mar, glede tiste vožne, ne, kaj je Matevž še rekel, lahko tudi jaz potvrdim, da Jawbone UP24, je men med vožno težil, da sem pri miru, ne, torej, da naj vstanem.
+
+01:01:44.075 --> 01:01:49.391
+<v Nejc Žorga Dulmin>Tako da, v bistvu, takrat sem vedno vedel, aha, že par ur vozim.
+
+01:01:49.391 --> 01:01:56.120
+<v Nejc Žorga Dulmin>In ni, mislim, da ga ni nikoli zmedl, da pač, da bi mislil, da hodim, ne, takrat.
+
+01:01:56.700 --> 01:02:05.960
+<v Alja Isaković>Ja, tudi recimo Fitbit, ko šteje nadstropja, če sem v dvigalu, mi nič ne bo naštel, tako da so kar pametni.
+
+01:02:06.720 --> 01:02:07.335
+<v Nejc Žorga Dulmin>Dobro.
+
+01:02:07.335 --> 01:02:14.200
+<v Nejc Žorga Dulmin>Torej, ta nov Fitbit ima spanje, Jawbone UP ima spanje Shine, Leaf?
+
+01:02:14.200 --> 01:02:16.904
+<v Alja Isaković>Ja, vsi beležijo, tudi spanje.
+
+01:02:16.904 --> 01:02:25.105
+<v Alja Isaković>Glavne razlike so v tem, a samodejno zaznajo, kdaj zaspiš ali moraš kakšen gumb pritisniti.
+
+01:02:25.105 --> 01:02:37.001
+<v Alja Isaković>Tako da recimo tale Fitbit One, ki ga imam jaz, ga je treba še na gumb aktivirati, da povem, da sem šla spati, isto tudi Jawbone UP.
+
+01:02:37.001 --> 01:02:45.833
+<v Alja Isaković>Ja, recimo Misfit Shine, Leaf, nekako sama poskušajo ugotoviti pa mislim, da tudi novejši Fitbiti.
+
+01:02:45.833 --> 01:02:52.953
+<v Alja Isaković>Za Jawbone nisem čisto prepričana, ampak mislim, da grejo vsi bolj v tej smeri.
+
+01:02:52.953 --> 01:02:57.459
+<v Alja Isaković>Načeloma je to zaznavanje, da greš spat, dokaj ok.
+
+01:02:57.459 --> 01:03:05.841
+<v Alja Isaković>Kdaj je bolj problem, če si pred televizijo že prej, pa zelo pri miru, pol včasih malo misli.
+
+01:03:05.841 --> 01:03:15.754
+<v Alja Isaković>Pri spanju, kar se tiče trackanja spanja, so tudi razlike, recimo tam okolj pol ura oceni, koliko skupno spim.
+
+01:03:15.754 --> 01:03:17.647
+<v Alja Isaković>Tako da smo tam, tam.
+
+01:03:17.647 --> 01:03:21.252
+<v Alja Isaković>Je pa v bistvu, so grafi precej podobne.
+
+01:03:21.252 --> 01:03:31.346
+<v Alja Isaković>Takrat, ko se zbudim, vsi zaznajo, malo so v bistvu razlike, ker tudi različno ocenjujejo spanje, kakovo spanje.
+
+01:03:31.346 --> 01:03:39.006
+<v Alja Isaković>Recimo, Jawbone UP, ne, tudi da ima nek light sleep ali deep sleep, da zna zaznavati.
+
+01:03:39.006 --> 01:03:49.190
+<v Alja Isaković>Fitbit v bistvu nekako prikazuje, kdaj si nemiren med spanjem, tako da so tudi v bistvu razlike, kako ocenjujejo.
+
+01:03:51.660 --> 01:03:54.720
+<v Nejc Žorga Dulmin>Pa light pa deep, to se ujema?
+
+01:03:55.800 --> 01:04:00.085
+<v Alja Isaković>Mislim, definitivno je so videti isti vzorci na grafi.
+
+01:04:00.085 --> 01:04:11.591
+<v Alja Isaković>Zdaj, ni vsaka črtica čisto na istem mestu, oziroma kakšna stvar, kakšen treker zna, kakšno pa ne, ampak se pa dokaj ujemajo, po mojih izkušnjah.
+
+01:04:11.591 --> 01:04:30.239
+<v Alja Isaković>Ja pa, glede sleepa mi je zanimivo, da tako kot tudi drugim priporočam, treker je pa si pol nabavil in je že kar nekaj ljudi ugotovilo, da so s pomočjo trekera ugotovili, da v bistvu ne spijo tako slabo, kot so imeli občutek, da spijo.
+
+01:04:30.239 --> 01:04:37.460
+<v Alja Isaković>Kaj se zbudiš in misliš, da nisem mogla zaspati, da sem slabo spala in sploh nisem naspala.
+
+01:04:37.460 --> 01:04:43.252
+<v Alja Isaković>Pa pogledaš v aplikacijo in vidiš, da je bilo nekaj par ur v redu spance.
+
+01:04:43.252 --> 01:04:46.426
+<v Alja Isaković>Je kar odvisno, v kateri fazi se zbudiš.
+
+01:04:46.426 --> 01:05:01.900
+<v Alja Isaković>Ta funkcija, recimo Jawbone UP, pa mislim, da si tem ne veš, je trej, ker ji tudi dodajo, da te zbudijo takrat, ko si že malo bolj nemira, da nisi v tistem tako globokem spancu, vse kar obrstuje.
+
+01:05:01.950 --> 01:05:03.759
+<v Nejc Žorga Dulmin>Ja, ful je razlika.
+
+01:05:03.759 --> 01:05:13.090
+<v Nejc Žorga Dulmin>Jaz sem kar poletel iz postle, ker če je globok, je pa ono tako, daj, mira, jaz grem nazaj ležati.
+
+01:05:13.090 --> 01:05:14.710
+<v Alja Isaković>Ja, je kar razlika.
+
+01:05:14.700 --> 01:05:15.200
+<v Nejc Žorga Dulmin>Ful.
+
+01:05:15.013 --> 01:05:20.960
+<v Nejc Žorga Dulmin>Tle imaš ti še en zapisek, kar ste tudi pri CubeSensor zagotovili ga delati.
+
+01:05:21.700 --> 01:05:34.896
+<v Alja Isaković>Ja, tudi zelo pri CubeSensors in tudi del mojega izgovora, da imam tok trekerjev, je zelo zanimivo spremljati tudi, kaj se v spalnici dogaja po noči v okolju.
+
+01:05:34.896 --> 01:05:39.824
+<v Alja Isaković>Na primer razni hrupi, koliko je svetlo, kakovost zraka je.
+
+01:05:39.824 --> 01:05:47.091
+<v Alja Isaković>Tako da smo pred nekaj časa v CubeSensors aplikacijo dodali možnost povezovanja Fitbit.
+
+01:05:47.091 --> 01:06:00.705
+<v Alja Isaković>pa Jawbone UP trekerjev, tako da je zelo zanimivo, ker v bistvu se na enem zaslonu vidiš podatke o tem, kdaj si se zbujal, pa kaj se je takrat dogajalo v spalnici.
+
+01:06:00.705 --> 01:06:08.973
+<v Alja Isaković>Ja, tako da samo recimo sem že pri sebi večkrat videla, da se zbudim malo kasneje, ko je bil nek...
+
+01:06:08.973 --> 01:06:10.226
+<v Alja Isaković>najmanjši hrup.
+
+01:06:10.226 --> 01:06:24.258
+<v Alja Isaković>V bistvu niti ne je toliko glasno in sploh ne vem, da se je karkoli zgodilo, ampak je pa v grafu kocka pokaže, da se je nekaj zgodilo v spalnici, kar se sploh ne zavem.
+
+01:06:24.258 --> 01:06:33.612
+<v Alja Isaković>Tako da pa fino je, ker te potem naše kocke spomne, da moraš malo okniti pred, kar se tudi zelo pozna na spanju.
+
+01:06:33.612 --> 01:06:45.473
+<v Alja Isaković>Tako da mislim, da je prihodnost vseh teh trekerjev, vseh teh podatkov, vse več je treba na to povezovanje z kontekstom, ker je zaenkrat so...
+
+01:06:45.473 --> 01:06:47.895
+<v Alja Isaković>Tile trekeri predvsem neumni.
+
+01:06:47.895 --> 01:07:00.339
+<v Alja Isaković>Recimo, meni gre zelo na živce, če sem bolana ali pa poškodovana, pa pa odprejem v aplikacijo, pa mi moji trekeri reče, a ne bi šla okol, malo hodit.
+
+01:07:00.339 --> 01:07:01.676
+<v Alja Isaković>Ja, če bi lahko.
+
+01:07:01.676 --> 01:07:12.450
+<v Alja Isaković>Tako da mislim, da je prihodnost ravno v tem, da se postanejo trekeri tudi bolj pametni v tem, kaj se s tabo dogaja, tako nekako.
+
+01:07:12.450 --> 01:07:23.057
+<v Alja Isaković>...fizično kot tudi čustveno, ne, ali si pod stresom in tako naprej in da bojo znali tudi boljše svetovati na podlagi tega, ne.
+
+01:07:23.057 --> 01:07:34.500
+<v Alja Isaković>Recimo, če si bolj pod stresom, potem ponavad, ne, več ješ, teža se ti poveča, manj se gibljaš in se potem hitreje ujameš v tak cikl, ne.
+
+01:07:34.190 --> 01:07:37.184
+<v Alja Isaković>In ravno se mi zdi pri takih zadevah bi...
+
+01:07:37.184 --> 01:07:44.810
+<v Alja Isaković>Ti trekeri lahko zelo pomagali, če prepoznajo v pravem času vzorce in te nekako spravijo nazaj na prav pot.
+
+01:07:45.280 --> 01:07:52.260
+<v Nejc Žorga Dulmin>Pa mogoče ni čisto prav, da predvidevam, da vsi vejo, kva je CubeSensor, tako da ej, povedam še to.
+
+01:07:52.200 --> 01:08:06.535
+<v Alja Isaković>Ja, pri CubeSensors delamo take male kockice, ki jih daš v sobo po stanovanju in spremljajo cel dan temperaturo, vlago, kakovost zraka, svetlobo, hrup, pritisk.
+
+01:08:06.535 --> 01:08:12.000
+<v Alja Isaković>Se pravi vse pomembne zadeve, ki se dogajajo v tvojem okolju.
+
+01:08:12.700 --> 01:08:20.030
+<v Nejc Žorga Dulmin>Fantastično, ful dobro, da povezujete z temi podatki zapesnice, ki se jih omenila.
+
+01:08:20.030 --> 01:08:24.320
+<v Nejc Žorga Dulmin>Kul, da ni samo spet en svoj otoček informacija.
+
+01:08:24.320 --> 01:08:25.943
+<v Alja Isaković>Ja, imamo tudi api.
+
+01:08:25.943 --> 01:08:26.626
+<v Alja Isaković>Tako da.
+
+01:08:26.626 --> 01:08:27.310
+<v Alja Isaković>Odlično.
+
+01:08:27.310 --> 01:08:35.510
+<v Alja Isaković>Ja, zelo zanimivo recimo, tudi prej smo že omenili Apple HealthKit, imajo tudi HomeKit, ampak...
+
+01:08:35.510 --> 01:08:43.113
+<v Alja Isaković>Za enkrat v bistvu še ne zbirajo toliko podatka, recimo v našem okolju, kot v HealthKitu.
+
+01:08:43.113 --> 01:09:07.116
+<v Alja Isaković>Zdaj sicer v novej verziji se bodo dali tudi senzori in tako naprej, ampak bo zanimivo videti, kako se bo vse to povezovalo in kako boš lahko zbiral podatke iz različnih virov, različnih senzorjev, bodi so senzori v tvojem okolju ali na tebi in kaj se bo vse dalo z tega ugotoviti.
+
+01:09:07.116 --> 01:09:10.020
+<v Alja Isaković>Kako si bomo izboljšali življenje.
+
+01:09:10.940 --> 01:09:14.019
+<v Nejc Žorga Dulmin>Morda bi zaključil na tej pozitivni noti.
+
+01:09:14.019 --> 01:09:17.247
+<v Nejc Žorga Dulmin>A, a, tukaj si že za gamification napisala.
+
+01:09:17.247 --> 01:09:17.747
+<v Nejc Žorga Dulmin>Ja.
+
+01:09:17.472 --> 01:09:29.787
+<v Nejc Žorga Dulmin>Torej, vsi ti trekeri, a ne, imajo neko povezovanje s prijatelji, ki imajo isti treker, ne, in potem primerjavo teh podatkov in, torej, ciljev, korakov, spanja, ne.
+
+01:09:29.787 --> 01:09:30.763
+<v Nejc Žorga Dulmin>In tudi meni.
+
+01:09:30.763 --> 01:09:39.623
+<v Nejc Žorga Dulmin>Kako se je, UP sem mel jaz, ne vem, slabe pol leta, ampak takoj sem dodal neki ljudi, mislim, da si bila ti tudi vmes.
+
+01:09:39.623 --> 01:10:08.306
+<v Nejc Žorga Dulmin>In je bilo vsakič zutri, ne, ko sem se zbudil, pa to je bilo tako mečken, malo za šalo, malo zares pogledal, ša, da je, kako je pa tale, Matica spal, pa tale, pa tako, ulej, to, kako je spal po 12 ur, a dobro, to je že preveč, ne, ampak če se ti je zdelo, da je nekaj kula, ali pa če je bilo veliko, ono, si takoj lajkal, ali pa če si dobil lajk, pa tudi mečken tega tekmovanja, ne.
+
+01:10:08.306 --> 01:10:12.060
+<v Nejc Žorga Dulmin>Je, je kar tako, je zabavno pa imamo motivacijsko.
+
+01:10:11.980 --> 01:10:13.027
+<v Alja Isaković>Ja, vsekakor.
+
+01:10:13.027 --> 01:10:25.509
+<v Alja Isaković>Mislim, ja, gamification vidik je eno je to, da je nek tako osebno tekmovanje, ne, samo samo, da si zastaviš nek cilj korakov ali pa cilj koliko časa spiš.
+
+01:10:25.509 --> 01:10:33.240
+<v Alja Isaković>In potem isto dobivaš nagrade za to, lahko spremljaš povprečje, drugo je pa to ravno primerjava.
+
+01:10:33.240 --> 01:10:42.501
+<v Alja Isaković>Zdaj, Jawbone UP je tukaj nekako najbolj pozitiven, se mi zdi, ker lahko daš te pozitivne smileje, ne, kar nekdo...
+
+01:10:42.501 --> 01:10:44.917
+<v Alja Isaković>Veliko hodi ali pa veliko spi.
+
+01:10:44.917 --> 01:10:56.031
+<v Alja Isaković>Recimo Fitbit je malo bolj, tam imaš zelo golo lestvico, številka je kdo je največ v tednu, tako da tam se še bolj spodbuja ta tekmovanje.
+
+01:10:56.031 --> 01:11:00.299
+<v Alja Isaković>Ne je bolj tako spodbuda, ampak dajmo še malo hoditi.
+
+01:11:00.299 --> 01:11:01.668
+<v Alja Isaković>Tistega premagam.
+
+01:11:01.668 --> 01:11:24.700
+<v Alja Isaković>Ja, pa to, mislim, vsekakor te malo spodbudi, ne, ker vidiš, ne vem, zvečer, da ti manjka sam tisoč korakov do cilja, ne, neke priporočene deset tisoč, ne, kvote, te kdaj spodbudi, da greš na kakšen dodaten sprehod ali pa da malo, ne, še kaj narediš po stanovanju, pa hodeš gor pa dole.
+
+01:11:24.700 --> 01:11:44.306
+<v Nejc Žorga Dulmin>Če hočeš namig malo zagolfati, ker nabijaš ful korakov, una kosilnica, nitka, flakserca, veš, ker skozi tako levo, desno, ej, jaz sem tok korakov nabil, ker sem kosil, da je bilo noro, tako, uu, rekord, tako 230 procentov in ne vem kaj se, ne.
+
+01:11:44.306 --> 01:11:48.340
+<v Nejc Žorga Dulmin>Tis ga čisto zmede, app je čisto padel pri košnji.
+
+01:11:48.700 --> 01:11:58.260
+<v Alja Isaković>To je bilo zanimivo, ker recimo, če si pa na fitnessu, ne, kakšne take vaje za moč, pa to, to, pa nič ne upoštevajo, ne.
+
+01:11:59.680 --> 01:12:00.620
+<v Nejc Žorga Dulmin>Zbogab, ja.
+
+01:12:00.460 --> 01:12:03.613
+<v Alja Isaković>Ja, tako da to je včasih krat malo sko, ne.
+
+01:12:03.613 --> 01:12:13.000
+<v Alja Isaković>Ko se namatraš še eno uro fitnessa, takole, a ne, koliko sem pa zdaj, pa pa pogledaš aplikacijo, pa ne vem, par sto korakov več.
+
+01:12:13.000 --> 01:12:13.500
+<v Alja Isaković>Ja.
+
+01:12:14.260 --> 01:12:21.698
+<v Nejc Žorga Dulmin>Ja, se mi zdi, da je ful, da čaka, da je en stalen ritem, da pol reče, aha, zdaj pa je.
+
+01:12:21.698 --> 01:12:28.880
+<v Nejc Žorga Dulmin>In verjetno pri fitnessu se to se tako prekinja vse to, da skos pač ne sprejme tega.
+
+01:12:29.200 --> 01:12:34.091
+<v Alja Isaković>Zgleda kot premiki rok, navadni, ko govoriš ali pa nekaj.
+
+01:12:34.091 --> 01:12:39.840
+<v Alja Isaković>Definitivno tek je tukaj idealna neka aktivnost v zabeleženju tega.
+
+01:12:44.580 --> 01:12:48.158
+<v Nejc Žorga Dulmin>Draga sogovornika, mislim, da bomo zapakirali 105.
+
+01:12:48.158 --> 01:12:48.730
+<v Nejc Žorga Dulmin>epizodo.
+
+01:12:48.730 --> 01:12:51.950
+<v Nejc Žorga Dulmin>Najlepše hvala Alja, da si se nam pridružila.
+
+01:12:51.950 --> 01:12:54.240
+<v Nejc Žorga Dulmin>Povej nam, kje te lahko najdemo.
+
+01:12:55.380 --> 01:13:02.640
+<v Alja Isaković>Po internetih ponavadi pod handle-om iAlja, tako da Twitter, email, vsod.
+
+01:13:02.860 --> 01:13:09.980
+<v Nejc Žorga Dulmin>Vedno, ko vidim tvoj nik, sem jezen, da se nisem spomnil na iNejc, ne, ko sem šel na Twitter, ampak zdaj ne bom več spremenil.
+
+01:13:11.520 --> 01:13:16.719
+<v Alja Isaković>Veš kaj, tudi pogosto mi ne dovolijo imeti samo štir znake, ne.
+
+01:13:16.719 --> 01:13:19.525
+<v Alja Isaković>To je tudi praktičen daravnik, ne.
+
+01:13:19.525 --> 01:13:21.340
+<v Alja Isaković>Kratka imena pa je to.
+
+01:13:21.200 --> 01:13:23.512
+<v Nejc Žorga Dulmin>Ja, vem, ja, štirčarke.
+
+01:13:23.512 --> 01:13:25.120
+<v Nejc Žorga Dulmin>Jaz sem vsi tri.
+
+01:13:27.620 --> 01:13:31.607
+<v Mark Bizilj>Nej, zdaj počas bi mogli spremljati na jaboček nejc.
+
+01:13:31.607 --> 01:13:32.220
+<v Mark Bizilj>Tako je.
+
+01:13:32.400 --> 01:13:34.027
+<v Nejc Žorga Dulmin>A, imaš prav, ja.
+
+01:13:34.027 --> 01:13:39.481
+<v Nejc Žorga Dulmin>Sej ne bom več, sej sem rekel, da je ta vlak je odpeljal.
+
+01:13:39.481 --> 01:13:45.126
+<v Nejc Žorga Dulmin>Mark, povej nam še, kje tebe najdemo, če je zdej kaj novga.
+
+01:13:45.126 --> 01:13:47.040
+<v Nejc Žorga Dulmin>A pej si zrihto, ne?
+
+01:13:47.700 --> 01:13:50.967
+<v Mark Bizilj>No, zrihtal je zelo močna beseda.
+
+01:13:50.967 --> 01:13:52.649
+<v Mark Bizilj>Zdaj je neki tam.
+
+01:13:52.649 --> 01:13:55.718
+<v Mark Bizilj>Če bo še dolg časa tam, ne vem.
+
+01:13:55.718 --> 01:14:09.180
+<v Mark Bizilj>Pač en, dve ure sem si vzel in odprl beležko in kot tam malo je napisal nekaj, ki je zdaj moja spletna stran, ki je hostana na Dropboxu.
+
+01:14:09.720 --> 01:14:10.840
+<v Nejc Žorga Dulmin>Samo Mark.
+
+01:14:11.200 --> 01:14:12.040
+<v Mark Bizilj>Samo Mark.
+
+01:14:12.040 --> 01:14:26.480
+<v Mark Bizilj>Ki, mislim, imel sem ful zanimive plane, ki so kul, in potem niso delali, in potem še zmeram niso delali, tako da zdajšnja varianta je ful bedna, kot sem hotel, da bi bila.
+
+01:14:26.480 --> 01:14:33.616
+<v Mark Bizilj>Če kdo ve, kako se da več 40 znakov dolg link v text tag v DNS strežnik, naj mi pove.
+
+01:14:33.616 --> 01:14:53.345
+<v Mark Bizilj>Ker pač načeloma se da, sam noben uporabniški vmesnik od DNS providerjev ti tega ne pusti, zato ker misli, da boš, da hočeš pač eksplojtati njihovo stran, ne, nekim napadom, ki si dal pač ful več teksta noter, kot mislijo, da ga pošto.
+
+01:14:53.345 --> 01:15:02.999
+<v Mark Bizilj>V glavnem stran je tam lahko se malo igrajte z njo, če malo skrolaš gor dol, sem skril noter neko posebej funkcijo.
+
+01:15:02.999 --> 01:15:08.960
+<v Mark Bizilj>In to je nekako to, ne vem, koliko časa bo še tam, ampak ja, bizmar.si.
+
+01:15:09.420 --> 01:15:15.780
+<v Alja Isaković>Sicer pa, ne, moj nasvet, če si pravi geek, moraš imeti jasno to na GitHub pages hosteno.
+
+01:15:16.500 --> 01:15:19.920
+<v Mark Bizilj>Ja, vidiš, če bi se spomnil, to ni bila slaba ideja.
+
+01:15:19.920 --> 01:15:24.540
+<v Alja Isaković>Pa tam lahko imaš še vedno custom domeno, normalno.
+
+01:15:24.700 --> 01:15:32.037
+<v Mark Bizilj>Moja cela stran je v bistvu, če greš na strani, je v bistvu cela stran v URL-e vnoter.
+
+01:15:32.037 --> 01:15:34.170
+<v Mark Bizilj>Zato, ker rekel data URL.
+
+01:15:34.170 --> 01:15:35.023
+<v Mark Bizilj>Ful čudno.
+
+01:15:35.023 --> 01:15:37.924
+<v Mark Bizilj>In je v bistvu cela stran v URL-e.
+
+01:15:37.924 --> 01:15:45.005
+<v Mark Bizilj>In moja originalna ideja je to, da bo cela stran hostana na URL shortening servisu.
+
+01:15:45.005 --> 01:15:49.015
+<v Mark Bizilj>Torej, ker ta data URL je, v bistvu celo stran.
+
+01:15:49.015 --> 01:15:57.888
+<v Mark Bizilj>In če ti to vržeš noter v recimo bit.ly, ne, in narediš short link, ti potem v bistvu bit.ly celo stran.
+
+01:15:57.888 --> 01:15:58.912
+<v Mark Bizilj>Hosta za te.
+
+01:15:58.912 --> 01:16:04.799
+<v Mark Bizilj>In potem se je samo hotel naprači na mojo DNS samo bit.ly link notra.
+
+01:16:04.799 --> 01:16:17.170
+<v Mark Bizilj>In to dela posod razen v Chromeu, zato ker Chrome ima protekcijo proti phishingu, zato ker te data URL-je na ta način phishing ljude uporabljajo.
+
+01:16:17.170 --> 01:16:20.582
+<v Mark Bizilj>S tem sem to zvedel, da to lahko nardiš.
+
+01:16:20.582 --> 01:16:22.971
+<v Mark Bizilj>In zato to ne dela v Chromu.
+
+01:16:22.971 --> 01:16:24.677
+<v Mark Bizilj>Tako da kar je zdaj?
+
+01:16:24.677 --> 01:16:34.830
+<v Mark Bizilj>Zdaj gremo v geeky, je Dropbox file, ki ima gor en link, ki se imenuje hack in potem je javascripta, ki klikne ta link.
+
+01:16:37.700 --> 01:16:38.340
+<v Nejc Žorga Dulmin>In v tem li...
+
+01:16:37.700 --> 01:16:38.320
+<v Mark Bizilj>In v tem li...
+
+01:17:16.470 --> 01:17:22.490
+<v Nejc Žorga Dulmin>Meni blazno šeč, kako si zakompliciral to simple opravilo hostanja enega HTML-a, ja, ne?
+
+01:17:23.200 --> 01:17:25.220
+<v Alja Isaković>Ja.
+
+01:17:27.400 --> 01:17:28.755
+<v Mark Bizilj>Se strinjam.
+
+01:17:28.755 --> 01:17:30.900
+<v Mark Bizilj>Se je ne podal čas.
+
+01:17:30.900 --> 01:17:34.400
+<v Mark Bizilj>Pa če bi bil en vesel popovdne.
+
+01:17:35.700 --> 01:17:38.931
+<v Nejc Žorga Dulmin>Ja, se spominjam, ker sem bil beta tester, ja.
+
+01:17:38.931 --> 01:17:42.022
+<v Nejc Žorga Dulmin>Dobro, pa imam še, da pa imam zelo do konca.
+
+01:17:42.022 --> 01:17:57.617
+<v Nejc Žorga Dulmin>Moje ime pa Nejc, na Twitterju me najdete pod vzdevkom Nejc D, sicer pa se ukvarjam z e-izobraževanjem, razvijam spletne e-tečaje, imam pa tudi eno cool spletno učilnico in če vas kaj v tem zanima, lahko obiščite licej.si.
+
+01:17:57.617 --> 01:18:04.993
+<v Nejc Žorga Dulmin>Vse, kar smo danes omenili, vse te povezave do 1353 trekarjev, najdete na bitnipogovori.si poševnica 105.
+
+01:18:04.993 --> 01:18:10.262
+<v Nejc Žorga Dulmin>Na Twitteru smo pod Bitni pogovori, e-pošte Bitni pogovori, afna gmail.com.
+
+01:18:10.262 --> 01:18:18.340
+<v Nejc Žorga Dulmin>Če ste slučajno v iTunes, kakšne ocene bomo zelo dobrodošli, se svet pa lepo se mejte do naslednjič in lep pozdrav.
+
+01:18:18.070 --> 01:18:19.070
+<v Mark Bizilj>Adio.
+
+01:18:19.070 --> 01:18:20.070
+<v Mark Bizilj>Adio.
+
+01:18:31.640 --> 01:18:44.040
+<v Alja Isaković>da če sem jih grlo posušila ok ne vem kaj vrata sem mogla zapret da se mačka, tako da super očujem
+
+01:18:46.400 --> 01:18:49.340
+<v Nejc Žorga Dulmin>če dovoliš, bom jaz to čisto na koncu da za blooper

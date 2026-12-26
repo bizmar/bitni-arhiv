@@ -1,0 +1,1926 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:02.700 --> 00:00:22.214
+<v Nejc Žorga Dulmin>Dobro dan in lepo pozdravljeni v sedemnajsto epizodo Bitnih pogovorov.
+
+00:00:22.214 --> 00:00:25.559
+<v Nejc Žorga Dulmin>Danes je 13.
+
+00:00:25.559 --> 00:00:28.905
+<v Nejc Žorga Dulmin>januar 2013.
+
+00:00:28.905 --> 00:00:52.600
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin in z mano so še Alan Pepelko, Mark Bizilj in Matic Pen.
+
+00:00:52.600 --> 00:00:54.552
+<v Nejc Žorga Dulmin>Zdravo.
+
+00:00:54.552 --> 00:01:01.800
+<v Nejc Žorga Dulmin>Živjo in lep pozdrav vsem.
+
+00:01:04.910 --> 00:01:07.091
+<v Nejc Žorga Dulmin>Ampak ne, ni Slovenijo vmes.
+
+00:01:07.091 --> 00:01:10.673
+<v Nejc Žorga Dulmin>Italija ima, Španija ima, vse te velike imajo.
+
+00:01:10.673 --> 00:01:19.239
+<v Nejc Žorga Dulmin>Ampak rekel sem med drugim tudi, so ugibanja, da na Androidu verjetno vodena navigacija obstaja v Google Maps.
+
+00:01:19.239 --> 00:01:20.874
+<v Nejc Žorga Dulmin>Ampak to tudi ni res.
+
+00:01:20.874 --> 00:01:26.170
+<v Nejc Žorga Dulmin>Matic, kako je na Androidu z Google Maps pa turn-by-turn navigation?
+
+00:01:26.700 --> 00:01:33.368
+<v Matic Pen>Na Androidu je tako, da imaš na vsakem telefonu nameščene Google Maps, ko ga kupiš.
+
+00:01:33.368 --> 00:01:43.892
+<v Matic Pen>V primeru, da jih pa zbrišeš, pa ne moreš naložiti z Android marketa, oziroma zdaj imenovanega Google Play, na novo teh Google map.
+
+00:01:43.892 --> 00:01:50.399
+<v Matic Pen>ki bi bila ista verzija kot so v Ameriki, ampak imajo za naš svet nekaj starejše.
+
+00:01:50.399 --> 00:02:00.280
+<v Matic Pen>Tako da v bistvu update potem dobiš ponavadi z update-om firmware-a, telefona, kar pa na Androidu ponavadi traja, kot vemo.
+
+00:02:00.280 --> 00:02:06.192
+<v Nejc Žorga Dulmin>Čakaj, samo malo, ti si rekel, jaz če zdaj kupim telefon pa zbrišim tist maps.
+
+00:02:06.192 --> 00:02:07.859
+<v Nejc Žorga Dulmin>Teh ne moreš načeloma.
+
+00:02:07.859 --> 00:02:08.920
+<v Nejc Žorga Dulmin>No sej to, ne?
+
+00:03:02.920 --> 00:03:06.812
+<v Nejc Žorga Dulmin>V Google Play je pač neka verzija za Slovenijo.
+
+00:03:06.812 --> 00:03:07.312
+<v Nejc Žorga Dulmin>Ja.
+
+00:03:06.812 --> 00:03:19.520
+<v Matic Pen>Ja, mislim, ne vem, kjera je trenutno, ali so že posodobli na čisto zadnjo, ampak ponavadi se zgodi, da pri nas kasneje pridejo te verzije, čak se lahko pogleda.
+
+00:03:19.520 --> 00:03:21.200
+<v Matic Pen>Ni prirejena verzija.
+
+00:03:21.200 --> 00:03:28.320
+<v Matic Pen>Če si v Avstriji, bo to isto tvojo aplikacijo, ki jo imaš, delal turn by turn v Avstriji.
+
+00:03:28.320 --> 00:03:32.880
+<v Matic Pen>Lokacijsko je dejansko blokirano, da v Sloveniji ne dela.
+
+00:03:32.880 --> 00:03:36.720
+<v Matic Pen>In lahko namestiš aplikacijo na vsake Androidce.
+
+00:03:36.720 --> 00:03:46.800
+<v Matic Pen>Ne rabi biti nič shekan, ki je sama po sebi shekana in ima to omejitev odstranjeno in potem ti dela turn by turn tudi pri nas.
+
+00:03:46.800 --> 00:03:48.240
+<v Matic Pen>Samo ni zanesljiv.
+
+00:03:48.900 --> 00:03:58.180
+<v Nejc Žorga Dulmin>Torej pomeni, da če bi američan z iPhone-om, kaj ga je pri AT&amp;T kupil, prišel v Slovenijo in hodil v Google Maps-u, porabljati mu turn by turn ne bo delal.
+
+00:03:58.200 --> 00:03:58.988
+<v Matic Pen>Seveda ne.
+
+00:03:58.988 --> 00:04:16.800
+<v Matic Pen>Tebi pa bo za to Google Maps aplikacijo, ki imaš na stavljeni, nameščeno iz ameriškega Apple Store-a ali pa nemškega ali pa bilo katerega, kjer pač Google Maps so na voljo, ti bo tudi v tistih trgih normalna navigacija delala.
+
+00:04:17.080 --> 00:04:19.300
+<v Nejc Žorga Dulmin>Torej meni bo delala v Italiji.
+
+00:04:19.700 --> 00:04:23.410
+<v Matic Pen>Mislim, da bi ti naj morala, zato ker na Androidu dela.
+
+00:04:23.410 --> 00:04:26.310
+<v Matic Pen>Če lahko to analogijo potegnemo, pa ne vem.
+
+00:04:26.310 --> 00:04:32.380
+<v Matic Pen>Ker mislim, da je zadnjič, ne vem, Alan, kdo je govoril, da mu v Italiji tudi ni delovalo.
+
+00:04:32.100 --> 00:04:33.740
+<v Nejc Žorga Dulmin>Ja, Mark, Mark.
+
+00:04:33.740 --> 00:04:36.676
+<v Mark Bizilj>Ja, res sem v Italiji probal in ni delal.
+
+00:04:36.676 --> 00:04:38.180
+<v Mark Bizilj>Se sem čisto obmejal.
+
+00:04:39.700 --> 00:04:46.039
+<v Matic Pen>Morda je pač tu en zamik še med iPhone verzijo oziroma iOS verzijo in Android verzijo.
+
+00:04:46.039 --> 00:04:50.240
+<v Matic Pen>V sami aplikaciji pa mislim, da ne bi smelo biti razlike.
+
+00:04:52.160 --> 00:04:59.584
+<v Nejc Žorga Dulmin>Mogoče je na iOS omejeno zdaj na uno državo, kjer si potegnil app.
+
+00:04:59.584 --> 00:05:07.570
+<v Nejc Žorga Dulmin>Ja, že, ampak glede na to, da je Mark rekel, da mu ni delalo v Italiji.
+
+00:05:07.570 --> 00:05:19.267
+<v Nejc Žorga Dulmin>Pomeni, da bi lahko bilo tako, da ta, ker mi so obaj z ameriškega računa potegnila, da dela samo Amerik.
+
+00:05:19.267 --> 00:05:25.004
+<v Nejc Žorga Dulmin>Ker itak rab povezavo do interneta, da delajo mape.
+
+00:05:25.004 --> 00:05:31.640
+<v Nejc Žorga Dulmin>Tega roaminga se pa itak noben ne gre, ker je čist predrag.
+
+00:05:31.700 --> 00:05:40.880
+<v Matic Pen>Mislim, da naslednje leto se bomo lahko začeli pričiti, da bo potem približna enaka cena kilobajta v tujini kot pri nas.
+
+00:05:41.000 --> 00:05:41.945
+<v Nejc Žorga Dulmin>A, v EU?
+
+00:05:41.945 --> 00:05:43.245
+<v Nejc Žorga Dulmin>To bo lepo.
+
+00:05:43.245 --> 00:05:53.880
+<v Nejc Žorga Dulmin>Torej, Google Maps splošno v Sloveniji ne dela vodena navigacija, ne glede na napravo, ne?
+
+00:05:53.840 --> 00:05:57.360
+<v Matic Pen>Ja, edino če potegneš s hekano verzijo.
+
+00:05:57.700 --> 00:05:58.200
+<v Nejc Žorga Dulmin>Hrm.
+
+00:05:58.141 --> 00:05:58.641
+<v Nejc Žorga Dulmin>Ja.
+
+00:05:58.472 --> 00:06:02.000
+<v Nejc Žorga Dulmin>In ti si to naredil na Androidu?
+
+00:06:02.000 --> 00:06:08.620
+<v Matic Pen>Ja, sej to ni nobeno znanje, to je enostavno, inštaliraš aplikacijo tako vse ostale, samo na internetu jo moraš najti.
+
+00:06:08.800 --> 00:06:12.940
+<v Nejc Žorga Dulmin>A ja, ker tam je direkt spletne stranice stvari lahko nalaga, ne?
+
+00:06:12.940 --> 00:06:15.780
+<v Matic Pen>Ti lahko nalagaš na Android telefone, kak hočeš, ja.
+
+00:06:16.120 --> 00:06:21.200
+<v Nejc Žorga Dulmin>Ja, v redu, a je bi tle še kaj dodal, glede Google Maps, Matic?
+
+00:06:22.600 --> 00:06:32.171
+<v Matic Pen>Ne, ampak lahko pa povem osebno izkušnjo, ko sem bil v Ameriki, mesec pa pol, da brez Google Maps-ov bi bil totalno zgubljen.
+
+00:06:32.171 --> 00:06:40.670
+<v Matic Pen>Z Google Maps-i sem se pa vozil z avtobusem in javnim prevozom boljše kot tisti domačini, ki so tam okoli mene.
+
+00:06:40.670 --> 00:06:46.260
+<v Matic Pen>Tudi mislim, s katerimi sem se pa srečeval, ki niso poznali teh lokalnih.
+
+00:07:13.820 --> 00:07:15.567
+<v Nejc Žorga Dulmin>Ok, pa gremo naprej.
+
+00:07:15.567 --> 00:07:24.916
+<v Nejc Žorga Dulmin>Jaz imam eno posodobitev iz prejšnjega intervjua, ko je bil z nami Dejan iz YouTube Video Decka, Kaj je to?
+
+00:07:24.916 --> 00:07:26.926
+<v Nejc Žorga Dulmin>Pošli do konca seznama.
+
+00:07:26.926 --> 00:07:49.729
+<v Nejc Žorga Dulmin>Sem se kasneje z njim pogovarjal in je pravzaprav še en mehen bug, oziroma še neko rešitev iščeta, ker če imaš ti vklopljeno hide watched videos, da ti skrije pogledane videe, potem ta funkcionalnost, da loada na scrollanje, ko prideš na dno seznama, ne deluje.
+
+00:07:49.729 --> 00:08:03.708
+<v Nejc Žorga Dulmin>To je zdaj še popravljata, tako da moraš takrat hide watch video si sklopiti in potem prideš do spodaj, do seznama in ti naloži druge videje iz tiste naročnine.
+
+00:08:03.708 --> 00:08:05.543
+<v Nejc Žorga Dulmin>To je ta posodobitev.
+
+00:08:05.543 --> 00:08:06.043
+<v Nejc Žorga Dulmin>Mark?
+
+00:08:06.360 --> 00:08:08.080
+<v Mark Bizilj>Ja, jest.
+
+00:08:07.780 --> 00:08:16.180
+<v Nejc Žorga Dulmin>Menda je Adobe ven dal CS2 zastonj, a to je res?
+
+00:08:16.200 --> 00:08:21.071
+<v Mark Bizilj>Ja, brez, lahko greš na Adobejevo stran in ga downloadaš.
+
+00:08:21.071 --> 00:08:40.896
+<v Mark Bizilj>Sicer, bilo je zelo smešno, zato ker pač objavijo se spletno stran, nikomu nič povedali, nekdo je najdel, ne vem, vrečni piso nekje o blogerju, bloger je objavil, Adobe CS2 zastonj, zastonj, zastonj in potem je internet eksplodiral.
+
+00:08:40.896 --> 00:08:50.210
+<v Mark Bizilj>Kar se je pa zares zgodil je pa pač to, da je Adobe licenčni strežniki za CS2 so bojo, mislim, bojo ugasneni.
+
+00:08:50.210 --> 00:08:56.619
+<v Mark Bizilj>Kar pomeni, da v bistvu, če imaš ta prav licenco, ne boš več mogel overiti.
+
+00:08:56.619 --> 00:09:11.487
+<v Mark Bizilj>Torej in zato so naredili neko posebno serijsko kodo, ki je nekak magical in ki je nekak magična in ti spravi, da CS2 dela in je namenjena za uporabnike, ki so CS2 že kupili.
+
+00:09:11.487 --> 00:09:12.940
+<v Mark Bizilj>Ampak seveda, ja.
+
+00:09:12.940 --> 00:09:16.720
+<v Nejc Žorga Dulmin>To ne ustavi drugih uporabnikov, ki CS2 je niso kupili.
+
+00:09:20.360 --> 00:09:24.723
+<v Mark Bizilj>mislim, kaj videl, kaj se je zgodilo, so potem pač rekli, ok, to je prav.
+
+00:09:24.723 --> 00:09:30.640
+<v Mark Bizilj>In ja, zdaj CS2 zastonj, in čeprav ni bil namenjen, da bo zastonj za vse ali ni, ampak v bistvu je.
+
+00:09:30.640 --> 00:09:36.380
+<v Nejc Žorga Dulmin>In pravzaprav tudi na Bente ne bo teživ, ne, ker to je zdaj že tudi kaj, ne, šest let.
+
+00:09:37.200 --> 00:09:38.451
+<v Mark Bizilj>Ja, šest let star.
+
+00:09:38.451 --> 00:09:44.151
+<v Mark Bizilj>Ampak za osnovno fotomanipulacijo je ok, tudi video, RAW, podporo ima že, tako da.
+
+00:09:44.151 --> 00:09:52.840
+<v Mark Bizilj>Čeprav verjetno rabiš tudi šest let star fotoparat, ne vem, če imaš pol dostop do posodobitev RAW-a, ma ne, verjetno ga imaš.
+
+00:09:54.580 --> 00:10:00.480
+<v Nejc Žorga Dulmin>Jaz imam še CS2 na šihtu od toga kdaj smo ga kupili in je vse, kaj rabim.
+
+00:10:01.200 --> 00:10:10.579
+<v Mark Bizilj>cool mislim, se mi se z tist vlačen in ti panoramni se mora usko predstavljati ampak mislim, da jih ni.
+
+00:10:10.579 --> 00:10:18.501
+<v Mark Bizilj>Ja, ampak če pa hočeš, ne vem, dati pixelized efekt na fotko, pa imaš CS2 čisto v redu.
+
+00:10:18.501 --> 00:10:19.320
+<v Mark Bizilj>Ja, cool.
+
+00:10:21.020 --> 00:10:21.599
+<v Nejc Žorga Dulmin>CS2.
+
+00:10:21.599 --> 00:10:22.757
+<v Nejc Žorga Dulmin>Zastonj.
+
+00:10:22.757 --> 00:10:26.520
+<v Nejc Žorga Dulmin>Kaj pa je z izklopom jave?
+
+00:10:26.200 --> 00:10:46.128
+<v Mark Bizilj>Ja, nekaj ful, mislim pač, nekdo nekaj, ki je napisan v javi, zato ker java je taka lepa stvar, napišeš virus enkrat, dela na vseh platformah, dela na Windowsih, na Linuxih, na Macu, na mobilnih napravah nekaterih, vse mogoče.
+
+00:10:46.128 --> 00:10:53.535
+<v Mark Bizilj>Oracle pravi na njihovi spletni strani, da javo trenutno uporablja 3 biljone naprav.
+
+00:10:53.535 --> 00:11:05.616
+<v Mark Bizilj>Torej, v glavnem, na hitro povedan, če imaste javo, ste občutljivi na nek virus, za katerega mora samo iti na neko spletno stran in si...
+
+00:11:05.616 --> 00:11:06.233
+<v Mark Bizilj>Okužen.
+
+00:11:06.233 --> 00:11:10.113
+<v Mark Bizilj>Torej, prosimo, izklopite javo v brskalniku.
+
+00:11:10.113 --> 00:11:17.961
+<v Mark Bizilj>To ne pomeni, da izklopaš javo v računalniku, samo da brskalnik ne more uporabljati jave.
+
+00:11:17.961 --> 00:11:23.428
+<v Mark Bizilj>In bomo dali povezavo do linka, kjer piše vse, kako izklopiti.
+
+00:11:23.428 --> 00:11:27.043
+<v Mark Bizilj>Če imate Maca, vam ni treba nič narediti.
+
+00:11:27.043 --> 00:11:32.510
+<v Mark Bizilj>Apple je že samo updatel nek fajl, ki automatsko izklopi javo.
+
+00:11:32.510 --> 00:11:34.450
+<v Mark Bizilj>Zdaj so zelo previdni.
+
+00:11:37.650 --> 00:11:41.250
+<v Nejc Žorga Dulmin>Če si uporabnik Windows računalnika, je fajn.
+
+00:11:41.700 --> 00:12:11.180
+<v Mark Bizilj>Hvala,
+
+00:12:23.570 --> 00:12:24.330
+<v Nejc Žorga Dulmin>Ja.
+
+00:12:31.200 --> 00:12:39.160
+<v Mark Bizilj>Ja, mislim, tisto, kar je dobro, je, da lahko napišeš en program, pa ga pa distributiraš na vse stvari, ne, saj ti programi so ponovno slabi.
+
+00:12:42.700 --> 00:12:49.580
+<v Nejc Žorga Dulmin>V redu, pa gremo naprej na CES, torej Consumer Electronics Show, a je show?
+
+00:12:49.580 --> 00:12:50.406
+<v Nejc Žorga Dulmin>Show, ja.
+
+00:12:50.406 --> 00:12:53.892
+<v Nejc Žorga Dulmin>Dobro je, nisem se zmotil pri naslovu.
+
+00:12:53.892 --> 00:12:56.552
+<v Nejc Žorga Dulmin>Mark, ti si gledal utvoritev?
+
+00:12:56.552 --> 00:13:00.680
+<v Nejc Žorga Dulmin>Ko ne vem, kdo je, jaz nisem videl utvoritve.
+
+00:13:00.380 --> 00:13:02.680
+<v Mark Bizilj>Ja, utvoritev je vredna ogleda.
+
+00:13:03.660 --> 00:13:05.060
+<v Nejc Žorga Dulmin>Lahko pišeš.
+
+00:13:05.200 --> 00:13:14.520
+<v Mark Bizilj>Pač tradicionalna Microsoft otvoritev, z vsemi svojimi kompači, Ballmer ali pa prej Bill Gates.
+
+00:13:14.520 --> 00:13:17.056
+<v Nejc Žorga Dulmin>A je to to, kaj imel Qualcomm?
+
+00:13:17.056 --> 00:13:18.240
+<v Nejc Žorga Dulmin>Jep, to je to.
+
+00:13:44.900 --> 00:13:46.583
+<v Mark Bizilj>Aha, ok, kaj naprej?
+
+00:13:46.583 --> 00:13:55.250
+<v Mark Bizilj>Ki dela procesorje, pa razno razne čipe, recimo, ne vem, te mobilne, oddajni, mislim, kaj se tega reče?
+
+00:13:55.250 --> 00:13:57.690
+<v Mark Bizilj>Ja, modem je za telefone, ja.
+
+00:13:57.690 --> 00:14:04.085
+<v Mark Bizilj>Pač razno razne stvari, ampak niso pa ravno ta najbolj znana firma na svetu.
+
+00:14:04.085 --> 00:14:08.460
+<v Mark Bizilj>Mislim, tako nimajo javne nekega public image-a, no.
+
+00:14:08.700 --> 00:14:11.884
+<v Matic Pen>Zelo so poznani v androidnem svetu.
+
+00:14:11.884 --> 00:14:28.620
+<v Matic Pen>Ima trenutno najmočnejši procesor na android trgu, ta je Snapdragon S4 Pro, ali tako se mora reči 4 jederni procesor, ki ga ima potem zraven ponavadi z 2 giga rama povezan in je pač...
+
+00:14:56.480 --> 00:14:57.640
+<v Nejc Žorga Dulmin>Born mobile.
+
+00:14:56.700 --> 00:15:00.532
+<v Mark Bizilj>Mobile, torej rojeni mobilni, ne vem.
+
+00:15:00.532 --> 00:15:14.409
+<v Mark Bizilj>In predstavljalo se je s temi zemljno odležnimi stereotipi najstnikov, ki so, ne vem, govorili o tem, kako so oni mobilni, neki, neki.
+
+00:15:14.409 --> 00:15:16.480
+<v Mark Bizilj>In potem je šlo dol.
+
+00:15:39.700 --> 00:15:45.397
+<v Nejc Žorga Dulmin>Sej, mislim, da je The Verge naredil en tak kolaž iz dotrganih delov.
+
+00:15:45.397 --> 00:15:46.800
+<v Nejc Žorga Dulmin>Ja, ja, točno to.
+
+00:15:46.800 --> 00:15:56.820
+<v Matic Pen>Najboljše tisto, ko igrajo, kaj so Maroon 5 in potem, ker so strimali, pa niso imeli pravic za strimanje njihove pesmi, so kar eno drugo pesem dali na strim.
+
+00:15:56.820 --> 00:16:05.180
+<v Matic Pen>In pa so oni igrali na odru, če ješ neko svojo pesem poslušali, poslušalci na internetu in gledalci so pa slišali nekaj čist drugo.
+
+00:16:04.700 --> 00:16:08.800
+<v Nejc Žorga Dulmin>Ja pa sej ne možeš, a se niso zmenili prej.
+
+00:16:08.640 --> 00:16:10.796
+<v Mark Bizilj>Ne vem.
+
+00:16:10.796 --> 00:16:11.720
+<v Mark Bizilj>Ja.
+
+00:16:13.140 --> 00:16:14.320
+<v Nejc Žorga Dulmin>unijen komad zašpilal.
+
+00:16:26.700 --> 00:16:31.026
+<v Mark Bizilj>In zato seveda, ne da bi dali vsaj nekaj, kar bi se slišalo podobno.
+
+00:16:31.026 --> 00:16:36.560
+<v Mark Bizilj>Čez band, ki je pel moški, je zdaj band, ki je pel ženska, kar je še tako bolj zabavno.
+
+00:16:40.200 --> 00:16:54.284
+<v Nejc Žorga Dulmin>Pa, tam pa v tistem kolažu sem videl, da je bilo smešen, da začne, mislim, da Ballmer začne naštevat neke produkte, ki bojo interesantni za neko stvar in on jih začneva našteva, našteva, pa se tako mačken ustav.
+
+00:16:54.284 --> 00:17:05.764
+<v Nejc Žorga Dulmin>Pa ga potem mislim, da je on tip od Qualcomma, hoče nekaj dopolniti, oziroma on hoče nekaj povedati, pa ga Ballmer gre kar čez njega in začne spet naštevati disne produkte.
+
+00:17:05.764 --> 00:17:11.305
+<v Nejc Žorga Dulmin>Pa kar tako najprej, da je naštel 10 produktov, pauza, prekine unga, pa še ene pet.
+
+00:17:11.305 --> 00:17:13.040
+<v Nejc Žorga Dulmin>Tako, kaj da ni bilo dost.
+
+00:17:13.200 --> 00:17:27.986
+<v Mark Bizilj>Ja sej, pa nasplošno tudi, ker nasred unga pač uskočil noter Ballmer, pa naredil predstavitev za Microsoftove produkte, ker ni imela skor nobene povezav z ničemor in potem šel ven in se je stvar nadaljevala.
+
+00:17:27.986 --> 00:17:30.700
+<v Mark Bizilj>Mislim, cela stvar je, ja, državet je.
+
+00:17:30.700 --> 00:17:39.378
+<v Matic Pen>Ja, se vedno mislim, če bi Ballmerja jaz srečal v resničnem življenju, bi se ga po moje ustrašil, ker mu rečeš zdravo, on pa ti začne naštevat.
+
+00:17:39.378 --> 00:17:41.320
+<v Matic Pen>Poglej, in ima uro, ne eno, dve!
+
+00:17:44.700 --> 00:17:49.591
+<v Nejc Žorga Dulmin>Ja, vprašanje kaj bi bilo, če bi mu rekel živjo.
+
+00:17:49.591 --> 00:17:55.704
+<v Nejc Žorga Dulmin>Ja, da pa gledamo par produktov, ki so se nam zdaj zanimivi.
+
+00:17:55.704 --> 00:18:02.734
+<v Nejc Žorga Dulmin>Alan, ti si zbral The iMusic Body Rhythm Life Preserver Looking Vest.
+
+00:18:02.734 --> 00:18:06.504
+<v Nejc Žorga Dulmin>To je nekaj ful kratko ime in kaj to?
+
+00:18:06.504 --> 00:18:08.440
+<v Nejc Žorga Dulmin>To je boljša stvar.
+
+00:18:10.660 --> 00:18:33.913
+<v Alan Rener>In skratka, naj bi delovalo tako, da poslušaš glasbo in ta stvar vibrira in te masira na glasbo.
+
+00:18:33.913 --> 00:18:39.000
+<v Alan Rener>V ritmu tiste glasbe.
+
+00:18:39.000 --> 00:18:40.830
+<v Mark Bizilj>Zelo uporabna stvar.
+
+00:18:42.210 --> 00:18:44.957
+<v Nejc Žorga Dulmin>A je to bil kickstarter?
+
+00:18:44.957 --> 00:18:47.590
+<v Nejc Žorga Dulmin>Oziroma je kickstarter?
+
+00:18:47.330 --> 00:18:48.630
+<v Alan Rener>Je, je.
+
+00:18:48.510 --> 00:18:53.270
+<v Mark Bizilj>In v istem času je tudi rešilni jopič ali samo zgleda kot rešilni jopič?
+
+00:18:54.200 --> 00:18:59.880
+<v Alan Rener>Ne, samo zgleda, vsaj piše Life Preserver Looking Vest, tako da.
+
+00:18:59.880 --> 00:19:02.940
+<v Nejc Žorga Dulmin>Zgleda smešno.
+
+00:19:02.660 --> 00:19:08.492
+<v Alan Rener>Masira vam hrbet, predvaja pač vaše najljubše skladbe.
+
+00:19:08.492 --> 00:19:11.840
+<v Alan Rener>Ja, tako, ta mi je padel v oči.
+
+00:19:17.160 --> 00:19:20.057
+<v Nejc Žorga Dulmin>Ne vem.
+
+00:19:20.057 --> 00:19:40.746
+<v Nejc Žorga Dulmin>Čakaj, v redu, se potem vrnava še do tvojih izbir.
+
+00:19:40.746 --> 00:19:53.160
+<v Nejc Žorga Dulmin>Mark, ti si zbral Oculus Rift.
+
+00:19:53.700 --> 00:19:55.792
+<v Mark Bizilj>Oculus Rift, ja.
+
+00:19:55.792 --> 00:20:08.475
+<v Mark Bizilj>To je pač, kot bi rekel, očala za virtualno resničnost ali pa bolj maska za virtualno resničnost.
+
+00:20:08.475 --> 00:20:20.243
+<v Mark Bizilj>Pač izgleda kot una maska za smučanje, samo da ima dva zaslončka noter, daš na glavo in...
+
+00:20:20.243 --> 00:20:35.411
+<v Mark Bizilj>Tvoj, pač tvoj, to kar vidiš, na zaslonu premika, kar je dokaj kul, se lahko obrneš, pogledaš nazaj, pa vidiš nazaj.
+
+00:20:35.411 --> 00:20:50.840
+<v Mark Bizilj>In tisto, kar je pač nekako dober, pač spet je bilo tudi Kickstarter projekt in pač ful, mislim, zelo malo ima zamika.
+
+00:21:03.900 --> 00:21:06.782
+<v Mark Bizilj>Da se nam pa milisekunde zamika paš.
+
+00:21:06.782 --> 00:21:22.473
+<v Mark Bizilj>To je zdaj v bistvu to, kar so pokazali prototip, prototipne naprave, ki bojo poslali razvijalcem, da bojo naredili aplikacije in potem šele konc leta ali pa na začetku drugega leta bojo dejanske.
+
+00:21:22.473 --> 00:21:24.394
+<v Mark Bizilj>Zadeve začeli prodajati.
+
+00:21:24.394 --> 00:21:33.200
+<v Mark Bizilj>Tako da niso še li zelo bliz, ker pač vse stvorine na CES-u so zelo tako, recimo jim spekulativne narave skor.
+
+00:21:34.290 --> 00:21:36.633
+<v Nejc Žorga Dulmin>Ja, rahlo, rahlo Vaporware.
+
+00:21:36.633 --> 00:21:39.150
+<v Nejc Žorga Dulmin>Tako mičken več od Vaporware.
+
+00:21:38.700 --> 00:21:56.061
+<v Mark Bizilj>Ne, ti uštekaš preko HDMI kabla, pa USB kabla v računalnik.
+
+00:21:56.061 --> 00:22:10.480
+<v Mark Bizilj>Pač igrca mora biti pa prilagojena za to napravo.
+
+00:22:11.120 --> 00:22:13.320
+<v Nejc Žorga Dulmin>Pa močen računalnik moraš imeti.
+
+00:22:13.320 --> 00:22:14.055
+<v Mark Bizilj>Ja, kar.
+
+00:22:14.055 --> 00:22:19.015
+<v Mark Bizilj>Na demotih so imeli dve grafične kartice, kar sodobne.
+
+00:22:19.015 --> 00:22:21.312
+<v Mark Bizilj>Mislim, vse je ful hecen.
+
+00:22:21.312 --> 00:22:30.039
+<v Mark Bizilj>Po intervjujih ljudje pravijo, da je v bistvu toliko bolj videš, da so v igrcah slabe teksture.
+
+00:22:30.039 --> 00:22:44.920
+<v Mark Bizilj>Zdaj, kar se toči, ker lahko greš tja in pogledaš od blizu, da v bistvu, ja, cilja stvar bo, ampak ne vem, meni je zanimiva stvar, ker I want to be in the Matrix.
+
+00:22:47.250 --> 00:22:52.890
+<v Nejc Žorga Dulmin>Jaz bi prva ten, kad ležem v postel normalno, tako, da bi šel spati in gledal film.
+
+00:22:53.550 --> 00:22:55.230
+<v Mark Bizilj>Si, imaš TV head.
+
+00:22:55.230 --> 00:22:56.550
+<v Matic Pen>To bi s tem verjetno lahko.
+
+00:23:06.460 --> 00:23:07.360
+<v Nejc Žorga Dulmin>Hahahaha.
+
+00:23:23.920 --> 00:23:33.660
+<v Matic Pen>Zdaj sem se spomnil spet na to, ko recimo bereš z iPadom v posteli in preden zaspiš, ti ponavadi iz rok zdrstne in ti direkt po nosu udari, a se komu to ne zgodila.
+
+00:23:33.560 --> 00:24:03.994
+<v Nejc Žorga Dulmin>Nobene povratne informacije pri touchscreenu, pri zaslonu, ki občutljiv na dotik, ne veš, a si res pritisnil tipko ali ne.
+
+00:24:03.994 --> 00:24:15.220
+<v Nejc Žorga Dulmin>In torej rešitev bi bila pač, da se zaslon...
+
+00:24:38.250 --> 00:24:54.625
+<v Nejc Žorga Dulmin>In gre za to, da so oni razvili ta sloj, ki je na vrhu v touch screenu, ki ima prav posebej en rezervar za vodo in nek kontroler.
+
+00:24:54.625 --> 00:25:00.083
+<v Nejc Žorga Dulmin>Maš hribčke in lahko bolj čuteš tipkovnico.
+
+00:25:00.083 --> 00:25:22.932
+<v Nejc Žorga Dulmin>In se mi zdi, da je to neki tazga, ki bo res pošlo potem tudi na telefone in na vse te naprave, kjer imamo touchscreen in bi tudi potrebovali ene bolj fizične gumbe gor na zaslonu.
+
+00:25:22.932 --> 00:25:35.244
+<v Nejc Žorga Dulmin>Ali pa v igrah, kjer so tiste kontrolne tipke gor, dol, levo, desno, pa v sredini je kakšen fire.
+
+00:25:35.244 --> 00:25:45.780
+<v Nejc Žorga Dulmin>To je zelo težko na touchscreenu špilati, če bi pa to čutil, bi bilo pa dost lažji.
+
+00:25:45.780 --> 00:25:55.427
+<v Nejc Žorga Dulmin>In se zelo veselim, da ko bo tole prišlo na naše naprave, ki jih imamo doma.
+
+00:25:55.427 --> 00:25:58.220
+<v Nejc Žorga Dulmin>A se vam tu dobro zdi?
+
+00:25:59.440 --> 00:26:08.340
+<v Mark Bizilj>Moj edini problem je to, da so tedi pixli ali tiksli ali kakoli, da so naprej urezani in da jih ne more spreminjati.
+
+00:26:09.700 --> 00:26:12.960
+<v Nejc Žorga Dulmin>Misliš, lokacije so napred določene?
+
+00:26:12.800 --> 00:26:14.574
+<v Mark Bizilj>Kot sem si pogledal, ja.
+
+00:26:14.574 --> 00:26:17.014
+<v Mark Bizilj>Rado sem čestne senjore pogledal.
+
+00:26:17.014 --> 00:26:23.594
+<v Mark Bizilj>Tako da bi bile pač tenkoh, kot so standardne pozicije tipkovnice in potem bi se napihli.
+
+00:26:23.594 --> 00:26:28.400
+<v Mark Bizilj>Če je nekaj custom tipkovnica, potem ne vem, če bi funkcioniralo.
+
+00:26:28.980 --> 00:26:33.000
+<v Nejc Žorga Dulmin>Ja, ja, tole, jaz sem imel veliko krate kopij, to ni bilo menje.
+
+00:26:33.200 --> 00:26:36.821
+<v Mark Bizilj>Če bi bili dost majhni, potem bi lahko stvar rešil.
+
+00:26:36.821 --> 00:26:42.360
+<v Mark Bizilj>Samo, kako so imeli vse prototipe, so pač tako veliki, kot je tudi prst velik.
+
+00:26:44.400 --> 00:26:47.428
+<v Nejc Žorga Dulmin>Ja, sveda, srejli, to se še razvija.
+
+00:26:47.428 --> 00:26:57.437
+<v Nejc Žorga Dulmin>Ampak se mi zdi, da je res taka praktična uporaba, ki bo, malo spomojem, čisto vsakmu prišla prav gor na touchscreenih.
+
+00:26:57.437 --> 00:26:59.960
+<v Nejc Žorga Dulmin>In da je ena prihodnost v tem.
+
+00:27:00.700 --> 00:27:07.288
+<v Matic Pen>Verjetno vsem tistim, ki zdaj ne marajo touch skrino, bo jim pripeljala touch skrine bliže.
+
+00:27:07.288 --> 00:27:14.889
+<v Matic Pen>Če si ti ves dan v avto na poti in potem si navajen telefonirati, pa ne vem, bok ne daj pisati sporočila.
+
+00:27:14.889 --> 00:27:25.966
+<v Matic Pen>Potem ti ljudje ponavadi uporabljajo Blackberry in jih ne moreš nikako prepričati, da bi prestopili ali na iOS ali na Android oziroma na nek tač telefon.
+
+00:27:25.966 --> 00:27:28.137
+<v Matic Pen>Mogoče boš jih zdaj lažje, no.
+
+00:27:28.137 --> 00:27:31.540
+<v Matic Pen>Jaz mislim zdaj čez pet let ali kdajkoli bo to.
+
+00:27:32.840 --> 00:27:36.322
+<v Nejc Žorga Dulmin>Vse je pet let stran.
+
+00:27:36.322 --> 00:27:39.307
+<v Nejc Žorga Dulmin>Ja, vedno kot vse.
+
+00:27:39.307 --> 00:27:41.960
+<v Nejc Žorga Dulmin>Ja, to je dobro.
+
+00:27:47.700 --> 00:27:53.590
+<v Alan Rener>hipKey, no to pa je en, da sem zelen tako zanimiv mali gadžet.
+
+00:27:53.590 --> 00:28:06.225
+<v Alan Rener>Načeloma je to neka napravica, ki te opozori, da si izgubil ali, tle spet omenja samo iOS in iPhone, ali pa da si izgubil to napravo.
+
+00:28:06.225 --> 00:28:08.410
+<v Alan Rener>Gre v bistvu za obesek.
+
+00:28:08.410 --> 00:28:21.520
+<v Alan Rener>S telefonom je povezan preko bluetootha in ima eno razdaljo, ki mu lahko določiš do 50 metrov, da je varna zona in ko se te dve napravi...
+
+00:28:21.520 --> 00:28:33.680
+<v Alan Rener>Ko je razdalje med temi dvemi napravami večja, kot si določil, in največ kot 50 metrov je maksimum, te opozori, da si jo zgubil.
+
+00:28:33.680 --> 00:28:41.280
+<v Alan Rener>Oziroma, da je ta naprava stran, kar pomeni, ali si jo pozabil ali si jo zgubil.
+
+00:28:42.180 --> 00:28:51.260
+<v Nejc Žorga Dulmin>Torej, to je nekaj, kar bi lahko dal na kufor ali na torbo, ker telefon imaš običajno itak v žepu.
+
+00:28:51.200 --> 00:28:56.089
+<v Alan Rener>Ja, ja, in to imaš recimo gor obesek za ključe in tako stvari.
+
+00:28:56.089 --> 00:29:07.760
+<v Alan Rener>Kadarkoli te dve naprave greste narazen piska in tako, da veš, da si mogoče ali telefon pozabil, pa si te ključe, ki so ti padli, si jih kje pustil.
+
+00:29:08.540 --> 00:29:13.040
+<v Nejc Žorga Dulmin>Čeprav tista 50 metrov, no, to je tako polov tudi.
+
+00:29:13.200 --> 00:29:16.333
+<v Alan Rener>Ja, tukaj pač berem.
+
+00:29:16.333 --> 00:29:19.780
+<v Alan Rener>Pač neko zono določiš.
+
+00:29:19.780 --> 00:29:22.600
+<v Alan Rener>Je že dovolj manj.
+
+00:29:24.060 --> 00:29:27.780
+<v Nejc Žorga Dulmin>Ja, verjetno, če si na letališču, hočeš čim krajš.
+
+00:29:29.220 --> 00:29:44.625
+<v Alan Rener>Pravijo, da je 90 dolarjev, pa da bo, zdaj si ne upam reči slovensko to, eventualno, da bo, naj bi bila tudi v teh Applevih trgovinah.
+
+00:29:44.625 --> 00:29:45.200
+<v Alan Rener>Cool.
+
+00:29:47.140 --> 00:29:52.800
+<v Nejc Žorga Dulmin>Zdaj imamo pa še par butastih stvari, ki jih je najdo Mark.
+
+00:29:53.740 --> 00:29:57.159
+<v Mark Bizilj>Ja, no, ali pa recimo Smešnik.
+
+00:29:57.159 --> 00:29:57.956
+<v Mark Bizilj>Ja, ok.
+
+00:29:57.956 --> 00:30:00.919
+<v Mark Bizilj>Z-board, električna rolka.
+
+00:30:00.919 --> 00:30:23.483
+<v Mark Bizilj>Za 500 dolarjev lahko kupite rolko, to je bil Kickstarter projekt, ki ima doseg cca 5 mil oziroma okoli 10 kilometrov, kar kajdo gre okoli 30 na uro in jo upravljate s tem, da se nagibate z telesom.
+
+00:30:23.483 --> 00:30:24.850
+<v Mark Bizilj>In to je to.
+
+00:30:24.850 --> 00:30:27.585
+<v Mark Bizilj>Drugo, firma naredila...
+
+00:30:27.585 --> 00:30:35.220
+<v Mark Bizilj>Lovsko puško, ki je avtomatsko prepoznal zadeve in treka in strela.
+
+00:31:00.950 --> 00:31:10.110
+<v Mark Bizilj>Pri streljanju na daljavo potem samo imaš ta križec in križec križcom čez tarčo strelja samo.
+
+00:31:10.110 --> 00:31:16.050
+<v Matic Pen>Res super za naslednji ameriški morilski pohod v kakšni šoli ali kakšnega grodnega.
+
+00:31:16.200 --> 00:31:30.230
+<v Mark Bizilj>Ja, oni so zelo, zelo natančno povedali, da samo z eno puško dulje moraš kupiti njihovo streljivo, ker mora biti točno tako težko, pa tako naprej da oni lahko računajo pravilno.
+
+00:31:30.230 --> 00:31:35.066
+<v Mark Bizilj>V glavnem je bolt action, torej moraš vsakič posebej menjati.
+
+00:31:35.066 --> 00:31:41.249
+<v Mark Bizilj>...da dva metra, kdo tno ga notri, da tno tni, tako ne bi bili primerni za to.
+
+00:31:41.249 --> 00:31:44.340
+<v Mark Bizilj>Ampak, ja, tisti, čakaj, it get better.
+
+00:31:44.340 --> 00:31:48.700
+<v Mark Bizilj>Ta najboljša stvar je to, da seveda ima iOS aplikacijo.
+
+00:31:48.790 --> 00:31:52.110
+<v Nejc Žorga Dulmin>In gledaš tarčo, ne, mislim.
+
+00:31:53.410 --> 00:32:03.530
+<v Mark Bizilj>Ja, gledaš direkt živo sliko, zato da ti lahko kdo, recimo, inštruktor pomaga in zato da lahko seveda uploadaš stvari na YouTube.
+
+00:32:03.700 --> 00:32:04.720
+<v Nejc Žorga Dulmin>Gordo.
+
+00:32:19.840 --> 00:32:21.335
+<v Mark Bizilj>Tu ni slabe delo.
+
+00:32:21.335 --> 00:32:22.214
+<v Mark Bizilj>Ja, dobro.
+
+00:32:22.214 --> 00:32:23.885
+<v Mark Bizilj>Tako, grejo naprej.
+
+00:32:23.885 --> 00:32:24.676
+<v Mark Bizilj>Necomimi.
+
+00:32:24.676 --> 00:32:27.930
+<v Mark Bizilj>Mačja ušesa, ki kontrolirajo možgani.
+
+00:32:27.930 --> 00:32:43.053
+<v Mark Bizilj>Torej, nekdo na neki biotech firmi se je odločil, da bi oni njihovo tehnologijo porabljali z to, da bi naredili tako robotizirana mačja ušesa, ki odziva na to, v kakšnem...
+
+00:32:43.053 --> 00:32:54.748
+<v Mark Bizilj>V kakšen, ne vem, ali si vesel, ali si žalosten, mislim, niti ne to, ampak ali ti možgani bolj ali manj delajo, kaj pa vem, verjetno.
+
+00:32:54.748 --> 00:32:58.793
+<v Mark Bizilj>Pa deluje na, verjetno, prekrvavitvi možganov.
+
+00:32:58.793 --> 00:32:59.760
+<v Mark Bizilj>Tako da ja.
+
+00:33:02.170 --> 00:33:03.350
+<v Nejc Žorga Dulmin>Ja, super.
+
+00:33:03.570 --> 00:33:05.850
+<v Mark Bizilj>Ne vem, ne vem kaj dodati, ampak ja.
+
+00:33:05.570 --> 00:33:07.410
+<v Nejc Žorga Dulmin>Tega mi neko povedo.
+
+00:33:08.700 --> 00:33:20.000
+<v Mark Bizilj>In zadnja stvar, Lenovo je rekel, da bo čez poletje naredil tablico, 27-inčno.
+
+00:33:20.300 --> 00:33:21.960
+<v Nejc Žorga Dulmin>To je tabla.
+
+00:33:22.200 --> 00:33:41.480
+<v Mark Bizilj>Torej, ja, tablični računalnik, ki je sedemindvajsetinčno velik, ki, ne vem, no, ne vem točno kaj uporaba tega, ampak ja, če kdo hoče sedemindvajsetinčno tablo, si lahko poleti kupi od Lenova.
+
+00:33:42.700 --> 00:33:47.964
+<v Nejc Žorga Dulmin>Ja, ne vem.
+
+00:33:47.964 --> 00:33:52.271
+<v Nejc Žorga Dulmin>Na steno.
+
+00:33:52.271 --> 00:33:56.100
+<v Nejc Žorga Dulmin>Ja, kar.
+
+00:33:56.000 --> 00:33:59.798
+<v Mark Bizilj>Ja, moram videti.
+
+00:33:59.798 --> 00:34:08.064
+<v Mark Bizilj>Mislim, da nekaj vajne prodaje ne bo.
+
+00:34:08.064 --> 00:34:22.139
+<v Mark Bizilj>stvari, dostih stvari samo oznanijo in potem jih nikoli ni, ne.
+
+00:34:22.139 --> 00:34:39.342
+<v Mark Bizilj>Čeprav tukaj so celo dodali ceno, pa rekli, kdaj bo, kar je že kar konkretno.
+
+00:34:39.342 --> 00:34:40.012
+<v Mark Bizilj>Ja.
+
+00:34:40.012 --> 00:34:43.140
+<v Mark Bizilj>Tako, ki je...
+
+00:34:43.140 --> 00:34:45.420
+<v Nejc Žorga Dulmin>Jur, več je, ne?
+
+00:34:45.400 --> 00:34:45.951
+<v Mark Bizilj>tis...
+
+00:34:45.951 --> 00:34:46.451
+<v Mark Bizilj>Več.
+
+00:34:46.318 --> 00:34:47.236
+<v Mark Bizilj>Ne, tisoč.
+
+00:34:47.236 --> 00:34:50.540
+<v Mark Bizilj>Če bi dobil euro, bi bilo 1200 euro.
+
+00:34:50.540 --> 00:34:55.700
+<v Alan Rener>Sej, predstavljaš to stvar za spat, pa da ti pade na nos.
+
+00:35:00.880 --> 00:35:02.960
+<v Mark Bizilj>Vse večji problemi bi bili vredni črepinje.
+
+00:35:02.960 --> 00:35:06.200
+<v Nejc Žorga Dulmin>A si predstavljaš to v postli?
+
+00:35:06.200 --> 00:35:08.360
+<v Nejc Žorga Dulmin>Med pa brat iz tega?
+
+00:35:08.360 --> 00:35:10.580
+<v Mark Bizilj>Tako s teginimi rogami.
+
+00:35:10.580 --> 00:35:13.424
+<v Matic Pen>Verjetno imaš stojalo zaradi tem, ne?
+
+00:35:13.424 --> 00:35:17.499
+<v Matic Pen>Verjetno boš to mjogo stojalo postavljeno kot iMac-a.
+
+00:35:17.499 --> 00:35:23.802
+<v Matic Pen>Da bo to na nek način kot iMac, pač Windows varijanta tega, samo pač da bo tablet.
+
+00:35:23.802 --> 00:35:28.722
+<v Matic Pen>Uporabljamo ga kot računalnik, potem biš ga pa lahko nesel samo.
+
+00:35:28.722 --> 00:35:29.260
+<v Matic Pen>Ne vem.
+
+00:35:29.900 --> 00:35:33.140
+<v Mark Bizilj>Ja, si tu vse res, ampak marketirani kot tablica.
+
+00:35:33.140 --> 00:35:35.780
+<v Matic Pen>Ja, je res malo nerodno.
+
+00:35:35.620 --> 00:35:39.700
+<v Nejc Žorga Dulmin>Je vse zdej, kar je Windows 8, je vse neki vmes.
+
+00:35:40.820 --> 00:35:43.220
+<v Mark Bizilj>Je vse, kar je Windows 8 neki vmes.
+
+00:35:44.020 --> 00:35:45.440
+<v Nejc Žorga Dulmin>To je slogan.
+
+00:35:46.200 --> 00:35:48.580
+<v Mark Bizilj>Ne, slogan je brez kompromisov.
+
+00:35:48.580 --> 00:35:49.880
+<v Nejc Žorga Dulmin>Ja, right.
+
+00:35:49.960 --> 00:35:51.649
+<v Mark Bizilj>Ja, ne razmišljati.
+
+00:35:51.649 --> 00:35:53.160
+<v Mark Bizilj>Ok, gremo naprej.
+
+00:35:53.160 --> 00:35:59.840
+<v Nejc Žorga Dulmin>Alan, ti imaš še tole pametno pohištvo, si tlele napisal, kaj imaš v mislih?
+
+00:35:59.700 --> 00:36:03.879
+<v Alan Rener>Ja, sem gledal tiste produkte tam na CES-u.
+
+00:36:03.879 --> 00:36:09.224
+<v Alan Rener>Je bil en hladilnik, pa ena pečica z en kašni sistemom.
+
+00:36:09.224 --> 00:36:14.764
+<v Alan Rener>Meni se zdi, da ste imeli oba Android, pa sem zdelal ima.
+
+00:36:14.764 --> 00:36:18.165
+<v Alan Rener>Kaj rabim na pečici, na hladilniku?
+
+00:36:18.165 --> 00:36:25.940
+<v Alan Rener>Dobro, vse tehnologija napreduje, imaš boljše sisteme, ti beleži kolikor odpreš.
+
+00:36:25.940 --> 00:36:36.339
+<v Alan Rener>Tako smešno se mi je zdelo, v telefoni vse pametnejši, pa zdelaš svašta z njimi, možda tako še s pohištvom.
+
+00:36:36.339 --> 00:36:45.960
+<v Alan Rener>Zdaj še pametni kauč lahko, konec konca, imaš vse kontrolno ploščo, touchscreen, zadelat, premikat.
+
+00:36:47.480 --> 00:36:49.505
+<v Nejc Žorga Dulmin>Top.
+
+00:36:49.505 --> 00:36:57.100
+<v Nejc Žorga Dulmin>Ja, je pametno.
+
+00:36:57.100 --> 00:37:17.860
+<v Nejc Žorga Dulmin>Ok, a si upamo iti naprej in ne povedati?
+
+00:37:18.210 --> 00:37:21.010
+<v Matic Pen>Lahko še jaz povem, ker se meni zdi najboljše na CES-u.
+
+00:37:21.050 --> 00:37:22.290
+<v Nejc Žorga Dulmin>Povej, šur?
+
+00:37:22.910 --> 00:37:26.850
+<v Matic Pen>To, da niso letos nič govorili več o 3D televizijah.
+
+00:37:27.690 --> 00:37:29.813
+<v Nejc Žorga Dulmin>Ej, ampak res?
+
+00:37:29.813 --> 00:37:31.480
+<v Nejc Žorga Dulmin>Ja, končno.
+
+00:37:31.480 --> 00:37:31.980
+<v Nejc Žorga Dulmin>4K.
+
+00:37:31.935 --> 00:37:32.435
+<v Nejc Žorga Dulmin>Ja.
+
+00:37:32.050 --> 00:37:33.990
+<v Mark Bizilj>Se zamenjali so z nečim skor tog.
+
+00:37:33.990 --> 00:37:36.690
+<v Matic Pen>Ja, Ja, 4K, ja.
+
+00:37:36.690 --> 00:37:41.290
+<v Nejc Žorga Dulmin>Pa ne to, ampak ni primerjave, no.
+
+00:37:41.290 --> 00:37:43.990
+<v Matic Pen>No, 4K vidim nek smisel do neke mere.
+
+00:37:43.990 --> 00:37:44.793
+<v Matic Pen>V bistvu...
+
+00:37:44.793 --> 00:37:51.070
+<v Matic Pen>Ko sediš dovolj daleč stran, verjetno ni razlike, ampak bomo videli, ko bo tako dalje.
+
+00:37:51.140 --> 00:37:53.380
+<v Nejc Žorga Dulmin>Še povej, Mark, še povej.
+
+00:37:53.380 --> 00:38:01.900
+<v Mark Bizilj>Tako da link imam do grafa, ki kaže, kako mora biti velika televizija, pa kako mora biti stran, da vidiš razliko med HD pa 4K televizijo.
+
+00:38:01.700 --> 00:38:07.080
+<v Nejc Žorga Dulmin>Marko, daj razloži nam, kaj pomeni 4K TV?
+
+00:38:07.200 --> 00:38:14.105
+<v Mark Bizilj>Ok, 4K pomeni, da ima v horizontali 4000 ali pa okoli 4000 pikslov.
+
+00:38:14.105 --> 00:38:19.670
+<v Mark Bizilj>Torej, zdajšnji HD bi bil torej 2K, cca, pač 1920, ne?
+
+00:38:19.670 --> 00:38:20.170
+<v Mark Bizilj>Ja.
+
+00:38:19.979 --> 00:38:24.617
+<v Mark Bizilj>4K je pa ponavadi 3000 neki, ne vem na pamet.
+
+00:38:24.617 --> 00:38:25.441
+<v Mark Bizilj>800, 50.
+
+00:38:25.441 --> 00:38:30.491
+<v Mark Bizilj>V glavnem torej štirikratna resolucija HD-ja, ne?
+
+00:38:30.491 --> 00:38:30.991
+<v Mark Bizilj>Ja.
+
+00:38:55.700 --> 00:38:58.536
+<v Nejc Žorga Dulmin>Ja, to je že...
+
+00:38:58.536 --> 00:38:59.860
+<v Nejc Žorga Dulmin>Ne, ne.
+
+00:38:59.780 --> 00:39:02.580
+<v Matic Pen>Video je bolj potem, to ni več televizija.
+
+00:39:03.100 --> 00:39:05.280
+<v Nejc Žorga Dulmin>Čakaj, si rekel 80 inčev?
+
+00:39:05.960 --> 00:39:07.580
+<v Mark Bizilj>80 inčno televizijo, si.
+
+00:39:07.580 --> 00:39:09.677
+<v Nejc Žorga Dulmin>A, ok, ok, v redu, pa pa je.
+
+00:39:09.677 --> 00:39:11.400
+<v Nejc Žorga Dulmin>Ajde, ja, ja, brezveze.
+
+00:39:13.320 --> 00:39:21.420
+<v Matic Pen>Boš videl, kaj boš rekel, čez 20 let, ko boš imel 90 inčno televizijo doma, pa si ti vzela, kak si lahko mislil, da je to brezveze.
+
+00:39:21.200 --> 00:39:24.860
+<v Nejc Žorga Dulmin>Pa fond 50, ki nam bom živel na pol slepne.
+
+00:39:24.860 --> 00:39:28.040
+<v Matic Pen>Ja, ampak jablka pa bo na zadnji strani.
+
+00:39:28.200 --> 00:39:40.982
+<v Nejc Žorga Dulmin>In ko že govorimo o jabovkih na zadnji strani, bomo poskusili napovedati oziroma malo pošpekulirati, kaj mislimo, kaj bo Apple letos kaj naredil v 2013.
+
+00:39:40.982 --> 00:39:43.252
+<v Nejc Žorga Dulmin>In seveda začnemo s TV-jem.
+
+00:39:43.252 --> 00:39:49.306
+<v Nejc Žorga Dulmin>Torej ne Apple TV, ne škatljca, ampak pravi TV, ki ga daš na TV omarico.
+
+00:39:49.306 --> 00:39:50.820
+<v Nejc Žorga Dulmin>A bo letos, Matic?
+
+00:39:51.200 --> 00:40:00.460
+<v Matic Pen>Prav vseeno mi je, zaradi tega, ker tudi če bo po mojem povsem primeren samo za ameriški trg.
+
+00:40:02.360 --> 00:40:04.160
+<v Nejc Žorga Dulmin>Prvo rundo, verjetno res.
+
+00:40:04.360 --> 00:40:06.441
+<v Matic Pen>In nam ne bo nič pomagal.
+
+00:40:06.441 --> 00:40:24.087
+<v Matic Pen>Kot sam produkt pa dvomim, da bo v čem vrholi, razen pač v uporabniškem vmesniku, ki bo verjetno svetoven, ampak kar se pa tiče slike, zvoka pa tega, pa ne verjamem, da je lahko ne vem kaj boljši kot so trenutno.
+
+00:40:24.087 --> 00:40:25.252
+<v Matic Pen>Itak, to itak.
+
+00:40:25.252 --> 00:40:34.325
+<v Matic Pen>Ker bo tako imel ekran od ne vem, enega izmed ponudnikov ali Sony ali LG ali bog si ga vedi koga, Panasonika.
+
+00:40:34.325 --> 00:40:38.320
+<v Matic Pen>Al Sharp, al kaj se para, piše, a se ne vem več.
+
+00:40:39.870 --> 00:40:43.050
+<v Nejc Žorga Dulmin>Ja, Sharp LG, mislim, da najbolj omenjajo.
+
+00:40:57.700 --> 00:40:59.831
+<v Matic Pen>Kaj zvem, kako to traja?
+
+00:40:59.831 --> 00:41:12.440
+<v Matic Pen>10-15 sekund, potem, a je zaznal zdaj, da sem stisnil tipko na pilotu ali ni, ali so baterije še vredo ali ne, da bi to se avtomatsko zgodilo.
+
+00:41:12.440 --> 00:41:30.466
+<v Matic Pen>Ko bi ti stisnil AirPlay mirroring na iPadu, na iPhoneu, da bi naenkrat dobil to sliko gor, to bi bilo krasno, ker recimo DLNA tehnologija v bistvu dela na ta način, ker imam pač televizor, ki ima Wi-Fi.
+
+00:41:30.466 --> 00:41:39.346
+<v Matic Pen>In ko na Android telefonu stisneš, da bi rad neko sliko videl na ekrano, sam preklopi na tisti vhod.
+
+00:41:39.346 --> 00:41:45.472
+<v Matic Pen>Tako da to dejansko ni nekaj, mislim, se je jasno, da ni neko znanje.
+
+00:41:45.472 --> 00:41:52.310
+<v Matic Pen>Se je tudi kot PlayStation vklopiš ali pa Xbox se samo zamenja na tisti vhod.
+
+00:41:52.310 --> 00:41:57.460
+<v Matic Pen>Ampak pač ne zazna pa, ko Apple TV, ko se vklopi Apple TV.
+
+00:41:57.740 --> 00:41:59.680
+<v Nejc Žorga Dulmin>Mislim, oziroma, ko se vklopi...
+
+00:41:59.700 --> 00:42:21.172
+<v Matic Pen>Morda je kakšna nastavitev, da bi se to, da bi tudi to, ampak potem bi verjetno samo takrat prvič zaznalo, ko se Apple TV dejansko vklopi, če bi pa potem izklopil, pa bi ostalo na tistem Apple TV-u, ko bi recimo bilo smiselno, da se spet nazaj vklopi nekaj, na kar si prej gledal.
+
+00:42:21.172 --> 00:42:27.843
+<v Matic Pen>Je pa DLNA tehnologija drugače, ni primerljiva z AirPlay, to pa tako vsi vemo verjetno.
+
+00:42:27.843 --> 00:42:28.343
+<v Matic Pen>S čim?
+
+00:42:28.303 --> 00:42:42.720
+<v Matic Pen>Ta DLNA, ki je v osnovi, ne vem kako dolgo že obstaja ta standard za šeranje preko raznih multimedijalnih vsebin, preko Wi-Fi na ekrane iz telefona, ni primerljiva z Apple-ovim AirPlay-em.
+
+00:42:43.390 --> 00:42:50.770
+<v Nejc Žorga Dulmin>Jaz odkrit povem, ne poznam DLNA, ker mogoče to je zato, ker nisem imel televizora že sto let in...
+
+00:42:51.200 --> 00:42:53.137
+<v Matic Pen>Ja, vse ni nič takšnega.
+
+00:42:53.137 --> 00:43:07.103
+<v Matic Pen>Wi-Fi, televizija in potem lahko gledaš slike iz telefona, ampak lag med tem, ko ti na telefonu izbereš naslednjo sliko, pa se ta slika na televiziji pojavlja, pa 30 sekund.
+
+00:43:07.103 --> 00:43:09.040
+<v Matic Pen>Tako da ni ravno užitek.
+
+00:43:09.570 --> 00:43:11.770
+<v Nejc Žorga Dulmin>E, to je, to je 30 sekund.
+
+00:43:12.200 --> 00:43:15.762
+<v Matic Pen>Malo pretiravam, ampak na iPhone-u grete koče.
+
+00:43:15.762 --> 00:43:21.880
+<v Matic Pen>Med iPhone-om in Apple TV-om grete koče, tako da to se da dost boljše narediti.
+
+00:43:23.620 --> 00:43:39.147
+<v Nejc Žorga Dulmin>Ja, to, kar si rekel, ameriški trg, to gotov, ker največji problem so gotovo vsebine, ki so na voljo, torej filmi, serije, ki so pri nas zdaj nekako v omejenem obsegu, filmi, seriji sploh še nimamo.
+
+00:43:39.147 --> 00:43:46.989
+<v Nejc Žorga Dulmin>Karkoli bojo ven dal, ja, gotov, samo Amerika pa Kanada, mogoče Velka Britanija, potem pa konci, ja.
+
+00:43:46.989 --> 00:43:47.489
+<v Nejc Žorga Dulmin>Ja.
+
+00:43:47.224 --> 00:43:58.360
+<v Nejc Žorga Dulmin>In potem pa gotovo, če razmišljaš, kaj bo še tisti ekstra, FaceTime integracija pa kamera, ne, to se mi zdi skor samoumevno, da bi to združil.
+
+00:43:58.350 --> 00:44:08.811
+<v Matic Pen>Ja, vse to imaš že dan danes, televizije višjega ranga, recimo Skype imaš v televiziji inštaleran in potem lahko pa tudi kamera, ne.
+
+00:44:08.811 --> 00:44:13.724
+<v Matic Pen>Vem, da ima nekateri Samsungi to, ne vem, ali tudi LG, najbrž.
+
+00:44:13.724 --> 00:44:26.562
+<v Matic Pen>Zanimivo bo videti, če bo že Apple TV pred nas se prodajal, ali bo možno tudi pod third party appi, da recimo pride potem gor na Apple TV Voyo ali ne bo možno to.
+
+00:44:26.562 --> 00:44:30.366
+<v Matic Pen>Recimo prek Voya bi pa lahko ti gledal marsikaj.
+
+00:44:30.366 --> 00:44:36.944
+<v Matic Pen>In bistvo tudi ostali naši televizijski ponudniki imajo že svoje appe za iPhone oz.
+
+00:44:36.944 --> 00:44:37.499
+<v Matic Pen>za iOS.
+
+00:44:37.499 --> 00:44:42.174
+<v Matic Pen>Jaz imam Telemach in lahko prek D3 go gledam praktično vse.
+
+00:44:42.174 --> 00:44:53.190
+<v Matic Pen>Samo žal le v Telemachovem omrežju, kar pomeni, da takrat, ko bi dejansko rabil, ko nisem doma, takrat v bistvu ne morem dostopati do tega.
+
+00:44:54.840 --> 00:44:56.820
+<v Nejc Žorga Dulmin>Mark, kajšne misli?
+
+00:44:56.700 --> 00:45:00.481
+<v Mark Bizilj>Ne vem, edina stvar upajmo iMac iz Retina zasloni.
+
+00:45:00.481 --> 00:45:10.160
+<v Mark Bizilj>Na televizijo pa sploh nimam enega komentarja, ker ja, jaz nimam televizije, nimam enega interesa v televiziji, tako da, ne vem.
+
+00:45:09.700 --> 00:45:17.979
+<v Nejc Žorga Dulmin>Ja, mislim se, jaz to zelo malo gledam, sam me pa vseeno zanima, kaj lahko naredijo v tej smeri.
+
+00:45:17.979 --> 00:45:28.760
+<v Nejc Žorga Dulmin>Sploh v tistega misterioznega komentarja, I cracked it, ki ga je Jobs rekel za biografijo, je res vprašanje, kaj za ta crack.
+
+00:45:29.740 --> 00:45:33.300
+<v Matic Pen>Naredil bo točno to, da bodo oba dva želeli spet imet televizijo.
+
+00:45:34.600 --> 00:45:37.108
+<v Nejc Žorga Dulmin>To pa gotovo res.
+
+00:45:37.108 --> 00:45:39.025
+<v Nejc Žorga Dulmin>Močno dvomim.
+
+00:45:39.025 --> 00:45:40.205
+<v Nejc Žorga Dulmin>Aha, no.
+
+00:45:40.205 --> 00:45:41.975
+<v Nejc Žorga Dulmin>Mo videl pa.
+
+00:45:41.975 --> 00:45:43.302
+<v Nejc Žorga Dulmin>iPhone 6.
+
+00:45:43.302 --> 00:45:44.188
+<v Nejc Žorga Dulmin>Al 5S.
+
+00:45:44.188 --> 00:45:44.688
+<v Nejc Žorga Dulmin>5S.
+
+00:45:44.630 --> 00:45:47.580
+<v Nejc Žorga Dulmin>Ja, jaz tu rečem 5S.
+
+00:45:46.760 --> 00:45:47.520
+<v Alan Rener>Hvala in lepo prijateljstvo.
+
+00:45:54.540 --> 00:45:56.140
+<v Nejc Žorga Dulmin>Ehm.
+
+00:45:56.200 --> 00:45:57.431
+<v Mark Bizilj>Kaj bo pa novega?
+
+00:45:57.431 --> 00:45:58.155
+<v Mark Bizilj>Kaj pa to?
+
+00:45:58.155 --> 00:45:59.531
+<v Mark Bizilj>Okej, novega ideja.
+
+00:45:59.531 --> 00:46:04.601
+<v Mark Bizilj>Bo the new iPhone, zokr bo dal drug iPhone z drugo velikostjo zaslona.
+
+00:46:04.601 --> 00:46:10.250
+<v Mark Bizilj>Tega bi se ne bodo naredili, ampak zato, da sem drugačen, kar bi bom to rekel.
+
+00:46:10.250 --> 00:46:10.750
+<v Mark Bizilj>Ne.
+
+00:46:10.467 --> 00:46:12.640
+<v Mark Bizilj>Ni pa nekaj, kar bi jaz volil.
+
+00:46:11.660 --> 00:46:14.060
+<v Nejc Žorga Dulmin>Ne bo druge velikosti zaslona.
+
+00:46:14.060 --> 00:46:15.440
+<v Mark Bizilj>Se vem, se vem.
+
+00:46:15.440 --> 00:46:20.167
+<v Nejc Žorga Dulmin>5S, ja, Matica ti si rekel, kaj bo.
+
+00:46:20.167 --> 00:46:21.787
+<v Nejc Žorga Dulmin>Vse več, ne.
+
+00:46:21.787 --> 00:46:26.244
+<v Nejc Žorga Dulmin>Močnejši proc, fotič, ne vem, no.
+
+00:46:26.244 --> 00:46:30.160
+<v Nejc Žorga Dulmin>8 megapikslov je že zdaj, ne.
+
+00:46:30.960 --> 00:46:32.720
+<v Matic Pen>Megapiksli niso tako pomembni.
+
+00:46:33.300 --> 00:46:35.340
+<v Nejc Žorga Dulmin>Ne, ja, optika.
+
+00:46:35.700 --> 00:47:02.307
+<v Matic Pen>Leča vpeta v nekem, kako bi te morali reko, vzmeti in potem ti delaš v tem sliko v slabi svetlobi in imaš tisto eno, čisto en taki majhen tremor, ki ga pač ljudje imamo, ne, sploh, ker slika v temi rabi daljšo ekspozicijo, potem se ta tremor opazi.
+
+00:47:02.307 --> 00:47:28.485
+<v Matic Pen>In ta način, ki ga imajo oni, optical image stabilization, je podoben temu, ki je verjetno v pravih fotoaparatih, ne vem, ker se ne ukvarjam toliko s fotografijo, ampak v skratkem, senzor in leča se skupaj gibata in ne pride do zameglene slike.
+
+00:47:28.485 --> 00:47:34.600
+<v Matic Pen>Tudi pri ekspoziciji tam nekje 500, se pravi pol sekunde.
+
+00:47:34.440 --> 00:47:36.720
+<v Nejc Žorga Dulmin>Aha, uj, jaja, lepo.
+
+00:47:36.700 --> 00:47:45.239
+<v Matic Pen>Kar je za v temi pomeni, da lahko delaš slike brez fleša v večini primerov in so dost bolj autentične slike potem.
+
+00:47:45.239 --> 00:47:52.580
+<v Matic Pen>Mislim, da je to največja revolucija v teh fotoaparatih v telefoni, kar smo videli v zadnjem času.
+
+00:47:52.460 --> 00:47:56.960
+<v Nejc Žorga Dulmin>Pa še verjetno snemanje videa lahko dost bolj ne.
+
+00:47:56.700 --> 00:47:57.838
+<v Matic Pen>Ja, verjetno.
+
+00:47:57.838 --> 00:48:09.303
+<v Matic Pen>Ampak tam, ja, sveda je boljše, na vsakem primeru je boljše, če oboje skupaj vpeto in se to lahko kompenzirajo tile mikrotresljaji.
+
+00:48:09.303 --> 00:48:16.480
+<v Matic Pen>Ampak to že ima tudi iPhone sam po sebi, samo mislim, ne vem, na kak način deluje.
+
+00:48:16.700 --> 00:48:18.718
+<v Mark Bizilj>Ja, pač deluje digitalno.
+
+00:48:18.718 --> 00:48:22.107
+<v Mark Bizilj>Prav pa nekaj odstran, to pa je bilo tako.
+
+00:48:22.107 --> 00:48:31.065
+<v Mark Bizilj>Ja, vsi, tisto, kar bi jaz tudi hotel, je večji dinamiki na senzorju, da se v temnih pa svetlih delih več vidi.
+
+00:48:31.065 --> 00:48:41.960
+<v Mark Bizilj>Pomožeš si, da bi naredil RAW fotkov, pa bi jo potem, mislim, ne, da bi imel to kontrole, ampak da bi pač, to je bila sicer nora ideja.
+
+00:48:45.930 --> 00:48:50.981
+<v Nejc Žorga Dulmin>Zapisal bi jo Anxious.
+
+00:48:50.981 --> 00:49:06.821
+<v Nejc Žorga Dulmin>Pa mogoče je že čas, da se iPhone preklopi tudi na 128 giga velikost.
+
+00:49:06.821 --> 00:49:14.626
+<v Nejc Žorga Dulmin>Ti Matic, ti si ziher 64 vzel, ne?
+
+00:49:14.626 --> 00:49:15.544
+<v Nejc Žorga Dulmin>Jep.
+
+00:49:15.544 --> 00:49:17.840
+<v Nejc Žorga Dulmin>Of course.
+
+00:49:17.960 --> 00:49:20.500
+<v Matic Pen>Imam pa še fraj enih deset.
+
+00:49:21.600 --> 00:49:22.300
+<v Mark Bizilj>Uf.
+
+00:49:23.200 --> 00:49:43.780
+<v Nejc Žorga Dulmin>No in isto pravzaprav pričakujem, še bolj pričakujem za iPad, ker tam ložiš par filmov, velike igre, fotke importaš, tale foto stream laufa in 128 giga iPad, mislim, da ga mogoče res lahko pričakujemo letos.
+
+00:49:43.660 --> 00:49:45.580
+<v Matic Pen>Ja, lahko bi videli, no.
+
+00:49:45.800 --> 00:49:50.720
+<v Nejc Žorga Dulmin>Je že, kaj za to, sej bo peta generacija, bi bilo lahko počas že.
+
+00:49:51.200 --> 00:49:56.741
+<v Matic Pen>Ja, jaz upam pri iPhoneu in iPadu, da bojo uvedli tudi brezžično polnjenje.
+
+00:49:56.741 --> 00:50:08.118
+<v Matic Pen>Prav to gimmick trenutno, ampak obstajajo tehnologije, v katerih sem pravil, da tudi preko Wi-Fi signalov, da koristiš navadne Wi-Fi signale na nek način.
+
+00:50:08.118 --> 00:50:10.260
+<v Matic Pen>Nisem prebral teorije na kak.
+
+00:50:10.260 --> 00:50:13.500
+<v Nejc Žorga Dulmin>To gre verjetno zelo počas.
+
+00:50:14.700 --> 00:50:40.940
+<v Mark Bizilj>Pogovarjajo
+
+00:51:07.700 --> 00:51:10.960
+<v Matic Pen>7 imam, uh, ne znaš zdaj, kako me naša ena.
+
+00:51:10.940 --> 00:51:15.580
+<v Nejc Žorga Dulmin>3, 4, 5, 6, 7, 8 plus moj.
+
+00:51:14.600 --> 00:51:17.029
+<v Matic Pen>11, 12 imam zdaj.
+
+00:51:17.029 --> 00:51:17.600
+<v Matic Pen>Evo.
+
+00:51:17.600 --> 00:51:18.600
+<v Matic Pen>12 moj.
+
+00:51:18.300 --> 00:51:22.460
+<v Nejc Žorga Dulmin>Vidiš, to spoh ne bi polnil pol leta, samo en teden.
+
+00:51:22.460 --> 00:51:27.500
+<v Nejc Žorga Dulmin>Eš ono, daj, a greva, čaki, daj mi en teden, da ne polnem iPad.
+
+00:51:27.700 --> 00:51:38.580
+<v Matic Pen>Kaj pa Near Field Communication, ki je v vsakem Androidu in vseh novih Androidih in vseh novih Windows telefonih?
+
+00:51:38.200 --> 00:51:45.025
+<v Nejc Žorga Dulmin>E trenutni iPhone tehnično ne dopušča, da bi imel lahko to anteno notri.
+
+00:51:45.025 --> 00:51:49.480
+<v Nejc Žorga Dulmin>To smo se pogovarjali v enih začetnih epizodah.
+
+00:51:49.480 --> 00:51:55.168
+<v Nejc Žorga Dulmin>In ne gre, ker je šipo, ampak šipo imaš sam na vrh pa spodi.
+
+00:51:55.168 --> 00:52:05.500
+<v Nejc Žorga Dulmin>Zdaj pa te antene, senzor je pa dost velik, tako velikost baterije, če se prav spomnim, si rekel Mark takrat.
+
+00:52:05.700 --> 00:52:12.384
+<v Mark Bizilj>Ja, no, mislim, verjetno bi lahko naredil, če bi se dost časa koncentriral na to, ne.
+
+00:52:12.384 --> 00:52:14.271
+<v Mark Bizilj>Ja, jaz bi to ful hotel.
+
+00:52:14.271 --> 00:52:21.741
+<v Mark Bizilj>Mislim, tu je ena zelo dobra stvar pri drugih telefonih, ker lahko vse mogoče naredi s tem, ne.
+
+00:52:21.741 --> 00:52:27.481
+<v Mark Bizilj>To je tudi en varnostni problem, ampak dobro, niti jih toliko nekaj zdaj.
+
+00:52:27.481 --> 00:52:29.290
+<v Mark Bizilj>Samo koliko je zdaj to?
+
+00:52:29.290 --> 00:52:31.020
+<v Mark Bizilj>Verjetno ne, nažalost.
+
+00:52:30.700 --> 00:52:39.520
+<v Nejc Žorga Dulmin>Samo se veš, da če stvar ni dost razširjena še, to Apple ne bo dal not, samo zato, da lahko rečeš v specifikacijah, da ima tudi to not.
+
+00:52:39.220 --> 00:52:42.848
+<v Matic Pen>Ne, ampak dokler je Apple ne bo dal not, tudi ne bo razširjena.
+
+00:52:42.848 --> 00:52:44.000
+<v Matic Pen>To je tisti problem.
+
+00:52:44.900 --> 00:52:48.420
+<v Nejc Žorga Dulmin>Ja, to je zdaj eno drugo, ne.
+
+00:52:48.200 --> 00:53:03.360
+<v Matic Pen>Apple je tist, ki uspe to masovno adaptacijo vseh teh zadev, adoptacijo, posvojenje teh novih tehnologij sprožiti.
+
+00:53:03.440 --> 00:53:15.680
+<v Nejc Žorga Dulmin>Sam, zdaj pa če se malo zlobano, tisti na Android strani so skozi glasni, gledajo v tržnem deležu, temlej pa oni zrihtajo to, če jih je tako veliko.
+
+00:53:15.200 --> 00:53:45.600
+<v Matic Pen>Ja, tržni delež je eno, zaradi tega, ker je polno teh telefonov, ki so nižjega ranga, ki so dan danes recimo na nivoju iPhone 3GS.
+
+00:53:45.600 --> 00:54:01.969
+<v Matic Pen>Te malenkosti, recimo, se dotakneš zvočnika, začne igrati na zvočniku.
+
+00:54:01.969 --> 00:54:06.880
+<v Matic Pen>In to je bilo krasno.
+
+00:54:07.410 --> 00:54:13.030
+<v Nejc Žorga Dulmin>Sam, ko prideš domov, pa ko si rekel glasnost, sam ti se moraš dotakniti nečesa, ne?
+
+00:55:03.140 --> 00:55:08.360
+<v Matic Pen>Ta geofencing se reče, isto kot dela Reminders.
+
+00:55:09.500 --> 00:55:14.431
+<v Nejc Žorga Dulmin>delati na Wi-Fi network, na to bi bilo meni nekaj bolj koristnega, k grem...
+
+00:55:14.431 --> 00:55:15.274
+<v Nejc Žorga Dulmin>Ja, bi lahko.
+
+00:55:15.274 --> 00:55:17.480
+<v Nejc Žorga Dulmin>A veš, na to, ne, na to varijanto.
+
+00:55:17.480 --> 00:55:24.020
+<v Matic Pen>Se na Androidu imaš polno teh aplikacij, ampak ponavadi ti požerajo baterije toliko, da ne uporabljam.
+
+00:55:24.020 --> 00:55:24.560
+<v Nejc Žorga Dulmin>Ja.
+
+00:55:24.560 --> 00:55:27.800
+<v Nejc Žorga Dulmin>Še, še, iPad mini.
+
+00:55:27.800 --> 00:55:31.400
+<v Nejc Žorga Dulmin>Retina zaslon letos?
+
+00:55:31.400 --> 00:55:31.940
+<v Nejc Žorga Dulmin>Bo.
+
+00:55:32.660 --> 00:55:33.720
+<v Mark Bizilj>Hvala da.
+
+00:55:33.720 --> 00:55:36.560
+<v Alan Rener>In ne bo bistveno težji ali pa debelejši.
+
+00:55:37.300 --> 00:55:39.325
+<v Matic Pen>Vidiš, to pa ne verjamem tega dela.
+
+00:55:39.325 --> 00:55:40.424
+<v Matic Pen>To je moja napoved.
+
+00:55:40.424 --> 00:55:43.200
+<v Matic Pen>Moja je samo zaradi tega, zaradi tega ni retina.
+
+00:55:43.640 --> 00:55:45.280
+<v Nejc Žorga Dulmin>To bo težko, ja.
+
+00:55:45.500 --> 00:55:47.336
+<v Matic Pen>Zaradi baterije.
+
+00:55:47.336 --> 00:55:47.836
+<v Matic Pen>Ja.
+
+00:56:08.560 --> 00:56:09.060
+<v Alan Rener>Hvala lepo.
+
+00:56:08.700 --> 00:56:09.991
+<v Nejc Žorga Dulmin>Ja, sej, ne.
+
+00:56:09.991 --> 00:56:18.060
+<v Nejc Žorga Dulmin>Mislim, kaj pogledaš una, dva, iPad, dve pa tri, noben ne vidi razlike, no.
+
+00:56:18.480 --> 00:56:19.760
+<v Matic Pen>V teži?
+
+00:56:20.260 --> 00:56:28.840
+<v Nejc Žorga Dulmin>Ok, v teži mogoče, če si nevajen dvojke, ampak če jih daš oba na mizo, ne boš rekel, uu, kak je pa ta debu, ej.
+
+00:56:28.700 --> 00:56:33.374
+<v Matic Pen>Ne, to sploh ne, sej pa jaz imam ovitek iz dvojke na trojki.
+
+00:56:33.374 --> 00:56:33.997
+<v Matic Pen>No, evo.
+
+00:56:33.997 --> 00:56:34.854
+<v Matic Pen>Ne pa paše.
+
+00:56:34.854 --> 00:56:37.737
+<v Matic Pen>Ampak v teži pa hitro opaziš razliko.
+
+00:56:37.737 --> 00:56:38.360
+<v Matic Pen>Tako je.
+
+00:56:39.040 --> 00:56:40.320
+<v Nejc Žorga Dulmin>Ja, sam, koliko je?
+
+00:56:40.320 --> 00:56:41.600
+<v Nejc Žorga Dulmin>Več kot sto gramov?
+
+00:56:42.160 --> 00:56:44.608
+<v Matic Pen>Ne vem, važno je, kak v rokah čutiš.
+
+00:56:44.608 --> 00:56:47.600
+<v Matic Pen>Drži, splošno, iPad ni bil nikoli lahek, ne?
+
+00:56:47.380 --> 00:56:48.920
+<v Nejc Žorga Dulmin>Ne, sej ni, sej ni.
+
+00:56:48.920 --> 00:56:54.260
+<v Matic Pen>In ko ga držiš, pa bereš nekaj dolgo časa, pač se ti roke toliko prej utrudijo, zaradi tega, ker je teži.
+
+00:56:54.960 --> 00:57:04.637
+<v Nejc Žorga Dulmin>Ja, ja, ja, to verjamem, ampak v bistvu za eno roko pa za izi držanje je pa mini.
+
+00:57:04.637 --> 00:57:28.888
+<v Nejc Žorga Dulmin>Enga frenda imam, ki je imel enko, v bistvu pač imajo navaden iPad, ne vem, kjer je vse verzije, pa je tudi povzamenil, pa nek Android je malo se špilal, popazanč mi napiše na Skype, da gre po iPad mini.
+
+00:57:28.888 --> 00:57:30.083
+<v Nejc Žorga Dulmin>Čist noro.
+
+00:57:30.083 --> 00:57:40.715
+<v Nejc Žorga Dulmin>In tudi pri drugih ljudjeh na Twitterju sem videl, da je kar pozabjeno ta veliko verzijo.
+
+00:57:40.715 --> 00:57:44.060
+<v Nejc Žorga Dulmin>Kar sam z minijem se igrajo.
+
+00:57:46.520 --> 00:58:26.867
+<v Matic Pen>Ne vem, ali so neke nove čipe nabavili, ki so malo slabši, ampak definitivno, ko si nekje v hotelu ali pa kjer je lahko slab signal, ali pa tudi v stanovanju, če imaš kakšen kotiček, kjer je slab signal, ma mini precej več težav kot dvojka.
+
+00:58:26.867 --> 00:58:34.432
+<v Matic Pen>Pa verjetno tudi trojka, trojke nisem probal.
+
+00:58:34.432 --> 00:58:43.510
+<v Matic Pen>Vprašanje, kak je zdaj štirica, če lahko tako kličemo.
+
+00:58:43.510 --> 00:58:52.420
+<v Matic Pen>Vse meni, da je štirica zdaj ta zadnja, ne je štirka.
+
+00:58:53.040 --> 00:58:58.480
+<v Nejc Žorga Dulmin>Ja, ja, štirka, oziroma novi, novi iPad.
+
+00:58:58.520 --> 00:58:59.020
+<v Matic Pen>Ja.
+
+00:58:58.825 --> 00:59:05.640
+<v Matic Pen>Komaj čakamo na petko, da bo konec dilem, kjer je številka, pa kaj.
+
+00:59:05.940 --> 00:59:06.440
+<v Nejc Žorga Dulmin>Kaj?
+
+00:59:06.255 --> 00:59:08.066
+<v Nejc Žorga Dulmin>Kaj, pri iPadih misliš?
+
+00:59:08.066 --> 00:59:08.566
+<v Nejc Žorga Dulmin>Ja.
+
+00:59:08.302 --> 00:59:11.058
+<v Nejc Žorga Dulmin>Ne, ne, iPadi nimajo večji številk.
+
+00:59:11.058 --> 00:59:15.782
+<v Nejc Žorga Dulmin>Bil je iPad, pa je bil iPad 2, zdaj vse naprej je samo iPad.
+
+00:59:15.782 --> 00:59:18.380
+<v Nejc Žorga Dulmin>Zdaj samo lahko rečeš generacijo.
+
+00:59:18.380 --> 00:59:21.550
+<v Matic Pen>Zdaj, iPad with the Retina skrinu uradno, ali kak je ta?
+
+00:59:21.550 --> 00:59:22.050
+<v Matic Pen>Ja.
+
+00:59:21.700 --> 00:59:23.595
+<v Nejc Žorga Dulmin>No, to je, no, to je.
+
+00:59:23.595 --> 00:59:27.475
+<v Nejc Žorga Dulmin>To je samo zato, ker še dvojko prodajo, ne.
+
+00:59:27.475 --> 00:59:30.994
+<v Nejc Žorga Dulmin>Zdaj vprašanje, kdaj bojo dvojko nehal.
+
+00:59:30.994 --> 00:59:32.258
+<v Nejc Žorga Dulmin>Ja, vprašanje.
+
+00:59:32.258 --> 00:59:34.965
+<v Nejc Žorga Dulmin>Ej, kaj pa še tole, mesci, ne.
+
+00:59:34.965 --> 00:59:37.040
+<v Nejc Žorga Dulmin>A bo zdaj vse oktobera?
+
+00:59:37.040 --> 00:59:43.176
+<v Nejc Žorga Dulmin>A miš, da bo karkoli junija, mogoče iPhone, ali pa mogoče iPad mini?
+
+00:59:43.176 --> 00:59:45.703
+<v Nejc Žorga Dulmin>A bo sam software na junija?
+
+00:59:45.703 --> 00:59:50.034
+<v Nejc Žorga Dulmin>Ker to bi dost sušal do septembra, ne, ker tako.
+
+00:59:50.034 --> 00:59:51.839
+<v Nejc Žorga Dulmin>Jaz bi kaj pogrešal.
+
+00:59:51.839 --> 00:59:52.380
+<v Nejc Žorga Dulmin>Noben?
+
+00:59:52.380 --> 00:59:55.620
+<v Matic Pen>Pogodb pri operaterjih, ki jih imaš, ki trajajo dve leti za telefon.
+
+00:59:55.520 --> 00:59:59.265
+<v Nejc Žorga Dulmin>Zato dvomim, da bi šli oni krajšati.
+
+00:59:59.265 --> 01:00:09.876
+<v Nejc Žorga Dulmin>Razen če bi potem neko posebno akcijo dal, da ti lahko tri mesece prej zamenaš telefon za novo vezavo.
+
+01:00:09.876 --> 01:00:17.678
+<v Nejc Žorga Dulmin>Zato juni se mi zdi, da ne za iPhone, ampak potem september, sleš, oktober.
+
+01:00:17.678 --> 01:00:22.048
+<v Nejc Žorga Dulmin>iPad bi pa lahko se počas premaknil nazaj.
+
+01:00:22.048 --> 01:00:29.746
+<v Nejc Žorga Dulmin>Ker tako kot tole verzijo, ki so vmes dali pravzaprav taka malo nabildana.
+
+01:00:29.746 --> 01:00:42.021
+<v Nejc Žorga Dulmin>In lahko recimo rečemo, da v tem času že itak ves čas delajo na next next gen, ki bi pa potem lahko junija prišel ven.
+
+01:00:42.021 --> 01:00:43.790
+<v Nejc Žorga Dulmin>Evo, ena versija.
+
+01:00:45.220 --> 01:01:02.496
+<v Matic Pen>Ja, meni se zdi, da se svet telefonov tako hitro vrti, da bi lahko tudi naredili, recimo 5 je bil zdaj, zdaj bi bil S, mislim 5 je bil v oktober ali kdaj je bilo, zdaj bi bil 5S, bi lahko bil spomladi, pa potem...
+
+01:01:02.496 --> 01:01:04.280
+<v Matic Pen>Šest pred božičem, ne?
+
+01:01:04.280 --> 01:01:06.240
+<v Nejc Žorga Dulmin>Ja, pa ne.
+
+01:01:06.140 --> 01:01:16.615
+<v Matic Pen>In bi enostavno operaterje bi pa probali, ne da bi, brez pogodbe bi ga prodajali, sim-free samo še.
+
+01:01:16.615 --> 01:01:20.530
+<v Matic Pen>Podobno kot to dela Google z Nexusom.
+
+01:01:20.970 --> 01:01:23.743
+<v Nejc Žorga Dulmin>Ja, saj mislim, da nima hudih uspehov.
+
+01:01:23.743 --> 01:01:26.370
+<v Nejc Žorga Dulmin>More biti, da se v celi vema cene...
+
+01:01:26.370 --> 01:01:28.130
+<v Matic Pen>Da je sprodano, ne, da uspejo ga dobiti niti na zalogo.
+
+01:01:28.200 --> 01:01:30.400
+<v Nejc Žorga Dulmin>Kolko kosov je pa bilo?
+
+01:01:30.620 --> 01:01:35.498
+<v Matic Pen>Ne vem, verjetno ne tako blazno dosti, ker ni LG-o ni ti v interesu.
+
+01:01:35.498 --> 01:01:37.220
+<v Matic Pen>Nek blazno veliko proda.
+
+01:01:39.000 --> 01:01:42.593
+<v Nejc Žorga Dulmin>Ok, skočimo še za napovedi, pa za finiš.
+
+01:01:42.593 --> 01:01:46.635
+<v Nejc Žorga Dulmin>Še tole, iPhone 5, je zdaj dobil v roke Mark.
+
+01:01:46.635 --> 01:01:48.072
+<v Nejc Žorga Dulmin>V roke, zdaj je.
+
+01:01:48.072 --> 01:01:49.239
+<v Nejc Žorga Dulmin>Si ga lastiš.
+
+01:01:49.239 --> 01:01:53.820
+<v Nejc Žorga Dulmin>Tako da nam boš povedal, kakšni so bili prvi vtisi.
+
+01:01:55.600 --> 01:01:58.960
+<v Mark Bizilj>prvi vtisi, kaj pa vem, da sem...
+
+01:01:58.960 --> 01:02:01.380
+<v Nejc Žorga Dulmin>Ja, tako, ki si ga je vzel ven iz škatlce.
+
+01:02:03.700 --> 01:02:06.019
+<v Mark Bizilj>To je prva stvar.
+
+01:02:06.019 --> 01:02:09.293
+<v Mark Bizilj>To vsi rečejo in je res.
+
+01:02:09.293 --> 01:02:10.794
+<v Mark Bizilj>Fuli lahek.
+
+01:02:10.794 --> 01:02:23.617
+<v Mark Bizilj>Druga stvar, čeprav ni na televiziji, sem tako pomislil, te oblike je kot pilot za televizijo.
+
+01:02:23.617 --> 01:02:35.077
+<v Mark Bizilj>Čeprav oblike ekrana me sploh ne moti, mislim, da se ekran poveča, me sploh ne moti.
+
+01:02:35.077 --> 01:02:42.853
+<v Mark Bizilj>Tisti, kar me moti je to, da grejo slušalke v drugo smer.
+
+01:02:42.853 --> 01:02:59.223
+<v Mark Bizilj>Na to se nisem navadil, vse ki ga dajem v žepa, me ni jasno kaj se dogaja, ki ga dajem v žep, me ni jasno kaj se dogaja.
+
+01:02:59.223 --> 01:03:14.229
+<v Mark Bizilj>Po treh letih avtomatičnega obračanja vrnem žepa, kaj dajem avtomatsko telefon vrnem žepa, ga obrnem na glavo.
+
+01:03:14.229 --> 01:03:17.913
+<v Mark Bizilj>To se mi še opakaj skutilo.
+
+01:03:17.913 --> 01:03:26.234
+<v Mark Bizilj>V glavnem, čeprav, no, to drugač pa, ja, v redu ful je hiter.
+
+01:03:26.234 --> 01:03:50.381
+<v Mark Bizilj>Malo sem imel probleme z restauriranjem, ker najprej sem naredil iCloud restore, pa sicer vmes sem menjal tako na tri Wi-Fi-e in se je, ne vem, zataknul in potem ni šel nikamor.
+
+01:03:50.381 --> 01:03:58.566
+<v Mark Bizilj>Po enem dnevu sem obupil in ga preklical in potem sem pač...
+
+01:03:58.566 --> 01:04:02.386
+<v Mark Bizilj>Tako je, to je ful nadležno.
+
+01:04:02.386 --> 01:04:11.663
+<v Mark Bizilj>Potem še kdaj ne delajo, pa moraš reseterati telefon, pa ne vem kaj.
+
+01:04:11.663 --> 01:04:15.209
+<v Mark Bizilj>Saj jaz sem v te probleme.
+
+01:04:15.209 --> 01:04:23.940
+<v Mark Bizilj>Da kdaj si jih upisal še ven iz menija in potem jih ni bilo več.
+
+01:04:23.940 --> 01:04:32.262
+<v Mark Bizilj>V glavnem, zdaj sem se preklopil na svojo obilje, zato ker...
+
+01:04:32.262 --> 01:04:42.630
+<v Mark Bizilj>In je številka in vse v džumbusu in lebdi v zraku, pa ne bo pondelk naredil.
+
+01:04:47.060 --> 01:04:51.080
+<v Nejc Žorga Dulmin>Svedno, ne moreš pa zamenati, zato, ker so različne simkartice velikosti.
+
+01:04:53.200 --> 01:05:02.575
+<v Mark Bizilj>To je prav smešno, zakaj nisem še direktno na namestu.
+
+01:05:02.575 --> 01:05:07.784
+<v Mark Bizilj>Kaj, si kaj fotkal, pa snemal?
+
+01:05:07.784 --> 01:05:09.867
+<v Mark Bizilj>Ja, ja, sem.
+
+01:05:09.867 --> 01:05:30.180
+<v Mark Bizilj>Fotoaparat je zelo dober, ful mi je še, priznam, funkcija panorame je v bistvu na petki ful boljša, ka na šterki, 4S.
+
+01:05:30.180 --> 01:05:43.722
+<v Mark Bizilj>Ker tukaj, tudi če jo čisto tako shaky, narediš se sploh ne vidi v njih rezov.
+
+01:05:43.722 --> 01:05:52.924
+<v Mark Bizilj>In tudi če jo nardiš v temi, se ne vidi v njih rezov.
+
+01:05:52.924 --> 01:06:00.389
+<v Mark Bizilj>Mislim, prav, magična je funkcija panorame.
+
+01:06:00.389 --> 01:06:00.910
+<v Mark Bizilj>To.
+
+01:06:00.910 --> 01:06:13.584
+<v Mark Bizilj>Ja, no, pač kamera je boljša v vseh pogledih, ne vem, kako drugače rečem.
+
+01:06:13.584 --> 01:06:20.529
+<v Mark Bizilj>Edin ima tovarniško prasko, kar me jezi.
+
+01:06:20.529 --> 01:06:30.946
+<v Mark Bizilj>In pač iPhone so ta sil del v zadnje, je jedka na aluminiju.
+
+01:06:30.946 --> 01:06:31.640
+<v Mark Bizilj>Kaj?
+
+01:06:30.946 --> 01:06:34.360
+<v Matic Pen>In potem, ko ga prodajaš, prodajaš telefon, ki je kot nov.
+
+01:06:34.360 --> 01:06:35.410
+<v Mark Bizilj>To je dobra ideja.
+
+01:06:35.410 --> 01:06:38.503
+<v Mark Bizilj>Ja, sej jaz sem zdaj tudi četirko, imam ful probleme.
+
+01:06:38.503 --> 01:06:42.238
+<v Mark Bizilj>Sicer šele po dveh letih, ampak imam tudi ful probleme z gumbom.
+
+01:06:42.238 --> 01:06:48.832
+<v Mark Bizilj>Mislim tako, kdaj mislim, da je trikrat kliknjen, kdaj mislim, da je enkrat kliknjen, pač ne vem, malo je zmeden.
+
+01:06:48.832 --> 01:06:49.332
+<v Mark Bizilj>Ja, ja.
+
+01:06:49.240 --> 01:06:50.874
+<v Mark Bizilj>Ja, gumb je na petki boljši.
+
+01:06:50.874 --> 01:06:51.575
+<v Mark Bizilj>Ja, klasika.
+
+01:06:51.575 --> 01:06:52.800
+<v Mark Bizilj>Gumb je bolj klikast.
+
+01:06:52.800 --> 01:06:53.760
+<v Matic Pen>Se potroši, ne vem.
+
+01:07:02.800 --> 01:07:14.962
+<v Mark Bizilj>Na novmu iPhoneu, če je zelo nov, lahko se ni še čist strdil lim zaslon in lahko tako male rumene barve zaradi tega.
+
+01:07:14.962 --> 01:07:23.140
+<v Mark Bizilj>Ampak tako čisto odspod na spodnem delu zaslona je malo svetlejši, kateri gre.
+
+01:07:23.140 --> 01:07:30.479
+<v Mark Bizilj>In mislim, se to vidiš samo, če je tema, če je črna slika ali pa siva.
+
+01:07:30.479 --> 01:07:32.786
+<v Mark Bizilj>Ampak mi gre na živce.
+
+01:07:32.786 --> 01:07:34.044
+<v Mark Bizilj>Hvala, Mark.
+
+01:07:34.044 --> 01:07:49.351
+<v Mark Bizilj>Tako pač, na spodni črti za recimo temu dva piksla malo sije, čist, čist malo, res, pol milimetra sije, malo, za tri procente svetleje in še črno.
+
+01:07:49.351 --> 01:08:06.756
+<v Mark Bizilj>Ampak sej bi, to bi ga verjetno lahko tam reklamirati, sam problem je v tem, da jaz sem ta telefon naročil, kdaj, 20 minut potem, kaj so objavil formo za naročevanje.
+
+01:08:06.756 --> 01:08:07.595
+<v Mark Bizilj>Oktober?
+
+01:08:07.595 --> 01:08:10.740
+<v Mark Bizilj>Ja, in sem ga dobil šele zdaj.
+
+01:08:17.700 --> 01:08:25.599
+<v Matic Pen>Ja, čeprav servisi, servis pa naročila maja druge kanale, mislim, da, telefonov, da jim to ne rabi skrbeti.
+
+01:08:25.599 --> 01:08:30.620
+<v Matic Pen>Ja, jaz sem tudi naročil dva 64 gigabajtna in sem jih dobil v petek.
+
+01:08:30.620 --> 01:08:31.579
+<v Matic Pen>No jaz sem...
+
+01:08:31.579 --> 01:08:40.438
+<v Matic Pen>Oziroma svojega že prej, ki pa, mislim, obadva sta prišla v petek, samo jaz sem svoj telefon že prej kupil nekje drugje.
+
+01:08:40.438 --> 01:08:45.680
+<v Matic Pen>Tak Si.mobil je pa v petek me je poklical, pa so jih dobili v Mariboru.
+
+01:08:45.580 --> 01:08:55.767
+<v Mark Bizilj>Na javu, ko piše, da bi zdaj naj bila za enkrat saj prednaročila pokriti.
+
+01:08:55.767 --> 01:09:13.769
+<v Mark Bizilj>To ni res, zato sem ga še nekje druge naročil, ker sem obupil že na tistim po tokih mesecih in zdaj moram jih japo ga preklicati.
+
+01:09:13.769 --> 01:09:16.700
+<v Mark Bizilj>Razen če ga kdo hoče.
+
+01:09:18.700 --> 01:09:23.866
+<v Nejc Žorga Dulmin>Ok, mislim, da je čas, da zapakiramo, ker smo že dosti za eno uro.
+
+01:09:23.866 --> 01:09:33.885
+<v Nejc Žorga Dulmin>In že tik preden se poslovimo, še prejšnjič smo, ko smo imeli Dejana tukaj in YouTube Video Deck, je Dejan obljubil, da lahko...
+
+01:09:33.885 --> 01:09:40.929
+<v Nejc Žorga Dulmin>Uredimo kakšno nagradno igro za promo kode za YouTube Video Deck, če hoče kdo pro verzijo.
+
+01:09:40.929 --> 01:09:54.392
+<v Nejc Žorga Dulmin>In vse, kar morate narediti, je, da pokomentirate tole epizodo 17 na bitni.dulmin.si in bomo naključno zbrali enega komentatorja, da prejme pro verzijo YouTube Video Decka.
+
+01:09:54.392 --> 01:09:58.540
+<v Nejc Žorga Dulmin>V redu, Alan, hvala, povej nam, kje te lahko najdemo.
+
+01:09:58.540 --> 01:10:01.390
+<v Alan Rener>Za devetimi gorami in za devetimi vodami.
+
+01:10:08.580 --> 01:10:09.920
+<v Nejc Žorga Dulmin>Mark, pa tebe?
+
+01:10:09.920 --> 01:10:16.240
+<v Mark Bizilj>Meni pa lahko najdete na twitter.com slash bizmar zato da bom jaz di normalen tater.
+
+01:10:25.220 --> 01:10:28.348
+<v Nejc Žorga Dulmin>Matic, super, da si se lahko glasil.
+
+01:10:28.348 --> 01:10:30.780
+<v Nejc Žorga Dulmin>Povej nam, ko tebe poiščemo?
+
+01:10:31.060 --> 01:10:36.342
+<v Matic Pen>Najlažje na Twitterju, nickname Matic, brez čeja, ampak s cejem.
+
+01:10:36.342 --> 01:10:42.945
+<v Matic Pen>Nekoč sem pridno pisal za blog Digitalni šepet, zdaj pa sem nekako tam potihnil.
+
+01:10:42.945 --> 01:10:49.960
+<v Matic Pen>Pa mogoče bom pa še kdaj kaj napisal, tako da me najdete tudi na digitalni-šepet.com.
+
+01:10:49.700 --> 01:10:53.080
+<v Nejc Žorga Dulmin>Nače ne pa še kdaj prideš na čvek do nas.
+
+01:10:52.880 --> 01:10:54.260
+<v Matic Pen>Z veseljem.
+
+01:10:55.320 --> 01:11:06.833
+<v Nejc Žorga Dulmin>Odlično, moj ime je pa Nejc in na Twitterju me najdete pod vzdevkom NejcD, sicer se ukvarjam za izobraževanjem, gradim e-tečaje in tudi pišem za jabolko.org.
+
+01:11:06.833 --> 01:11:12.553
+<v Nejc Žorga Dulmin>Do vseh stvari, ki smo jih danes omenili, najdete povezave na bitni.dulmin.si.
+
+01:11:12.553 --> 01:11:18.493
+<v Nejc Žorga Dulmin>Na Twitterju smo pod vzdevkom Bitni Pogovori in zdaj imamo celo, pazi to, e-mail.
+
+01:11:18.493 --> 01:11:20.693
+<v Nejc Žorga Dulmin>Bitni pogovori afna gmail.com.
+
+01:11:20.693 --> 01:11:23.920
+<v Nejc Žorga Dulmin>Lepo se imejte do naslednjič in lep pozdrav.
+
+01:11:23.810 --> 01:11:24.621
+<v Mark Bizilj>Adio.
+
+01:11:24.621 --> 01:11:26.079
+<v Mark Bizilj>Čau, čau.
+
+01:11:26.079 --> 01:11:26.890
+<v Mark Bizilj>Adio.

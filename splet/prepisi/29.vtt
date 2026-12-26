@@ -1,0 +1,1497 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.200 --> 00:00:06.043
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v 29.
+
+00:00:06.043 --> 00:00:08.017
+<v Nejc Žorga Dulmin>epizodu Bitnih pogovorov.
+
+00:00:08.017 --> 00:00:08.886
+<v Nejc Žorga Dulmin>Danes je 8.
+
+00:00:08.886 --> 00:00:16.072
+<v Nejc Žorga Dulmin>maj, moj ime je Nejc Žorga Dulmin, z mano pa so še Alan Pepelko, Mark Bizilj in Anže Tomić.
+
+00:00:16.072 --> 00:00:25.390
+<v Nejc Žorga Dulmin>Dve epizodi nazaj smo govorili o Markdownu in zelo skromno govorili tudi o Appu za Windows, ki se imenuje WriteMonkey.
+
+00:00:25.390 --> 00:00:34.630
+<v Nejc Žorga Dulmin>In to krivico moramo zdaj popraviti, tako da je z nami Iztok Stržinar, ki je razvijavc tega appa in Iztok je življen.
+
+00:00:34.630 --> 00:00:35.183
+<v Nejc Žorga Dulmin>Zdravo.
+
+00:00:35.183 --> 00:00:43.080
+<v Nejc Žorga Dulmin>Gremo kar začet na začetku, da čim več povemo o WriteMonkey, popravimo krivice iz dveh epizod nazaj.
+
+00:00:43.080 --> 00:00:55.320
+<v Nejc Žorga Dulmin>Tako da, menda je že zelo dolgo na sceni, jaz sem čisto svež uporabnik, tako da, če nam malo poveš o v začetku, zgodovini, koliko verzij že zunaj, čim več.
+
+00:00:55.200 --> 00:01:14.112
+<v Iztok Stržinar>V bistvu se vse skupaj začeli tam leta 2007, kaj sem enkrat, v bistvu sploh nisem imel Maca, videl sem screenshotje od programa v WriteRoom, to je Hog Bay Software, naredil in je v bistvu tudi minimalističen program za pisanje.
+
+00:01:14.112 --> 00:01:23.110
+<v Iztok Stržinar>Kjer je fora to, da je pač blank screen in črke in to je to in ta ideja v bistvu se meni zdela res taka wow.
+
+00:01:23.110 --> 00:01:26.193
+<v Iztok Stržinar>Zakaj se tega že kdo prej ni spolnil?
+
+00:01:26.193 --> 00:01:36.857
+<v Iztok Stržinar>Zakaj pisci v bistvu ne rabijo nč druzga, ne rabijo nobenih knofov, v bistvu rabijo črke in zbranost in svoje misli in to je to.
+
+00:01:36.857 --> 00:01:47.188
+<v Iztok Stržinar>Pol sem rekel, se malo še ogledati kaj, kaj zavim, da so obstajali neke programe, takih bolj bednih, če rečem, je obstajali.
+
+00:01:47.188 --> 00:01:52.270
+<v Iztok Stržinar>Sem rekel, zakaj pa ne bi jaz probal nekaj takšnega narediti.
+
+00:01:52.270 --> 00:02:04.017
+<v Iztok Stržinar>Najprej je bilo, da sem to čisto zase delal, sploh ni bilo nobenih planov, da bi to rad v kakšnem programu, kaj ga bi še kdo drug uporabljal.
+
+00:02:04.017 --> 00:02:10.849
+<v Iztok Stržinar>Počas sem dal to na net in se je kar hiter ljudje začeli oglašati, da je to super.
+
+00:02:10.849 --> 00:02:14.265
+<v Iztok Stržinar>Predlogi so začeli padati in tako naprej.
+
+00:02:14.265 --> 00:02:17.764
+<v Iztok Stržinar>In potem je ta zadeva počas prerasla iz...
+
+00:02:17.764 --> 00:02:30.428
+<v Iztok Stržinar>Scratch my own itch programa, ne, zame je potem prerasla v bistvu v nek projekt, ki, ki evo, traja še do danes, v bistvu že šest let počas razvijam, ne.
+
+00:02:30.428 --> 00:02:36.177
+<v Iztok Stržinar>Je pa to moj pet project, ne, to je pač moj hobi, ne, jaz tudi nisem.
+
+00:02:36.177 --> 00:02:56.089
+<v Iztok Stržinar>Programer po poklicu, jaz sem družboslovc, tako da se nikoli nisem profesionalno z programiranjem ukvarjal, sem pa pisal, sem bil pisac in sem v bistvu vedel, kaj rabim in nekako sem tudi slutil, kaj bi lahko drugi pisci rabili za pisanje.
+
+00:02:56.089 --> 00:03:04.670
+<v Iztok Stržinar>Na začetku je bila to v bistvu taka čisto enostavna aplikacija, kjer je bil pač full screen, brez vseh.
+
+00:03:16.400 --> 00:03:21.692
+<v Iztok Stržinar>To ni Word procesor, to je pisalnik, ni urejevalnik.
+
+00:03:21.692 --> 00:03:31.259
+<v Iztok Stržinar>Ko ti urejaš tekst, tako kot v Wordu, boldiraš, ne vem kakšne opombe zraven, pišeš gore, dole.
+
+00:03:31.259 --> 00:03:35.126
+<v Iztok Stržinar>To je program, ki je namenjen pisanju.
+
+00:03:35.126 --> 00:03:46.016
+<v Iztok Stržinar>Najprej napišeš nek draft, Potem šele v naslednji fazi, kaj imaš draft napisan, ga pa začneš potem urejati.
+
+00:03:46.016 --> 00:03:47.746
+<v Iztok Stržinar>To so dva koraka.
+
+00:03:47.746 --> 00:03:55.175
+<v Iztok Stržinar>WriteMonkey paše v ta prvi korak ustvarjanja, to se pravi v samo pisanje.
+
+00:03:55.175 --> 00:04:00.060
+<v Iztok Stržinar>Človek lahko zbere in se posveti svojim besedam.
+
+00:04:00.440 --> 00:04:05.640
+<v Nejc Žorga Dulmin>Kolikrat pa pošlo da bildaš te stvari, če je popovdanski projekt pravzaprav?
+
+00:04:05.700 --> 00:04:25.814
+<v Iztok Stržinar>Nobenega plana ni, nobenih rokov, nobenih deadline, ko imam čas pa voljo, imam eno to do listo in pogledam, kaj bi bili fičeri, ki so zanimivi, ki bi jih jaz rabil, pa ki bi jih še kdo drug rabil.
+
+00:04:25.814 --> 00:04:27.969
+<v Iztok Stržinar>Potem zadeva nastane.
+
+00:04:27.969 --> 00:04:33.921
+<v Iztok Stržinar>Drugač gre pa tukaj za eno tako evolucijsko programiranje.
+
+00:04:33.921 --> 00:04:45.517
+<v Iztok Stržinar>Zelo kratki, mejhni koraki so, nekaj se naredi, dam to userjem in dobim feedback in potem se ta zadeva popravlja.
+
+00:04:45.517 --> 00:04:50.340
+<v Iztok Stržinar>Nobenega masterplana ni odzadi pri celi zadevi.
+
+00:04:50.200 --> 00:04:52.761
+<v Anže Tomić>Kaj pa dobivaš, kajšen feedback pa dobivaš od folka?
+
+00:04:52.761 --> 00:04:56.160
+<v Anže Tomić>Mislim, kaj je nekaj tazega, kar si naredil, kar ti je kdo predlagal?
+
+00:04:56.200 --> 00:05:05.141
+<v Iztok Stržinar>To je dnevno dobivam jaz grozno število e-mailov, tako da sploh ne morem več na njih odgovarjati.
+
+00:05:05.141 --> 00:05:19.520
+<v Iztok Stržinar>Vse sorte pač, uporabnik, vsak hoče nekaj, nekaj pogreša, nekaj hoče in pač jaz pa malo premozgam, a je to tist, kar bi pasalo konceptu in se zadeva naredi.
+
+00:05:19.700 --> 00:05:28.020
+<v Nejc Žorga Dulmin>Pač nekak, ne vem, na moj radar ni prišel WriteMonkey ali pa sem slišal, ampak ga pač prej nisem zaznal.
+
+00:05:28.020 --> 00:05:33.460
+<v Nejc Žorga Dulmin>Me se zanima koliko downloadov, pa kašno je pa kaj demografski svet.
+
+00:05:34.300 --> 00:05:38.339
+<v Iztok Stržinar>Ja, iz Slovenije je zelo malo, če to hočeš zvedeti.
+
+00:05:38.339 --> 00:05:46.574
+<v Iztok Stržinar>V bistvu slovenci zaenkrat, če niso tega zavohali, je tudi res, da jaz nisem nekaj velike reklame delal.
+
+00:05:46.574 --> 00:05:51.009
+<v Iztok Stržinar>Je tudi vedno bil tako under the radar v bistvu projekt.
+
+00:05:51.009 --> 00:05:58.374
+<v Iztok Stržinar>Reči pa največ je američanov, valjda ne, Nemcov je velik, Francozov je velik, Rusov je velik.
+
+00:05:58.374 --> 00:06:06.213
+<v Iztok Stržinar>V bistvu, če pogledam na tale Google Analytics, če mapo pogledam, je v bistvu skor cel svet pokrit.
+
+00:06:06.213 --> 00:06:13.024
+<v Iztok Stržinar>V bistvu so kar vse države, mogoče tam kakšne one afriške države, niso čist zastopane.
+
+00:06:13.024 --> 00:06:17.300
+<v Iztok Stržinar>Drugače pa mislim, da je kar cela zemlja lepo pokrita.
+
+00:06:17.190 --> 00:06:19.290
+<v Nejc Žorga Dulmin>A nam lahko kakšna številka poveš?
+
+00:06:21.980 --> 00:06:34.624
+<v Iztok Stržinar>Google Analytics zdaj zdaj je mogoče 3-4 leta uporabljam in tukaj se približujemo pri milijonu obiskov.
+
+00:06:34.624 --> 00:06:46.163
+<v Iztok Stržinar>Downloadov v bistvu ni od čist točnega podatka, ampak tam, da se tudi približujemo 500 jurjev.
+
+00:06:46.163 --> 00:06:46.900
+<v Iztok Stržinar>Raffo.
+
+00:06:47.200 --> 00:06:49.446
+<v Anže Tomić>To je že prava cifra.
+
+00:06:49.446 --> 00:06:51.691
+<v Anže Tomić>Zakaj je pa portable?
+
+00:06:51.691 --> 00:06:52.440
+<v Anže Tomić>Čistko.
+
+00:06:53.940 --> 00:06:57.518
+<v Iztok Stržinar>Portable je zato, ker pač nima instalacije.
+
+00:06:57.518 --> 00:07:06.422
+<v Iztok Stržinar>Zadeva je zip file, ki se ga odzipa v kjerkoli direktori, kamer koli in se požene exe file in zadeva laufa.
+
+00:07:06.422 --> 00:07:14.660
+<v Iztok Stržinar>Fora je to, da si lahko ljudje tudi na ključek posnamejo, takne v kjero kol mašino in zadeva laufa.
+
+00:07:14.700 --> 00:07:17.551
+<v Nejc Žorga Dulmin>Jaz imam tukaj en ampak.
+
+00:07:17.551 --> 00:07:20.640
+<v Nejc Žorga Dulmin>Rabeš .NET inštaleran met?
+
+00:07:20.520 --> 00:07:22.320
+<v Iztok Stržinar>.NET rabeš, valjda.
+
+00:07:22.320 --> 00:07:30.560
+<v Iztok Stržinar>Ampak dobro, to je od Windows 7 je ta zadeva pokrita, tako da ne bi smel biti problema.
+
+00:07:30.560 --> 00:07:38.800
+<v Iztok Stržinar>Na Windows XP je bilo treba še na roko to gor namestiti, zdaj pa v bistvu ni več treba.
+
+00:07:38.800 --> 00:07:42.160
+<v Nejc Žorga Dulmin>Aha, 7 je že ok, od 7 naprej.
+
+00:07:42.200 --> 00:07:58.840
+<v Iztok Stržinar>Tako bom rekel, pred kratkim sem v bistvu prešaltal to na .NET 4 in .NET 4 je pa v bistvu treba zdaj tudi na Windows 7 še gor naložiti, ampak tisto, ki je pa Windows 8 uporablja, je pa v redu.
+
+00:07:58.520 --> 00:08:04.060
+<v Nejc Žorga Dulmin>Ja, to sem videl, na osmici na šihtu je bilo takoj, brez težava.
+
+00:08:04.060 --> 00:08:09.620
+<v Iztok Stržinar>Ja, na 7 je pa pač treba štirko gor lukati.
+
+00:08:10.840 --> 00:08:19.413
+<v Nejc Žorga Dulmin>Zdaj, ti si rekel, da si videl na tiste appe za Mac, ki so imeli ta no distraction sistem.
+
+00:08:19.413 --> 00:08:22.080
+<v Nejc Žorga Dulmin>Kdaj si pa Markdown upeljal?
+
+00:08:22.200 --> 00:08:49.281
+<v Iztok Stržinar>To je bilo tako, ne, WriteMonkey je tekst editor, to se pravi, dela z čistim besedilom, shranjuje tekst, nobenih drugih oznak, pa so se pa začeli pojavljati, da so rekli, mi bi pa vse ene imeli, saj en bold ali pa italik, ne, če že druzga, ne, daj nam to, ne, daj ta rich text format v bistvu nekako pel, ne.
+
+00:08:49.281 --> 00:09:07.130
+<v Iztok Stržinar>Sem potem malo razmišljal, pa sem rekel, ne, ne, WriteMonkey je tekst editor, ne, ne bomo zdaj tle šli neki, rich text editorjev je za pisce, ne, je celo morje, ne, ne bom se jaz zdaj samo to možico, ne.
+
+00:09:07.130 --> 00:09:09.656
+<v Nejc Žorga Dulmin>Ja, pa spremeni, kar je bil sploh cilj appa, ne.
+
+00:09:09.656 --> 00:09:10.156
+<v Nejc Žorga Dulmin>Tako, ne.
+
+00:09:09.700 --> 00:09:11.354
+<v Iztok Stržinar>To je tekst editor.
+
+00:09:11.354 --> 00:09:19.709
+<v Iztok Stržinar>Kratko je o tem, da je tekst editor velik, ampak v glavnem so vsi tekst editorji za programerje.
+
+00:09:19.709 --> 00:09:29.109
+<v Iztok Stržinar>V bistvu ni tekst editorjev za pisce in WriteMonkey en redkih tekst editorjev, ki je specializiran za pisce.
+
+00:09:29.109 --> 00:09:32.155
+<v Iztok Stržinar>To je bila potem logična posledica.
+
+00:09:32.155 --> 00:09:38.943
+<v Iztok Stržinar>Sem šel malo raziskati in sem hitro od tega Gruberja ta Markdown stran najdel.
+
+00:09:38.943 --> 00:09:45.036
+<v Iztok Stržinar>Sem rekel, da bi bil lep kompromis, da jemo probali to implementirati.
+
+00:09:45.036 --> 00:09:58.439
+<v Iztok Stržinar>Na začetku sploh nisem cel Markdown implementiral, ampak sem sam napisal en parser, ki je samo bold italik, pa mislim, da bi takrat še underline je zmogu.
+
+00:09:58.439 --> 00:10:05.837
+<v Iztok Stržinar>Pa sem potem šel, ne vem, par verzij, kasneje sem rekel, dajmo cel Markdown podpreti.
+
+00:10:05.837 --> 00:10:11.320
+<v Iztok Stržinar>In se je skazalo, da je bila to kar pametna in dobra odločitev.
+
+00:10:11.700 --> 00:10:18.260
+<v Anže Tomić>Zdaj, če si na Windowsih in hočeš z Markdownom delati, res nimaš neke ekstra izbere.
+
+00:10:18.100 --> 00:10:19.300
+<v Iztok Stržinar>Ja, slabo.
+
+00:10:19.620 --> 00:10:22.346
+<v Anže Tomić>Predvsem pa to, kar si rekel, prav za pisca.
+
+00:10:22.346 --> 00:10:24.825
+<v Anže Tomić>Glik zaradi tega sem jaz na WriteMonkey.
+
+00:10:24.825 --> 00:10:28.666
+<v Anže Tomić>Notepad plus plus je samo nekaj cajta dober, pa začne najedat.
+
+00:10:28.666 --> 00:10:32.260
+<v Anže Tomić>Če hočeš samo pisati nekaj leposlovnega, bom v tem urekel.
+
+00:10:33.200 --> 00:10:39.771
+<v Iztok Stržinar>Naši zanimivi je tudi to, koliko se mi ljudi oglaša, ki so Mac uporabniki.
+
+00:10:39.771 --> 00:10:45.543
+<v Iztok Stržinar>In v bistvu, daj naredi, daj naredi, še za Mac, še za Mac naredi.
+
+00:10:45.543 --> 00:10:57.620
+<v Iztok Stržinar>Jaz gledam, da je WriteMonkey zanimiv tudi za tiste, ki sicer imajo malo večjo izbira, pa bi si vseen želel mogoče malo močnejšo zadevo.
+
+00:10:57.700 --> 00:11:02.560
+<v Nejc Žorga Dulmin>Narediš za Maca, rukniš za 1.99 v App Store, jaz kupam.
+
+00:11:22.700 --> 00:11:26.680
+<v Anže Tomić>U, zdaj, zdaj, ko smo že klezete, moram za sajt vprašati.
+
+00:11:26.680 --> 00:11:34.080
+<v Anže Tomić>Ne, lej, meni, jaz sem to že zadnč rekel, ko smo bili na bitnih, meni je kul, zaradi, a je Courier ali ni?
+
+00:11:34.080 --> 00:11:37.019
+<v Iztok Stržinar>Ne, ni, neka različica je.
+
+00:11:37.019 --> 00:11:42.220
+<v Iztok Stržinar>Med Google Fonts sem neki sparsko vam podoben.
+
+00:11:42.780 --> 00:11:44.173
+<v Anže Tomić>Zakaj pa je tak sajt?
+
+00:11:44.173 --> 00:11:45.300
+<v Anže Tomić>Resno, sprašujem.
+
+00:11:45.200 --> 00:11:49.863
+<v Iztok Stržinar>Na začetku sem se malo igral s to metaforo.
+
+00:11:49.863 --> 00:11:58.430
+<v Iztok Stržinar>To je WriteMonkey kot minimalističen program, v bistvu nema nič, ima samo črke.
+
+00:11:58.430 --> 00:12:01.900
+<v Iztok Stržinar>Dajmo probati to prenesi na web.
+
+00:12:01.900 --> 00:12:05.913
+<v Iztok Stržinar>Čisto simpli strani, še danes je gor.
+
+00:12:05.913 --> 00:12:15.781
+<v Iztok Stržinar>Čeprav sem vmes prebegnil v WordPress, polišpel, to, kar je ven prišlo, je bil potem pač...
+
+00:12:15.781 --> 00:12:28.144
+<v Iztok Stržinar>Še en sajt, ki je bil podoben neštetim drugim sajtom, mislim, kar Discard, pa nemoj nazaj, stari, dobri, web page.
+
+00:12:28.144 --> 00:12:36.060
+<v Iztok Stržinar>Vsej se veliko ljudi oglasi, enim je všeč, drugi pa kaj, da ste grd page.
+
+00:12:36.060 --> 00:12:38.400
+<v Anže Tomić>Če neč drugega je ful hitr, vse to je statika.
+
+00:12:38.700 --> 00:12:47.430
+<v Iztok Stržinar>To je vajda, to na roko delamo v Dreamweaverju, po mojem ni več takih ludakov na svetu.
+
+00:12:47.430 --> 00:12:50.240
+<v Iztok Stržinar>V Dreamweaverju vsaj delamo.
+
+00:12:49.920 --> 00:12:50.540
+<v Anže Tomić>A, lepa.
+
+00:12:50.540 --> 00:12:52.863
+<v Anže Tomić>Uj, jaz še eno vprašanje imam.
+
+00:12:52.863 --> 00:12:55.420
+<v Anže Tomić>Kar se teh spell checkerjev tiče?
+
+00:12:55.420 --> 00:12:57.743
+<v Anže Tomić>Kaj to sem že zadnč malo imel.
+
+00:12:57.743 --> 00:12:59.215
+<v Anže Tomić>Zakaj niso zravene?
+
+00:12:59.215 --> 00:13:01.539
+<v Anže Tomić>Kaj to res niso veliki fajlje?
+
+00:13:01.539 --> 00:13:06.651
+<v Anže Tomić>To je kakšen poseben razlog, da je treba potem ekstra inštalerati?
+
+00:13:06.651 --> 00:13:08.820
+<v Anže Tomić>Si prevesti na datoteko ali?
+
+00:13:08.700 --> 00:13:14.391
+<v Iztok Stržinar>Na začetku sem se nekaj še ložil na to, da bi tudi čim manjšo datoteko ohranu.
+
+00:13:14.391 --> 00:13:18.914
+<v Iztok Stržinar>Na začetku je slovu uno, da bi bil en sam exe, pa nič drugega.
+
+00:13:18.914 --> 00:13:21.468
+<v Iztok Stržinar>Na začetku je tudi bil samo en exe.
+
+00:13:21.468 --> 00:13:30.441
+<v Iztok Stržinar>Po pa valjda ni mogo biti več samo en exe in je tudi, zdaj ne vem koliko je zip, ene šest mega velka, kar je še vedno malo.
+
+00:13:30.441 --> 00:13:51.380
+<v Iztok Stržinar>Tisti, tisti, datoteke za, za spellcheck, ker so pa tako po ene tri mega, ne, zdaj, če bi vse noter dal, bi vse skupaj malo narastel, ampak dobro, glej, za enkrat, za enkrat je angliščina zraven, tisto pa hoče, si ga pa lahko dolj potegne, sej, pač presname v mapo noter in, in to je to.
+
+00:13:51.070 --> 00:13:57.570
+<v Anže Tomić>Ja, ne, sej simpel je ful, sam tako sem prav, vsej sem jaz delal, da je nekaj tazga, da hočeš met čim manjši, pač vse skupaj.
+
+00:13:57.200 --> 00:14:02.540
+<v Iztok Stržinar>Ja, čeprav to zdaj ni več to nek blazen cilj.
+
+00:14:02.720 --> 00:14:06.460
+<v Anže Tomić>Čeprav pa le, ko bo Afričani začeli, tam, ko bo aš...
+
+00:14:06.160 --> 00:14:08.318
+<v Iztok Stržinar>A pa bo pa p***, ja.
+
+00:14:08.318 --> 00:14:09.937
+<v Iztok Stržinar>Ja, se sem šel.
+
+00:14:09.937 --> 00:14:11.124
+<v Iztok Stržinar>Sam pardon.
+
+00:14:11.124 --> 00:14:11.772
+<v Iztok Stržinar>Nično.
+
+00:14:11.772 --> 00:14:13.822
+<v Iztok Stržinar>Se že grdo obnašam.
+
+00:14:13.822 --> 00:14:15.117
+<v Iztok Stržinar>A, vrhunsko.
+
+00:14:15.117 --> 00:14:20.405
+<v Iztok Stržinar>Da bi videl, da sem saj enkrat grdo besedo rekel.
+
+00:14:20.405 --> 00:14:21.700
+<v Iztok Stržinar>A, vrhunsko.
+
+00:14:21.680 --> 00:14:23.560
+<v Anže Tomić>A boš ti še kaj?
+
+00:14:23.200 --> 00:14:26.541
+<v Nejc Žorga Dulmin>Ja, jaz bi šel še malo nazaj na Markdown.
+
+00:14:26.541 --> 00:14:36.973
+<v Nejc Žorga Dulmin>Kaj sem se malo igral na šihtu, pa sem pisal nekaj v Markdownu, sem videl, da ti probaš še z nekimi forami pomagati pri pisanju.
+
+00:14:36.973 --> 00:14:46.100
+<v Nejc Žorga Dulmin>Jaz vem, da sem dal naslov, pa sem sam napisal tale hash, torej lojtro, mi je skočil besedil na sredino zaslona.
+
+00:14:46.200 --> 00:14:52.487
+<v Iztok Stržinar>Ja, tu WriteMonkey, ki ima v bistvu nek syntax highlighting za Markdown.
+
+00:14:52.487 --> 00:14:59.211
+<v Iztok Stržinar>To se pravi, nekatere elemente Markdowna prepozna in v bistvu jih ima povdar.
+
+00:14:59.211 --> 00:15:02.529
+<v Iztok Stržinar>To se da v nastavitvah tudi nastaviti.
+
+00:15:02.529 --> 00:15:07.943
+<v Iztok Stržinar>Te po defoltu, ki ga je vrgu na sredino, drugače da pa tudi...
+
+00:15:07.943 --> 00:15:12.571
+<v Iztok Stržinar>Naštimat, ne vem, v debeljeno, v večji font, karkoli.
+
+00:15:12.571 --> 00:15:22.700
+<v Iztok Stržinar>Tako da ja, sigurno je koristno, da človek, ko uporablja Markdown, da na ekranu vid določene stvari malo poudarjene.
+
+00:15:23.330 --> 00:15:32.950
+<v Nejc Žorga Dulmin>A so še, ker se pravim, sem čist nov juzer in a so še kakšne take finte, ki si jih dal, recimo to gre na sredino, daš lahko še kakšen primer?
+
+00:15:32.700 --> 00:15:37.970
+<v Iztok Stržinar>A prav misliš to za Markdown, za Syntax Highlighting?
+
+00:15:37.970 --> 00:15:41.350
+<v Iztok Stržinar>Mislim, da če že kaj imamo, imamo.
+
+00:15:41.350 --> 00:15:52.984
+<v Iztok Stržinar>Bulete imamo, buleti se lepo poravnavajo, številčenje se lepo poravnava, potem zamikanje odstavkov desno lepo deluje.
+
+00:15:52.984 --> 00:15:58.452
+<v Iztok Stržinar>Ne podpira trenutno Bolda, pa Bolda in Italika ne kaže.
+
+00:15:58.452 --> 00:16:05.810
+<v Iztok Stržinar>Drugače pa mislim, da vse druge bistvene elemente nekako imajo poudarjeno.
+
+00:16:05.810 --> 00:16:09.688
+<v Iztok Stržinar>Pomembnejše, da se marka precej stvari.
+
+00:16:09.688 --> 00:16:11.080
+<v Iztok Stržinar>Ne čisto vseh.
+
+00:16:11.700 --> 00:16:19.808
+<v Nejc Žorga Dulmin>Pa videl sem, da sem datotek shranjeval, da imaš tam txt, pa imaš še markdown file format.
+
+00:16:19.808 --> 00:16:21.340
+<v Nejc Žorga Dulmin>Kaj je fora tega?
+
+00:16:21.120 --> 00:16:23.673
+<v Iztok Stržinar>Tukaj gre samo za končnico.
+
+00:16:23.673 --> 00:16:32.560
+<v Iztok Stržinar>V bistvu je en tak standard, da če datoteka vsebuje markdown, je končnica md oziroma markdown.
+
+00:16:32.560 --> 00:16:38.000
+<v Nejc Žorga Dulmin>Torej v bistvu samo to, da uporabnik ve, v čem je spisal.
+
+00:16:38.200 --> 00:16:43.495
+<v Iztok Stržinar>Tako, da si lahko poveže MD datoteke z WriteMonkeyjem.
+
+00:16:43.495 --> 00:16:53.496
+<v Iztok Stržinar>Recimo, da mu TXT datoteke v nekem drugem, pač editorjev odpira Markdown, datoteke pa v WriteMonkeyju.
+
+00:16:53.496 --> 00:17:01.340
+<v Iztok Stržinar>Drugače pa je, da to čisto običajna datoteka TXT datoteka nobene druge znanosti.
+
+00:17:02.700 --> 00:17:07.398
+<v Nejc Žorga Dulmin>Zdaj pa še ena, ki sem gledal s videom, sem rekel, zakaj pa ni tega?
+
+00:17:07.398 --> 00:17:10.300
+<v Nejc Žorga Dulmin>Zakaj ne moram biti več kot en okon odprt?
+
+00:17:10.700 --> 00:17:12.706
+<v Iztok Stržinar>To je pa zadeva.
+
+00:17:12.706 --> 00:17:16.092
+<v Iztok Stržinar>Zadeva je pač ena datoteka.
+
+00:17:16.092 --> 00:17:27.378
+<v Iztok Stržinar>Vse je v bistvu na nek način lahko zelo enostavno, preklaplaš med datotekami z Ctrl-Tabom.
+
+00:17:27.378 --> 00:17:33.398
+<v Iztok Stržinar>Če uporabeš Ctrl-Tab, lahko togglaš recent file.
+
+00:17:33.398 --> 00:17:46.690
+<v Iztok Stržinar>Zelo hitro, če res nekdo hoče odpirati, ne vem kako, datotek, lahko z Control Tabom zelo hitro to postore.
+
+00:17:46.690 --> 00:17:52.459
+<v Iztok Stržinar>WriteMonkey si tudi zapomni pozicijo kurzorja.
+
+00:17:52.459 --> 00:18:06.880
+<v Iztok Stržinar>Kje je bil zadnje, tako da v bistvu na nek način ni velike razlike med programi, ki podpirajo več datotek naenkrat.
+
+00:18:07.040 --> 00:18:13.120
+<v Nejc Žorga Dulmin>Torej ti dejansko per kontrol tab ne preklaplaš med odprtimi, ampak odpreš.
+
+00:18:12.980 --> 00:18:19.140
+<v Iztok Stržinar>Ampak glede na to, da so to tekst datoteka, se to tako hitro zgodi, da praktično ni obene razlike.
+
+00:18:19.700 --> 00:18:22.018
+<v Anže Tomić>Ja, jaz to delam, drgač.
+
+00:18:22.018 --> 00:18:51.963
+<v Anže Tomić>Ja, ne, jaz zaradi tega, kako članke pišem, pač, ker tam na monitoru je dost omejen, kako pač napišeš, al pa pol strani ali eno strani, ne, in potem imam tako, zmeram, pač eno odprem, ki je pač toliko dolga, kot kar more biti taki, opišem dolga, ne, tako da lahko pa preverjam, kako imam še lufta zapisati, ne.
+
+00:18:51.963 --> 00:18:54.089
+<v Anže Tomić>Ajš, daj bom, daj bom.
+
+00:18:54.089 --> 00:19:11.476
+<v Anže Tomić>Ne, ko pišem, če mi dolgcajt rata, da pa imam tako en light theme pa en dark theme, sem si jim naredil, ne, čisto zaradi tega, da pa mi zgleda novo, pa se mi pa bolj da pisati, ne.
+
+00:19:11.476 --> 00:19:19.880
+<v Anže Tomić>A to, da si človek to prilagaja, zakaj je to tam v bistvu, kašna je pa kaj vzad logika?
+
+00:19:19.700 --> 00:19:28.546
+<v Iztok Stržinar>Ena je to, kar si ti rekel, da človek ima rad kdaj kakšno spremembo, zakaj bi vedno bil na tej belini.
+
+00:19:28.546 --> 00:19:40.081
+<v Iztok Stržinar>Defolt barva je bila še pred kratkim črnina, potem zelene črke, pa sem pa zdaj malo zadevo osvežil in šel na tako bolj svetlo zadevo.
+
+00:19:40.081 --> 00:19:42.683
+<v Iztok Stržinar>To se pravi, to je ena zadeva.
+
+00:19:42.683 --> 00:19:50.055
+<v Iztok Stržinar>Druga zadeva je v bistvu čisto taka ergonomska, ker je odvisno od svetlobe v okolici.
+
+00:19:50.055 --> 00:20:05.840
+<v Iztok Stržinar>Če po dnevu, po dnevu v bistvu veliko bolj svetle strani paše, če pa ti tako ponoč delaš v eni temi, pa v bistvu za oči veliko bolj prijetno temno vzadje z nekimi svetlejšimi črkami.
+
+00:20:07.200 --> 00:20:11.463
+<v Anže Tomić>V glavnem, vklopte si vsi tist, ki je pisalni stroj.
+
+00:20:11.463 --> 00:20:13.512
+<v Anže Tomić>Tisti je najboljši stroj.
+
+00:20:13.512 --> 00:20:15.316
+<v Anže Tomić>Koliko moram pokovati.
+
+00:20:15.316 --> 00:20:20.480
+<v Anže Tomić>Vsakič, kaj enter, pritisneš, ki naredi ding, se boljš počuteš.
+
+00:20:21.400 --> 00:20:26.240
+<v Iztok Stržinar>Jaz ne uporabljam tega, zato je moja tipkovnica že tako ropotat.
+
+00:20:26.160 --> 00:20:28.920
+<v Anže Tomić>Ja, se moja tudi, jaz imam tudi clicky keyboard.
+
+00:20:28.700 --> 00:20:38.397
+<v Iztok Stržinar>To je eden iz tistih fičerev, ki na prvo žogo, kako je to dober, neki zvoki so tipne.
+
+00:20:38.397 --> 00:20:41.592
+<v Iztok Stržinar>Ampak ni to v WriteMonkeyju.
+
+00:20:41.592 --> 00:20:53.000
+<v Iztok Stržinar>To je en tak fičer, ki je bolj za hec, v WriteMonkeyju je tak za resen program, za resne uporabnike.
+
+00:21:01.980 --> 00:21:04.496
+<v Anže Tomić>pa zgleda drugače, pa ima človek volo, ampak to sam, to so teme.
+
+00:21:04.496 --> 00:21:06.580
+<v Anže Tomić>tam to so te moje, kako sebe prepričal, da bom pisal.
+
+00:21:06.580 --> 00:21:09.080
+<v Iztok Stržinar>Ja, ne, če pride do kakšnega writer bloka.
+
+00:21:09.080 --> 00:21:10.399
+<v Anže Tomić>Tako, tako, tako.
+
+00:21:10.399 --> 00:21:24.520
+<v Anže Tomić>Sploh, enkrat veš, kje so vsi temi shranjeni v settingsih, takoj, ne, veš, ko jaz že tako kar klikam, brez da bi razmišljal, da si zamenjam med ono mojo temno pa svetlo, ne, tako da.
+
+00:21:24.700 --> 00:21:29.957
+<v Iztok Stržinar>To bi še rekel, v bistvu, v WriteMonkey je zelo keyboard centrik.
+
+00:21:29.957 --> 00:21:35.862
+<v Iztok Stržinar>V bistvu je tako narejen, da se dajo vse stvari prek tipkovnice narediti.
+
+00:21:35.862 --> 00:21:44.355
+<v Iztok Stržinar>Sicer dela tudi miška, imaš menuje, lahko v bistvu vse prek menu narediš, ampak drugače so za vse stvari.
+
+00:21:44.355 --> 00:22:01.098
+<v Iztok Stržinar>So shortcuti, naš bližnice in sicer je treba na začetku malo več vložiti, da se človek tega navada, ampak potem, ko pa zadeva zalaufa, pa ni več treba rok odmikati od tipkovnice in to je kar koristna zadeva.
+
+00:22:01.098 --> 00:22:03.120
+<v Iztok Stržinar>Vse skupaj hitreje steče.
+
+00:22:02.950 --> 00:22:07.430
+<v Nejc Žorga Dulmin>Ja, Iztok, najlepše hvala, da si se nam pridružil za tole debato.
+
+00:22:07.570 --> 00:22:08.550
+<v Iztok Stržinar>Malenkost.
+
+00:22:08.700 --> 00:22:16.177
+<v Nejc Žorga Dulmin>Torej, dragi poslušalci, WriteMonkey najdete na writemonkey.com, Iztoka na Twitterju pod Istoks.
+
+00:22:16.177 --> 00:22:19.760
+<v Nejc Žorga Dulmin>Iztok, lej, hvala, lepo se mej, pa se slišimo.
+
+00:22:19.680 --> 00:22:21.280
+<v Iztok Stržinar>Okej, ajde, čao.
+
+00:22:21.280 --> 00:22:21.780
+<v Iztok Stržinar>Čao.
+
+00:22:21.700 --> 00:22:24.693
+<v Nejc Žorga Dulmin>No, ok, pa imamo naprej na WWDC 2013.
+
+00:22:24.693 --> 00:22:34.321
+<v Nejc Žorga Dulmin>Prejšnjič smo se pogovarjali, da so bojo karte na voljo in smo se sprašvali, koliko časa potrajajo, da bojo razprodane.
+
+00:22:34.321 --> 00:22:38.447
+<v Nejc Žorga Dulmin>In letos je bilo v rekordnih manj kot dveh minutah.
+
+00:22:38.447 --> 00:22:44.515
+<v Nejc Žorga Dulmin>Nekateri viri, ki imajo stike tam pri Apple, pravijo, da je bilo 71 sekund.
+
+00:22:44.515 --> 00:22:57.783
+<v Nejc Žorga Dulmin>Tako da je bil resen boj za tele karte in jasno, cel kup predlogov je zdaj po raznih blogih na internetu, kako to narediti bolj fair, ker ful folka ni karto dobili.
+
+00:22:57.783 --> 00:23:04.660
+<v Nejc Žorga Dulmin>Zdaj tja jih pride tam okolj 5000 na ta Worldwide Developer Center, ampak conference.
+
+00:23:04.660 --> 00:23:09.433
+<v Nejc Žorga Dulmin>Če jih hoče karte 50 tisoč ljudi, pride jih pa tja 5 tisoč.
+
+00:23:09.433 --> 00:23:24.400
+<v Nejc Žorga Dulmin>Od vseh predlogih, ki sem jih videl, sem si še vedno mislil, da vedno bo folk žalosten, ker ne bo tja prišel, ker ne gre drugač, ker jih je čisto preveč, kar hoče tja in kart je premal.
+
+00:23:24.700 --> 00:23:25.924
+<v Anže Tomić>Ful si vse povedal.
+
+00:23:25.924 --> 00:23:28.114
+<v Anže Tomić>Jaz ne vem, kaj moraš kaj še rečt.
+
+00:23:28.114 --> 00:23:30.497
+<v Anže Tomić>Jaz samo ne vem, če jih je 50 jurjev.
+
+00:23:30.497 --> 00:23:31.142
+<v Anže Tomić>Ne, jaz...
+
+00:23:31.142 --> 00:23:31.642
+<v Anže Tomić>To si.
+
+00:23:31.528 --> 00:23:33.396
+<v Anže Tomić>Po mojem ni toliko folka, no.
+
+00:23:33.396 --> 00:23:36.424
+<v Anže Tomić>Ni spet toliko ljudi, ki bi hoteli kaj iti, no.
+
+00:23:36.424 --> 00:23:39.580
+<v Anže Tomić>Ampak jih je pa definitivno več kot 5 jurjev, ja.
+
+00:23:38.760 --> 00:23:40.621
+<v Nejc Žorga Dulmin>Ja, mislim, kar dost, ne.
+
+00:23:40.621 --> 00:23:49.257
+<v Nejc Žorga Dulmin>Ker, veš, folke, eni so se notr upisali, pa so imeli pa že error na pejdžu, recimo, ne, ker je bilo toliko zasičeno.
+
+00:23:49.257 --> 00:23:49.757
+<v Nejc Žorga Dulmin>Ja.
+
+00:23:49.257 --> 00:23:54.957
+<v Anže Tomić>Pa to so tudi ljudje, ki vejo, kaj so, ne vem, extensioni za Safari, ki refreshajo page.
+
+00:23:54.957 --> 00:24:04.574
+<v Anže Tomić>To je še ta dodaten bonus, ker če bi sam civilisti to hotel, bi se še mogoče dal, ker večina folka ne bi vedela, kako čim hitreje refreshati sajta.
+
+00:24:04.574 --> 00:24:07.060
+<v Anže Tomić>To so bli pa ljudje, ki vejo, to dela.
+
+00:24:07.200 --> 00:24:26.986
+<v Nejc Žorga Dulmin>Ja, Gruber je rekel, on je mu čisto izjel, on je rekel, da je v svojem podcastu, rekel, da je tam je refreshal in se je pojavljalo in je imel pač tista, ne vem, kjer plugin, ki mu je izpolnil podatke, ne, hitro se je upisal noter, hitro je izpolnil podatke od svojega naslova, poslal te osebne stvari in...
+
+00:24:26.986 --> 00:24:29.702
+<v Nejc Žorga Dulmin>Fertik, ok, je tvoja karta je rezervirana.
+
+00:24:29.702 --> 00:24:34.422
+<v Nejc Žorga Dulmin>In rekel, pa pa pogleda na Twitter, pa tako piše, da je napisal sold out.
+
+00:24:34.422 --> 00:24:37.526
+<v Nejc Žorga Dulmin>Pa si mislil, ha ha, šala, ne, ne, kako se heca.
+
+00:24:37.526 --> 00:24:40.500
+<v Nejc Žorga Dulmin>Pa v resnici je bilo res, ne, spomnimo govori.
+
+00:24:41.430 --> 00:24:47.070
+<v Anže Tomić>Ej, Nejc, a ško je še Gruber rekel v svojem podcastu, da ne pričakuje iPad mini-ja?
+
+00:24:47.330 --> 00:24:49.090
+<v Nejc Žorga Dulmin>Ja, vem, ja, se jaz...
+
+00:24:49.090 --> 00:24:50.370
+<v Nejc Žorga Dulmin>Pšenično, laško.
+
+00:24:50.510 --> 00:24:53.010
+<v Anže Tomić>Vem, pšenično, samo povem.
+
+00:24:55.200 --> 00:25:01.520
+<v Nejc Žorga Dulmin>Mogoče je to bolj želja kot prava napoved.
+
+00:25:16.200 --> 00:25:29.078
+<v Mark Bizilj>Številka 50 tisoč, ne vem če to pravim, ampak jaz se spomnim 20 tisoč, in sicer od velike so imeli servise, da so te upozorili, ko je WWDC šel v prodajo.
+
+00:25:29.078 --> 00:25:30.845
+<v Mark Bizilj>Zdaj, ker do letos...
+
+00:25:30.845 --> 00:25:41.787
+<v Mark Bizilj>Je ni bilo, letos so opozorili, en dan prej, jutr bo prodaja ali pa par dni prej, pa če takrat bo prodaja, ob te uri se bo začela.
+
+00:25:41.787 --> 00:25:44.060
+<v Mark Bizilj>Vsa leta do zdaj je bilo...
+
+00:25:44.060 --> 00:25:48.857
+<v Mark Bizilj>Pač neč, neč, neč, neč, neč, ok, zdaj lahko kupite karte.
+
+00:25:48.857 --> 00:26:02.829
+<v Mark Bizilj>In zato je eno par ljudi naredili servise, ki so skozi spremljali strani in ti poslali maile, pošte, vse mogoče, da bi te obvestili, ok, zdaj greš lahko kupiti karte.
+
+00:26:02.829 --> 00:26:10.320
+<v Mark Bizilj>Tako da vseh unjih, ja, se mi zdi, da je bilo kot 20.000 ljudi prijavljenih na te zadeve.
+
+00:26:10.700 --> 00:26:27.899
+<v Nejc Žorga Dulmin>Ja, norod, mislim, a veš, moje, pred 20 tisočim je padl dol, recimo, da je cifra 20 tisoč, ne, ampak un dan, kam je pa iPhone prodajo, kam milijon ljudi kup, pa dober, vem, da so tudi problemi, ampak tam jih je milijon.
+
+00:26:27.899 --> 00:26:31.040
+<v Nejc Žorga Dulmin>Očitno to niso čisto iste strežniki, ne.
+
+00:26:31.040 --> 00:26:32.926
+<v Anže Tomić>Ja, to niso iste mašine, po moje.
+
+00:26:32.926 --> 00:26:36.240
+<v Anže Tomić>Ne vem, če se hočejo s tem toliko badati, kot kar se tiče.
+
+00:26:37.200 --> 00:26:47.490
+<v Mark Bizilj>Če tako gledaš, zdaj nisem čist zihar je bilo 27 ali 28, ampak takrat ta do 27 ali 28, to sploh ni bilo nikoli razprodano.
+
+00:26:47.490 --> 00:26:51.201
+<v Mark Bizilj>V parih letih je praktično eksponentna rast.
+
+00:26:51.201 --> 00:26:56.684
+<v Mark Bizilj>Iz tega, da je bilo ne vem, par dni, do par ur, do par minut, ne?
+
+00:26:56.684 --> 00:26:57.780
+<v Mark Bizilj>V treh letih.
+
+00:26:58.520 --> 00:27:03.400
+<v Nejc Žorga Dulmin>Mislim, da je bilo 8 dni, 12 ur, 2 uri pa 71 sekund.
+
+00:27:03.200 --> 00:27:07.801
+<v Anže Tomić>Ja, in to zato, ker prej so bili to ljudje, ki so za Mac programe pisali.
+
+00:27:07.801 --> 00:27:09.440
+<v Anže Tomić>In teh ljudi je bilo šest.
+
+00:27:09.220 --> 00:27:10.326
+<v Mark Bizilj>To so že leta, ne?
+
+00:27:10.326 --> 00:27:15.180
+<v Mark Bizilj>Mislim, to so zadnje tri, četiri leta, takrat je že bil iPad, pa je bil iPhone.
+
+00:27:15.180 --> 00:27:19.446
+<v Anže Tomić>No sej vem, sem potem šel sam gor, ne, gledaj zaradi iOS-a, ne.
+
+00:27:19.446 --> 00:27:24.863
+<v Anže Tomić>Dokler po samem Mac OS X je bilo pa pač v njih sedem folka, ki se je tam dobilo.
+
+00:27:24.863 --> 00:27:34.140
+<v Anže Tomić>Mislim, pa prej je bilo tudi tako, da si šel kje, pa je bil na keynotu, pa se je videl, pa gledaj, iMac, vidi se skozi, vse je v zaslonu.
+
+00:27:34.140 --> 00:27:35.427
+<v Anže Tomić>In pa si šel domov.
+
+00:27:35.427 --> 00:27:38.000
+<v Anže Tomić>Zdaj, zadnje par let pa ni čisto tako.
+
+00:27:39.260 --> 00:27:50.440
+<v Nejc Žorga Dulmin>Ok, WWDC je razprodan, ampak je pa nekaj novega na sceni, ki ni razprodan in, kolikor vem, je zastonj, in o tem nam bo Mark več povedal, in imenuje se pa BitTorrent Sync.
+
+00:27:50.200 --> 00:28:13.446
+<v Mark Bizilj>Ja, torej, verjetno dost ljudi ne ve, ampak BitTorrent je firma, ki njihov glavni produkt v narekovajih je pač protokol BitTorrent, ki ga dost ljudi uporablja zato, da downloada distribucije Linuxa in ostale zadeve.
+
+00:28:13.446 --> 00:28:23.609
+<v Mark Bizilj>V zadnjem času so v bistvu zelo aktivni, da bi ta svoj protokol še za kaj drugega uporabljali.
+
+00:28:23.609 --> 00:28:26.420
+<v Mark Bizilj>Zelo dober, zelo robusten.
+
+00:28:55.150 --> 00:28:57.751
+<v Mark Bizilj>Pač mal je še robat v glavnem.
+
+00:28:57.751 --> 00:28:59.484
+<v Mark Bizilj>Kar naredi je pa to.
+
+00:28:59.484 --> 00:29:06.592
+<v Mark Bizilj>Najhitreje bi lahko opisal, da je neomejen dropbox, ki nima centralnega strežnika.
+
+00:29:06.592 --> 00:29:08.239
+<v Mark Bizilj>Plus je 100% varen.
+
+00:29:08.239 --> 00:29:15.174
+<v Mark Bizilj>Torej, ti programček downloadaš, mu rečeš, jaz hočem sinkati tole mapo, ti da...
+
+00:29:15.174 --> 00:29:26.270
+<v Mark Bizilj>Eno številko, ti to številko pošliš nekomu drugemu, ki je tudi downloadal do programček, on je danotr in ima vse tvoje datoteke.
+
+00:29:26.270 --> 00:29:27.310
+<v Mark Bizilj>In to je to.
+
+00:29:28.220 --> 00:29:36.800
+<v Nejc Žorga Dulmin>Kot sem jaz videl, je tako, da ti lahko urediš, da je ta sinhronizacija oboje stranska ali pa tudi samo enostranska.
+
+00:29:37.200 --> 00:29:43.054
+<v Mark Bizilj>No sej, če gremo, pač stvar je neodvisna od BitTorrent mreži torej.
+
+00:29:43.054 --> 00:29:50.743
+<v Mark Bizilj>Pač nima nek zvezi z drugimi faili, noben tega ne vidi ni preko nekih javnih strežnikov.
+
+00:29:50.743 --> 00:29:56.685
+<v Mark Bizilj>Oziroma, tako je, ima več sistemov, kako se dva računalnika najdeta.
+
+00:29:56.685 --> 00:30:11.801
+<v Mark Bizilj>Zato, ker če ti tako gledaš, ti daš eno številko v svoj računalnik in potem kar nekako magično preko omrežja, s tem, da si da od 20 znakov noter, najde tvoj drug računalnik.
+
+00:30:11.801 --> 00:30:32.509
+<v Mark Bizilj>V bistvu, če so na lanu, potem nekako preko lana se računalniki med sabo najdejo in potem tudi delujejo, pač ne gre, če imaš, oziroma dropbox deluje preko lana, ampak recimo, da bi bil na istem mrežju, bi si preko Skype-a poslu datoteko.
+
+00:30:32.509 --> 00:30:36.703
+<v Mark Bizilj>Morajo iti od tebe do Skype strežnikov in nazaj.
+
+00:30:36.703 --> 00:30:42.469
+<v Mark Bizilj>Na ta drug računalnik, ali pa mogoče Skype tudi ne, pač X program.
+
+00:30:42.469 --> 00:30:53.304
+<v Mark Bizilj>Tukaj gre direkt iz enega računalnika na drugega, kar pomen, da dela s hitrostjo kot dela lan, torej zelo, zelo, zelo hiter.
+
+00:30:53.304 --> 00:31:03.527
+<v Mark Bizilj>Če greš preko omrežja, če lahko ti konfigurira port forwarding samo od sebe, potem tudi vse te tehnologije ima noter.
+
+00:31:03.527 --> 00:31:14.624
+<v Mark Bizilj>DHT, kar je Distributed Hash Tables, to je pač ena stvar, da se spet lahko računalniki sami med sabo najdejo, če še to ne dela.
+
+00:31:14.624 --> 00:31:22.924
+<v Mark Bizilj>Potem dejansko porabila nek privaten, naredi svoj lasten privaten torrent tracker za tist site.
+
+00:31:22.924 --> 00:31:33.409
+<v Mark Bizilj>In spet, oni sicer pol vidijo tvoj IP, ampak načeloma vsi podatki, ki jih vidijo, so šifrirani, tako da ne vejo, kaj so.
+
+00:31:33.409 --> 00:31:41.710
+<v Mark Bizilj>Pak to je pač v najhujšem primeru, da si, ne vem, nekje v eni firmi, ki filtrira vse drugo, ne.
+
+00:31:42.540 --> 00:31:47.177
+<v Mark Bizilj>Tako da gre pol priko HTTP-ja in tudi pol dela.
+
+00:31:47.177 --> 00:31:49.545
+<v Mark Bizilj>Tako da to je vse zakon.
+
+00:31:49.545 --> 00:31:54.675
+<v Mark Bizilj>Vse je kriptirano, pač AES, kar je zlo lepo in fajn.
+
+00:31:54.675 --> 00:32:04.936
+<v Mark Bizilj>Ja, mislim, se je potem tudi dela, samo malo več žre, a imaš re, pa rata malo nestabilno in tako naprej.
+
+00:32:04.936 --> 00:32:08.981
+<v Mark Bizilj>Ampak vsej smo omenili, da je to še alfa.
+
+00:32:08.981 --> 00:32:15.789
+<v Mark Bizilj>Gledam, dela zelo hitro, dela tako hitro, kot ko imaš hitro internet.
+
+00:32:15.789 --> 00:32:24.767
+<v Mark Bizilj>Potem, narejen je za ful velike faile, ker v bistvu najmanjši fail, ki ga on vidi, je 4 MB.
+
+00:32:24.767 --> 00:32:25.853
+<v Mark Bizilj>Torej to...
+
+00:32:25.853 --> 00:32:40.849
+<v Mark Bizilj>Recimo, da daš nek nekompresiran video, ki si ga posnel, nekomu deliš in potem on ta video razkosa na 4 MB velike pakete in potem enega za drugim pošle.
+
+00:32:40.849 --> 00:32:55.254
+<v Mark Bizilj>In če si ta video nekje obdelal, potem v bistvu analizira in ugotovi, kjeri deli, so se spremenili in potem samo une spremenjene pošle sem in tja.
+
+00:32:55.254 --> 00:32:57.030
+<v Mark Bizilj>Ampak pač po 4 MB.
+
+00:32:57.010 --> 00:32:58.590
+<v Nejc Žorga Dulmin>Oh, nice.
+
+00:32:58.700 --> 00:33:02.428
+<v Mark Bizilj>To je ta številka, ki jo generira.
+
+00:33:02.428 --> 00:33:09.556
+<v Mark Bizilj>Maš normalno skrivnost, ki je tako, kot bi z nekom delil Dropbox.
+
+00:33:09.556 --> 00:33:16.135
+<v Mark Bizilj>Zdaj Dropbox je en kot standardna zadeva, ki jo vsi poznajo.
+
+00:33:16.135 --> 00:33:21.617
+<v Mark Bizilj>Predvidevam, da tudi poslušalci jo poznajo, če ne.
+
+00:33:21.617 --> 00:33:23.920
+<v Mark Bizilj>Ne moram nč pomagati.
+
+00:33:24.980 --> 00:33:25.920
+<v Iztok Stržinar>Google.
+
+00:33:25.700 --> 00:33:26.570
+<v Mark Bizilj>Ja, sem res.
+
+00:33:26.570 --> 00:33:29.180
+<v Mark Bizilj>You should be ashamed of yourselves.
+
+00:33:32.960 --> 00:33:34.860
+<v Nejc Žorga Dulmin>Pošle za enkratno porabo.
+
+00:33:35.200 --> 00:33:39.427
+<v Mark Bizilj>Ja, no sej, imaš to in potem imaš več tih skrivnosti.
+
+00:33:39.427 --> 00:33:48.440
+<v Mark Bizilj>Imaš skrivnost, ki je samo za branje, torej, da lahko nekdo samo vidi tvoje datoteke, da jih ne more spreminjati.
+
+00:33:48.440 --> 00:34:02.397
+<v Mark Bizilj>In potem imaš skrivnost za enkratno uporabo, ki se sliši mogoče, pač v bistvu uporaba bi bila, ti si jo narediš in potem na enem računalniku, v katerem nisi čisto zihar, da...
+
+00:34:02.397 --> 00:34:07.182
+<v Mark Bizilj>Zato kar ti nimaš potem samo enkratnega dostopa do tega, ne?
+
+00:34:07.182 --> 00:34:13.723
+<v Mark Bizilj>Ampak maš, ten, ko upišeš to skrivnost za enkratno uporabo, maš stalen dostop, ne?
+
+00:34:13.723 --> 00:34:20.502
+<v Mark Bizilj>In skrivnost za enkratno uporabo je lahko ali samo za branje ali pa tudi za urejanje.
+
+00:34:20.502 --> 00:34:27.680
+<v Mark Bizilj>V bistvu je bolj, da ti nekomu daš lahko skrivnost brez, da potem jo on lahko naprej deli.
+
+00:34:28.140 --> 00:34:30.440
+<v Anže Tomić>Aha, okej, ni, aha, šteka.
+
+00:34:30.200 --> 00:34:33.500
+<v Mark Bizilj>In ta skrivnost deluje tudi samo 24h.
+
+00:34:35.320 --> 00:34:40.860
+<v Nejc Žorga Dulmin>Torej, v teh 24h si morate videofile izmenjati, če ne bo treba to ponoviti?
+
+00:34:40.640 --> 00:34:41.140
+<v Mark Bizilj>Ne.
+
+00:34:40.885 --> 00:34:48.488
+<v Mark Bizilj>Ko se ta oseba enkrat verificira s to enkratno uporabo, potem ima on dostop do teg za stalno.
+
+00:34:48.488 --> 00:34:58.625
+<v Mark Bizilj>Jaz ful ne vidim veliko uporabe v tem, zato ker bi zelo komod lahko preprosto skopiral te tege, pa jih nekomu naprej poslal.
+
+00:34:58.625 --> 00:35:08.434
+<v Mark Bizilj>Bolj se mi zdi, da je uporaba nekje, kjer nimaš čisto 100% pregleda, če je ta računalnik, kateri ga tu daješ, res varen.
+
+00:35:08.434 --> 00:35:10.233
+<v Mark Bizilj>No in to je nekako to.
+
+00:35:10.233 --> 00:35:12.440
+<v Mark Bizilj>A ima kdo kakšno vprašanje?
+
+00:35:12.700 --> 00:35:13.691
+<v Alan Rener>Ja, imam jaz.
+
+00:35:13.691 --> 00:35:25.427
+<v Alan Rener>Če bi recimo želel zdaj tri računalnike povezati v to BitSync mrežo, dajmo jih reči, v to skupno povezavo, se pravi, ena mapca deljena na tri računalnike.
+
+00:35:25.427 --> 00:35:26.875
+<v Alan Rener>Kakšen je postopek?
+
+00:35:26.875 --> 00:35:28.399
+<v Alan Rener>A to moram jaz zdaj.
+
+00:35:28.399 --> 00:35:33.200
+<v Alan Rener>Na prvem računalniku inštaliram BitSync, dobim tisto skrivnost.
+
+00:35:33.200 --> 00:35:42.421
+<v Alan Rener>Grem na drugi računalnik, ko inštaliram BitSync, me vpraša, če imam to številko, da jo dam noter in ok, jaz jo dam noter.
+
+00:35:42.421 --> 00:35:45.241
+<v Alan Rener>Grem in se začne to sinkati med sabo.
+
+00:35:45.241 --> 00:35:52.100
+<v Alan Rener>Grem na tretji računalnik, spet me vpraša, da mi je to številko not, bo sinkalo ali ne bo.
+
+00:35:52.700 --> 00:36:00.792
+<v Mark Bizilj>Ja, ta številka je kot telefonska številka v tvoje mape, ali pa imenik, mislim, naslov, pač naslov je.
+
+00:36:00.792 --> 00:36:10.153
+<v Mark Bizilj>Lahko jo spremeniš, edino ko jo spremeniš, potem pač v vseh računalnikih neha delati, ne, njo moraš še enkrat upisati.
+
+00:36:10.153 --> 00:36:19.197
+<v Mark Bizilj>Tako da ja, pač ti jo enkrat generiraš in potem to upišeš v vseh računalnikih, kateri hočeš, da si sinkronizirajo.
+
+00:36:19.197 --> 00:36:21.815
+<v Mark Bizilj>A ja, še ena zelo pomembna stvar.
+
+00:36:21.815 --> 00:36:47.280
+<v Mark Bizilj>Je, da, ker je to tudi pač vse Linux slash ARM, če imaš kakšen NAS, mislim, Network Attached Storage, ki ima nek procesor, ravno tako lahko programe gor furaš, je Linux verzija, ki ga lahko tja inštaleraš, pa kot vem, bo zdaj malo tudi FreeNAS, ki je zelo popularna verzija, ali pa če imaš, ne vem, Raspberry Pi, ki je...
+
+00:36:59.150 --> 00:37:11.850
+<v Mark Bizilj>Nek tvoj medijski strežnik, daš lahko tja gor in pa imaš eno kopijo tam in ti je skozi na netu, tako da imaš v bistvu nek svoj centralni strežnik, ki ima ta glavno verzijo, pa tudi imaš lahko backup.
+
+00:37:12.700 --> 00:37:15.534
+<v Nejc Žorga Dulmin>Ok, Mark, hvala za BitTorrent Sync.
+
+00:37:15.534 --> 00:37:20.391
+<v Nejc Žorga Dulmin>Adobe ima zdaj nek nov sistem licenc za svoj Creative Suite.
+
+00:37:20.391 --> 00:37:24.763
+<v Nejc Žorga Dulmin>Ne bo ga moč več kupiti v škatli oziroma kot download.
+
+00:37:24.763 --> 00:37:28.811
+<v Nejc Žorga Dulmin>Program, ki ga inštaliraš in ga imaš gor za vedno.
+
+00:37:28.811 --> 00:37:35.854
+<v Nejc Žorga Dulmin>Ampak so zadevo spravili nekako cloud in sedem mesečne licence oziroma letno naročnino.
+
+00:37:35.854 --> 00:37:38.040
+<v Nejc Žorga Dulmin>Mark, ti imaš več detajlov.
+
+00:37:38.700 --> 00:38:10.501
+<v Mark Bizilj>Ja, mislim sej, to, z CS6 si imel že to možnost, tako da zdaj v bistvu, pač prejšnjo leto si lahko kupil ali CS6, ki si dal, ne vem, okolj 2000 evrov, 1500, 1600, nekje evrov za njega in si ga imel za skos, ali pa si dal okolj, recimo...
+
+00:38:10.501 --> 00:38:25.797
+<v Mark Bizilj>So 800 evrov in si pač mog vsako leto plačati in potem si imel pač vse do programe, plus še neke spletne storitve.
+
+00:38:25.797 --> 00:38:36.800
+<v Mark Bizilj>In zdaj so to stvari še malo nadgradili, plus to je zdaj edina možnost, da imaš...
+
+00:38:51.600 --> 00:38:52.627
+<v Mark Bizilj>Kaj še tazga?
+
+00:38:52.627 --> 00:38:57.922
+<v Mark Bizilj>Mislim, če bi lahko eno lepo stvar tega je, da ne bo več problemov.
+
+00:38:57.922 --> 00:39:05.982
+<v Mark Bizilj>Ej, ne vem, ti si jih nadgradil na najnovejše variante in potem najdeš nekoga, ki ima še, ne vem, CS3.
+
+00:39:05.982 --> 00:39:07.326
+<v Mark Bizilj>Ali pa nekaj, ne?
+
+00:39:07.326 --> 00:39:11.514
+<v Mark Bizilj>In potem mu ne moreš več poslati svojih novih failov.
+
+00:39:11.514 --> 00:39:15.860
+<v Mark Bizilj>Tako da zdaj bojo nekak bolj vsi usklajeni, recimo, ne?
+
+00:39:15.860 --> 00:39:30.638
+<v Mark Bizilj>Čeprav čisto razumem ljudi, ki pač hočejo nekaj kupiti in imeti, sploh ker pač vsako letno nadgradnja za nekoga, ki se ne profesionalno in konstantno ukvarja s tem, je to, ki je brezveze.
+
+00:39:30.638 --> 00:39:34.431
+<v Mark Bizilj>Ampak si je pa tudi en kup alternativnih orodij.
+
+00:39:34.431 --> 00:39:35.142
+<v Mark Bizilj>Ja, true.
+
+00:39:35.142 --> 00:39:36.960
+<v Mark Bizilj>Ok, in to je nekako to.
+
+00:39:38.240 --> 00:39:41.240
+<v Nejc Žorga Dulmin>Dobro, povezave bomo dal v show notes.
+
+00:39:41.240 --> 00:39:44.083
+<v Nejc Žorga Dulmin>Zdaj bo, ker skočimo na priporočila.
+
+00:39:44.083 --> 00:39:45.820
+<v Nejc Žorga Dulmin>Alan, kaj imaš za nas?
+
+00:39:47.200 --> 00:39:51.006
+<v Alan Rener>Mene je Mark uspel navdušiti za Simplenote.
+
+00:39:51.006 --> 00:39:57.997
+<v Alan Rener>Sem ga začel malo testirati, porabljati, gledati, katere programe bi porabljal.
+
+00:39:57.997 --> 00:40:01.537
+<v Alan Rener>Dobro, za Mac je itak nvALT, cool stvar.
+
+00:40:01.537 --> 00:40:11.184
+<v Alan Rener>Ampak za na Windows mašino, lahko bi itak preko weba pisal Note v Simplenote, pa so tudi neki drugi programi.
+
+00:40:11.184 --> 00:40:18.087
+<v Alan Rener>Na so taki, niso njih nekaj, ne delajo najboljše, mi vse niso mene prepričali.
+
+00:40:18.087 --> 00:40:25.255
+<v Alan Rener>Pa sem ravno danes našel Syncpad for Simplenote, ki je v bistvu plugin za Chrome.
+
+00:40:25.255 --> 00:40:35.521
+<v Alan Rener>Se ga inštalira, upiše se z uporabniškim imenom in geslom od SimpleNote-a in se naredi ena lepa ikonca zgoraj desno.
+
+00:40:35.521 --> 00:40:39.239
+<v Alan Rener>Ko se vklikne, takoj vidiš vse te svoje...
+
+00:40:39.239 --> 00:40:58.001
+<v Alan Rener>Beležke zapiske noter, klikneš na nek zapisek in ti takoj pokaže, lahko samo tisti tekstovni del, lahko pa naredi dva okenca in imaš na levi strani tekst, na desni strani pa že formatirano, kako naj bi izgledalo.
+
+00:40:58.001 --> 00:41:03.045
+<v Alan Rener>Nekaj takega, kot smo govorili o MarkdownPadu za Windows.
+
+00:41:03.045 --> 00:41:22.958
+<v Alan Rener>Dobro je tudi, ker recimo kakšen tekst, ko izbereš na spletni strani, daš samo z desnim klikom miške, imaš potem varijanto Syncpad for Simplenote in daš samo Create a Note in iz tistega izbranega teksta ti naredi nov zapisek.
+
+00:41:22.958 --> 00:41:24.020
+<v Alan Rener>In to je to.
+
+00:41:24.100 --> 00:41:25.640
+<v Nejc Žorga Dulmin>Ok, hvala.
+
+00:41:26.060 --> 00:41:27.140
+<v Iztok Stržinar>Malenkost.
+
+00:41:27.700 --> 00:41:33.420
+<v Nejc Žorga Dulmin>Gospod Mark, zadnjič nisi neč povedal, ker te ni bilo o Total Finderju.
+
+00:41:33.420 --> 00:41:35.860
+<v Mark Bizilj>Ja, no, tako da lahko zdaj.
+
+00:41:35.860 --> 00:41:36.493
+<v Mark Bizilj>Izvoli.
+
+00:41:36.493 --> 00:41:53.938
+<v Mark Bizilj>Evo, to je še ena izmed stvari, ki jih uporabljam vsak dan, zato ker jih imam inštaliranih na računalniku in tudi to je ena izmed stvari, ki se skoraj ne znam več predstavlja, da bi živel brez.
+
+00:41:53.938 --> 00:41:59.090
+<v Mark Bizilj>In zlo, zlo, zlo preprosta stvar, doda zavihke na Finder.
+
+00:41:59.090 --> 00:42:03.971
+<v Mark Bizilj>Zdaj, zakaj bi to rabil, bi si mislil, rabeš, verjemi.
+
+00:42:03.971 --> 00:42:14.004
+<v Mark Bizilj>Toliko je boljši imeti zavihke, kot kar šest okon odprtih, toliko je boljši imeti zavihke, da verjeti ne moreš.
+
+00:42:14.004 --> 00:42:28.285
+<v Mark Bizilj>In v bistvu, pa vse so druge stvari, kot je recimo Pathfinder, ki je to v bistvu stvar na Apple še nekaj drugih, ampak tisti je aplikacija, ki zamenja Finder.
+
+00:42:28.285 --> 00:42:33.618
+<v Mark Bizilj>Total Finder je pa nekak plug-in za Finder, zelo bolj hack.
+
+00:42:33.618 --> 00:42:46.724
+<v Mark Bizilj>In pač tako nekak zložijo okna skup, da zgledajo prav, čeprav v bistvu so e več Finder okn nekak zlimanih skup na isti plac in nekak funkcionira.
+
+00:42:46.724 --> 00:42:50.249
+<v Mark Bizilj>Ampak na pogled zgledajo čist pravilno.
+
+00:42:50.249 --> 00:43:02.089
+<v Mark Bizilj>Ja, ja, ne, zato ker če desno klikneš na zavihek, ki imaš uno stvar, a veš, ko imaš, v kjeri mapi si in potem mape dol se do diska.
+
+00:43:02.089 --> 00:43:02.903
+<v Mark Bizilj>Aha, pot.
+
+00:43:02.903 --> 00:43:06.609
+<v Mark Bizilj>Tako da to vse še zmeram funkcionira, ne.
+
+00:43:06.609 --> 00:43:19.715
+<v Mark Bizilj>Ampak lahko jih isto, pač več preš, lahko jih menjaš, če jo odlepaš stran, se ti odpre novo okno, misliš, gre v novo okno, pač vse te zadeve, ne.
+
+00:43:19.715 --> 00:43:20.215
+<v Mark Bizilj>Najs.
+
+00:43:20.167 --> 00:43:23.511
+<v Mark Bizilj>Potem lahko narediš tako, da se ti...
+
+00:43:23.511 --> 00:43:32.731
+<v Mark Bizilj>Da se ti dva okna en ob drugem ob strani odpreti, lahko na hitro premikaš, datoteke z enega v drugega.
+
+00:43:32.731 --> 00:43:41.950
+<v Mark Bizilj>Pa če samo s tem, da dvakrat klikneš med dvemi tabi, se ti potem tako nekako združeno odprete oba dva.
+
+00:43:41.680 --> 00:43:56.405
+<v Mark Bizilj>In pa imaš še en kup takih kulskih power user funkcij, kjer recimo, da lahko z bližnjico menjaš med tem, da ti pokaže ali pa skrije te le skrite datoteke.
+
+00:43:56.405 --> 00:43:59.369
+<v Mark Bizilj>Naši področji so naši področji.
+
+00:43:59.369 --> 00:44:02.237
+<v Mark Bizilj>Aha, jaz se tega ful ne maram.
+
+00:44:02.237 --> 00:44:06.826
+<v Mark Bizilj>Ampak dobro, tu je ena možnost, imaš gumb za to.
+
+00:44:06.826 --> 00:44:09.599
+<v Mark Bizilj>In pa še en par prilagoditev.
+
+00:44:09.599 --> 00:44:11.512
+<v Mark Bizilj>In ja, no, to je to.
+
+00:44:11.512 --> 00:44:21.551
+<v Mark Bizilj>Stane 18 dolarjev, je zelo fajn, je trial, zato pač ni na App Store, ker je nemogoče, da je na App Store.
+
+00:44:21.551 --> 00:44:27.575
+<v Mark Bizilj>In res, mislim, jaz brez tega ne morem živeti, to je dobesedno.
+
+00:44:27.575 --> 00:44:51.000
+<v Mark Bizilj>Aja, točno še ena cool funkcija, ki jo sicer ne uporabljam je, imenuje se Visor in sicer da lahko z eno bližnico, tako kot ko imaš konzolo v igrcah ali pa ki, samo pritisneš pa si tako od spod na gor propelje eno finder okno, ki je zmeram pač...
+
+00:45:11.640 --> 00:45:14.560
+<v Nejc Žorga Dulmin>Anže, template Chrome extension.
+
+00:45:15.200 --> 00:45:26.106
+<v Anže Tomić>Ja, to je pa v bistvu ena razširitev za Chrome, ki jo pač namestiš v Chrome, ker normalni ljudje uporabljamo Chrome.
+
+00:45:26.106 --> 00:45:43.123
+<v Anže Tomić>Drugač pa, ne, ful je fajn, zato je, ker pač pol z desnim klikom dobiš še pač tam v kontekstualnem menu, je še pač ta template menu in v bistvu tam noter lahko tako zbereš, da ti...
+
+00:45:43.123 --> 00:45:59.764
+<v Anže Tomić>Na tretji odstavk s desni gumbom greš na template, potem daš anchor, pa ti naredi anchor URL in potem, kako ga pošleš, folk klikne in te vrže direktno v odstavk, ki si ti hotel.
+
+00:45:59.764 --> 00:46:07.474
+<v Anže Tomić>Tako kot v uni, na YouTubeu, ko moraš reči, začni play-at od minute pa pol naprej.
+
+00:46:07.474 --> 00:46:18.380
+<v Anže Tomić>Res, taka fajna zadeva, pač tam ti ždi, ko klikneš desni gumb, je tam v nek stran meniju in je pač simple, pa fajno.
+
+00:46:18.700 --> 00:46:29.960
+<v Nejc Žorga Dulmin>Torej v glavnem je, kot vidim kratko kopij, srž tega je, da preprosto kopiraš nek del strani in pošeraš naprej.
+
+00:46:29.700 --> 00:46:30.524
+<v Anže Tomić>Ja, ja, ja.
+
+00:46:30.524 --> 00:46:42.207
+<v Anže Tomić>A veš, da ti ni treba pač folku razlagati v mailu, ej, sedma vrstica šestnajstega odstavka, tam je tisto, kar hočem, da prebereš, pa še s tem lažji narediš.
+
+00:46:42.207 --> 00:46:51.943
+<v Anže Tomić>Pa tudi sam za to, da ko si na sajtu, da hočeš URL-a imeti, je tam včasih lažji priti, da greš gor v pravilno, pa tam preklikavaš.
+
+00:46:51.943 --> 00:46:53.666
+<v Anže Tomić>To je to, več ali manj.
+
+00:46:53.666 --> 00:46:54.166
+<v Anže Tomić>Cool.
+
+00:46:54.660 --> 00:46:55.680
+<v Mark Bizilj>Cool, dodano.
+
+00:46:57.200 --> 00:46:58.192
+<v Nejc Žorga Dulmin>Evo, uživo.
+
+00:46:58.192 --> 00:47:00.897
+<v Nejc Žorga Dulmin>No jaz imam pa Parrot MKi9200.
+
+00:47:00.897 --> 00:47:11.358
+<v Nejc Žorga Dulmin>To je pa en dodatek za avto, za avtoradijo v bistvu, zato da si dodaš bluetooth v avto in prostoročno telefoniranje.
+
+00:47:11.358 --> 00:47:14.874
+<v Nejc Žorga Dulmin>In to imam mi dva v Škodi, že kakšne...
+
+00:47:14.874 --> 00:47:17.670
+<v Nejc Žorga Dulmin>Mislim, da je že skor dve leti.
+
+00:47:17.670 --> 00:47:31.286
+<v Nejc Žorga Dulmin>In je ful v redu, ker vsedeš se v avto, iPhone se gor skonekta samodejno in potem daš play za en podcast in vse se začne predvajati lepo po avtomobilu.
+
+00:47:31.286 --> 00:47:44.272
+<v Nejc Žorga Dulmin>Podpira ta pač un standard za bluetooth A2DP, ki je namenjen predvajanju glasbe, tako da nobenih kablov ni potrebno, daš play in vse špila lepo.
+
+00:47:44.272 --> 00:47:51.666
+<v Nejc Žorga Dulmin>Drugač pa ta Parrot sestavljajo, torej mikrofonček, ki ga montirajo tja nekam gor.
+
+00:47:51.666 --> 00:47:53.920
+<v Nejc Žorga Dulmin>V blizu tistega senčnika.
+
+00:47:53.920 --> 00:48:01.044
+<v Nejc Žorga Dulmin>Potem je en zaslonček, ki je pač tudi po želi, kamor hočeš, da ti ga montirajo.
+
+00:48:01.044 --> 00:48:12.497
+<v Nejc Žorga Dulmin>Tam pač gor videš, kdo te kliče, kjer komad se predvaja, lahko greš čez seznam vseh svojih stikov, ker se stiki sinhronizirajo.
+
+00:48:12.497 --> 00:48:18.358
+<v Nejc Žorga Dulmin>...Parrotom, torej tih tudi Parrot ve, poznati se je tvoj imenik.
+
+00:48:18.358 --> 00:48:29.991
+<v Nejc Žorga Dulmin>Pole pa še tretja stvar je pa en tak daljinček, ki ga imaš gor na volanu in imaš gor komande za play, naprej, nazaj, pa glasnost.
+
+00:48:29.991 --> 00:48:36.573
+<v Nejc Žorga Dulmin>Tako da čist prevzame, v bistvu od avtoradija izkorišča samo ojačevalnik.
+
+00:48:36.573 --> 00:48:40.812
+<v Nejc Žorga Dulmin>In tudi, ko Parrot špila, avtoradijo je čist...
+
+00:48:40.812 --> 00:48:42.796
+<v Nejc Žorga Dulmin>Kaj da bi bil ugasnen?
+
+00:48:42.796 --> 00:48:48.477
+<v Nejc Žorga Dulmin>Tudi če imaš pržganega, Parrot ga čisto overajda, gre čist čez.
+
+00:48:48.477 --> 00:48:53.346
+<v Nejc Žorga Dulmin>Pri meni je skozi ugasnen, ker smo skozi na podcastih.
+
+00:48:53.346 --> 00:49:00.470
+<v Nejc Žorga Dulmin>In ful v redu, mislim, ni toliko pocen, tam okolj dobrih 200 evrov je, ampak...
+
+00:49:00.790 --> 00:49:01.671
+<v Nejc Žorga Dulmin>Kog je?
+
+00:49:01.671 --> 00:49:03.810
+<v Nejc Žorga Dulmin>Čez 200 evrov je.
+
+00:49:03.570 --> 00:49:04.286
+<v Anže Tomić>Vsaka čast.
+
+00:49:04.286 --> 00:49:08.390
+<v Anže Tomić>Kaj ti jaz povem, da ti malo uničim veselje, kaj sem jaz kupil?
+
+00:49:08.670 --> 00:49:10.490
+<v Nejc Žorga Dulmin>Ja, pa maš hardware.
+
+00:49:10.700 --> 00:49:16.974
+<v Anže Tomić>V tem času sem špilam podcaste po avtu.
+
+00:49:16.974 --> 00:49:44.160
+<v Anže Tomić>Ja, FM je, pa Bluetooth, ja, vem, ampak ta moj, ne, je tako narejen, da na FM-u, pač ko samo en gumb pritisneš, pa najde najbolj prazno frekvenco, ki je takrat na voljo.
+
+00:49:49.050 --> 00:49:50.670
+<v Nejc Žorga Dulmin>To je najs, ja.
+
+00:49:50.670 --> 00:49:57.846
+<v Anže Tomić>Da ne, tako da, vem, da ni isto, ampak ta moja zadeva, mislim, da je stala, tam v dolarjih ene 22 dolarjev.
+
+00:49:57.846 --> 00:49:58.346
+<v Anže Tomić>Ja.
+
+00:49:58.047 --> 00:50:00.730
+<v Anže Tomić>Pa podcast je tako poslušam, samo povem.
+
+00:50:00.510 --> 00:50:05.110
+<v Nejc Žorga Dulmin>Ja, sej, tle zvok je pač v nulo, ne, tako kamor.
+
+00:50:04.650 --> 00:50:05.863
+<v Anže Tomić>Ja, to je res, se štekam, ja.
+
+00:50:05.863 --> 00:50:06.363
+<v Anže Tomić>Prost.
+
+00:50:06.113 --> 00:50:07.744
+<v Anže Tomić>Ne, zato je smooth, saj je točiš tekam.
+
+00:50:07.744 --> 00:50:11.089
+<v Anže Tomić>Ja, tako da, dober, to je to, če kdo išče pač neki eno fajno orank rešitev za...
+
+00:50:11.089 --> 00:50:12.720
+<v Anže Tomić>Ne, zato je smooth, saj je točiš tekam.
+
+00:50:12.720 --> 00:50:17.900
+<v Nejc Žorga Dulmin>Ja, tako da, dober, to je to, če kdo išče pač neki eno fajno orank rešitev za...
+
+00:50:23.700 --> 00:50:30.267
+<v Anže Tomić>Sej to sem hotel reči, če imaš ljudi, ki vejo, kaj delajo, so te zadeve ful fajn.
+
+00:50:30.267 --> 00:50:32.374
+<v Anže Tomić>Če pa sam vrtaš, ne vrtat.
+
+00:50:32.374 --> 00:50:34.320
+<v Anže Tomić>Nikoli ne vrtat po avtu.
+
+00:50:35.720 --> 00:50:38.143
+<v Nejc Žorga Dulmin>Ok, dajmo zapakirati 29.
+
+00:50:38.143 --> 00:50:38.950
+<v Nejc Žorga Dulmin>epizodo.
+
+00:50:38.950 --> 00:50:41.474
+<v Nejc Žorga Dulmin>Hvala Alan, Anže in Mark.
+
+00:50:41.474 --> 00:50:44.200
+<v Nejc Žorga Dulmin>Alan, kje te lahko najdemo?
+
+00:50:45.240 --> 00:50:59.540
+<v Anže Tomić>Twitter alanpepelko pa pepelko.co Hvala za pozornost.
+
+00:51:07.200 --> 00:51:23.948
+<v Mark Bizilj>Ja, trenutno me ne najdete na bizmar.si, zato ker sem v nekem DNS peklu, kjer mi spletna stran sploh ne funkcionira.
+
+00:51:23.948 --> 00:51:25.392
+<v Mark Bizilj>V glavnem.
+
+00:51:25.392 --> 00:51:41.563
+<v Mark Bizilj>Naredil sem novo prelepo spletno stran, v kateri sem preusmeril domeno in domena ne funkcionira več že en teden.
+
+00:51:41.563 --> 00:51:49.937
+<v Mark Bizilj>In vse sem stokrat naredil, samo zdaj pač moram poklicati.
+
+00:51:49.937 --> 00:51:52.680
+<v Mark Bizilj>Hvala za pozornost.
+
+00:52:20.540 --> 00:52:29.336
+<v Nejc Žorga Dulmin>Moje ime je pa Nejc, na Twitterju me najdete pod vzdevkom NejcD, sicer se ukvarjam zdaj z izobraževanjem, pišem pa tudi za jabolko.org.
+
+00:52:29.336 --> 00:52:37.612
+<v Nejc Žorga Dulmin>Zdaj pa še na hiter, povezave najdete na bitni.dulmin.si, na Twitterju smo Bitni pogovori in pošte pa bitnipogovori @gmail.com.
+
+00:52:37.612 --> 00:52:40.414
+<v Nejc Žorga Dulmin>Lepo se majte do naslednjič in lep pozdrav!
+
+00:52:40.414 --> 00:52:41.000
+<v Nejc Žorga Dulmin>Čau, čau!
+
+00:52:41.000 --> 00:52:41.920
+<v Anže Tomić>Adio!
+
+00:52:41.640 --> 00:52:42.720
+<v Mark Bizilj>Adio!
+
+00:52:43.200 --> 00:52:50.660
+<v Iztok Stržinar>Hvala za pozornost.
+
+00:52:56.620 --> 00:53:02.890
+<v Anže Tomić>ne, je zdiš.
+
+00:53:02.890 --> 00:53:34.760
+<v Anže Tomić>Jaz sem naslednja že drakati nemej, odkrati sem začel merati.
+
+00:53:47.860 --> 00:53:51.160
+<v Iztok Stržinar>Zadevs.
+
+00:53:51.580 --> 00:53:53.629
+<v Anže Tomić>je men najboljša šala, ever.
+
+00:53:53.629 --> 00:53:58.680
+<v Anže Tomić>To je najbolj glupa šala, ki jo lahko poveš, ampak jaz vsakič umiram.
+
+00:53:59.480 --> 00:54:03.149
+<v Alan Rener>No, ta dva zapornika, pa prvi vpraša drugega.
+
+00:54:03.149 --> 00:54:04.942
+<v Alan Rener>Ti, zakaj pa ti sediš?
+
+00:54:04.942 --> 00:54:08.040
+<v Alan Rener>In on je ga pogledal, ker sem utrujen.
+
+00:54:10.700 --> 00:54:13.500
+<v Anže Tomić>Uj, jaz imam še eno.
+
+00:54:13.500 --> 00:54:17.420
+<v Anže Tomić>Dva peska gresta po puščavi.
+
+00:54:17.420 --> 00:54:19.100
+<v Anže Tomić>Vem k pa bo.
+
+00:54:19.100 --> 00:54:20.080
+<v Anže Tomić>Oh god.
+
+00:54:20.080 --> 00:54:21.820
+<v Alan Rener>Jaz ne vem.
+
+00:54:21.820 --> 00:54:24.149
+<v Anže Tomić>Ok, še enkrat, še enkrat.
+
+00:54:24.149 --> 00:54:29.740
+<v Anže Tomić>Dva peska gresta po puščavi in en reče do njega, kera gužva.
+
+00:54:32.160 --> 00:54:33.160
+<v Iztok Stržinar>Zdično.
+
+00:54:33.180 --> 00:54:36.687
+<v Nejc Žorga Dulmin>Jaz sem slišal podobnega, ki so dva.
+
+00:54:36.687 --> 00:54:38.440
+<v Nejc Žorga Dulmin>Dragulja v Rudnik.
+
+00:54:38.200 --> 00:54:39.540
+<v Iztok Stržinar>...draguljev.
+
+00:54:39.540 --> 00:54:46.740
+<v Nejc Žorga Dulmin>Pa reče, en drug mu, lej to vsi enaki.
+
+00:54:46.740 --> 00:54:55.860
+<v Anže Tomić>Ta je pa ful dobra, ker mora to iti v rudnik draguljev.
+
+00:54:57.640 --> 00:54:59.200
+<v Iztok Stržinar>O, wow, ful na.
+
+00:54:58.700 --> 00:54:59.200
+<v Anže Tomić>dobar.
+
+00:54:59.120 --> 00:55:02.130
+<v Anže Tomić>Zdaj pa malo moramo iti, ker Nejc mora iti.
+
+00:55:02.130 --> 00:55:03.390
+<v Anže Tomić>Sem moram vsi iti.
+
+00:55:03.390 --> 00:55:06.260
+<v Anže Tomić>Ampak ful imam feeling, da Nejc mora iti.

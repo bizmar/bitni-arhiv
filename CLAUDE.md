@@ -368,7 +368,7 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   izvoz (prej na starem vhodu, kar je pri 100 in 150 lažno javilo
   neuporabljene).
 - **26. 12.: objava na gostovano stran.** Lastnik jo želi; naredi jo druga
-  seja po navodilih v `PREPISI-OBJAVA.md` (pred pushem lastnikov izrecen da
+  seja po navodilih v `PREPISI-OBJAVA.md` (po objavi odstranjena) (pred pushem lastnikov izrecen da
   in Nejc).
 - **26. 12.: ponavljajoče se napake, 2. krog** (`prepisi_slovar.py --krog 2`,
   razdelek »Round 2« v `slovar_navodila.md`, podatki
@@ -388,7 +388,7 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   `neznane_uporabi.sh`); iz nje se gradi stran. Zakriti so osebni e-naslovi in
   naslov Slacka; izgovorjeni naslov podcasta ostane (izrecna odločitev
   lastnika, izjema od pravila o e-naslovih). Cryptoparty ni vključen. Na strani
-  prepisov še ni (oblačna seja, `PREPISI-OBJAVA.md`).
+  so od istega dne (oblačna seja).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -647,7 +647,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
   »(Slack)«, naslov podcasta ostane, vsaka datoteka nosi izjavo o pravicah).
 - **Pravi prepisi so od 26. 12. v `viri/prepisi/`** (pushala seja na Macu, z
   lastnikovim dovoljenjem za GitHub; zip ni več potreben).
-- Stikalo `prepisi_na_strani` v `nastavitve.json` je še `false`. Pri `true`
+- Stikalo `prepisi_na_strani` v `nastavitve.json` je `true`; takrat
   se gradnja ustavi, če kateri od 213 prepisov manjka ali vsebuje osebni
   e-naslov.
 - `--prepisi --izhod <mapa>` ostane predogled s surovim izvozom (samo Mac).
@@ -657,9 +657,9 @@ YouTubovi dokumentaciji; niso bila preverjena.
   vsebino, brez robov); začetki v VTT se ne vračajo nazaj (govorca se ponekod
   prekrivata). Izjava v nogi in `robots.txt` omenja tudi prepise in učenje
   umetne inteligence.
-- Čaka samo lastnikov da za izjavo in objavo. Nato: `prepisi_na_strani` na
-  `true`, gradnja, `git diff` za `splet/rss*` prazen, commit, push, pregled
-  na gostovanem naslovu, README.
+- **26. 12. objavljeno** na začasnem naslovu, lastnik potrdil objavo in
+  izjavo v nogi. Po novih popravkih prepisov: `git pull`,
+  `python3 skripte/zgradi_stran.py`, commit, push. Feed je nespremenjen.
 
 ## Dokumenta zunaj repozitorija
 

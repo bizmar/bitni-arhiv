@@ -4,5 +4,8 @@
 /*
   tdm-reservation: 1
 
+/prepisi/*
+  X-Robots-Tag: noindex
+
 https://bitni-arhiv.bizmar.workers.dev/*
   X-Robots-Tag: noindex

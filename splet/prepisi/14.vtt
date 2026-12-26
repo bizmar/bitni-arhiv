@@ -1,0 +1,1989 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.240 --> 00:00:13.067
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v štirinajsto epizodo Bitnih pogovorov.
+
+00:00:13.067 --> 00:00:14.752
+<v Nejc Žorga Dulmin>Danes je 19.
+
+00:00:14.752 --> 00:00:27.527
+<v Nejc Žorga Dulmin>decembra 2012, moje ime je Nejc Žorga Dulmin, z mano pa sta še Alan Tepelko in Mark Bizilj.
+
+00:00:27.527 --> 00:00:38.758
+<v Nejc Žorga Dulmin>Zdaj pa bi jaz samo začetek eno kratko zgodbo, ki se je zgodila moje ženi, Maji.
+
+00:00:38.758 --> 00:01:08.240
+<v Nejc Žorga Dulmin>In iPhone je padel v skret po domač, direkt, za sekundo not padel, hit ga je pobrala, hit ga je obrisala, hit razkužila in poslega ga je dala v riž in tisto posodo z rižem gor na radiator, da je bilo še ekstra.
+
+00:01:11.460 --> 00:01:25.929
+<v Nejc Žorga Dulmin>Na poslu ga pa ugasnila, pa dala nazaj v riž, pa pustila cel dan oziroma do naslednjega dne.
+
+00:01:25.929 --> 00:01:36.781
+<v Nejc Žorga Dulmin>In drug dan popovdan dava ven, pržgeva, pin vtipkova in probava klic.
+
+00:01:36.781 --> 00:01:54.395
+<v Nejc Žorga Dulmin>Vse dela, GPS dela, 3G dela, Bluetooth dela, Wi-Fi dela, tako da iPhone je nazaj na nogeh in v bistvu ni bilo...
+
+00:01:54.395 --> 00:02:02.731
+<v Nejc Žorga Dulmin>Zaenkrat ne kaže, da bi imel kakšne trajne posledice.
+
+00:02:02.731 --> 00:02:03.360
+<v Nejc Žorga Dulmin>Jej!
+
+00:02:03.700 --> 00:02:06.772
+<v Alan Rener>Super, enosekundno vodo odporen.
+
+00:02:06.772 --> 00:02:07.272
+<v Alan Rener>Ja.
+
+00:02:09.680 --> 00:02:11.580
+<v Nejc Žorga Dulmin>Dobre, dobra definicija.
+
+00:02:11.580 --> 00:02:22.189
+<v Nejc Žorga Dulmin>Zdaj pa še en prijatelj, Mitja, mi je pisal, da ima naslednji problem, pa bi ga mi na hitro predebatirali, pa pa skočimo na Prometeja.
+
+00:02:22.189 --> 00:02:25.355
+<v Nejc Žorga Dulmin>Torej, on ima dva računalnika, dva Maca.
+
+00:02:25.355 --> 00:02:27.493
+<v Nejc Žorga Dulmin>En je v službi, en je doma.
+
+00:02:27.493 --> 00:02:36.756
+<v Nejc Žorga Dulmin>In ima zdaj problem, ker včasih dela doma, kasneje je pozno začel, še kakšno uro, dve, tri, odvisno od panike ugibam.
+
+00:02:36.756 --> 00:02:54.252
+<v Nejc Žorga Dulmin>Sveda gre za klasičen problem, kako zdaj datotek je nositi iz enega kraja v druga, a z diski, im rekel, da se je nekaj z hard diski igral, ampak se ni dobro obnesel, tudi ker je vmes človeški faktor, da hard disk pozabeš.
+
+00:02:54.252 --> 00:03:06.286
+<v Nejc Žorga Dulmin>Torej, v bistvu vprašanje je, kako on zdaj lahko sinhronizira datoteke, ki so v službi, z datotekami, ki so doma in obratno in da to hkrati tudi backup.
+
+00:03:06.286 --> 00:03:16.340
+<v Nejc Žorga Dulmin>Zdaj pa preden vsi rečemo Dropbox, je rekel, da mu Dropbox ni všeč, ker nima možnosti, da sinhroniziraš mape, ki jih imaš tako.
+
+00:03:32.700 --> 00:03:56.060
+<v Mark Bizilj>No, ne vem, jaz bi rekel Dropbox, ampak druge možnosti, kaj pa vem, še ena možnost bi bila, da deliš, da imaš file sharing na računalniku, pa se svojega domačega računalnika povežeš na ta računalnik, to je še ena možnost, ki pač samo moraš videti, pa pač je to.
+
+00:03:55.200 --> 00:03:57.540
+<v Nejc Žorga Dulmin>Ja, samo v tem primeru ti manjka backup, ne.
+
+00:03:57.700 --> 00:04:01.700
+<v Mark Bizilj>Ja, pa nimaš, pač pa moraš backup nekako drgač rešiti, ja.
+
+00:04:01.480 --> 00:04:06.000
+<v Nejc Žorga Dulmin>Ja, pa ni dost, ja, ta ni, ni toliko elegantna.
+
+00:04:05.700 --> 00:04:07.820
+<v Mark Bizilj>V računalnik moraš met pržgan skozi, ne?
+
+00:04:07.960 --> 00:04:11.420
+<v Nejc Žorga Dulmin>Ni oblaka, ne, v tem primeru ni oblaka, to je tist problem.
+
+00:04:11.200 --> 00:04:13.556
+<v Mark Bizilj>Ja, sej, no, drugače pa ne vem.
+
+00:04:13.556 --> 00:04:28.072
+<v Mark Bizilj>Jaz kot nekdo, ki je zelo paranoičen, ko se tiče varnosti za neke ful pomembne službene zadeve ali pa nasplošno za kritične, da so neke obično Dropbox, niti, ne bi toliko zelo rad uporabljal.
+
+00:04:28.072 --> 00:04:32.708
+<v Mark Bizilj>Tako da vem, da je še nekaj, ki se imenuje Spider Oak, kot...
+
+00:04:32.708 --> 00:04:36.736
+<v Mark Bizilj>Pajek plus kaj to, hrast, ne vem, neka vrsta drevesa.
+
+00:04:36.736 --> 00:04:45.020
+<v Mark Bizilj>Ni open source, ampak je dokaj odprto, imaš dost placa, je super varno, enkriptira preden pošle v oblak, itd.
+
+00:04:45.020 --> 00:04:50.264
+<v Mark Bizilj>Poker vem, lahko zberiš, kjer okoli ima, pa hočeš, ampak je ful grdo.
+
+00:04:50.264 --> 00:04:52.544
+<v Mark Bizilj>Tako da, to je še ena rešitev.
+
+00:04:52.544 --> 00:04:53.760
+<v Mark Bizilj>Alan, kaj pa ti?
+
+00:04:54.200 --> 00:05:07.196
+<v Alan Rener>Premalo vem o tem, jaz bi rekel Dropbox, ker moj razmišljen je ok, nočeš imeti vse po eni mapi, ta program dela na tak način, sinhronizacija je koliko toliko v redu z mojih izkušenj.
+
+00:05:07.196 --> 00:05:14.480
+<v Alan Rener>Spraviš vse v tisto mapo, kar je, razen če ni res nekaj tako zelo specifičnega, da bi to znalo motiti.
+
+00:05:14.700 --> 00:05:29.100
+<v Nejc Žorga Dulmin>Mark, ti si prej, smo se prej prej offline še pogovarjali o tisti rešitvi z nekimi symlinke, tako da bi lahko navidezno tiste mape res imel v Dropboxu, ampak v resnici so drugje.
+
+00:05:29.200 --> 00:05:32.016
+<v Mark Bizilj>Ja, to je tudi možnost.
+
+00:05:32.016 --> 00:05:45.238
+<v Mark Bizilj>Torej je neki mali komplicirano, moraš biti terminal in napisati nekaj stvari, ampak spet ni to, kaj mislim.
+
+00:05:45.238 --> 00:05:55.888
+<v Mark Bizilj>V glavnem povežeš, rečeš ta mapa na tej lokaciji in bo navidezno na eni drugi lokaciji.
+
+00:05:55.888 --> 00:06:12.416
+<v Mark Bizilj>Torej v bistvu recimo te bližnjice, čeprav niso, sistem jih vidi, kot da so ta pravi fajli, to niso isto k aliasi, aliasi so bližnjice.
+
+00:06:12.416 --> 00:06:13.640
+<v Mark Bizilj>V glavnem.
+
+00:06:13.200 --> 00:06:13.700
+<v Nejc Žorga Dulmin>Hm.
+
+00:06:13.448 --> 00:06:24.843
+<v Nejc Žorga Dulmin>Jaz sem, ko sem malo raziskval, kaj še obstaja poleg Dropboxa oziroma kakšne rešitev bi bila še recimo primerna, sem naletel na SugarSync.
+
+00:06:24.843 --> 00:06:29.220
+<v Nejc Žorga Dulmin>Zdaj o varnosti ne vem, tudi praktično nimam izkušen.
+
+00:07:16.200 --> 00:07:20.480
+<v Nejc Žorga Dulmin>No, mogoče za uvod.
+
+00:07:21.940 --> 00:07:25.090
+<v Alan Rener>Ne bo dobro zadihati.
+
+00:07:25.090 --> 00:07:26.140
+<v Alan Rener>Ja, ja.
+
+00:07:26.140 --> 00:07:36.309
+<v Nejc Žorga Dulmin>Vsi trije smo taki fani znanosti in realnosti, ampak to ne pomeni, da ne moramo uživati v znanstveno fantastičnih filmih.
+
+00:07:36.309 --> 00:07:50.681
+<v Nejc Žorga Dulmin>Majo kakšno logiko, pa konsistenco, pa nekaj, kar ima smisel, ali pa, kar imajo vsaj malo temelji, a pa stvari, ki so, da niso dejstveno narobe, ker tist kar pošteno zmot.
+
+00:07:50.681 --> 00:07:57.320
+<v Nejc Žorga Dulmin>Pa da namo čisto začeli z grajami, ne, Alan, ti si rekel, da bi nekaj pohvalil.
+
+00:07:57.700 --> 00:08:02.299
+<v Alan Rener>Ta film je tako grozen, da bi rad začel s pohvalo.
+
+00:08:02.299 --> 00:08:09.659
+<v Alan Rener>Kar mi je všeč pri tem filmu so res tisti posnetki pokrajin, landscape in pa 3D.
+
+00:08:09.659 --> 00:08:18.398
+<v Alan Rener>Sem šel gledati v kino v 3D tehniki in se mi je se na koncu nob vsaj to, vsaj v tem sem užival.
+
+00:08:18.398 --> 00:08:21.985
+<v Alan Rener>Vse ostalo pa bomo podrobno razčlenili.
+
+00:08:21.985 --> 00:08:27.505
+<v Alan Rener>Posnetki, dobra kamera, dobra fotografija, koliko res vidim.
+
+00:08:27.505 --> 00:08:32.840
+<v Alan Rener>Tudi 3D efekti so bili v redu, ampak zgodba in vse ostalo.
+
+00:08:32.990 --> 00:08:38.967
+<v Nejc Žorga Dulmin>Se pridružujem, pohvalam tem, ki si jih omenil.
+
+00:08:38.967 --> 00:08:44.690
+<v Nejc Žorga Dulmin>In kaj pa ti Mark, ti je bilo sploh kaj všeč?
+
+00:08:44.700 --> 00:08:51.830
+<v Mark Bizilj>Ja, sam je bil to tudi ful, ne vem, res bi rekel, da si bil film, ki sem ga jaz letos najbolj, pričakoval.
+
+00:08:51.830 --> 00:09:08.780
+<v Mark Bizilj>Vse je bilo fajn, trailer je bil v redu, nardili so nek fake TED talk, kako ta tip razlaga, kako je njegova korporacija zakon, nardili so ful oredo spletno stran, ker razlagajo celo zgodovino in kup nekih webisode, pa ne vem kaj vse skup in potem tole.
+
+00:09:11.670 --> 00:09:12.424
+<v Nejc Žorga Dulmin>tako dober.
+
+00:09:12.424 --> 00:09:13.179
+<v Nejc Žorga Dulmin>Ne vem, no.
+
+00:09:13.179 --> 00:09:15.990
+<v Nejc Žorga Dulmin>Ja, da je bilo razočaranje še tako večje.
+
+00:09:15.990 --> 00:09:17.261
+<v Mark Bizilj>Ja, točno tako.
+
+00:09:17.261 --> 00:09:19.210
+<v Mark Bizilj>Mislim sem ga počeli...
+
+00:09:27.580 --> 00:09:41.586
+<v Nejc Žorga Dulmin>Na začetku filma vidimo pokrajno, pa reke, pa let, pa gore in taj verjetno je zemlja ali pa tudi kakšen drug planet, na kateri so te inženiri hodili.
+
+00:09:41.586 --> 00:09:53.054
+<v Nejc Žorga Dulmin>In potem je tam, pride ta inženir tja na rob te enega slapu in spije neko črno snov in potem razpada in pada v tisto vodo.
+
+00:09:53.054 --> 00:10:03.300
+<v Nejc Žorga Dulmin>In potem vidimo, kako se tam njega v DNA, DNK v vodi, kako razpade in kako so oni, kako je zasadil življenje.
+
+00:10:04.870 --> 00:10:06.550
+<v Mark Bizilj>A to je to?
+
+00:10:08.160 --> 00:10:16.314
+<v Nejc Žorga Dulmin>Zato, ker on, tam gre potem slika iz tistega, ki tist DNK razpade, gre v eno celico, ki se deli.
+
+00:10:16.314 --> 00:10:21.240
+<v Nejc Žorga Dulmin>In takrat je tudi naslov filma, takrat je Prometheus piše.
+
+00:10:21.240 --> 00:10:27.400
+<v Mark Bizilj>Ha, torej, en tip se je mogel ubiti zato, da je naredil življenje.
+
+00:10:27.400 --> 00:10:27.900
+<v Mark Bizilj>Ja.
+
+00:10:27.680 --> 00:10:30.000
+<v Alan Rener>Ja, ampak zakaj se je ubil?
+
+00:10:30.000 --> 00:10:32.480
+<v Nejc Žorga Dulmin>Ja, zakaj ni, ne vem, zakaj ni...
+
+00:10:32.480 --> 00:10:33.460
+<v Mark Bizilj>Čemu je prišel dol?
+
+00:10:32.940 --> 00:10:33.480
+<v Alan Rener>Prišu dol.
+
+00:10:33.700 --> 00:10:38.740
+<v Nejc Žorga Dulmin>Mislim, ki zgleda tako, da je on se ful tam žrtvoval.
+
+00:10:38.240 --> 00:10:39.437
+<v Mark Bizilj>žrtvoval za to.
+
+00:10:39.437 --> 00:10:43.904
+<v Mark Bizilj>Tudi ona črna tekočina dela slabe stvari naprej v filmu.
+
+00:10:43.904 --> 00:10:45.420
+<v Mark Bizilj>Je kot neko orožje.
+
+00:10:45.420 --> 00:10:51.076
+<v Nejc Žorga Dulmin>Ja, tukaj je mogoče očitno več vrst te črne tekočine.
+
+00:10:51.076 --> 00:10:58.120
+<v Nejc Žorga Dulmin>Pa če je bilo posebno potrebno ta DNK v tisto vodo dati, zakaj ni?
+
+00:10:58.120 --> 00:10:58.642
+<v Mark Bizilj>Ne vem.
+
+00:10:58.642 --> 00:10:59.760
+<v Mark Bizilj>Nov te ustrigu.
+
+00:10:59.760 --> 00:11:00.260
+<v Mark Bizilj>Ja.
+
+00:10:59.983 --> 00:11:02.592
+<v Mark Bizilj>Pa si tudi njihov DNK je tak čuden.
+
+00:11:02.592 --> 00:11:06.020
+<v Mark Bizilj>Zgleda, kot je nareden iz kosti ali pa nečesa.
+
+00:11:05.980 --> 00:11:08.139
+<v Nejc Žorga Dulmin>A to, ki je polo vodi, misliš?
+
+00:11:08.139 --> 00:11:08.639
+<v Nejc Žorga Dulmin>Ja.
+
+00:11:08.355 --> 00:11:16.920
+<v Nejc Žorga Dulmin>Sam tisto vodi, jaz mislim, da je bil samo en zelo slep prikaz DNK-ja, ki je bil pač filmsko nareden, kako tam razpada.
+
+00:11:16.920 --> 00:11:23.720
+<v Alan Rener>Ja, ki je v bistvu naredena cela vijačnica in potem prav zoglenije in razpade.
+
+00:11:23.700 --> 00:11:30.120
+<v Nejc Žorga Dulmin>Ja, mislim, to pač ni glih izvedljivo na dejanskem DNK-ju.
+
+00:11:30.160 --> 00:11:35.460
+<v Mark Bizilj>In, ja, no, mislim, tu meni sploh ni bilo jasno, da se je to zgodilo na začetku.
+
+00:11:35.960 --> 00:11:41.544
+<v Alan Rener>Ker tudi ni naprej v filmu nič pojasnilo, zakaj so prišli, ja, zakaj so to storili.
+
+00:11:41.544 --> 00:11:48.069
+<v Alan Rener>Ker potem, dobro, tako rečemo, so prišli ustvarjati življenje, potem pa ga cel film hočejo ubiti.
+
+00:11:48.069 --> 00:11:50.020
+<v Alan Rener>Ko pride to življenje k njim.
+
+00:11:49.700 --> 00:12:06.031
+<v Nejc Žorga Dulmin>Ja, in potem pridemo do tega, kako ta dva znanstvenika, ki odkrivata te starodavne slikarije, ugotovite, da je to neko vabilo teh inženirjev, ker je tam pet, teh pet krogcev.
+
+00:12:06.031 --> 00:12:15.980
+<v Nejc Žorga Dulmin>In kako je to čisto posod bilo v različnih civilizacijah, te krogci in da to je vabilo, da mi pridemo tja.
+
+00:12:16.700 --> 00:12:20.363
+<v Alan Rener>Ja, zdaj, pri teh krogcih je on cel kup vprašan.
+
+00:12:20.363 --> 00:12:31.655
+<v Alan Rener>Recimo tako, zdaj ti inženiri, ki jim pravijo, v filmu inženiri, torej recimo, da tista prva scena prikazuje, kako so ustvarili življenje na zemlji.
+
+00:12:31.655 --> 00:12:34.860
+<v Alan Rener>Torej, to je bilo 3,5 milijarde let nazaj.
+
+00:12:35.700 --> 00:12:45.340
+<v Nejc Žorga Dulmin>Če jemlješ, da pač film razume, da je evolucija tako potekala, a veš?
+
+00:12:45.700 --> 00:12:47.719
+<v Alan Rener>To tudi, ja, predpostavljam.
+
+00:12:47.719 --> 00:12:48.219
+<v Alan Rener>Ja.
+
+00:12:47.935 --> 00:12:49.665
+<v Alan Rener>O, predpostavljam, grev.
+
+00:12:49.665 --> 00:12:54.857
+<v Alan Rener>Predpostavljam, da tako je, mene, da je to bilo 3,5 milijarde let nazaj.
+
+00:12:54.857 --> 00:12:55.357
+<v Alan Rener>Ja.
+
+00:12:55.073 --> 00:13:05.960
+<v Alan Rener>Torej, takrat se je ustvarilo življenje in verjetno so ta položaj teh zvezd, ta njihov zemljevid, od koder so doma inženiri, nekako zapisali not v DNK.
+
+00:13:05.960 --> 00:13:11.800
+<v Alan Rener>Ker, ne vem, ali so prišli potem nazaj še enkrat prvim ljudem in jim to povedali.
+
+00:13:11.700 --> 00:13:14.402
+<v Nejc Žorga Dulmin>To sem se tudi sprašal.
+
+00:13:14.402 --> 00:13:19.220
+<v Nejc Žorga Dulmin>Kako so te krogci prišli gor na te stene?
+
+00:13:19.700 --> 00:13:40.200
+<v Alan Rener>In če so to dali na začetku DNK noter, tisti položaji zvezd so se v 3,5 milijarde let, sploh če se jih gleda z zemlje, ker oni so mogli z vidika zemlje, ki so v oni položaji, zapisati noter, so se spremenili, niso niti približno več enaki.
+
+00:13:58.700 --> 00:14:17.172
+<v Mark Bizilj>Ok, bom zdaj jaz malo zagovarjal film, pa rekel, da so lahko v prihodnosti ekstrapolirali točno kje bile zvezde milijon let nazaj, plus nekako v istem času so imeli moč analizirati vse zvezde in ugotovili najboljše kandidate in potem jih še napar izločili, bla bla bla bla bla.
+
+00:14:17.172 --> 00:14:17.672
+<v Mark Bizilj>Ok.
+
+00:14:17.373 --> 00:14:19.840
+<v Mark Bizilj>Recimo, da bi ta del še relativno ok.
+
+00:14:19.620 --> 00:14:20.620
+<v Nejc Žorga Dulmin>Ja, recimo.
+
+00:14:20.620 --> 00:14:24.800
+<v Nejc Žorga Dulmin>Ampak je še vedno menjše, ker mi jaz nekako...
+
+00:14:24.200 --> 00:14:25.420
+<v Mark Bizilj>Poglej, mogoče je to najboljši del filma.
+
+00:14:26.240 --> 00:14:31.564
+<v Nejc Žorga Dulmin>Hahahaha, a me je še kar nejasno, kako so krogci prišli gor na stene.
+
+00:14:31.564 --> 00:14:39.820
+<v Nejc Žorga Dulmin>Mislim, Alan je rekel, kot da oni so to DNA dali, DNK in zdaj so se te pravljide kar to spomnli risati, ne.
+
+00:14:40.200 --> 00:15:06.380
+<v Mark Bizilj>Meni boljše vprašanje, pač oni so dali ljudem znake do planeta, ki je v bistvu nek njihov planet za testiranje orožja, za množično uničevanje, ne pa do njih domačega planeta.
+
+00:15:24.700 --> 00:15:31.078
+<v Nejc Žorga Dulmin>Ja, samo škaj je tle, če upoštevamo evolucijo pa 3,5 milijarde let.
+
+00:15:31.078 --> 00:15:41.549
+<v Nejc Žorga Dulmin>Torej, oni so zasadili nas 3,5 milijarde let nazaj in potem v bistvu čakali 3,5 milijarde let in prišli nazaj.
+
+00:15:41.549 --> 00:15:44.500
+<v Nejc Žorga Dulmin>In rekli, a lej, mi smo pa tam.
+
+00:15:44.500 --> 00:15:46.700
+<v Mark Bizilj>Ljudem, ki niso mogli tja priti.
+
+00:15:46.700 --> 00:15:47.321
+<v Nejc Žorga Dulmin>Par tisoč.
+
+00:15:47.321 --> 00:15:49.930
+<v Nejc Žorga Dulmin>Ja, tako, ljudem, ki niso mogli tja priti.
+
+00:15:49.930 --> 00:15:53.720
+<v Nejc Žorga Dulmin>In ki so v bistvu njih mel za bogove verjetno v tistih časih.
+
+00:15:53.720 --> 00:15:57.390
+<v Mark Bizilj>Se mogoče se sam hotel dobro počutiti v sebi.
+
+00:15:59.200 --> 00:16:02.220
+<v Nejc Žorga Dulmin>Hahahaha, ja.
+
+00:16:02.220 --> 00:16:12.880
+<v Mark Bizilj>Kaj je bila v tisti zoni, kjer je možno preživeti.
+
+00:16:12.780 --> 00:16:21.577
+<v Nejc Žorga Dulmin>In ta, na ladji je ta David, Android, ki gre zbuditi komplet posadko.
+
+00:16:21.577 --> 00:16:31.649
+<v Nejc Žorga Dulmin>In potem jo Vickers, tata glavna šefica, njega vpraša, koliko časa so potovali.
+
+00:16:31.649 --> 00:16:42.868
+<v Nejc Žorga Dulmin>In on reče, dve leti, štir mesece, osamnaest dni, šest in trideset ur in petnaest minut.
+
+00:16:42.868 --> 00:16:46.183
+<v Nejc Žorga Dulmin>Zakaj je rekel 6 in 30 ur?
+
+00:16:46.183 --> 00:16:50.645
+<v Nejc Žorga Dulmin>Zakaj ni mogo reči 19 dni pa 12 ur?
+
+00:16:50.645 --> 00:16:55.235
+<v Nejc Žorga Dulmin>Ne vem, mogo, začitno se mogo sliši.
+
+00:16:55.235 --> 00:16:57.912
+<v Nejc Žorga Dulmin>Zato jih nisem pazil.
+
+00:16:57.912 --> 00:16:59.952
+<v Nejc Žorga Dulmin>Ja, to reče res.
+
+00:16:59.952 --> 00:17:23.921
+<v Nejc Žorga Dulmin>In potem zbudijo vse tiste znanstvenike, ki so tam spali, da jim povejo, zakaj so sploh tam, ker očitno so vsi podpisali, da grejo na neko neznano misijo v Vesolje, kar je ful dobra ideja.
+
+00:17:23.921 --> 00:17:35.140
+<v Nejc Žorga Dulmin>In potem jim znanstvenice pokažijo, potem jim dva arheologa pokažijo, kaj so to odkrili.
+
+00:17:35.150 --> 00:17:38.930
+<v Alan Rener>Najprej se pojavi ta virtualni šef.
+
+00:17:39.200 --> 00:17:42.869
+<v Mark Bizilj>Čekaj, čekaj, jaz bi tukaj zato samo malo ustavil.
+
+00:17:42.869 --> 00:17:55.563
+<v Mark Bizilj>Torej, oni so šli na misijo, kjer bojo mogoče potencialno odkrili začetek življenja vesolja, mislim, našega obstoja, čisto holi mogoče spoznali raso, ki nas je naredila itd.
+
+00:17:55.563 --> 00:18:02.901
+<v Mark Bizilj>In zato so dal oglas, ne vem, na bolhi, da so se ljudje prijavili, da bojo šli z njimi raziskati to.
+
+00:18:02.901 --> 00:18:05.690
+<v Mark Bizilj>V resnih, bi smo povedali, kaj delajo.
+
+00:18:05.690 --> 00:18:06.864
+<v Mark Bizilj>Ali kaj, mislim.
+
+00:18:06.864 --> 00:18:21.319
+<v Mark Bizilj>Jaz bi pomislil, da bi najbolj sposobni ljudi v vsaki industriji, da bi šli z njimi in povedali točno kaj, da bi se leta in leta pripravljali, da bi šli na to, da najbolj glavno misijo v človeštvu.
+
+00:18:21.319 --> 00:18:22.640
+<v Mark Bizilj>Ne, ok, ne glujte.
+
+00:18:22.700 --> 00:18:28.828
+<v Nejc Žorga Dulmin>Ja, pa tudi ni bilo videt, da je kdo glih kakšne psihološke ocene teh ljudi delal.
+
+00:18:28.828 --> 00:18:30.472
+<v Nejc Žorga Dulmin>Da so jih kar nabrali.
+
+00:18:30.472 --> 00:18:35.404
+<v Nejc Žorga Dulmin>Aha, tisti geologi, enega geologa rabimo, pa enega biologa rabimo.
+
+00:18:35.404 --> 00:18:38.020
+<v Nejc Žorga Dulmin>Vida boste, ok, kar pa je ta govar.
+
+00:18:38.200 --> 00:18:40.177
+<v Alan Rener>In nihče ne ve, kam gre.
+
+00:18:40.177 --> 00:18:46.273
+<v Alan Rener>Do te scene, do tega trenutka v filmu sem še nekaj upal, zame ne upal pač.
+
+00:18:46.273 --> 00:18:48.415
+<v Alan Rener>Mislim, da bo v redu film.
+
+00:18:48.415 --> 00:18:53.440
+<v Alan Rener>Od tu dalje sem prvič bruhal in potem je bilo samo še slabše.
+
+00:18:53.540 --> 00:19:04.020
+<v Mark Bizilj>Ja, pa seveda, vodja ladje, sploh ne verjame, da bo karkoli najdel, pa je konstantno se krega z ljudmi, ki raziskojejo.
+
+00:19:03.760 --> 00:19:06.300
+<v Nejc Žorga Dulmin>A vi kar smisliš, ona, šefica?
+
+00:19:06.200 --> 00:19:07.620
+<v Mark Bizilj>Ja, ja.
+
+00:19:08.080 --> 00:19:10.040
+<v Alan Rener>spodbudno delovno okolje.
+
+00:19:10.200 --> 00:19:22.245
+<v Nejc Žorga Dulmin>Ja in potem tam, ne, ona dva arheologa razlagata, zakaj, kam so sploh prišli, kaj bojo zdaj delali, ne, in da so odkrivali te pike in da mislite, da je to vabilo.
+
+00:19:22.245 --> 00:19:32.505
+<v Nejc Žorga Dulmin>In potem en, eden ji vpraša in kašne so, kašni so dokaze za te trditve, ne, in reče, da jih nima tam, ampak da se ona odločila to verjeti.
+
+00:19:32.505 --> 00:19:36.000
+<v Nejc Žorga Dulmin>To je bil tudi ta tak mini bruh za mene takrat.
+
+00:19:36.200 --> 00:19:53.707
+<v Alan Rener>To je grozno in še ta biolog je bil tam, ko je rekel, da pač ta njena ideja je v nasprotju z dvestoletno teorijo darvinizma.
+
+00:19:53.707 --> 00:19:59.214
+<v Alan Rener>Zdaj, zakaj uporabiti izraz darvinizem?
+
+00:19:59.214 --> 00:20:11.920
+<v Alan Rener>To je ameriški film in v ZDA ima izraz darvinizem, ki je verjetno, kot to reče, evolucija.
+
+00:20:11.920 --> 00:20:14.603
+<v Alan Rener>No, ta izraz ima...
+
+00:20:14.603 --> 00:20:24.063
+<v Alan Rener>Zdaj, evolucijo, oziroma slabšalni izraz za ateistični naturalizem.
+
+00:20:24.063 --> 00:20:32.251
+<v Alan Rener>Ko češ, ah, to je darvinizem, to je Darwin, maš bok in to.
+
+00:20:32.251 --> 00:20:35.640
+<v Alan Rener>Tega biolog ne bi rekel.
+
+00:20:35.630 --> 00:20:50.270
+<v Nejc Žorga Dulmin>Ja, mislim, ne rekel si to teorijo, darvinizem rekel je, takrat je bilo že, veš, ker to se je dogajalo že 2090, tako da je rekel 200 let, kako potem spodbijaš zdaj 200 let darvinizma, nekaj tazga.
+
+00:20:50.700 --> 00:21:09.200
+<v Mark Bizilj>Boljše vprašanje, kako je to spodbijanje darvinizma, če so oni začeli življenje na zemlji in potem se je razvilo to kar je ratalo po milijardah let?
+
+00:21:09.400 --> 00:21:17.160
+<v Alan Rener>Točno, samo po sebi to ne gre proti teoriji evoluciji, tudi če je prišlo življenje iz vesolja, od drugih.
+
+00:21:19.260 --> 00:21:24.938
+<v Nejc Žorga Dulmin>Ja, ne vsej drugačno začetku, ne, ko smo un, den, kamil.
+
+00:21:24.938 --> 00:21:27.067
+<v Nejc Žorga Dulmin>Ah, daj, ne, ne, neč.
+
+00:21:27.067 --> 00:21:29.805
+<v Nejc Žorga Dulmin>Gremo naprej, gremo naprej.
+
+00:21:29.805 --> 00:21:44.507
+<v Nejc Žorga Dulmin>Ok, v glavnem oni grejo potem ven iz ladje, seveda so pristali lih en kilometr stran od tiste baze, ne, od neki odkrijejo, da je Vesoljskega tam.
+
+00:21:44.507 --> 00:21:54.951
+<v Nejc Žorga Dulmin>Ne, ne veš ne, da bi oni pristali tako sred ene puščave, direktno tja so prleteli, kamor je bilo treba.
+
+00:21:54.951 --> 00:21:59.818
+<v Nejc Žorga Dulmin>In grejo pač tiste svoje džipe do tiste votline.
+
+00:21:59.818 --> 00:22:06.408
+<v Nejc Žorga Dulmin>Hodijo po votlini in ugotovijo, da je ozračje tako kot na zemlji.
+
+00:22:06.408 --> 00:22:17.866
+<v Nejc Žorga Dulmin>Kisik, dušik in ima en te arheolog briljantno idejo, da kaj pa če mi čelade dol dal, ja, vse je, zadihati je, ne.
+
+00:22:17.866 --> 00:22:21.820
+<v Nejc Žorga Dulmin>Kaj pa mikrobi, bakterije, tuji virusi.
+
+00:22:21.820 --> 00:22:23.240
+<v Nejc Žorga Dulmin>Znotraj pa je.
+
+00:22:23.240 --> 00:22:26.180
+<v Nejc Žorga Dulmin>Ja, znotraj v votlini je, ja.
+
+00:22:25.980 --> 00:22:29.000
+<v Mark Bizilj>Ja, pa če to je tako riskantno.
+
+00:22:28.700 --> 00:22:40.520
+<v Nejc Žorga Dulmin>To je čist narobe in ne samo, da so ostali najprej rekli, ne dati, ne dati dol in onda dol in zadihaj in to kar pomeni avtomatično, da je vse ok in vsi dajo, čelade dol.
+
+00:22:40.700 --> 00:22:43.294
+<v Mark Bizilj>Saj pač snemati ldi z čeladami je ful grdo.
+
+00:22:43.294 --> 00:22:48.242
+<v Mark Bizilj>In zato pač so si mogli zmisliti, da naj en pol neumen razlog, da so jih deli dol.
+
+00:22:48.242 --> 00:22:58.740
+<v Mark Bizilj>Pač pod vsakim pogovorom so mogli deli dol, zakrat ldi je v unih čeladah, ki so že itak itak ful butaste, tolko butaste, da ima dejansko imena na glavi, ker je se fok smešen.
+
+00:22:59.620 --> 00:23:01.840
+<v Nejc Žorga Dulmin>Ampak ne.
+
+00:23:02.200 --> 00:23:04.824
+<v Alan Rener>bilo treba tašnega butastega razloga.
+
+00:23:04.824 --> 00:23:08.371
+<v Alan Rener>Imajo napravo, pogleda, a ne, ni mikrobov, ni ono.
+
+00:23:08.371 --> 00:23:09.080
+<v Alan Rener>Star Trek.
+
+00:23:09.080 --> 00:23:12.235
+<v Mark Bizilj>Ej, nekaj sem se mi nekaj porodilo.
+
+00:23:12.235 --> 00:23:15.480
+<v Mark Bizilj>Na vrhu čelade so me spletne kamere.
+
+00:23:17.020 --> 00:23:18.092
+<v Nejc Žorga Dulmin>čelade dol.
+
+00:23:18.092 --> 00:23:21.307
+<v Nejc Žorga Dulmin>Ampak so še vedno so bile kamere.
+
+00:23:21.307 --> 00:23:25.399
+<v Nejc Žorga Dulmin>Ene kamere so imeli gor nekje na vratniku.
+
+00:23:25.399 --> 00:23:27.446
+<v Nejc Žorga Dulmin>Tako da so obstajale.
+
+00:23:27.446 --> 00:23:28.420
+<v Nejc Žorga Dulmin>Ja, zahaj.
+
+00:23:28.420 --> 00:23:29.660
+<v Mark Bizilj>Aj, ga je bilo videti?
+
+00:23:29.660 --> 00:23:32.480
+<v Nejc Žorga Dulmin>Ne, spomni se, David ni imel čelade.
+
+00:23:32.480 --> 00:23:33.820
+<v Mark Bizilj>Ja, je imel čelado.
+
+00:23:33.820 --> 00:23:36.077
+<v Mark Bizilj>Je prav razlagal, da ima čelado.
+
+00:23:36.077 --> 00:23:41.720
+<v Mark Bizilj>S čelado tudi zgleda isti kot drugi, zato ga ljudje rajši sprejmejo kot človeka.
+
+00:23:47.620 --> 00:23:53.035
+<v Nejc Žorga Dulmin>In kamerce so bile tam na ovratniku, so bile še nekaj sekundarne očitno.
+
+00:23:53.035 --> 00:23:54.840
+<v Nejc Žorga Dulmin>Tako da to je bilo okej.
+
+00:23:54.840 --> 00:23:56.140
+<v Mark Bizilj>Ampak, a smo jih videli?
+
+00:23:56.140 --> 00:23:58.140
+<v Nejc Žorga Dulmin>Mislim, da se jih vidi, ja, res.
+
+00:23:58.140 --> 00:24:00.500
+<v Mark Bizilj>Okej, javno prej.
+
+00:24:00.500 --> 00:24:02.628
+<v Nejc Žorga Dulmin>Okej, čelade dol neumnost.
+
+00:24:02.628 --> 00:24:05.983
+<v Nejc Žorga Dulmin>Ja, ne, pa pa David nekak, ne vem kako...
+
+00:24:05.983 --> 00:24:08.357
+<v Nejc Žorga Dulmin>Ne vem, kako je mu to uspelo.
+
+00:24:08.357 --> 00:24:14.740
+<v Nejc Žorga Dulmin>On je tam na slepo pritiskal neke knofe na stenah oziroma jih po njih trajsel?
+
+00:24:14.740 --> 00:24:16.242
+<v Mark Bizilj>Ni na slepo, pravno.
+
+00:24:16.242 --> 00:24:18.420
+<v Mark Bizilj>Meni ni zgledal na slepo, no.
+
+00:24:18.420 --> 00:24:24.480
+<v Nejc Žorga Dulmin>Ja, okej, ni zgledal na slepo, ampak mi nimamo podatkov od tujih...
+
+00:24:24.480 --> 00:24:27.401
+<v Mark Bizilj>On jih pa ima.
+
+00:24:27.401 --> 00:24:34.910
+<v Mark Bizilj>Hvala za pozornost in prijateljstvo.
+
+00:24:34.910 --> 00:24:40.960
+<v Mark Bizilj>Hej David, zakaj si počitelj?
+
+00:24:40.960 --> 00:24:46.760
+<v Nejc Žorga Dulmin>Ne, ne, nač, nač, kaj, ne vem, kaj da ga ne upam nobeno prašati, oziroma...
+
+00:24:48.240 --> 00:24:50.960
+<v Alan Rener>Ja, on se pa drži scenarij.
+
+00:24:52.700 --> 00:25:02.960
+<v Nejc Žorga Dulmin>Ja, vse itak pa zvemo, David je pač imel nekaj navodilo od Weylanda, ampak ja, točno to, noben se ni sprašu, kaj ta dec skozi dela tam okol.
+
+00:25:05.460 --> 00:25:06.002
+<v Mark Bizilj>In potem...
+
+00:25:06.002 --> 00:25:07.580
+<v Mark Bizilj>Mislim, noben sinize nobenganac.
+
+00:25:08.200 --> 00:25:12.438
+<v Nejc Žorga Dulmin>Ni blo normalnih odnosov, tako kot jih jaz pričakov.
+
+00:25:12.438 --> 00:25:21.240
+<v Nejc Žorga Dulmin>Če se nekdo nekaj naredi, pa je neka misija taka, pa stvari so take, ti pa kar ignoriraš, pa ja, ok, no, ok.
+
+00:25:21.700 --> 00:25:29.717
+<v Alan Rener>Ja, sploh na vsi se obnašajo, kar tako naključno nekaj počnejo, brez nekimi povezavami od prej ali pa za naprej.
+
+00:25:29.717 --> 00:25:30.218
+<v Alan Rener>Ja, ja.
+
+00:25:30.218 --> 00:25:38.880
+<v Alan Rener>A, zdaj bom jaz, bom odprl ta vrata, zdaj bom šel tja, zdaj sem dal dol čelado, zdaj bom šel nazaj, zdaj se ga bom napil.
+
+00:25:40.200 --> 00:25:57.460
+<v Nejc Žorga Dulmin>Ja, no in David tam očitno ve in podrsa se po tistih znakih na steni in nekako aktivira njihov varnostni sistem nek posnetek, kako te inženiri bežijo pred nečim.
+
+00:25:57.460 --> 00:25:59.712
+<v Alan Rener>Zakaj to posnet?
+
+00:25:59.712 --> 00:26:01.261
+<v Alan Rener>Ja, mislim.
+
+00:26:01.261 --> 00:26:04.780
+<v Alan Rener>Si na koncu, si v neki...
+
+00:26:04.280 --> 00:26:07.420
+<v Nejc Žorga Dulmin>Rečmo, da je bil to, ne vem, mogoče je bil to zadn posnetek.
+
+00:26:07.700 --> 00:26:13.700
+<v Alan Rener>Ja, mogoče bi bil posnetek varnostne kamere in nekako gre.
+
+00:26:13.700 --> 00:26:21.880
+<v Nejc Žorga Dulmin>Sam varnostne kamere, ki je očitno z neke hude napredne civilizacije, ki je ni slišala za HD, tam je vse v nekih pikcah, pa trese.
+
+00:26:22.620 --> 00:26:29.060
+<v Mark Bizilj>Ampak to bo recimo, da je to tako kot neka stara VHS kaseta, ki potem se degradira skozi čas ali pa nekaj.
+
+00:26:31.300 --> 00:26:32.780
+<v Nejc Žorga Dulmin>3D kaseta.
+
+00:26:33.200 --> 00:26:38.344
+<v Mark Bizilj>Ja, mislim, seveda črno-bela, zakaj bi imel barve.
+
+00:26:38.344 --> 00:26:42.151
+<v Mark Bizilj>Meni je to bolj smešno, so črno-beli.
+
+00:26:42.151 --> 00:26:43.180
+<v Mark Bizilj>Ne, modro.
+
+00:26:43.480 --> 00:26:45.720
+<v Nejc Žorga Dulmin>...modro, belo ali črno.
+
+00:26:46.260 --> 00:26:46.920
+<v Mark Bizilj>Nima barv.
+
+00:26:46.700 --> 00:26:48.045
+<v Nejc Žorga Dulmin>Ne, nima, nima.
+
+00:26:48.045 --> 00:27:04.902
+<v Nejc Žorga Dulmin>No in tam je sledijo tem tekačem, kamorkoli že tečejo in vidijo, da so enega vrata obglavila, ko je hotel tisto sobo iti in najdejo tisto truplo potem, torej obglavljeno truplo pred vrati.
+
+00:27:04.902 --> 00:27:12.972
+<v Nejc Žorga Dulmin>In pride vsi do tja in wow, najdli smo inženirja, mislim pač, najdli smo ga, ne, tu ki so.
+
+00:27:12.972 --> 00:27:19.069
+<v Nejc Žorga Dulmin>In potem, mislim, da takrat izmerijo, ne, koliko je to truplo staro.
+
+00:27:19.069 --> 00:27:21.400
+<v Nejc Žorga Dulmin>In je bilo 2000 let staro.
+
+00:27:21.170 --> 00:27:29.910
+<v Mark Bizilj>Kar je nemogoče, zato ker je karbonsko bla bla bla, različni planeti se različno hitro in tako naprej, ampak dobro.
+
+00:27:49.760 --> 00:27:50.260
+<v Nejc Žorga Dulmin>na naši strani.
+
+00:27:51.200 --> 00:27:56.284
+<v Alan Rener>Ja, ker v bistvu dela primerjavo z ogljikom v atmosferi ali nekaj tašnega.
+
+00:27:56.284 --> 00:28:04.390
+<v Alan Rener>Pravi, moreš poznati ene vrednosti, da potem isto kar zmeriš, primerjaš in iz tega dobiš ven rezultat, koliko je star.
+
+00:28:04.390 --> 00:28:08.100
+<v Alan Rener>In zdaj, če ti nimaš primerjave, ne moreš s to metodo.
+
+00:28:08.100 --> 00:28:16.600
+<v Nejc Žorga Dulmin>Ja, ne moreš, mislim, moreš pač skalibrirati na tisto ozračje in tega, to je bilo tako, kukor vsej to pa mi že vse imamo.
+
+00:28:17.200 --> 00:28:20.400
+<v Mark Bizilj>Ja, dobro, dobro, ampak dobro, to je spet, to ni to.
+
+00:28:20.120 --> 00:28:26.107
+<v Nejc Žorga Dulmin>Ja, ampak, ampak, tle je zdaj spet ena vsebinska, 2000 let staro truplo.
+
+00:28:26.107 --> 00:28:34.091
+<v Nejc Žorga Dulmin>Ok, torej, oni so očitno nekih 2000 let nazaj se pripravljali s tem orožjem, da napadajo zemljo.
+
+00:28:34.091 --> 00:28:38.665
+<v Nejc Žorga Dulmin>Ne, ok, to, da napadajo zemljo, kasneje zvemo, ampak...
+
+00:28:38.665 --> 00:28:43.405
+<v Nejc Žorga Dulmin>To pomeni, da torej ob človeškem letu nič, ne, približen.
+
+00:28:43.405 --> 00:28:45.400
+<v Nejc Žorga Dulmin>A veš, spet, zakaj zdaj?
+
+00:28:45.400 --> 00:28:55.463
+<v Nejc Žorga Dulmin>A mislim, se ne dogajajo, tudi, mislim, skoraj bi lahko rekel, da so danes hujše grozote, kot so bile 2000 let nazaj, ne.
+
+00:28:55.463 --> 00:29:03.529
+<v Nejc Žorga Dulmin>Ajš, da zdaj še kar nismo toliko napredvali, ampak oni so nas hoteli že 2000 let nazaj zradirati.
+
+00:29:03.529 --> 00:29:04.029
+<v Nejc Žorga Dulmin>Zakaj?
+
+00:29:04.028 --> 00:29:05.359
+<v Nejc Žorga Dulmin>Ja, ok, sej vem.
+
+00:29:05.359 --> 00:29:07.521
+<v Nejc Žorga Dulmin>Vprašaj, en velik vprašaj.
+
+00:29:07.521 --> 00:29:10.681
+<v Nejc Žorga Dulmin>No in potem, da bi ta vrata odpre, ne?
+
+00:29:10.681 --> 00:29:20.660
+<v Nejc Žorga Dulmin>Mislim, da so mu ljudje še rekel, da ne počaka, pa ne tako odprej, kaj delaš, la la la, in vrata so bila že tako odprta.
+
+00:29:20.920 --> 00:29:24.580
+<v Mark Bizilj>Čekaj, a ne bi najprej rajš rekli dve stvari?
+
+00:29:24.200 --> 00:29:26.880
+<v Nejc Žorga Dulmin>A, ja, aha, več.
+
+00:29:26.940 --> 00:29:32.278
+<v Mark Bizilj>Zakaj je ta člok sploh tekel v sobo, v kateri je smrt?
+
+00:29:32.278 --> 00:29:37.913
+<v Mark Bizilj>Mislim, v kateri so tiste stvari šle, ali ne vem kaj, ne?
+
+00:29:37.913 --> 00:29:52.840
+<v Mark Bizilj>Ja, in druga spet una super mala stvar, ko David ali ne vem kdo vzame lojtro in tako spleza po njej in klikne une gumbe in seveda kekoliče dobo lojtro.
+
+00:29:53.200 --> 00:29:54.290
+<v Nejc Žorga Dulmin>Se je res.
+
+00:29:54.290 --> 00:30:15.659
+<v Nejc Žorga Dulmin>In potem zagleda tisto truplo in reče, ej, to je pa zdaj dost, jaz nisem sem prišel, jaz se ne grem v teh vaših stvari, jaz sem za, jaz se igram s skalami in ne pa s temi trupli, sej me ne rabite.
+
+00:30:15.659 --> 00:30:20.347
+<v Nejc Žorga Dulmin>In potem reče, da gre in vpraša še biologa.
+
+00:30:20.347 --> 00:30:31.794
+<v Nejc Žorga Dulmin>Zdaj, nazadnje, ko sem bil jaz v šoli, so biologi ukvarjali z živimi stvarmi, pa takimi stvarmi, podobno.
+
+00:30:31.794 --> 00:30:36.264
+<v Nejc Žorga Dulmin>In biolog reče, ja, jaz grem tudi s tabo.
+
+00:30:36.264 --> 00:30:42.260
+<v Nejc Žorga Dulmin>Kako tega biologa ni zanimalo, kaj je s tistim truplom?
+
+00:30:42.200 --> 00:30:43.065
+<v Mark Bizilj>Ne vem, no.
+
+00:30:43.065 --> 00:30:44.481
+<v Mark Bizilj>Mislim, jaz sem...
+
+00:30:44.481 --> 00:30:49.201
+<v Mark Bizilj>Oni so zelo slabe odločitve pri najemanju ljudi naredil, no.
+
+00:30:49.201 --> 00:30:56.360
+<v Mark Bizilj>Prvi stik z nečloveško raso in dve osebe, ki sta sposobne oceniti, kaj je to, gresta stran.
+
+00:30:56.820 --> 00:30:57.680
+<v Nejc Žorga Dulmin>Ja.
+
+00:30:58.300 --> 00:31:00.440
+<v Alan Rener>Uspeh je, da so sploh prišli na planet.
+
+00:31:01.280 --> 00:31:04.672
+<v Nejc Žorga Dulmin>Ja, to je zato, ker je David moz.
+
+00:31:04.672 --> 00:31:05.172
+<v Nejc Žorga Dulmin>Ja.
+
+00:31:04.700 --> 00:31:09.830
+<v Mark Bizilj>Ta prva stvar, ki jo vpraša Davida, je, če je kdo umrl.
+
+00:31:09.830 --> 00:31:14.680
+<v Mark Bizilj>Tukaj lahko imamo en občutek od njihovi sposobnosti.
+
+00:31:14.520 --> 00:31:16.330
+<v Nejc Žorga Dulmin>Ja, sam res, ja.
+
+00:31:16.330 --> 00:31:25.040
+<v Nejc Žorga Dulmin>Ne vem, če sta bila recimo dva geologa za backup, če bi slučajno koga pobral.
+
+00:31:25.360 --> 00:31:27.039
+<v Mark Bizilj>Smrzne naše kje.
+
+00:31:27.039 --> 00:31:32.600
+<v Mark Bizilj>Mogoče sta bila Rade Velka, kar bomo potem ugotovili.
+
+00:31:32.200 --> 00:31:35.200
+<v Alan Rener>Za backup ali pa za drugo mnenje.
+
+00:31:34.900 --> 00:31:36.393
+<v Nejc Žorga Dulmin>Ja, ja, tudi to.
+
+00:31:36.393 --> 00:31:44.696
+<v Nejc Žorga Dulmin>Ok, no in potem pridemo noter v tisto sobo, kjer so tiste vaze in človeška glava ogromna.
+
+00:31:44.696 --> 00:31:47.215
+<v Nejc Žorga Dulmin>In pa zadi tudi nek tako...
+
+00:31:47.215 --> 00:31:51.787
+<v Nejc Žorga Dulmin>Na steni je bil, zgledalo je, kraljica od Aliena.
+
+00:31:51.787 --> 00:32:13.339
+<v Nejc Žorga Dulmin>Zdaj nekako potem skozi zgodbo ugotovimo, da vsa ta stvar, ki so bile v tej sobi, da je bilo to neko orožje, ki so oni razvijali in očitno to orožje se je obrnil proti njim, no v glavnem, kar kol so že razvijali, im je ušlo iz rok.
+
+00:32:13.339 --> 00:32:24.255
+<v Nejc Žorga Dulmin>In jih je to, ta biološka zadeva napadla in recimo, da je bil med njimi tudi Alien, kaj pač poznamo iz drugih filmov.
+
+00:32:24.255 --> 00:32:27.800
+<v Nejc Žorga Dulmin>Zdaj, kdo je pa potem to na steno dal?
+
+00:32:27.800 --> 00:32:28.640
+<v Nejc Žorga Dulmin>Oni sami?
+
+00:32:29.200 --> 00:32:32.480
+<v Mark Bizilj>Kdo je naredil ogroman kip glave tam noter?
+
+00:32:32.200 --> 00:32:50.140
+<v Nejc Žorga Dulmin>Je dober, lej, to je lahko, to je pač, ne vem, oni, ne vem, to je bil en njihov hud general, ne vem, ali pa, ali pa mogoče kaj z nami povezan, pa kako smo se mi razvili, oziroma, da to, da ta orožje pa za nas, ne vem, ampak zakaj bi dal tist, tistega Aliena na steno, to meni.
+
+00:33:01.240 --> 00:33:06.695
+<v Alan Rener>Iz tistih jajc pridejo ksenomorfi.
+
+00:33:06.695 --> 00:33:22.420
+<v Alan Rener>Zakaj je bila kraljica prej gor, oni še njim so obstajali, tako tako je bilo prej jajca ali kokoš.
+
+00:33:22.200 --> 00:33:44.198
+<v Nejc Žorga Dulmin>Ne, pa ok, mogoče so obstajali, mogoče je bila kakšna druga nekje, da so bili alieni razviti na drug stran planeta ali pa kje druge, ampak če je bila to baza od inženirjev, zakaj gor dajajo te podobe alienov?
+
+00:33:44.198 --> 00:33:47.900
+<v Nejc Žorga Dulmin>To je meni čisto nelogično, ne vem.
+
+00:34:05.080 --> 00:34:06.400
+<v Mark Bizilj>posveten tubulator, ja.
+
+00:34:06.100 --> 00:34:12.540
+<v Nejc Žorga Dulmin>Ja, Holloway je bil moški znanstvenik.
+
+00:34:13.700 --> 00:34:15.737
+<v Mark Bizilj>...sposobnost zapominjanja ljudi.
+
+00:34:15.737 --> 00:34:18.700
+<v Mark Bizilj>Jaz sem film včeraj gledal, nimam pojma več kdo.
+
+00:34:20.640 --> 00:34:21.492
+<v Nejc Žorga Dulmin>Ja, okej.
+
+00:34:21.492 --> 00:34:30.764
+<v Nejc Žorga Dulmin>No in takrat se potem, ko so oni v tej sobi, se sproži, mislim, zunaj na terenu, torej na površju.
+
+00:34:30.764 --> 00:34:42.212
+<v Nejc Žorga Dulmin>Tega planeta, te lune, naenkrat nek ogromen puščavski vihar, za katerega so očitno v unji ladji izvedeli zadnji trenutek.
+
+00:34:42.212 --> 00:34:52.241
+<v Nejc Žorga Dulmin>In hitro sporočijo vsem po radiju, sporočijo potem vsem, ki so v tisti votlini, prite ven, imate 15 minut.
+
+00:34:52.241 --> 00:35:01.229
+<v Nejc Žorga Dulmin>Čist malo časa, v glavnem, morate priti nazaj, ker bomo lopute zaprli, ker se vihar približuje.
+
+00:35:01.229 --> 00:35:05.960
+<v Nejc Žorga Dulmin>In v redu pridejo nazaj, potem tist stop trenutek.
+
+00:35:05.960 --> 00:35:10.660
+<v Alan Rener>Ja, treba še povedati, da so vzeli glavo iz votline.
+
+00:35:11.580 --> 00:35:16.379
+<v Nejc Žorga Dulmin>Noc so nas še glavo deljene.
+
+00:35:16.379 --> 00:35:31.633
+<v Nejc Žorga Dulmin>To so s sabo vzeli, v glavnem pičijo nazaj na ladjo, zaprejo lopute, pridejo gor na krov.
+
+00:35:31.633 --> 00:35:39.860
+<v Nejc Žorga Dulmin>In jih nekdo vpraša, kje pa je geolog pa biolog?
+
+00:35:39.860 --> 00:35:42.603
+<v Nejc Žorga Dulmin>Ja, niso še tle.
+
+00:35:42.603 --> 00:35:55.800
+<v Nejc Žorga Dulmin>Ja, to mapo vidijo v ladji, geolog pa ne vidi te mape, zaradi nekega razloga.
+
+00:35:55.800 --> 00:36:00.724
+<v Mark Bizilj>Ampak ne, da jih bi vprašal, a moram iti levo, desno, gor dol ali karkoli, ne.
+
+00:36:00.724 --> 00:36:01.229
+<v Mark Bizilj>Sej, to.
+
+00:36:01.229 --> 00:36:05.774
+<v Mark Bizilj>Ampak potem kasneje pa jih vpraša in kaj kapitan naredi tih je pa gleda.
+
+00:36:05.774 --> 00:36:12.844
+<v Mark Bizilj>Vpravo, ono, tak čuden kada rekel, una, dva, kaj sprašujete po radio, kapitan je pa tih, pa gleda v neskončnost.
+
+00:36:12.844 --> 00:36:14.864
+<v Mark Bizilj>Pa jim ne odgovori na vprašanje.
+
+00:36:14.864 --> 00:36:15.558
+<v Mark Bizilj>Ne vem, no.
+
+00:36:15.558 --> 00:36:16.058
+<v Mark Bizilj>Vpravo.
+
+00:36:16.700 --> 00:36:26.160
+<v Nejc Žorga Dulmin>Ne, ampak tle je bilo tako, oni so po radio sporočili vsem, pridte nazaj, zakaj ni prišel signal do njih?
+
+00:36:26.160 --> 00:36:30.160
+<v Mark Bizilj>Neki so rekel, da so nekje motnje.
+
+00:36:30.320 --> 00:36:37.588
+<v Nejc Žorga Dulmin>Ampak tudi v tisti 3D mapi, ki jo imajo tam, tisti hologramski, se vidi tiste dve rumeni pikci, ki sta bila ona dva.
+
+00:36:37.588 --> 00:36:44.480
+<v Nejc Žorga Dulmin>In obenem v tem času, ko oni bežijo pred tem puščavskim viharjem, njih opazo, uj, dva imamo še mi tamle noter.
+
+00:36:44.700 --> 00:36:49.220
+<v Alan Rener>Se v bistvu na tej točki filma nas ne bi smelo več nič presenetiti.
+
+00:37:04.840 --> 00:37:15.794
+<v Nejc Žorga Dulmin>In iz teh vaz je tista črna tekočina spet začela tečt, na kar se pojavi ena taka kača.
+
+00:37:15.794 --> 00:37:34.264
+<v Nejc Žorga Dulmin>In naenkrat biolog je čist vesel in se skoraj hoče igrati s tisto kačo, medtem, ker je še dve uri nazaj eno revka videl truplo inženirja na tleh.
+
+00:37:34.264 --> 00:37:35.920
+<v Nejc Žorga Dulmin>In jaz sem...
+
+00:37:35.920 --> 00:37:37.200
+<v Mark Bizilj>Vat si šli staro truplo.
+
+00:37:37.200 --> 00:37:38.209
+<v Nejc Žorga Dulmin>Ja, tako.
+
+00:37:38.209 --> 00:37:40.900
+<v Nejc Žorga Dulmin>Nepremikajoče se truplo.
+
+00:37:41.700 --> 00:37:58.560
+<v Alan Rener>Ko srečaš neznano vrsto rastline ali kakršne koli neidentificiranega bitja, a kaj še le nekaj, kar zgleda kot žival, ja pa ja ne greš proti njej z roko in ej, kje si, kačica, buci, buci.
+
+00:37:59.990 --> 00:38:02.310
+<v Nejc Žorga Dulmin>Ker potem jo fašiš, ne.
+
+00:38:02.100 --> 00:38:04.020
+<v Alan Rener>Ne gre to tako.
+
+00:38:31.200 --> 00:38:36.220
+<v Mark Bizilj>Če si v film, sta predstavljena kot taka, ne vem, slaba, no, ne vem.
+
+00:38:36.200 --> 00:38:48.317
+<v Nejc Žorga Dulmin>Čeprav biolog je na začetku, on je še tam, on je nekaj oporekal, ampak pol od tistega trupla naprej je pa čist zgubo.
+
+00:38:48.317 --> 00:39:02.920
+<v Nejc Žorga Dulmin>No, unta drug, torej geolog pa pade tam v tisto tekočino, jasno, nekaj to vse razžre njegovo čelado in se kasnej vrne kot nek zombi do ladje.
+
+00:39:03.200 --> 00:39:05.423
+<v Alan Rener>Ej, ja, to je bilo potem.
+
+00:39:05.423 --> 00:39:25.520
+<v Alan Rener>Še predtem, ko ti, ta geolog, pa biolog, tavata tam po hodnikih in se igrata s kačami, je pa to, ko prinesejo na ladijo glavo tistega inženirja, pa jo kar tako, imajo sicer rokavice, gumijaste gor, ampak nobenih mask na glavi.
+
+00:39:25.520 --> 00:39:37.880
+<v Alan Rener>Spet, ti tak ni nobenih mikrobov, nič nevarnega ni, pa kar neki brez nobene metode neki preizkušajo na oni glavi in je potem že eksplodira.
+
+00:39:37.570 --> 00:39:43.730
+<v Mark Bizilj>Ja, da ima tudi 2000 let staro glavo stres z elektriko in pa bo nekako oživela in eksplodirala.
+
+00:39:43.700 --> 00:39:45.352
+<v Nejc Žorga Dulmin>Ja, kaj je bilo s tem?
+
+00:39:45.352 --> 00:39:46.704
+<v Nejc Žorga Dulmin>Mislim, kar nekaj.
+
+00:39:46.704 --> 00:39:53.764
+<v Nejc Žorga Dulmin>Ej, dejmo probati to pa to, pa bomo mogoče, bomo mislili, da je živa, ali kaj je bil že tekst.
+
+00:39:53.764 --> 00:39:54.264
+<v Nejc Žorga Dulmin>Kaj?
+
+00:39:54.064 --> 00:39:54.740
+<v Nejc Žorga Dulmin>2000 let?
+
+00:39:56.560 --> 00:39:57.828
+<v Alan Rener>Resno, brez metodologije.
+
+00:39:57.828 --> 00:39:58.842
+<v Alan Rener>Gremo nekaj probati.
+
+00:39:58.842 --> 00:40:00.160
+<v Alan Rener>Gremo to pa to, pa ono pa.
+
+00:40:00.600 --> 00:40:17.794
+<v Nejc Žorga Dulmin>Ja, pa tudi zakaj bi to delovalo?
+
+00:40:17.794 --> 00:40:31.340
+<v Nejc Žorga Dulmin>Ja, ne, pa še glih za las.
+
+00:40:31.100 --> 00:40:32.620
+<v Mark Bizilj>Drgače bi mogli ful pucat.
+
+00:40:32.620 --> 00:40:36.790
+<v Nejc Žorga Dulmin>Ja, pa celi sav je bil letel.
+
+00:40:36.790 --> 00:40:59.943
+<v Nejc Žorga Dulmin>Potem, ja, David je pa takrat iz tiste sobane s temi vazami vzel eno od teh vaz in kasneje en iz tiste, ne, tam, on je potem iz tiste vaze ven vzel eno kapljico.
+
+00:40:59.943 --> 00:41:22.520
+<v Nejc Žorga Dulmin>V bistvu to kapljico pomoči noter v tako kozarec šampanjca, ki ga njemu poda in Holloway to spije in seveda se v njem začne nekaj dogajati potem drugo jutro.
+
+00:41:28.140 --> 00:41:33.340
+<v Alan Rener>Samo ta Holloway, kaj že, zakaj je tip depresiven?
+
+00:41:33.060 --> 00:41:35.000
+<v Nejc Žorga Dulmin>Ja, ej, prav je.
+
+00:41:35.200 --> 00:41:41.960
+<v Alan Rener>Čisto se sotja na dno, ej, si znanstvenik, si na drugem planetu, je življenje druge.
+
+00:41:42.920 --> 00:41:46.131
+<v Nejc Žorga Dulmin>Ja, on je bil zamoren.
+
+00:41:46.131 --> 00:41:54.451
+<v Nejc Žorga Dulmin>Mislim, tist je bilo, mislim, ni se skladalo z odkritjem.
+
+00:41:54.451 --> 00:42:10.362
+<v Nejc Žorga Dulmin>Torej, ja, no, on se drug dan zbudi in pogleda v špegu in vidi tam nek nek majhen črviček v ušesu, tako miga.
+
+00:42:10.362 --> 00:42:30.067
+<v Nejc Žorga Dulmin>Ampak seveda, zakaj bi komu povedal, saj smo sam čist na tujem planetu z omejenim osebjem, zakaj bi povedal komu, da sem jaz bolan, ne.
+
+00:42:30.067 --> 00:42:34.300
+<v Nejc Žorga Dulmin>Pa gremo mi nazaj, v votlino.
+
+00:42:34.300 --> 00:42:36.440
+<v Mark Bizilj>Kaj bi zažgal, ali pa nekaj.
+
+00:42:36.700 --> 00:42:48.266
+<v Nejc Žorga Dulmin>Ja, ko si glih pri zažiganju, ne, na Ladi imajo super orožje, ki se mu reče, kva, metalec ognja, flamethrower.
+
+00:42:48.266 --> 00:42:53.103
+<v Nejc Žorga Dulmin>Pa kdo to vzame na vesoljsko potovanje, resno?
+
+00:42:53.103 --> 00:43:12.555
+<v Nejc Žorga Dulmin>A so računali, da glih un planet, na katerega pridajo, ima odvavo v ozračju, pa glih take prave koncentracije, da navke je preveč v luft vrgal, pa brez kakšnih plinov, ki mogoče gorijo.
+
+00:43:12.555 --> 00:43:15.920
+<v Nejc Žorga Dulmin>Pa za znotraj Ladi pa to tudi...
+
+00:43:15.380 --> 00:43:16.260
+<v Alan Rener>O, to lihač.
+
+00:43:29.280 --> 00:43:30.908
+<v Mark Bizilj>Koli so rekli, da je procentno?
+
+00:43:30.908 --> 00:43:32.116
+<v Mark Bizilj>Rekli so samo je match.
+
+00:43:32.116 --> 00:43:33.114
+<v Mark Bizilj>Ja, samo match blo.
+
+00:43:33.114 --> 00:43:34.480
+<v Mark Bizilj>Koli so rekli, da je 100%?
+
+00:43:34.480 --> 00:43:34.980
+<v Nejc Žorga Dulmin>Ja.
+
+00:43:34.740 --> 00:43:36.260
+<v Mark Bizilj>Samo it's a match.
+
+00:43:36.260 --> 00:43:37.230
+<v Nejc Žorga Dulmin>Match, ja, match.
+
+00:43:37.230 --> 00:43:39.000
+<v Nejc Žorga Dulmin>Jaz sem bil tudi na to pozoren.
+
+00:43:39.000 --> 00:43:40.280
+<v Mark Bizilj>Pa nek graf so pokazali.
+
+00:43:40.280 --> 00:43:40.780
+<v Nejc Žorga Dulmin>Ja.
+
+00:43:40.280 --> 00:43:40.780
+<v Mark Bizilj>Dulmin, Alan Rener.
+
+00:43:40.300 --> 00:43:41.627
+<v Nejc Žorga Dulmin>Ja, ne vem.
+
+00:43:41.627 --> 00:43:48.140
+<v Nejc Žorga Dulmin>Ne morem si jaz izmišljati razlogov, zakaj je to tako.
+
+00:43:48.040 --> 00:44:03.687
+<v Mark Bizilj>Mnogo se jih, sam za to nažalost nije ono, meni je dobro, ki je zgovora.
+
+00:44:03.687 --> 00:44:09.120
+<v Mark Bizilj>Moje odgovor je, oh yeah!
+
+00:44:15.880 --> 00:44:39.080
+<v Nejc Žorga Dulmin>A veš, če tudi ne bi mogo biti match, lej, če so nas oni 3,5 milijarde let nazaj zasadili in da je proces evolucije potekal tako, kot je, a veš, mi bo mogoče bilo tako, ne vem, procent matcha, pa vem, co se zdaj zmišljujem, ampak ne bi bil glih match, a veš.
+
+00:44:39.570 --> 00:44:40.970
+<v Alan Rener>Bak, jaz 100%.
+
+00:44:40.970 --> 00:44:43.270
+<v Alan Rener>monitorju se vidi 100%.
+
+00:44:43.270 --> 00:44:46.270
+<v Alan Rener>Je zelo majhno, ampak se vidi.
+
+00:44:46.270 --> 00:44:48.286
+<v Nejc Žorga Dulmin>A to misliš zgorej desno?
+
+00:44:48.286 --> 00:44:48.786
+<v Nejc Žorga Dulmin>Ja.
+
+00:44:48.528 --> 00:44:52.400
+<v Nejc Žorga Dulmin>Jaz mislim, da tisti 100% nekaj drugega pomenil.
+
+00:44:52.400 --> 00:44:58.207
+<v Nejc Žorga Dulmin>Da je bilo to, kako kar nek, ne vem, recimo 100% delovanje tega sistema.
+
+00:44:58.207 --> 00:45:01.110
+<v Nejc Žorga Dulmin>Tako da nisem tistih procentov imel.
+
+00:45:01.700 --> 00:45:03.106
+<v Mark Bizilj>Kaj bi oni mogli reči?
+
+00:45:03.106 --> 00:45:05.024
+<v Mark Bizilj>Oni imajo DNK in mi imamo DNK.
+
+00:45:05.024 --> 00:45:06.814
+<v Mark Bizilj>To verjetno so nas naredili.
+
+00:45:06.814 --> 00:45:12.760
+<v Mark Bizilj>Se mislim, da je to čisto dost dokazal, ker DNK ni nekaj, kar je univerzalno za celo vesolje.
+
+00:45:12.760 --> 00:45:16.520
+<v Nejc Žorga Dulmin>Ja, pa tudi če je, je drugačne vrste zapis.
+
+00:45:16.520 --> 00:45:24.120
+<v Mark Bizilj>Mislim, da je tako vrsta zapisa, ker to ni samoumevno, da bo DNK nastal.
+
+00:45:24.700 --> 00:45:26.281
+<v Nejc Žorga Dulmin>Ja, ja, seveda, ja.
+
+00:45:26.281 --> 00:45:35.020
+<v Nejc Žorga Dulmin>In, jale, če mene prašiš, to je bilo pač kaj, dajmo mi čim bolj po domače povedati, da bo ljudje štekali.
+
+00:45:35.020 --> 00:45:46.957
+<v Mark Bizilj>A ni dosti po domače, reči, mi imamo DNK in oni imajo DNK, torej, jupi, ne da se ujema, ampak pač, da ga imajo, ne?
+
+00:45:46.957 --> 00:45:48.411
+<v Mark Bizilj>Pa ne vem, no.
+
+00:45:48.411 --> 00:45:49.760
+<v Mark Bizilj>Gremo naprej.
+
+00:45:50.400 --> 00:46:04.040
+<v Nejc Žorga Dulmin>Ok, no čakaj, in zdaj Holloway, ne, ki je bil okužen s tisto rdečim, ne rdečim, s tisto črno tekočino, je potem, takrat ki je isti večer je potem...
+
+00:46:30.700 --> 00:46:33.268
+<v Mark Bizilj>Na srečo je plodna z vesoljci.
+
+00:46:33.268 --> 00:46:34.381
+<v Mark Bizilj>Ali pa nekaj.
+
+00:46:34.381 --> 00:46:35.066
+<v Mark Bizilj>Ja, res.
+
+00:46:35.066 --> 00:46:42.086
+<v Mark Bizilj>Tudi ono, nej, jaz sem vesoljskega črva učival v ušesu, torej, kaj gremo narediti?
+
+00:46:42.086 --> 00:46:42.600
+<v Mark Bizilj>Ne da.
+
+00:46:43.060 --> 00:46:45.127
+<v Nejc Žorga Dulmin>Ja, ampak to je bilo zutri.
+
+00:46:45.127 --> 00:46:46.428
+<v Nejc Žorga Dulmin>To je bilo zutri.
+
+00:46:46.428 --> 00:46:48.572
+<v Nejc Žorga Dulmin>A veš, takrat če on ne vede.
+
+00:46:48.572 --> 00:46:51.940
+<v Nejc Žorga Dulmin>Ja, on se je zutri zbudil in potem je videl.
+
+00:46:53.440 --> 00:46:55.200
+<v Alan Rener>Ampak ta njen podvik.
+
+00:46:55.700 --> 00:47:01.190
+<v Nejc Žorga Dulmin>Ja, potem pa ona hoče tega stvora ven spraviti sebe.
+
+00:47:01.190 --> 00:47:11.115
+<v Nejc Žorga Dulmin>In se spravi tam v nek automatiziran, kako ti smo reli, medic pod, kako so rekli, medical pod.
+
+00:47:11.115 --> 00:47:11.960
+<v Nejc Žorga Dulmin>Med pod.
+
+00:47:12.100 --> 00:47:14.500
+<v Alan Rener>Ja, kot nek robotski kirurg.
+
+00:47:14.480 --> 00:47:16.050
+<v Nejc Žorga Dulmin>Ja, tako.
+
+00:47:16.050 --> 00:47:19.540
+<v Nejc Žorga Dulmin>Da boš opisal sceno.
+
+00:47:19.700 --> 00:47:21.761
+<v Alan Rener>Ja, se lahko jasno.
+
+00:47:21.761 --> 00:47:28.920
+<v Alan Rener>No, nas je brez lokalne anestezije, brez ničesar, prerezat trebuh.
+
+00:47:29.780 --> 00:47:32.085
+<v Nejc Žorga Dulmin>Čeprav neka anestezija je bila.
+
+00:47:32.085 --> 00:47:32.680
+<v Nejc Žorga Dulmin>Je bila.
+
+00:47:32.700 --> 00:47:34.553
+<v Mark Bizilj>Gremo lahko malo nazaj.
+
+00:47:34.553 --> 00:47:42.370
+<v Mark Bizilj>Prva stvar je, pride do nek zadeve, pa kukor da hoče naročiti senvič, reče, da hoče cesarski rez.
+
+00:47:42.370 --> 00:47:52.120
+<v Mark Bizilj>Potem jo vpusti, da nažalost je ta zadeva samo za moške, ker ima premal disk ali nekaj, da bi dal še ženske stvari noter.
+
+00:47:53.700 --> 00:48:01.420
+<v Nejc Žorga Dulmin>Plus še to, da ta medic pod je bil v Vickersovem delu ladje.
+
+00:48:01.420 --> 00:48:03.820
+<v Mark Bizilj>Ja, in ona je ženska.
+
+00:48:03.740 --> 00:48:09.063
+<v Nejc Žorga Dulmin>Ja, zdaj, ena razlaga je, kao, to je bilo sam za Weylanda, a ne?
+
+00:48:09.063 --> 00:48:10.976
+<v Nejc Žorga Dulmin>Kaj je toliko strpa to.
+
+00:48:10.976 --> 00:48:12.140
+<v Nejc Žorga Dulmin>Ampak resno...
+
+00:48:12.140 --> 00:48:14.020
+<v Mark Bizilj>Ja, sem, Weyland je čisto kje drge.
+
+00:48:14.020 --> 00:48:17.500
+<v Nejc Žorga Dulmin>Ja, sej, vem, ampak...
+
+00:48:17.500 --> 00:48:21.780
+<v Mark Bizilj>In potem ga nekako na roke sprogramira.
+
+00:48:21.700 --> 00:48:25.480
+<v Nejc Žorga Dulmin>Ja, reče, da ima nek tujek v trebuhu.
+
+00:48:26.180 --> 00:48:29.060
+<v Mark Bizilj>Jep, no, Alan je pa...
+
+00:48:28.800 --> 00:48:33.720
+<v Alan Rener>Ja, no, naprej se ne spomnim, ali je bila na anestezija ali ne.
+
+00:48:33.720 --> 00:48:35.760
+<v Nejc Žorga Dulmin>Ja, našprica nekaj gor.
+
+00:48:35.460 --> 00:48:38.661
+<v Mark Bizilj>Našprica nekaj, čeprav očitno je zelo slaba anestezija.
+
+00:48:38.661 --> 00:48:41.920
+<v Mark Bizilj>Pa ona se tako še na šesti nekaj da v rinču deleti lesa.
+
+00:48:42.200 --> 00:48:43.925
+<v Alan Rener>Ja, dobro, ok, dobro.
+
+00:48:43.925 --> 00:48:45.978
+<v Alan Rener>Pa tudi če rečemo, da je.
+
+00:48:45.978 --> 00:48:48.278
+<v Alan Rener>Ampak ona si prereže trebuh.
+
+00:48:48.278 --> 00:48:52.960
+<v Alan Rener>Vzame tisto beštijo ven in si samo na površini z onimi...
+
+00:48:52.960 --> 00:48:54.150
+<v Nejc Žorga Dulmin>S klampami.
+
+00:48:54.150 --> 00:48:55.340
+<v Nejc Žorga Dulmin>S klampami.
+
+00:48:55.040 --> 00:48:55.980
+<v Mark Bizilj>Ja.
+
+00:48:56.260 --> 00:48:57.650
+<v Alan Rener>tako grozno.
+
+00:48:57.650 --> 00:49:00.895
+<v Alan Rener>To bi ona mogla tam omedlet.
+
+00:49:00.895 --> 00:49:01.822
+<v Alan Rener>Najmanj.
+
+00:49:01.822 --> 00:49:03.560
+<v Alan Rener>Najboljši ti...
+
+00:49:26.700 --> 00:49:35.547
+<v Nejc Žorga Dulmin>Ja, in potem ona s temih sklampanim želodcem teče, skače, se spušča po vrveh, pada.
+
+00:49:35.547 --> 00:49:44.180
+<v Nejc Žorga Dulmin>Ampak se samo en par tistih protibolečinskih injekcij se da, pa je pa spet dober.
+
+00:49:44.200 --> 00:49:54.859
+<v Mark Bizilj>Vse malo boli nekaj, vsake tok cajta se manj zvrne pa boli.
+
+00:49:54.859 --> 00:49:55.401
+<v Mark Bizilj>Ja.
+
+00:49:55.401 --> 00:50:00.821
+<v Mark Bizilj>Pa kaj pa, ne vem, kaj pa vem.
+
+00:50:00.821 --> 00:50:07.866
+<v Mark Bizilj>Polna stvar sem tako kožo zanima nazaj.
+
+00:50:07.866 --> 00:50:21.235
+<v Mark Bizilj>Ono tiskaj pa nekaj od stran ven želodca, mislim iz maternice pa vse tist.
+
+00:50:21.235 --> 00:50:31.533
+<v Mark Bizilj>Ne vem kaj tist pa pač postitem, vse se bo zacelilo samo.
+
+00:50:31.533 --> 00:50:33.520
+<v Mark Bizilj>Ne, ne, ne.
+
+00:50:32.700 --> 00:50:45.722
+<v Nejc Žorga Dulmin>Ja, prešvicane, krvava, sklampan, želodec, pa oni jo sam tam malo prijmejo, kot kar, pa ne vem, a dobi, mislim, dobeno haljo ali nekaj, ampak nobeni ne vprašajo, kaj pa je bilo s tabo?
+
+00:50:45.722 --> 00:50:51.101
+<v Nejc Žorga Dulmin>Mislim, kaj pa se dogaja, what the fuck, moramo mi tudi bežati, kaj je zato?
+
+00:50:51.101 --> 00:50:51.601
+<v Nejc Žorga Dulmin>Neč!
+
+00:50:51.384 --> 00:50:55.560
+<v Nejc Žorga Dulmin>Kaj da bi, ne vem, men pršu noter, pa bi reku živjo, pa šu.
+
+00:50:56.200 --> 00:51:03.943
+<v Mark Bizilj>Pred tem jo David, pa če jo uspava, ona zvede, da je to David njej naredil, pa vse tako naprej.
+
+00:51:03.943 --> 00:51:10.300
+<v Mark Bizilj>Ampak nobenoč ne rekira, nobenmu ne pove, ej, ta robot je nor in me hoče ubit.
+
+00:51:10.180 --> 00:51:10.680
+<v Nejc Žorga Dulmin>Ja.
+
+00:51:10.547 --> 00:51:12.383
+<v Nejc Žorga Dulmin>Ali pa karkoli.
+
+00:51:12.383 --> 00:51:16.790
+<v Nejc Žorga Dulmin>Aha, jaha, tako ja, kar je rehvalen.
+
+00:51:16.790 --> 00:51:17.290
+<v Nejc Žorga Dulmin>Aha.
+
+00:51:17.760 --> 00:51:19.860
+<v Alan Rener>Sej, da moram drugega reči.
+
+00:51:20.200 --> 00:51:29.280
+<v Nejc Žorga Dulmin>Ja, in zdaj v bistvu mi v tem trenutku prvič vidimo Weylanda, tega mogotca, ki je financiral to misijo.
+
+00:51:29.280 --> 00:51:32.024
+<v Alan Rener>In preden gremo z njim naprej.
+
+00:51:32.024 --> 00:51:36.780
+<v Alan Rener>Zakaj ga je moral igrati digitalno postaran igralec?
+
+00:51:36.560 --> 00:51:38.940
+<v Nejc Žorga Dulmin>Sebi ni bil analogno postaran.
+
+00:51:38.940 --> 00:51:40.711
+<v Mark Bizilj>Ja, se mi zdi bil analogno, ja.
+
+00:51:40.711 --> 00:51:43.340
+<v Mark Bizilj>Če bi bil digitalno, pa bi bil boljš postaran.
+
+00:51:43.200 --> 00:51:46.171
+<v Alan Rener>Ok, naravno je se rekel.
+
+00:51:46.171 --> 00:51:49.760
+<v Alan Rener>Z make-upom postaran igralec.
+
+00:51:49.440 --> 00:51:50.360
+<v Mark Bizilj>Ja.
+
+00:51:50.850 --> 00:51:53.930
+<v Nejc Žorga Dulmin>Pa tako, za 40-50 let ne je postaran.
+
+00:51:54.230 --> 00:51:54.971
+<v Mark Bizilj>Ali več.
+
+00:51:54.971 --> 00:51:59.325
+<v Mark Bizilj>Tukaj je bil čuden, da meni je bil smešen spet.
+
+00:51:59.325 --> 00:52:04.050
+<v Mark Bizilj>Mislim, pač je bil človek, ki se gumija s to masko.
+
+00:52:04.050 --> 00:52:06.280
+<v Nejc Žorga Dulmin>Ja, meni je to ful moteče.
+
+00:52:17.340 --> 00:52:21.346
+<v Mark Bizilj>do dejavele in različnih zakajtam.
+
+00:52:21.346 --> 00:52:21.846
+<v Mark Bizilj>Ja.
+
+00:52:21.346 --> 00:52:21.846
+<v Nejc Žorga Dulmin>Ja.
+
+00:52:21.380 --> 00:52:34.920
+<v Mark Bizilj>Po moje.
+
+00:53:03.540 --> 00:53:19.612
+<v Nejc Žorga Dulmin>No in pol grejo oni skupaj do še enega inženirja, ki je tam v nekem cryo spanju, ki ga je najdo David.
+
+00:53:19.612 --> 00:53:43.720
+<v Nejc Žorga Dulmin>Ja, ker ta inženir postane nekaj zlo jezen, David utrga glavo, Weylanda butne po tleh, druge zmeče po stenah, šopa zbeži, torej ta arheologinja pa zbeži.
+
+00:53:59.540 --> 00:54:02.300
+<v Mark Bizilj>Vse, da vladijo, gre v nič z zemljo.
+
+00:54:02.700 --> 00:54:06.140
+<v Nejc Žorga Dulmin>Hahahaha, to je pa bil povzetek zdaj.
+
+00:54:06.140 --> 00:54:16.365
+<v Nejc Žorga Dulmin>Ja, on pa začne tam pakirati, da bo, kar začne pripravljati ladijo za vzlet, pa da bo zdaj zemljo napadlo, ne.
+
+00:54:16.365 --> 00:54:28.729
+<v Nejc Žorga Dulmin>Kar je sveda ful smiselno, ne, ker to je prva stvar, ki me vidiš, ko se zbudiš iz cryo spanja, ko so okol tebe neki nenavadni ljudje.
+
+00:54:28.729 --> 00:54:29.229
+<v Nejc Žorga Dulmin>Jep.
+
+00:54:29.101 --> 00:54:29.601
+<v Nejc Žorga Dulmin>Ja.
+
+00:54:29.700 --> 00:54:37.520
+<v Mark Bizilj>A bi še meni njihov, to najbolj ne vem, vse v benem je tak zanimiv sistem, kaj pa vem, odklepanja njihovih računalnikov.
+
+00:54:37.520 --> 00:54:39.200
+<v Nejc Žorga Dulmin>Ja, kar povej.
+
+00:54:40.860 --> 00:54:47.955
+<v Mark Bizilj>Imajo piščalko in zigrajo pesmico in se njihovi računalniki prižgejo.
+
+00:54:47.955 --> 00:54:50.320
+<v Mark Bizilj>Vse, kdo si to spomnil?
+
+00:54:50.100 --> 00:54:51.420
+<v Nejc Žorga Dulmin>Ja.
+
+00:54:54.460 --> 00:54:55.340
+<v Mark Bizilj>Moja ideja...
+
+00:54:58.160 --> 00:54:59.580
+<v Nejc Žorga Dulmin>Gumbi, ja.
+
+00:55:00.560 --> 00:55:02.220
+<v Mark Bizilj>kot so kuhana jajca.
+
+00:55:02.220 --> 00:55:06.600
+<v Nejc Žorga Dulmin>Ja, kot kuhana jajca, točno to, ja.
+
+00:55:06.600 --> 00:55:07.216
+<v Mark Bizilj>Gledam.
+
+00:55:07.216 --> 00:55:09.326
+<v Mark Bizilj>Mislim, da je hec v tem.
+
+00:55:09.326 --> 00:55:17.240
+<v Mark Bizilj>Zato ker so hotli eno stvar narediti logično in sicer, ko David pride prvič v dvorano, ne?
+
+00:55:16.740 --> 00:55:18.420
+<v Nejc Žorga Dulmin>Ja.
+
+00:55:18.700 --> 00:55:24.459
+<v Mark Bizilj>Je tam hologram inženerja, ki zapiska s piščalko, ne?
+
+00:55:24.459 --> 00:55:32.500
+<v Mark Bizilj>In potem se ta računalnik zaradi, zvok holograma pržge ta prav računalnik.
+
+00:55:32.820 --> 00:55:33.760
+<v Nejc Žorga Dulmin>Ja.
+
+00:55:33.760 --> 00:55:39.860
+<v Mark Bizilj>Zato, ker tisto, kar David vidi, ni holograma, ampak je ta prav računalnik in nohtu in tudi interaktira s tem, ne?
+
+00:55:39.580 --> 00:55:41.440
+<v Nejc Žorga Dulmin>Tam prime je zajemlo, ne?
+
+00:55:42.180 --> 00:55:51.232
+<v Mark Bizilj>Ja, in zato se mislim, da je to razlog, da so lahko upravičili, zakaj je to funkcioniral, da so se tu dali piščalko.
+
+00:55:51.232 --> 00:55:56.460
+<v Mark Bizilj>No, ne vem, to je, kako bi jaz to razložil, ampak jaz ne vem, koga.
+
+00:55:56.360 --> 00:56:08.200
+<v Nejc Žorga Dulmin>Ja, ja, zato, ker drugače bi bilo to, prek tistega posnetka bi bilo težko sprožiti nekaj v realnosti s fizičnim gibom, ne, in prek zvoka je pa šlo.
+
+00:56:31.700 --> 00:56:41.500
+<v Mark Bizilj>Ja, pač, mislim, to je nekaj tako ono, pač sekundarna autentikacija, ne, to je ful varno v bistvu, zato ker moraš met točno piščalko govoriti.
+
+00:56:41.500 --> 00:56:49.861
+<v Nejc Žorga Dulmin>Aha, tako, ker bi imel samo ti ključ okol vratu, imaš pa piščalko.
+
+00:56:49.861 --> 00:56:50.748
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:56:50.748 --> 00:56:51.248
+<v Nejc Žorga Dulmin>Ok.
+
+00:56:51.128 --> 00:56:57.969
+<v Nejc Žorga Dulmin>Kmalo bomo svoje spletne banke odklepali z žvižganjem.
+
+00:56:57.969 --> 00:56:58.476
+<v Nejc Žorga Dulmin>Jep.
+
+00:56:58.476 --> 00:57:06.331
+<v Nejc Žorga Dulmin>In v glavnem zdaj začne tista ladja vzletavati, mislim, začne.
+
+00:57:06.331 --> 00:57:32.428
+<v Nejc Žorga Dulmin>Svoj polet in takrat Shaw kliče gor na ladjo, torej na Prometej, da naj kapitanu pove, da naj se zabijajo noter in ustavijo, ker ta stvar bo šla na zemljo in če bo šla na zemljo, ne bo nač od zemlje ostala.
+
+00:57:32.428 --> 00:57:52.318
+<v Nejc Žorga Dulmin>In en, dva, tri ga prepriča, da more to narediti in on pa še dva njegova kopilota zabijejo noter v tisto vesoljsko ladjo, ki je bila v primerjavi ful majhna.
+
+00:57:52.318 --> 00:58:00.173
+<v Nejc Žorga Dulmin>Mislim, ta človeška je bila ful manjša od une, ko se je zabil.
+
+00:58:00.173 --> 00:58:04.100
+<v Nejc Žorga Dulmin>Tako štirkrat recimo, kar dost.
+
+00:58:04.200 --> 00:58:13.640
+<v Alan Rener>Pravim, kako hitro so prepričali kapitanem tista dva, da se tako veselo ubijajo za dobro vsega človeštva.
+
+00:58:13.440 --> 00:58:14.980
+<v Nejc Žorga Dulmin>Ja.
+
+00:58:15.300 --> 00:58:16.300
+<v Alan Rener>hitro je bilo.
+
+00:58:16.360 --> 00:58:26.692
+<v Nejc Žorga Dulmin>In začne potem ta njihova inženirska vesoljska ladja padat, pristane tam na tleh, se tako z najbolj vzgleda.
+
+00:58:26.692 --> 00:58:27.840
+<v Nejc Žorga Dulmin>V tem padcu.
+
+00:58:28.120 --> 00:58:31.802
+<v Alan Rener>Oprosti, Nejc, tukaj pri tem padcu je mene kar je motlo.
+
+00:58:31.802 --> 00:58:33.840
+<v Alan Rener>Tista ladja je bila en tašen...
+
+00:58:34.840 --> 00:58:36.020
+<v Nejc Žorga Dulmin>Tako je bil k...
+
+00:58:36.020 --> 00:58:39.105
+<v Alan Rener>Tako je bil en ameriški krof.
+
+00:58:39.105 --> 00:58:43.680
+<v Alan Rener>Ja, v krogu s tem, da je en košček manjkal.
+
+00:58:43.720 --> 00:58:45.622
+<v Nejc Žorga Dulmin>Kako en C, en velik C.
+
+00:58:45.622 --> 00:58:46.400
+<v Nejc Žorga Dulmin>En C, ja.
+
+00:58:46.400 --> 00:58:47.520
+<v Mark Bizilj>Ali pa en C, ja.
+
+00:58:47.700 --> 00:58:58.872
+<v Alan Rener>In ne vem, če je pač Prometej, ta mala ladjica, toliko poškodovala tisto veliko ladijo, da je potem ta padla.
+
+00:58:58.872 --> 00:59:05.945
+<v Alan Rener>In ko je ta, tu je ladija padla dol na zemljo, bi se mogla prelomiti.
+
+00:59:05.945 --> 00:59:10.660
+<v Alan Rener>In ko jaz razumem fiziko, bi jo mogla zlomiti.
+
+00:59:48.700 --> 01:00:00.780
+<v Mark Bizilj>Našlo je tudi padla ladja, ampak tako nekako, ne vem, po moji logiki, če bi padla milijon tonska ladja na kamne, bi jih tako malo speštala.
+
+01:00:01.340 --> 01:00:02.340
+<v Nejc Žorga Dulmin>Ja.
+
+01:00:03.060 --> 01:00:06.197
+<v Mark Bizilj>Ti zgleda pa tako, kot je nekaj stiroporast.
+
+01:00:06.197 --> 01:00:15.180
+<v Mark Bizilj>Ja, sej, padla je tako pod eno malo skalco in potem ladja, tista skalca nekako zdržala vso težo ladje, da ni speštala, ne vem.
+
+01:00:15.200 --> 01:00:34.033
+<v Nejc Žorga Dulmin>Ja, zdaj pa Shaw, Shaw se zbudi in gre potem proti tistmu, to mi je bil nek tak, nek samostojni del, majhen del tega našega Prometeja, ki se je ločil pred trkom, s katerim je Vickers hotla nazaj na zemljo priti.
+
+01:00:34.033 --> 01:00:36.175
+<v Nejc Žorga Dulmin>Tako, mini ladje recimo.
+
+01:00:36.175 --> 01:00:41.531
+<v Nejc Žorga Dulmin>In on je grad od tja, zato ker je šla po kisika izmanjkvala.
+
+01:00:41.531 --> 01:00:46.619
+<v Nejc Žorga Dulmin>Ja, tja je mogla po kisek, pa po neke stvari za preživet.
+
+01:00:46.619 --> 01:00:50.635
+<v Nejc Žorga Dulmin>In potem je David sporočil, pa sekiro seveda.
+
+01:00:50.635 --> 01:00:59.293
+<v Nejc Žorga Dulmin>Ja, David je, Android je bil pa še vedno v tisti vesoljski ladji, ki je seveda čisto ok iznotraj.
+
+01:00:59.293 --> 01:01:02.060
+<v Nejc Žorga Dulmin>In je sporočil po radiju, da...
+
+01:01:03.200 --> 01:01:05.307
+<v Mark Bizilj>Na istem mestu, čeprav je padel po tleh.
+
+01:01:05.307 --> 01:01:07.520
+<v Mark Bizilj>Mislim, mlada pada po tleh, pa ne vem kaj.
+
+01:01:07.200 --> 01:01:10.476
+<v Nejc Žorga Dulmin>Ja, da jezni inženir prihaja po njo.
+
+01:01:10.476 --> 01:01:19.938
+<v Nejc Žorga Dulmin>In v tem notu potem vidimo, da je tist ligen, ki ga je prej iz sebe dala, no razrastu, za velikost sobe.
+
+01:01:19.938 --> 01:01:22.304
+<v Nejc Žorga Dulmin>Ne vem, kaj je jedo sicer.
+
+01:01:22.304 --> 01:01:32.040
+<v Nejc Žorga Dulmin>Ja, in vleti, di un inženir in ona glih takrat prevrata, da potem tist ligen inženirja napade in ona zbeži.
+
+01:01:32.040 --> 01:01:35.042
+<v Nejc Žorga Dulmin>Gre do Davida in ga vzame s sabo.
+
+01:01:35.042 --> 01:01:43.777
+<v Nejc Žorga Dulmin>David ji pove, ne, da so še druge vesoljske ladje tam od inženirjev in da jih on lahko upravlja.
+
+01:01:43.777 --> 01:01:52.785
+<v Nejc Žorga Dulmin>Ona reče cool, gre v tja, odkjer so inženiri preslušali, mene to zanima, nočem iti nazaj na zemljo.
+
+01:01:52.785 --> 01:01:57.243
+<v Nejc Žorga Dulmin>Pol je pa ena scena, kaj ga ona da v tisto torbo.
+
+01:01:57.243 --> 01:02:05.705
+<v Nejc Žorga Dulmin>In vržen je štrik tam dol iz tiste ladje in se spusti dol po ven iz te ladje skupi z Davidom.
+
+01:02:05.705 --> 01:02:09.617
+<v Nejc Žorga Dulmin>In zdaj mene zanima, kje je ona not prišla?
+
+01:02:09.617 --> 01:02:13.075
+<v Nejc Žorga Dulmin>Zakaj ni šla ven tam, kjer je šla not?
+
+01:02:13.075 --> 01:02:19.080
+<v Nejc Žorga Dulmin>Naj bi bilo lažji, kot se po štriku spuščati z sklampanim trbuhom.
+
+01:02:19.200 --> 01:02:24.208
+<v Mark Bizilj>Ti si zgledal ful lepš, ne?
+
+01:02:24.208 --> 01:02:32.553
+<v Mark Bizilj>Ok, jaz sem še, jaz sem meni drugo vprašanje.
+
+01:02:32.553 --> 01:02:55.365
+<v Mark Bizilj>Kje, torej, hočeš reči, da robot, ki konstantno dela slabe stvari za neko drugo zaroto ali za neko, z nekim drugim motivom.
+
+01:02:55.365 --> 01:02:57.220
+<v Mark Bizilj>Hvala, Ja.
+
+01:02:57.210 --> 01:02:58.515
+<v Nejc Žorga Dulmin>Ja, sure.
+
+01:02:58.515 --> 01:02:59.015
+<v Nejc Žorga Dulmin>Ja.
+
+01:02:58.700 --> 01:03:20.580
+<v Mark Bizilj>Ok, torej, mislim, ta najbolj zlobna osebo v celem filmu je šla rešati in zaupa svoje preživetje, no, ne vem, to se mi je zdaj tako zgrešeno, da prav, ne vem, no, to se mi zdaj je ta najbolj zgrešena stvar v celem filmu.
+
+01:03:20.700 --> 01:03:39.764
+<v Nejc Žorga Dulmin>Ja, lej, če, ja, je, je malo, pa tako, kot smo že prej rekli, ni zgledal, da bi nobenih čustov ni mela do Davida, tako da bi bila jezna, a pa kaj nahrulila, kva delaš, zato pa ok, no, zdaj se pa frenda proboš, ti mene pelu.
+
+01:03:39.764 --> 01:03:40.264
+<v Nejc Žorga Dulmin>Ja.
+
+01:03:39.880 --> 01:03:42.360
+<v Alan Rener>Že itak vsi odnosi so bile težni.
+
+01:03:43.140 --> 01:03:44.600
+<v Mark Bizilj>Mislim, odnosi ni bilo.
+
+01:03:44.600 --> 01:03:46.480
+<v Alan Rener>Plitki, jih ni bilo.
+
+01:03:46.480 --> 01:03:48.072
+<v Nejc Žorga Dulmin>Ja, vse to je.
+
+01:03:48.072 --> 01:03:48.640
+<v Nejc Žorga Dulmin>Bilo.
+
+01:03:56.740 --> 01:03:57.240
+<v Mark Bizilj>Ja.
+
+01:03:57.062 --> 01:04:01.040
+<v Mark Bizilj>Se mi zdi, smo na srečo že pri koncu.
+
+01:04:01.040 --> 01:04:01.540
+<v Nejc Žorga Dulmin>Smo, ja.
+
+01:04:01.509 --> 01:04:02.740
+<v Nejc Žorga Dulmin>Zelo ne, ne še čisto.
+
+01:04:02.740 --> 01:04:04.200
+<v Mark Bizilj>Še ena stvar se zgodila.
+
+01:04:03.560 --> 01:04:06.348
+<v Alan Rener>Se no mora, fa mora, mo me.
+
+01:04:06.348 --> 01:04:09.240
+<v Alan Rener>Ta ogromen ligen in inženir.
+
+01:04:15.200 --> 01:04:20.700
+<v Nejc Žorga Dulmin>Ja, pride ven iz trupla, izleže se iz trupla inženirja.
+
+01:04:20.700 --> 01:04:27.030
+<v Alan Rener>Pač ki je tista ligen napad inženirja in potem to pride ven.
+
+01:04:27.030 --> 01:04:28.190
+<v Alan Rener>Ja, nekako.
+
+01:04:28.190 --> 01:04:44.016
+<v Alan Rener>Ker tisti velik ligen zgleda, če se ne motim, je bilo to, ki je podoben tisti prvi fazi tega ksenomorfa, ko se ti na obraz zalepi iz prejšnjih filmov.
+
+01:04:44.016 --> 01:04:44.516
+<v Alan Rener>Ja.
+
+01:04:44.332 --> 01:04:45.704
+<v Alan Rener>Zelo podobna.
+
+01:04:45.704 --> 01:04:46.204
+<v Alan Rener>Ja.
+
+01:04:46.200 --> 01:04:48.900
+<v Mark Bizilj>Ne vem, no, jaz iskreno ne vidim povezave.
+
+01:04:49.280 --> 01:04:50.338
+<v Alan Rener>si, nikar.
+
+01:04:50.338 --> 01:04:54.357
+<v Alan Rener>Ne manjka konsistentnost s prejšnjimi.
+
+01:04:54.357 --> 01:04:56.155
+<v Alan Rener>Ne štima, ne vem.
+
+01:04:56.155 --> 01:05:00.703
+<v Alan Rener>Se je moral pojaviti, da zna nek ksenomorf.
+
+01:05:00.703 --> 01:05:01.203
+<v Alan Rener>Ja.
+
+01:05:02.660 --> 01:05:10.061
+<v Mark Bizilj>In na koncu final bi samo še mogli pisati to be continued, ker pač neč ni razrešeno v bistvu, ne.
+
+01:05:10.061 --> 01:05:11.740
+<v Mark Bizilj>Neč, neč ni razrešeno.
+
+01:05:11.700 --> 01:05:12.200
+<v Nejc Žorga Dulmin>Ne.
+
+01:05:12.102 --> 01:05:22.700
+<v Nejc Žorga Dulmin>In me prav zanima, kako bojo odgovorili na stvari, ki nekateri niso odgovorili.
+
+01:05:23.200 --> 01:05:32.420
+<v Mark Bizilj>Ja, vsej, lih tko, en sopisatelj je bil Damon Lindelof, ki je dokaj tudi odgovoren bil za recimo Lost, pa take stvari.
+
+01:05:32.420 --> 01:05:34.218
+<v Mark Bizilj>Tukaj zna biti problem.
+
+01:05:34.218 --> 01:05:34.718
+<v Mark Bizilj>Ja.
+
+01:05:34.452 --> 01:05:39.531
+<v Mark Bizilj>Ampak svet ni bil, mislim, samo en izmed, ne vem, šestih, sedmih.
+
+01:05:39.531 --> 01:05:49.767
+<v Mark Bizilj>Mislim, to prav ono, zanimivo, sedem ali osem ljudi je več mesecov razmišljal o tem scenariju in to je najboljš, kar so lahko bili.
+
+01:05:49.767 --> 01:05:50.627
+<v Mark Bizilj>Pogovarjam.
+
+01:05:50.627 --> 01:05:52.737
+<v Mark Bizilj>Ja, še ena stvar za omenit.
+
+01:05:52.737 --> 01:05:59.300
+<v Mark Bizilj>Film je v bistvu 45 minut daljši kot to, ampak so ga zrezali zato, da je bil v kino.
+
+01:05:59.300 --> 01:06:06.020
+<v Mark Bizilj>Ampak Blu-ray versija, pa 45 minut daljša in mogoče so odgovorili na kakšno vprašanje.
+
+01:06:06.020 --> 01:06:16.960
+<v Mark Bizilj>Seveda to, mislim, ne vem, no, to se mi zdi butas, da nardiš film, ki je predolg in potem moraš odrezati, co mislim, ne stvari, ben, ne vem.
+
+01:06:17.420 --> 01:06:18.220
+<v Nejc Žorga Dulmin>Se strinjam.
+
+01:06:19.700 --> 01:06:30.080
+<v Mark Bizilj>Tudi če, zato ker film je tak, ki je, moraš gledati na celoto, tudi da rečeš, da so zrezali, pa je še spet vn, pa je potem ful boljši, to ni nobeno opravičilo.
+
+01:06:31.180 --> 01:06:32.780
+<v Nejc Žorga Dulmin>Zdaj, slepš.
+
+01:06:32.900 --> 01:06:36.860
+<v Alan Rener>Ja, preden zapakiramo, boste šla gledati nadaljevanje?
+
+01:06:36.860 --> 01:06:39.190
+<v Nejc Žorga Dulmin>Če bo, ko bo, kje bo?
+
+01:06:39.190 --> 01:06:43.960
+<v Nejc Žorga Dulmin>Če gleh v kino, pa moj bom čakal na iTunes.
+
+01:06:43.960 --> 01:06:49.174
+<v Nejc Žorga Dulmin>Ok, pa dejmo zapakirati 14 Prometejevo epizodo.
+
+01:06:49.174 --> 01:06:51.726
+<v Nejc Žorga Dulmin>Hvala Alan, hvala Mark.
+
+01:06:51.726 --> 01:06:56.940
+<v Nejc Žorga Dulmin>Alan, kje, na katerem planetu te lahko najdemo?
+
+01:06:56.980 --> 01:06:59.830
+<v Alan Rener>Če v kajočem, čeprav sem precej tiho.
+
+01:06:59.830 --> 01:07:03.373
+<v Alan Rener>V neko Twitter, afna Alan Popelko in to in to.
+
+01:07:03.373 --> 01:07:08.380
+<v Alan Rener>In če se bo še kaj pojavilo, bomo pojavili v naslednjih epizodeh.
+
+01:07:09.560 --> 01:07:10.189
+<v Nejc Žorga Dulmin>Razumem.
+
+01:07:10.189 --> 01:07:13.020
+<v Nejc Žorga Dulmin>Mark, in na kerej luni tebe najdemo?
+
+01:07:13.200 --> 01:07:19.120
+<v Mark Bizilj>Da ono tudi kakšno drugo epizodo tega podcasta pa pogledate tam, kje me najdete.
+
+01:07:19.360 --> 01:07:20.725
+<v Nejc Žorga Dulmin>U, tizer, tizer.
+
+01:07:20.725 --> 01:07:23.541
+<v Nejc Žorga Dulmin>Dražilnik, kot so prevedli nekje.
+
+01:07:23.541 --> 01:07:24.041
+<v Nejc Žorga Dulmin>Cool.
+
+01:07:23.967 --> 01:07:35.144
+<v Nejc Žorga Dulmin>Moje ime je Nejc, na Twitterju pa me najdete pod vzdevkom Nejc da, sicer se ukvarjam z izobraževanjem in pišem tudi za jabolko.org.
+
+01:07:35.144 --> 01:07:41.799
+<v Nejc Žorga Dulmin>Povezave do vseh stvari, ki smo jih danes omenili, najdete na bitni.dulmin.si.
+
+01:07:41.799 --> 01:07:46.832
+<v Nejc Žorga Dulmin>Smo pa tudi na Twitterju pod simpl vzdevkom Bitni Pogovori.
+
+01:07:46.832 --> 01:07:50.501
+<v Nejc Žorga Dulmin>Naslednjič bomo govorili o še neznani temi.
+
+01:07:50.501 --> 01:08:03.640
+<v Nejc Žorga Dulmin>Mogoče bomo kar spontano eno uro pogovorov žgalo o iPhone appih in stvarih, ki nas veselijo, ker so zelo tudi dopusti praznike, pa tako pa bomo bolj easy.
+
+01:08:03.200 --> 01:08:04.320
+<v Mark Bizilj>Easy.
+
+01:08:04.320 --> 01:08:09.693
+<v Mark Bizilj>To je novoletna epizoda.
+
+01:08:09.693 --> 01:08:11.485
+<v Mark Bizilj>Tako je.
+
+01:08:11.485 --> 01:08:12.380
+<v Mark Bizilj>Čau.
+
+01:08:12.380 --> 01:08:13.500
+<v Mark Bizilj>Adio.

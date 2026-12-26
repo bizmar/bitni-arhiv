@@ -1,0 +1,2370 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:01.420 --> 00:00:04.726
+<v Nejc Žorga Dulmin>Dobro dan in lepo pozdravljeni v 62.
+
+00:00:04.726 --> 00:00:07.023
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:07.023 --> 00:00:08.125
+<v Nejc Žorga Dulmin>Danes je 23.
+
+00:00:08.125 --> 00:00:15.840
+<v Nejc Žorga Dulmin>maj 2014, moje ime je Nejc Žorga Dulmin, z mano pa sta še Alan Rener in Mark Bizilj.
+
+00:00:16.180 --> 00:00:17.380
+<v Mark Bizilj>Živjo!
+
+00:00:22.700 --> 00:00:23.800
+<v Nejc Žorga Dulmin>In nadaljevanje.
+
+00:00:23.800 --> 00:00:32.048
+<v Nejc Žorga Dulmin>Čeprav danes današnja oddaja bo bolj v smeri WWDC-ja in ugibanj, kaj se lahko tam pripeti in kaj ne in moja bomo ugibal.
+
+00:00:32.048 --> 00:00:43.389
+<v Nejc Žorga Dulmin>Ampak nadaljevanje imam pa jaz, ne, ker sem govoril o tistem problemu v prejšnji epizodi z Apple TV-jem in streamingom, če nimaš interneta, tam sem tako čudno rekel.
+
+00:00:43.389 --> 00:00:48.063
+<v Nejc Žorga Dulmin>Rekl sem, da ka daš play na remote appu, da začne igrati na iPhoneu.
+
+00:00:48.063 --> 00:00:59.679
+<v Nejc Žorga Dulmin>Sveda ne začne igrati na iPhoneu, začneš špilat na računalniku, ker si se na tisto knjiženco preklopil, ampak potem pač hitro pritisneš on Airplay in pošliš na Apple TV.
+
+00:00:59.679 --> 00:01:06.140
+<v Nejc Žorga Dulmin>Tako da ne špila na tvojem iPhoneu, ampak v bistvu, itak je samo remote appa, ne moreš špilat.
+
+00:01:07.200 --> 00:01:13.951
+<v Mark Bizilj>A tega pa ne moreš kar direkt iz iTunes knjižnice narediti na Applu, ti si lahko, ne?
+
+00:01:13.951 --> 00:01:14.507
+<v Mark Bizilj>Ja, ja.
+
+00:01:14.507 --> 00:01:15.460
+<v Mark Bizilj>Brez remota.
+
+00:01:15.460 --> 00:01:16.880
+<v Nejc Žorga Dulmin>Tako je, tako je.
+
+00:01:16.880 --> 00:01:22.193
+<v Mark Bizilj>A pa ti imaš remote zato, da imaš lahko računalnik v druge sobi, da to delaš lepo iz kauča, ne?
+
+00:01:22.193 --> 00:01:22.693
+<v Mark Bizilj>Tako je.
+
+00:01:22.200 --> 00:01:24.526
+<v Nejc Žorga Dulmin>je, ker to je v bistvu tri sobe stran.
+
+00:01:24.526 --> 00:01:31.136
+<v Nejc Žorga Dulmin>Vmes je še hodnik in takrat jaz, ko sem to rešil, jaz sem mogel tam stati pa probavati, da mi bo kaj delala.
+
+00:01:31.136 --> 00:01:33.462
+<v Nejc Žorga Dulmin>In potem sem pa z remote-om se špilil.
+
+00:01:33.462 --> 00:01:40.746
+<v Nejc Žorga Dulmin>Tako da ja, načelo, mogiš lahko na računalnik, daš play, daš AirPlay na Apple TV in potem tečeš v sobo, a ne, v dnevno.
+
+00:01:40.746 --> 00:01:49.560
+<v Nejc Žorga Dulmin>Ampak je, mislim, če imaš Apple TV, so dosti visoke šanse, da imaš eno iOS napravo doma, tako da najlažje je potem, ker z remote-epom to rešiti.
+
+00:01:49.700 --> 00:01:52.428
+<v Mark Bizilj>Ej, recimo vprašanje, če se to teb tudi dogaja.
+
+00:01:52.428 --> 00:01:58.000
+<v Mark Bizilj>A teb, remote app, ko ga povežeš na iTunes, rab ful dolg časa, da ugotovi, kaj imaš v knjižnici?
+
+00:01:59.160 --> 00:02:00.760
+<v Nejc Žorga Dulmin>Ne, zelo hitro je.
+
+00:02:01.100 --> 00:02:03.557
+<v Mark Bizilj>Ker pri meni traja tako štiri minute.
+
+00:02:03.557 --> 00:02:04.057
+<v Mark Bizilj>Ne.
+
+00:02:03.756 --> 00:02:05.947
+<v Mark Bizilj>Ali še, ker se tak krogec naloži.
+
+00:02:05.947 --> 00:02:09.400
+<v Mark Bizilj>Ker pritisneš na knjižnice, pa se tak krogec naloži.
+
+00:02:09.960 --> 00:02:13.200
+<v Nejc Žorga Dulmin>Vem, pa tako je.
+
+00:02:14.200 --> 00:02:16.310
+<v Mark Bizilj>Ne vem, kaj se pr men dogaja, ampak ja.
+
+00:02:16.310 --> 00:02:18.745
+<v Mark Bizilj>Ker streamenje pa vse to dela, super in fajn.
+
+00:02:18.745 --> 00:02:23.129
+<v Mark Bizilj>Oziroma, ne ni res, to ni primal te, potovim jaz, če streamam na iPad iz iTunesa.
+
+00:02:23.129 --> 00:02:24.373
+<v Mark Bizilj>Torej, če zbereš video.
+
+00:02:24.373 --> 00:02:25.780
+<v Mark Bizilj>Až, ko imaš video v Apple.
+
+00:02:25.780 --> 00:02:27.140
+<v Nejc Žorga Dulmin>Ja, ko imaš shared.
+
+00:02:27.140 --> 00:02:28.380
+<v Mark Bizilj>Ja, tisti.
+
+00:02:28.380 --> 00:02:30.785
+<v Nejc Žorga Dulmin>Ampak ne, tisti je bilo tudi kar hiter.
+
+00:02:30.785 --> 00:02:32.820
+<v Nejc Žorga Dulmin>Tudi se spomnim, to je hiter šlo.
+
+00:02:33.640 --> 00:02:35.540
+<v Mark Bizilj>Ok, ne vem, kaj se pr men dogaja.
+
+00:02:35.700 --> 00:02:36.200
+<v Nejc Žorga Dulmin>Ja.
+
+00:02:35.908 --> 00:02:42.357
+<v Nejc Žorga Dulmin>Ampak le, ko smo glih pri Apple TV, to sem pozabil, sem videl, da je bilo še nekaj prejšnjič.
+
+00:02:42.357 --> 00:02:52.272
+<v Nejc Žorga Dulmin>Ena kursina zadnč, ne vem, tri tedne nazaj, meni, pač hočem Apple TV prižgati, nekaj bova pogledala in tam, a nač ni, ni slike, a ne, kva zdaj?
+
+00:02:52.272 --> 00:03:06.348
+<v Nejc Žorga Dulmin>Kratko lepa pretornamo, je pa tako, da ga ti v bistvu ne videš več v iTunes knjižnici, prej je bilo malo drugače, si vse neki sinkov pa to, nekaj imel disk, zdaj pa sam ta prek home sharinga vse to dela.
+
+00:03:06.348 --> 00:03:17.720
+<v Nejc Žorga Dulmin>In pol rešitev je seveda v tem, da ima ta mikro USB zadi, ali mini USB, kukorkoli se tistmu reče, tako da ti potem lahko Apple TV z USB-jem preklopaš na računalnik.
+
+00:03:17.720 --> 00:03:20.563
+<v Nejc Žorga Dulmin>In v bistvu sem ga mogel resetirati neki.
+
+00:03:20.563 --> 00:03:22.158
+<v Nejc Žorga Dulmin>Nekaj je crkno, ne vem.
+
+00:03:22.158 --> 00:03:25.763
+<v Nejc Žorga Dulmin>Zresetiral sem ga in kula, ne, priklopem na zajihom.
+
+00:03:25.763 --> 00:03:28.398
+<v Nejc Žorga Dulmin>Ja, no zdaj pa tista stvar, kaj hočem.
+
+00:03:28.398 --> 00:03:37.135
+<v Nejc Žorga Dulmin>A veš, ko smo takrat govorili, da so dodali prek bluetootha, da ti lahko kar z iPhone-om potapkaš, pa se kar postavi vse samo.
+
+00:03:37.135 --> 00:03:38.799
+<v Nejc Žorga Dulmin>No, it works like magic.
+
+00:03:38.799 --> 00:03:40.741
+<v Nejc Žorga Dulmin>Res, res, čist nore je bilo.
+
+00:03:40.741 --> 00:03:44.762
+<v Nejc Žorga Dulmin>Mislim, sicer sem mogel dvakrat tapkati, zato, ker zgleda.
+
+00:03:44.762 --> 00:03:51.280
+<v Nejc Žorga Dulmin>Malo prehiter sem bil, ker sem moral ta tato najprej z bluetoothom povezati, pa še nista bila.
+
+00:03:51.280 --> 00:03:59.532
+<v Nejc Žorga Dulmin>Po pa, kaj dam, pak, ej, je šel na wifi, se je priklopil na moj akount, Apple ID akount, iTunes store in vse je bilo...
+
+00:03:59.532 --> 00:04:08.060
+<v Nejc Žorga Dulmin>Ok, ni bilo čisto tako, ikonce sem imel drugače, ampak ta začeten setup je pa res tako win, win, win, win, to je ful dober.
+
+00:04:08.060 --> 00:04:10.349
+<v Nejc Žorga Dulmin>Tako da je bilo fajn to izkusiti.
+
+00:04:10.349 --> 00:04:14.648
+<v Nejc Žorga Dulmin>No pa še ena stvar, ki se mi je tako en teden nazaj pogruntal.
+
+00:04:14.648 --> 00:04:25.673
+<v Nejc Žorga Dulmin>Jaz imam tiste in-ear slušalke, ki so mi ful fajn, zato da mi zadušijo okolico in ne mi ni treba ful na glas dajat, ker pač nočem, da mi ful nažigava v ušesih.
+
+00:04:25.673 --> 00:04:49.040
+<v Nejc Žorga Dulmin>No in jaz sem uporabljal tudi tri leta od dva, ne, še skoraj, skor štir, skor štir leta te slušalke in so the best, samo zdaj je dobro, zdaj je tam stik je pri gumbu za play-pauzo malo se je zrahljalo in v bistvu malo sam pritiska play-pauzo, tako da, uvedeno, mogoče lahko kaj s tistim žičkem naredim, pa bom pač brez tistega daljinčka.
+
+00:04:49.750 --> 00:04:50.490
+<v Nejc Žorga Dulmin>Ampak.
+
+00:04:50.490 --> 00:04:52.790
+<v Mark Bizilj>Ne, ti daljinčki so zelo pomembni.
+
+00:04:52.790 --> 00:04:54.632
+<v Nejc Žorga Dulmin>Vem, vem, sej vem kako je.
+
+00:04:54.632 --> 00:05:06.461
+<v Nejc Žorga Dulmin>In, in, kaj sem hotel povedati, ja, in jaz sem uporabljal, torej, velikost tistih penica, ne, tiste gumice, ki jo daš gor na slušalke, sem uporabljal srednjo velikost.
+
+00:05:06.461 --> 00:05:16.236
+<v Nejc Žorga Dulmin>In mi je ok, stala, ne, tako previdno sem jih noter dal, vedel sem, da ne smem preveč, ker po mi že nekak nekaj zaduši, a ne, in tako kul.
+
+00:05:16.236 --> 00:05:21.548
+<v Nejc Žorga Dulmin>In so okej stale, ne bi rekel, da so perfekt stale, ampak so bile okej, ne.
+
+00:05:21.548 --> 00:05:29.340
+<v Nejc Žorga Dulmin>Ampak zdaj se pa eno tih gumic malo zje, malo mečkeno je tako načeta, pa skor, na pol je že skor strgen, a no.
+
+00:05:29.340 --> 00:05:32.244
+<v Nejc Žorga Dulmin>In tako okej, jaz poiščem, kje imam tist.
+
+00:05:32.244 --> 00:05:41.310
+<v Nejc Žorga Dulmin>Od slušalke, ne, in tako, ker bom jaz te ta male probal, ki so lepo cele, in dam gor ta male in dam v ušesa in tako perfect fit.
+
+00:05:41.310 --> 00:05:50.873
+<v Nejc Žorga Dulmin>In tri leta pa pol sem nosil čisto prevelike tiste za v ušesa in to jaz prvič zdaj probam, a ne, ne bi jaz to že prej, ki sem kupil to.
+
+00:05:50.873 --> 00:05:53.210
+<v Nejc Žorga Dulmin>In zdaj, jej, imam spet slušalke.
+
+00:05:53.210 --> 00:06:08.510
+<v Nejc Žorga Dulmin>Čeprav, ko smo se mi pogovarjali, ne, ko sem rekel, da bi rad tako, v offline-u, da bi rad, da mi še bolj zaduši v ušesu, vse skupaj, sta mi pol predlagala, take, prav, kaj, une pene, ki so za ušesa, ne, tiste čepke.
+
+00:06:08.510 --> 00:06:10.430
+<v Mark Bizilj>Kaj greš na koncert, ja, une čepke, ja.
+
+00:06:10.200 --> 00:06:23.308
+<v Nejc Žorga Dulmin>Ja, čepki, samo da je oblika taka, da paši direktno na Apple earphones, in ear headphones, tako da od Comply firma si dal Mark link.
+
+00:06:23.308 --> 00:06:38.302
+<v Nejc Žorga Dulmin>In ja, kulno, sem jih naročil zdaj vse en, ker želim to, ker moje podcast poslušanje se dogaja tudi med košnjo in takrat nujno rabeš čim bolj zadušeno.
+
+00:06:38.302 --> 00:06:45.650
+<v Nejc Žorga Dulmin>tako da bomo videli kako je tri komada sem naročil super so a ti jih imaš?
+
+00:06:45.950 --> 00:06:49.692
+<v Alan Rener>ja, jaz imam tudi je Mark priporočil Kaj sem jih imel?
+
+00:06:49.692 --> 00:06:54.474
+<v Alan Rener>Jaz sem moje, jaz sem moje one čepke zgubil, ker so mi začeli padati.
+
+00:06:54.474 --> 00:06:59.740
+<v Alan Rener>Pač te čepke, ko so bili gor na slušalkah nastavljeni, je bil oni stik slab.
+
+00:06:59.740 --> 00:07:07.155
+<v Alan Rener>In vsakič, ko sem pobral slušalko ven z ušesa, je ali ona ostala v ušesu, ali mi je ponavadi padlo na tlaj.
+
+00:07:07.155 --> 00:07:08.680
+<v Alan Rener>In tako da sem zgubil.
+
+00:07:09.200 --> 00:07:12.546
+<v Mark Bizilj>Tudi te silikonske čepki na slušalkah, ne?
+
+00:07:12.546 --> 00:07:13.046
+<v Mark Bizilj>Ja.
+
+00:07:12.784 --> 00:07:17.803
+<v Mark Bizilj>Jaz, če imam in-ear slušalke, jih menjam tako vsake tri mesece.
+
+00:07:17.803 --> 00:07:26.724
+<v Mark Bizilj>Ker te čepki, sama njihova struktura se s časom ratejo taki veliko bolj prožni, ratejo veliko bolj taki gumasti.
+
+00:07:26.724 --> 00:07:32.300
+<v Mark Bizilj>Na začetku so tako lepo držijo svojo obliko, pa so bolj taki trdi, no.
+
+00:07:31.780 --> 00:07:34.351
+<v Nejc Žorga Dulmin>Ampak Apple-ove moram jaz pohvaliti.
+
+00:07:34.351 --> 00:07:35.780
+<v Nejc Žorga Dulmin>Ti pravim, tri leta.
+
+00:07:36.200 --> 00:07:42.620
+<v Mark Bizilj>Vem, sam ne vem pač, koliko so iste tri leta, ti samo misliš, da so iste tri leta.
+
+00:07:43.360 --> 00:07:46.580
+<v Nejc Žorga Dulmin>Mislim, po barvi niso iste, ampak po feelingu pa ja.
+
+00:07:46.920 --> 00:07:48.382
+<v Mark Bizilj>Ne vem, če so, no.
+
+00:07:48.382 --> 00:07:53.500
+<v Mark Bizilj>Mogoče ti so tudi nove tako bolj pašel, ki so veliko bolj take.
+
+00:07:53.700 --> 00:07:55.324
+<v Nejc Žorga Dulmin>Ja, sam velikost je tudi.
+
+00:07:55.324 --> 00:07:57.727
+<v Nejc Žorga Dulmin>Jaz sem tle, z velikostjo sem zasral.
+
+00:07:57.727 --> 00:08:04.156
+<v Nejc Žorga Dulmin>Jaz vem, da če se mu ne fajn porinu, a veš, so se že nekako tako zmečkale, da je meni zadušil zvok.
+
+00:08:04.156 --> 00:08:05.520
+<v Nejc Žorga Dulmin>To je bilo že narobe.
+
+00:08:05.220 --> 00:08:09.121
+<v Mark Bizilj>Jaz sem na in-earih, na Apple-ovih sem imel tudi ta male, se mi zdi.
+
+00:08:09.121 --> 00:08:11.760
+<v Mark Bizilj>Če se prav spomniš, dobiš dva para zraven, ne?
+
+00:08:11.980 --> 00:08:15.470
+<v Nejc Žorga Dulmin>Ne, ne, dobiš tri pare treh velikosti.
+
+00:08:15.470 --> 00:08:16.205
+<v Nejc Žorga Dulmin>Aha, ja.
+
+00:08:16.205 --> 00:08:18.960
+<v Nejc Žorga Dulmin>Torej, en par vsake velikosti.
+
+00:08:19.700 --> 00:08:28.457
+<v Mark Bizilj>No ja, tisto, kar jaz došlo, kar pač ful priporočam, je, da jih menjati več, da jih menjaš preden se uničijo.
+
+00:08:28.457 --> 00:08:33.840
+<v Mark Bizilj>Jaz sem ene druge slušalke, ki si lahko lepo te čepke lepo naročil.
+
+00:08:35.340 --> 00:08:38.600
+<v Nejc Žorga Dulmin>Dobro, sej, vsej odepl, imaš pa kitajce.
+
+00:08:38.880 --> 00:08:40.100
+<v Mark Bizilj>Ja, no sej, okej.
+
+00:08:40.100 --> 00:08:46.560
+<v Mark Bizilj>V nemoj so bile take brutalne, ki zgledajo približno, kot da bi delo božično sprej k coši.
+
+00:08:46.200 --> 00:08:48.760
+<v Nejc Žorga Dulmin>Ja, se se spomnim tiste se vlepude.
+
+00:08:49.180 --> 00:08:50.483
+<v Mark Bizilj>Ja, pač tiste, ja.
+
+00:08:50.483 --> 00:08:54.969
+<v Mark Bizilj>Pač ko se vozeš po avtobusih več ur na dan, to ful prav pride.
+
+00:08:54.969 --> 00:09:01.410
+<v Mark Bizilj>No eno, vglavnem, ampak po mojih izkušnjah jih je ful dobro menjati vsake par meseca, no.
+
+00:09:01.410 --> 00:09:15.160
+<v Mark Bizilj>Tako da, če ima kdo in-ear slušalke, ki jih ful uporablja, pa ima kakšen rezerven par, za hec sprobi ta rezerven par, pa pogleda, če je kakšna razlika, pa če je mogoče ful boljšno odstojivo.
+
+00:09:16.700 --> 00:09:21.488
+<v Nejc Žorga Dulmin>Ja, tako kot sem jaz, tako ful pozno probal kakšne druge.
+
+00:09:21.488 --> 00:09:28.040
+<v Nejc Žorga Dulmin>Pa še en gorenjski namig za one, ki bi tele Comply, te pence posebne naročili.
+
+00:09:27.760 --> 00:09:28.940
+<v Mark Bizilj>Če gleda na ebayu?
+
+00:09:28.940 --> 00:09:29.867
+<v Nejc Žorga Dulmin>Ne, ne, sploh ne.
+
+00:09:29.867 --> 00:09:33.139
+<v Nejc Žorga Dulmin>Jaz sem jih takrat že skor naročil, že skor account naredil.
+
+00:09:33.139 --> 00:09:37.174
+<v Nejc Žorga Dulmin>Mislim, toliko, da sem podatke vpisal, ampak potem nisem zaključil nakupa.
+
+00:09:37.174 --> 00:09:39.900
+<v Nejc Žorga Dulmin>Sem se odločil, da bom malo kasneje potem naročil.
+
+00:09:39.880 --> 00:09:41.860
+<v Mark Bizilj>Pot še v namo sem pogledal?
+
+00:09:41.860 --> 00:09:42.360
+<v Mark Bizilj>Ne.
+
+00:09:42.460 --> 00:10:11.840
+<v Nejc Žorga Dulmin>in potem čez dan ali dva dobim mail od Comply-ja ej, ej, ej, ti si pa sredi naročila daj priti nazaj, ti damo 10 posto popusta tako da moraš narediti en korak, kam mail upišeš tako da ja, potem so se vrnili ampak dobri so, ej to pa je prodaja Ok, novice, OmniFocus 2 je zdaj zares z nami, ven iz bete bi lahko rekli.
+
+00:10:16.770 --> 00:10:18.973
+<v Mark Bizilj>Ven iz bete, ja.
+
+00:10:18.973 --> 00:10:20.350
+<v Mark Bizilj>Na prodaj.
+
+00:10:20.350 --> 00:10:21.870
+<v Nejc Žorga Dulmin>Kakš so cene?
+
+00:10:21.870 --> 00:10:24.190
+<v Mark Bizilj>Kakš so cene?
+
+00:10:24.190 --> 00:10:27.861
+<v Nejc Žorga Dulmin>Še cel kup popustov, odvisno kje si kupil, kdaj.
+
+00:10:27.861 --> 00:10:28.361
+<v Nejc Žorga Dulmin>Ja.
+
+00:10:27.861 --> 00:10:30.995
+<v Mark Bizilj>Ja, ja, da ste ga, torej, se mi zdi 35.
+
+00:10:30.995 --> 00:10:48.400
+<v Mark Bizilj>Zdaj je razdeljen na dve verzije, na normalno OmniFocus in OmniFocus Pro, pa na App Store ima izjemno čudaško, kjer je lehker vidim, ki je, se mi zdi, da to ni dokončano, upam, dajte se pri App Store hitro.
+
+00:10:49.200 --> 00:10:54.422
+<v Nejc Žorga Dulmin>Odpira, to ima trajal, mislim zaradi interneta, ampak jo.
+
+00:10:54.422 --> 00:11:00.285
+<v Nejc Žorga Dulmin>Odpira, odpira, odpira, odpira, odpira in loada in intermission.
+
+00:11:00.285 --> 00:11:01.292
+<v Nejc Žorga Dulmin>A pokrozno?
+
+00:11:01.292 --> 00:11:03.949
+<v Nejc Žorga Dulmin>Intermission, aha, OmniFocus.
+
+00:11:03.949 --> 00:11:07.980
+<v Nejc Žorga Dulmin>Ja, sej, kva, mali, no, bila mali moder, ne?
+
+00:11:07.720 --> 00:11:08.874
+<v Mark Bizilj>Malo je plav, ne?
+
+00:11:08.874 --> 00:11:12.880
+<v Mark Bizilj>Zgleda pa tako, kot da neka slika v ozadju, se ni naložila.
+
+00:11:12.880 --> 00:11:15.920
+<v Nejc Žorga Dulmin>Ampak je, sej, ja, sej slika ima nekaj konce zadi desno.
+
+00:11:16.200 --> 00:11:18.301
+<v Mark Bizilj>Ja, no, se mi skoraj ni videti.
+
+00:11:18.301 --> 00:11:24.740
+<v Mark Bizilj>Ok, ne vem točno, kaj se razmišlja, no, pa čeprav novac ima spoh Omni Group, zelo dober dizajn.
+
+00:11:24.740 --> 00:11:31.380
+<v Nejc Žorga Dulmin>Ja, čeprav mogoče jih je pa Apple izpostavila, ne, pa so dalo oni samo v ozadje, ne vem.
+
+00:11:32.000 --> 00:11:37.825
+<v Mark Bizilj>Ja, v bistvu pa predstavljam, res ne vem, kako točno to deluje.
+
+00:11:37.825 --> 00:11:44.574
+<v Mark Bizilj>Ok, zdaj pa še drug problem, da tukaj seveda nimam cene, tako da moram...
+
+00:11:44.574 --> 00:11:49.937
+<v Mark Bizilj>36 evrov za osnovno verzijo in potem lahko še za 36 evrov.
+
+00:11:49.937 --> 00:12:06.671
+<v Mark Bizilj>Z in-app purchasom kupiš pro verzijo in razlika med osnovno verzijo in pro verzijo je to, da pro verzijo podpira skriptiranje preko Apple skripta, delanje svojih lastnih perspektiv.
+
+00:12:06.671 --> 00:12:09.815
+<v Mark Bizilj>Perspektiva je tako nekako, ker...
+
+00:12:09.815 --> 00:12:25.810
+<v Mark Bizilj>Prilagodiš si lahko čisto kako aplikacija zgleda, uporabniški vmesnik lahko čisto prilagodiš kontekstu, v katerem si trenutno, recimo trenutno jaz sploh ne rabim teh štirih.
+
+00:12:25.810 --> 00:12:29.693
+<v Mark Bizilj>Delo v aplikaciji, tako da ne grejo stran.
+
+00:12:29.693 --> 00:12:39.031
+<v Mark Bizilj>In ti imaš že ene, naprej ene perspektive, če si pa hočeš svoje delati, pač je pa to s tem doplačilo.
+
+00:12:39.031 --> 00:12:50.310
+<v Mark Bizilj>Mislim, vse te stvari so take, ne lih, mislim, pač se mi zdi, da so dokaj v redu razdelili na normalno, pa na pro verzijo.
+
+00:12:50.310 --> 00:12:55.488
+<v Mark Bizilj>Tako da v osnovi pač za večino ljudi je rato bolj pocen.
+
+00:12:55.488 --> 00:12:58.447
+<v Mark Bizilj>Zdaj, če že imaš OmniFocus, ena.
+
+00:12:58.447 --> 00:13:07.230
+<v Mark Bizilj>Potem, če si ga kupi preko njihove lastne trgovine, imaš za 12 dolarjev upgrade na OmniFocus 2.
+
+00:13:07.230 --> 00:13:09.760
+<v Nejc Žorga Dulmin>Za 20 dolarjev, ja.
+
+00:13:09.700 --> 00:13:11.743
+<v Mark Bizilj>Al 20, ja.
+
+00:13:11.743 --> 00:13:12.765
+<v Mark Bizilj>ceno.
+
+00:13:12.765 --> 00:13:45.460
+<v Mark Bizilj>Zdaj so pa tudi to prepovedali, tako da zdaj najboljša varianta, ki so prišli, da pač kupiš polno verzijo OmniFocusa na App Store-u in imaš zastonj pro upgrade.
+
+00:13:48.570 --> 00:13:49.725
+<v Nejc Žorga Dulmin>Ja, ja, vidim, ja.
+
+00:13:49.725 --> 00:13:54.410
+<v Nejc Žorga Dulmin>Torej v bistvu pač greš kupit, tako kot bi ga kupil nekdo, ki ga še nima.
+
+00:13:54.610 --> 00:13:59.370
+<v Mark Bizilj>Ja, plačeš 35 evrov in potem imaš zastonj upgrade pro, ja.
+
+00:13:59.200 --> 00:14:04.800
+<v Nejc Žorga Dulmin>Ja, saj, žal je, je to res oprnovane, da mora narediti, kako je treba.
+
+00:14:04.800 --> 00:14:12.800
+<v Nejc Žorga Dulmin>Pa to se prav spomnim, to je bilo kaj še let nazaj, ne, ko so nekak skensl, da lahko to uporabljajo.
+
+00:14:13.200 --> 00:14:39.980
+<v Mark Bizilj>Ja, si sem zelo, lih Omni Group, se mi zdi, da so oni več ali menj začeli to na veliko uporabljati, eno drugo se mi zdi njihov aplikacijo in potem je zaradi tega Apple začel to benati, ki so imeli nek cel sistem za potrjevanje računov, pa tako naprej so želi, v glavnem, to, no, in je lep nov, shiny OmniFocus, modern.
+
+00:14:41.200 --> 00:14:50.300
+<v Nejc Žorga Dulmin>E pa v bistvu se je pocenilo, če ga še nisi nikoli imel, je zdaj za 35, jaz se spomnim tako, da sem dal 60.
+
+00:14:51.400 --> 00:14:52.751
+<v Mark Bizilj>Ja, definitivno.
+
+00:14:52.751 --> 00:15:03.220
+<v Mark Bizilj>Mislim, spet nimaš vseh funkcionalnosti, ampak jih imaš, mislim, skriptiranje pa te stvari ni lih nekaj, kar večino li rabi.
+
+00:15:03.700 --> 00:15:08.040
+<v Alan Rener>Ja, sej vidiš potem po rabi, če ti rabi tisto.
+
+00:15:08.200 --> 00:15:12.540
+<v Nejc Žorga Dulmin>Hle, če rabiš tisto, potem tisto vreden narja, ne?
+
+00:15:12.540 --> 00:15:13.040
+<v Nejc Žorga Dulmin>Ja.
+
+00:15:13.980 --> 00:15:22.266
+<v Mark Bizilj>Mislim, vse so, recimo, ena lepa skripta, ko jaz poznam, ki se mi je uporabljalo že dost, je, da imaš globalno bližnico.
+
+00:15:22.266 --> 00:15:28.205
+<v Mark Bizilj>Torej, a veš, če imaš odprt OmniFocus, imaš eno bližnico, da dodaš nov task noter, ne?
+
+00:15:28.205 --> 00:15:28.826
+<v Mark Bizilj>Mhm, mhm.
+
+00:15:28.826 --> 00:15:37.526
+<v Mark Bizilj>In s tistim imaš potem nekaj, ki dela skozi v ozadju in ki narediš eno bližnico na namizju, odpre OmniFocus in odpre new task.
+
+00:15:37.526 --> 00:15:42.360
+<v Mark Bizilj>Pač to je taka super simple zadeva, ki je pač zdaj nimaš skriptiranja.
+
+00:15:42.360 --> 00:15:43.623
+<v Nejc Žorga Dulmin>A res, sem pa...
+
+00:15:43.623 --> 00:15:45.990
+<v Nejc Žorga Dulmin>Ampak to je v enki bilo, a ne?
+
+00:15:45.970 --> 00:15:47.550
+<v Mark Bizilj>Pač to je bila dodatna skripta, a ne?
+
+00:15:47.670 --> 00:15:49.590
+<v Nejc Žorga Dulmin>A ni bilo to del enke?
+
+00:15:50.280 --> 00:15:51.084
+<v Mark Bizilj>Ne, ne.
+
+00:15:51.084 --> 00:15:54.644
+<v Mark Bizilj>Hec je da, če je app zaprt, ne?
+
+00:15:54.644 --> 00:15:57.860
+<v Mark Bizilj>Če je app zaprt, pa veš, ne?
+
+00:15:58.140 --> 00:16:01.120
+<v Nejc Žorga Dulmin>Ampak to pomeni, da ta pro-upgrade kaj?
+
+00:16:01.120 --> 00:16:07.840
+<v Mark Bizilj>To pro-upgrade samo omogoča, da uporablja skriptov, ki naredi to zadevo.
+
+00:16:08.640 --> 00:16:12.160
+<v Nejc Žorga Dulmin>Ampak skriptov može pa ti potem ločeno skip odavljati, tako?
+
+00:16:12.700 --> 00:16:13.990
+<v Mark Bizilj>Ja, ja, ja.
+
+00:16:13.990 --> 00:16:22.198
+<v Mark Bizilj>Jaz sem pravil primer ene zelo uporabne skripte, ki so me uporabljali.
+
+00:16:22.198 --> 00:16:37.912
+<v Mark Bizilj>Listo kot ena tako ful simple skripta, da le vejo, kaj bi bilo uporabno skripte tudi za nekoga, ki ne misli delati nekih novih stvari.
+
+00:16:37.912 --> 00:16:38.733
+<v Mark Bizilj>To, no.
+
+00:16:38.733 --> 00:16:40.140
+<v Mark Bizilj>Drugač pa...
+
+00:16:39.700 --> 00:16:40.387
+<v Nejc Žorga Dulmin>Bušten.
+
+00:16:40.387 --> 00:16:42.153
+<v Nejc Žorga Dulmin>Ja, seč, če gremo.
+
+00:16:42.153 --> 00:16:46.666
+<v Nejc Žorga Dulmin>Meni je zelo všeč, da je dost podoben temu le.
+
+00:16:46.666 --> 00:16:51.375
+<v Nejc Žorga Dulmin>iPad app, ne, ki je tudi še vedno na niše iOS 7.
+
+00:16:51.375 --> 00:16:52.160
+<v Nejc Žorga Dulmin>Ampak...
+
+00:16:52.480 --> 00:16:54.360
+<v Mark Bizilj>Zdaj, moj iPhone app je bolj ani.
+
+00:16:54.900 --> 00:16:56.608
+<v Nejc Žorga Dulmin>Ampak tako, ne, vtj...
+
+00:16:56.608 --> 00:17:01.420
+<v Nejc Žorga Dulmin>Mogoče je mogoče dizajnersko, ampak čista layout, ne, je pa...
+
+00:17:01.100 --> 00:17:03.239
+<v Mark Bizilj>Ja, ja, ja, tako pol-pol je, ja.
+
+00:17:03.239 --> 00:17:03.739
+<v Mark Bizilj>Ja.
+
+00:17:03.600 --> 00:17:11.300
+<v Nejc Žorga Dulmin>vse za to, ne, pa mislim pa tako, precej klinva, ne, stvari so malo večje, ni tako natrpen, ker enka je krt, se lahko ustrašaš, če videš prvič.
+
+00:17:11.900 --> 00:17:12.400
+<v Mark Bizilj>Hm.
+
+00:17:12.101 --> 00:17:23.219
+<v Mark Bizilj>Sej, ena stvar, lih tko, če gre o malo čez zgodovino, ne, ena stvar, ki sem bil dokaj šokiran, zato ker OmniFocus je zame tako aplikacija, ki od zmeram obstajala, ne.
+
+00:17:23.219 --> 00:17:23.719
+<v Mark Bizilj>Hm.
+
+00:17:23.420 --> 00:17:27.840
+<v Mark Bizilj>In potem sem ugotovil, da je OmniFocus dejansko mlajši kot iPhone.
+
+00:17:28.660 --> 00:17:29.620
+<v Nejc Žorga Dulmin>Res.
+
+00:17:29.700 --> 00:17:31.740
+<v Mark Bizilj>Ker je z leta 2008, ne?
+
+00:17:31.740 --> 00:17:39.580
+<v Nejc Žorga Dulmin>Ah, do, jaz bi, ja, mislim, tako imaš v spominu, Merlin o OmniFocusu govori že deset let, a ne?
+
+00:17:39.700 --> 00:17:53.307
+<v Mark Bizilj>Ja, mislim, od zmeram, pač se ni nekega časa določenega, pač od takrat k se spomnim, pač mislim, si to zna biti, ki reče pač do Mac skupnosti, recimo temu prišlo leto zato, če to sem, ne?
+
+00:17:53.307 --> 00:17:54.980
+<v Mark Bizilj>Jaz tudi tako, kak, ja.
+
+00:17:54.980 --> 00:17:56.436
+<v Mark Bizilj>Je že od zmeram, ne?
+
+00:17:56.436 --> 00:18:05.968
+<v Mark Bizilj>Gledam, to in OmniFocus je v tem času ni praktično nič spremenil, malo se je polepšil, malo je bil flat rate, malo je bil itd., ne?
+
+00:18:05.968 --> 00:18:07.423
+<v Mark Bizilj>Sink so dodali svoj.
+
+00:18:07.423 --> 00:18:12.444
+<v Mark Bizilj>Ja, mislim, zdaj vizualno, ja, SYNC so dodali, kar je bilo super, ne.
+
+00:18:12.444 --> 00:18:16.082
+<v Mark Bizilj>To in zdaj ta stvar je pa, ono, dokaj iz nule, ne.
+
+00:18:16.082 --> 00:18:20.812
+<v Mark Bizilj>In tiskare, pač oznanili so ga tako že lansko, tače, lansko leto?
+
+00:18:20.812 --> 00:18:21.539
+<v Mark Bizilj>Nekaj, ja.
+
+00:18:21.539 --> 00:18:23.140
+<v Mark Bizilj>Ali pa mogoče še prej.
+
+00:18:23.140 --> 00:18:24.830
+<v Nejc Žorga Dulmin>Smo kar zgodi govorili o tem, ja.
+
+00:18:24.700 --> 00:18:43.675
+<v Mark Bizilj>Ja, zato ker so naredili eno verzijo, ki je bila tako samo kot, bolj je bila podobna prvi versiji, sam pač tako, lepše ikonce, več placa, ampak ne vem, pač notri so nekako stlačili v on ta mali sidebar ta forecast pa te zadeve, ne.
+
+00:18:43.675 --> 00:18:53.778
+<v Mark Bizilj>In taj je bilo par mesecev in potem so pač ustavili javno, vizem, vizem privatno beto in so šli znova še enkrat začeli, ne.
+
+00:18:53.778 --> 00:19:01.581
+<v Mark Bizilj>In pol meseca so še tudi obnovili še iPhone versijo, tako da pač za to je trajal tok cajta, ne.
+
+00:19:01.581 --> 00:19:12.752
+<v Mark Bizilj>In zdaj pred kratkim so dali ven ta drugo beto, ki je pač ta varianta, kot se zdi, da prava ven prišla, ne, ki ima pa dost spremenjen...
+
+00:19:12.752 --> 00:19:19.077
+<v Mark Bizilj>uporabniški vmesnik, ne, nima več one stranske vrstice, kakor je bilo včasih.
+
+00:19:19.077 --> 00:19:23.020
+<v Mark Bizilj>Zdaj, zdaj je bolj ta modern pristop, kakor, ja.
+
+00:19:22.740 --> 00:19:25.360
+<v Nejc Žorga Dulmin>Prej je bil inspektor, ne, inspektor je bil prej, kaj je bil floating window, ne, zdaj imaš pa...
+
+00:19:25.360 --> 00:19:27.093
+<v Mark Bizilj>Dor pa inspektor tudi, ja.
+
+00:19:27.093 --> 00:19:30.960
+<v Mark Bizilj>Torej, ja, ta inspektor je bil, kakor je zdaj v Pages, ne.
+
+00:19:30.680 --> 00:19:32.340
+<v Nejc Žorga Dulmin>Ja, tako je, točno to.
+
+00:19:32.200 --> 00:19:47.993
+<v Mark Bizilj>pa, pa, ono, stranske vrstice so pa bolj tako, kot so bili, recimo, v Sparrowu ali pa v Tweetbotu ali pa kaj tazega, ko imaš, ono, te glavne stvari in potem se ti ena lista odpre in potem še zraven imaš pa dejanske taske.
+
+00:19:47.993 --> 00:20:05.502
+<v Mark Bizilj>Tako da imaš po kategorijah skor te najbolj grobe možnosti, potem imaš bolj fine možnosti in potem imaš taske in zdaj imaš na tej drugi strani Na levi strani, če smo narejeni, imaš zdaj na ta desni, kar je malo čudno, ko te potem reči, da vidiš.
+
+00:20:05.502 --> 00:20:06.359
+<v Mark Bizilj>Kjera stvar?
+
+00:20:06.359 --> 00:20:08.360
+<v Mark Bizilj>A veš te, gumbi za narejeno.
+
+00:20:08.390 --> 00:20:09.970
+<v Nejc Žorga Dulmin>Aha, ja, ja, ja.
+
+00:20:09.970 --> 00:20:11.890
+<v Alan Rener>Ja, ki so obratna.
+
+00:20:11.610 --> 00:20:12.110
+<v Mark Bizilj>Ja.
+
+00:20:11.855 --> 00:20:13.163
+<v Mark Bizilj>Pa še ena stvar.
+
+00:20:13.163 --> 00:20:20.110
+<v Mark Bizilj>OmniFocus je imel nek čuden sistem bližnjic, ki se ga jaz nikoli nisem mogel naučiti.
+
+00:20:19.810 --> 00:20:21.970
+<v Nejc Žorga Dulmin>A za vnašanje pa klikanje pa to?
+
+00:20:21.700 --> 00:20:28.409
+<v Mark Bizilj>Ja, vse si lahko naredil s tipkovenco, ampak Escape je bil za novo task.
+
+00:20:28.409 --> 00:20:36.889
+<v Mark Bizilj>Pač, ko si pritisnul Enter, da si dokončil ta task, je že kar novo, tako malo bi bil čuden.
+
+00:20:36.889 --> 00:20:43.225
+<v Mark Bizilj>In jaz se dovoljkrat ne zatipkam, ko se nikoli nisem mogel navaditi.
+
+00:20:43.225 --> 00:21:01.210
+<v Mark Bizilj>In zdaj so dal dve nastavitve Classic Keyboard pa Modern Keyboard in Modern Keyboard je bolj tako kot bi tipično predstavljal iz vseh drugih aplikacij, ki si jih nekoli uporabljal, kar je fajn.
+
+00:21:01.030 --> 00:21:04.790
+<v Nejc Žorga Dulmin>Classic je pa za tiste stare, ki so se naučili.
+
+00:21:04.700 --> 00:21:18.034
+<v Mark Bizilj>Ja, mislim, si, jaz čisto rekam, da če si se ono naučil in imaš tisto v rokah in sam, pač, jaz iz drugih aplikacij, ki jih ful uporabljam na tem koncu, čisto razumem, da če bi se to kdajkoli spremenil, bi znoru, ne.
+
+00:21:18.034 --> 00:21:19.460
+<v Mark Bizilj>Tako da, ja, no, ampak.
+
+00:21:19.080 --> 00:21:25.310
+<v Nejc Žorga Dulmin>To si me zdaj spomnil v Pixelmatorju, a ne v neksto Photoshopu, te bi to vedel.
+
+00:21:25.310 --> 00:21:30.200
+<v Nejc Žorga Dulmin>Ampak tam, Ctrl-T, ni transform, ampak je type, ti odpre font.
+
+00:21:30.400 --> 00:21:32.940
+<v Mark Bizilj>v Photoshopu tudi.
+
+00:21:32.700 --> 00:21:35.600
+<v Nejc Žorga Dulmin>Ne, ne, ne, ne.
+
+00:21:35.220 --> 00:21:36.585
+<v Mark Bizilj>T je transform.
+
+00:21:36.585 --> 00:21:38.040
+<v Mark Bizilj>To je transform.
+
+00:21:38.040 --> 00:21:39.860
+<v Mark Bizilj>Odvisno kaj narediš.
+
+00:21:39.600 --> 00:21:48.880
+<v Nejc Žorga Dulmin>Če si na enem layerju, je Ctrl T oziroma command T, ti da transform layer, pa skrčeš, zmanjšaš, stisneš, kakorkoli.
+
+00:21:48.880 --> 00:21:51.480
+<v Mark Bizilj>A kako če ti da samo T?
+
+00:21:53.200 --> 00:21:54.675
+<v Nejc Žorga Dulmin>Ne, kontrol to je.
+
+00:21:54.675 --> 00:21:57.544
+<v Nejc Žorga Dulmin>A ja, da ti da samo T type, misliš.
+
+00:21:57.544 --> 00:22:04.020
+<v Nejc Žorga Dulmin>Eno, ker v Pixelmatorju imaš pa command T type, command F je pa transforma, ne.
+
+00:22:04.020 --> 00:22:04.520
+<v Nejc Žorga Dulmin>Ja.
+
+00:22:04.266 --> 00:22:12.627
+<v Nejc Žorga Dulmin>Ampak zdaj sem samo v Pixelmatorju, pa glih nadgradnja ne je bila, ker ima par pač stvari izboljšenih.
+
+00:22:12.627 --> 00:22:14.020
+<v Nejc Žorga Dulmin>In ej, jaz sem...
+
+00:22:13.720 --> 00:22:15.698
+<v Mark Bizilj>Ja, T je type tool v Photoshopu.
+
+00:22:15.698 --> 00:22:18.417
+<v Mark Bizilj>Če samo T pritisneš, brez Commanda imaš črk.
+
+00:22:18.417 --> 00:22:19.035
+<v Mark Bizilj>Ok, sorry.
+
+00:22:19.035 --> 00:22:19.535
+<v Mark Bizilj>Ja.
+
+00:22:19.200 --> 00:22:22.462
+<v Nejc Žorga Dulmin>Ne, pač se je samo malo se odmaknila od glavne teme.
+
+00:22:22.462 --> 00:22:24.720
+<v Nejc Žorga Dulmin>Ej, Pixelmator, zakon, zakon, zakon.
+
+00:22:24.720 --> 00:22:27.140
+<v Mark Bizilj>Ja, kam je zdaj update?
+
+00:22:27.200 --> 00:22:28.402
+<v Nejc Žorga Dulmin>A, tri stvari.
+
+00:22:28.402 --> 00:22:37.585
+<v Nejc Žorga Dulmin>Ena dodal so čist, eno malinko, sko bi rekel, kako tega že ni bilo prej noter, to, da lahko zakleneš layer.
+
+00:22:37.585 --> 00:22:45.138
+<v Nejc Žorga Dulmin>Recimo, če imaš ful layerjev, nočiš na nekatere ponesreč klikniti, pa jih izbrati, a ne.
+
+00:22:45.138 --> 00:22:47.112
+<v Nejc Žorga Dulmin>No, to je zdaj možnost.
+
+00:22:47.112 --> 00:22:47.612
+<v Nejc Žorga Dulmin>Wow.
+
+00:22:47.455 --> 00:22:47.955
+<v Nejc Žorga Dulmin>Ja.
+
+00:22:47.712 --> 00:22:59.127
+<v Nejc Žorga Dulmin>Potem dodal so oziroma Fuli zboljšal je nek, ko bi rekel, nek pameten brisalec, a veš, tako da ti kar sam tisto ozadje potem zapolni.
+
+00:22:59.127 --> 00:23:08.053
+<v Nejc Žorga Dulmin>Če ti zbriseš enega človeka iz slike, a ne, pa je na plaži, bo kar tisto plažo sam zrisal potem, pa tak.
+
+00:23:08.053 --> 00:23:14.061
+<v Nejc Žorga Dulmin>Teste fore, pa še nekaj za nek liquify tool je bil dodan, meni se zdi.
+
+00:23:14.061 --> 00:23:15.520
+<v Nejc Žorga Dulmin>Te tri stvari so.
+
+00:23:15.200 --> 00:23:15.700
+<v Mark Bizilj>tudi.
+
+00:23:15.669 --> 00:23:20.640
+<v Mark Bizilj>O, Liquify tool, to je, modna industrija živijo tega.
+
+00:23:22.060 --> 00:23:23.200
+<v Nejc Žorga Dulmin>Well put.
+
+00:23:22.940 --> 00:23:30.640
+<v Mark Bizilj>Pač Liquify je tisto, ki pač lahko pomikaš dele, recimo telesa, malo sem pa tja zvijal, da bolj simetrično zgledajo.
+
+00:23:30.640 --> 00:23:34.160
+<v Nejc Žorga Dulmin>Ja, kar porineš nekako, bi bile plastične skoraj, ne?
+
+00:23:34.460 --> 00:23:41.839
+<v Mark Bizilj>Ja, pač kot da bi, ja, kot da bi bile tekoče, no, se je tako še najbolj, pač kot da bi neko.
+
+00:23:41.839 --> 00:23:42.339
+<v Mark Bizilj>Ja.
+
+00:23:43.700 --> 00:23:53.000
+<v Nejc Žorga Dulmin>Ja, mislim, ker rečeš tako, če tako si ful predstavljena, kako ena slika kar steče, zato plastelina Trener ste imali boljš mogoče.
+
+00:23:53.700 --> 00:24:17.029
+<v Mark Bizilj>Al pa kukor da bi, to bo zdaj super primerjal, kukor da bi vzel, naredil kvadrat ploščo iz raztegnjene gume, ki bi jo tako napel na površino in potem bi prijel en del in ga bi pomaknul malo levo, pa malo desno, ampak potem, ko ga bi spustil, bi ga nekako magično tam.
+
+00:24:17.029 --> 00:24:21.922
+<v Mark Bizilj>Ne vem, zakaj sem to zašel razlagati, ker nič ne pomaga.
+
+00:24:21.922 --> 00:24:24.106
+<v Mark Bizilj>Ja, zdaj so vsi razumeli.
+
+00:24:24.106 --> 00:24:26.640
+<v Mark Bizilj>To so delike, ki jih zbrišeš.
+
+00:24:26.640 --> 00:24:28.118
+<v Nejc Žorga Dulmin>Ne, ne, taj not.
+
+00:24:28.118 --> 00:24:29.596
+<v Nejc Žorga Dulmin>Ok, OmniFocus 2.
+
+00:24:29.596 --> 00:24:39.940
+<v Nejc Žorga Dulmin>Zdaj pa, potem, ko odkrijemo, da je Deezer v Sloveniji, menda že kar nekaj časa, pride zdaj še Rdio v Slovenijo.
+
+00:24:40.800 --> 00:24:42.860
+<v Mark Bizilj>Ja, pa v Tunizijo.
+
+00:24:44.700 --> 00:24:48.260
+<v Nejc Žorga Dulmin>A je kdo kaj, ste kaj probavlja?
+
+00:24:48.120 --> 00:24:50.682
+<v Alan Rener>Ne, ne, jaz tudi ne.
+
+00:24:50.682 --> 00:24:56.320
+<v Alan Rener>Meni nekako ti stream radi ne grejo tako da.
+
+00:24:56.760 --> 00:25:01.350
+<v Nejc Žorga Dulmin>Ja, mislim, meni bo mogoče šli, kaj bom imel net, tako, kaj treba.
+
+00:25:01.350 --> 00:25:12.616
+<v Nejc Žorga Dulmin>Ampak, kaj jaz sploh mislim, a veš, mene je zdaj čisto tako zanima, a veš, a zdaj, če grem jaz na Deezer, a grem na Rdio, kva naj zberem, mislim, da so cene iste.
+
+00:25:12.616 --> 00:25:14.493
+<v Nejc Žorga Dulmin>Amo je v isti nabor glasbe.
+
+00:25:14.493 --> 00:25:14.993
+<v Nejc Žorga Dulmin>Deezer?
+
+00:25:14.700 --> 00:25:25.404
+<v Mark Bizilj>Deezer je dodal, zdaj gre ful se to eskalira, ne vem, a vsi nekje vejo, da bo Apple nekaj oznanil ali kaj, ne, zato ker vse, vse se, ful se nekaj dogaja v tem prostoru.
+
+00:25:25.404 --> 00:25:38.720
+<v Mark Bizilj>Torej Deezer je zdaj dodal, da imaš zastonj Lost, ki imaš muziko tudi na mobilne aplikacije, ki si prij mogo dokupati, tako da zdaj sploh ne vem, mislim pač zdaj so praviši verze, sam še to se znebiš v reklam.
+
+00:25:39.040 --> 00:25:41.260
+<v Nejc Žorga Dulmin>Reklame pa offline verjetno, veš.
+
+00:25:41.200 --> 00:25:43.451
+<v Mark Bizilj>Ja, se mi zdi, da je tako.
+
+00:25:43.451 --> 00:25:48.818
+<v Mark Bizilj>Rdio je definitivno veliko lepši app kot Deezer, samo iz tega.
+
+00:25:48.818 --> 00:25:57.907
+<v Mark Bizilj>Ma isto vse streamanje, zdaj Rdio je tudi dodal možnost, da imaš radijske postaje, tako kot iTunes radio.
+
+00:25:57.907 --> 00:26:17.384
+<v Mark Bizilj>App je lep, to je meni zelo pomembno, pa pač lep, mislim, pač dobra, pač kompetenten taj, mislim, vsi imajo več ali menj iste funkcionalnosti, ne, tako da ja, ne vem, pač isto imaš možda zastonj pa plačljivo, odvisno od tega.
+
+00:26:17.384 --> 00:26:30.889
+<v Mark Bizilj>Am, pač do zdaj, če si ga hoti uporabljati, si se mogo vsake deset dni logirati v Ameriki, tako da za tiste like že ima Rdio, bo to zdaj verjetno zelo fajn.
+
+00:26:30.889 --> 00:26:38.160
+<v Mark Bizilj>Am, in, ne vem, pač še en streaming provider v Sloveniji, ker je zmeram dobra stvar.
+
+00:26:37.880 --> 00:26:41.500
+<v Nejc Žorga Dulmin>Sej vši, do naslednji del bomo še o Spotify govorili.
+
+00:26:41.500 --> 00:26:43.560
+<v Alan Rener>Ja, sej, ja, točno to.
+
+00:26:43.560 --> 00:26:44.060
+<v Mark Bizilj>Ja, znam.
+
+00:26:45.200 --> 00:26:51.432
+<v Alan Rener>Zdaj imamo dva v Sloveniji, jaz pa še zmeraj teoretično uporabljam Spotify.
+
+00:26:51.432 --> 00:26:53.260
+<v Alan Rener>Ne vem zakaj, ampak...
+
+00:27:18.200 --> 00:27:22.460
+<v Mark Bizilj>Ja, si imaš pač vacation mode, več ne vem, se ti mu reče.
+
+00:27:22.460 --> 00:27:38.120
+<v Nejc Žorga Dulmin>Ja, ampak veš kaj, takrat je bila taka storitev, najdel sem en Francoz, ker v Franciji je bilo to tudi, je ponujal, da si mu dal tri evre in potem je on sam logiral in izpisal ven, ker tam v Franciji je bil tudi dovoljene in potem je spet delal.
+
+00:27:38.120 --> 00:27:41.460
+<v Alan Rener>Si to ni potrebno, to je brezmed.
+
+00:27:42.120 --> 00:27:44.667
+<v Mark Bizilj>Pač ne bi bil ročen VPN, ne?
+
+00:27:44.667 --> 00:27:45.167
+<v Mark Bizilj>Ja.
+
+00:27:45.200 --> 00:27:45.700
+<v Nejc Žorga Dulmin>Tak.
+
+00:27:45.565 --> 00:27:51.853
+<v Nejc Žorga Dulmin>Ja, pa ne, až ko lahko si se naročil, meni bi treba neč delati, a ne?
+
+00:27:51.853 --> 00:27:54.040
+<v Nejc Žorga Dulmin>Ja, no, kako ga imaš ti?
+
+00:27:54.700 --> 00:28:03.723
+<v Alan Rener>Stvar je preprosta, itak ima tudi desktop app, zdaj na telefonu ga ne uporabljam, bo to samo na desktopu.
+
+00:28:03.723 --> 00:28:11.199
+<v Alan Rener>V službi, če imam tako delo, da lahko poslušam muziko zraven na slušalke in me ne moti.
+
+00:28:11.199 --> 00:28:15.151
+<v Alan Rener>Preprosto, me se zdi, da blokira na dva tedna.
+
+00:28:15.151 --> 00:28:21.940
+<v Alan Rener>Se pravi, na vsaka dva tedna se preko VPN-a logiram in odlogiram in potem dela.
+
+00:28:24.000 --> 00:28:24.800
+<v Nejc Žorga Dulmin>Hrm, hrm, hrm.
+
+00:28:24.860 --> 00:28:27.910
+<v Alan Rener>nadaljne dva tedna.
+
+00:28:27.910 --> 00:28:30.800
+<v Alan Rener>Teoretično seveda.
+
+00:28:30.520 --> 00:28:35.900
+<v Nejc Žorga Dulmin>A teoretično to prek unga Hola Unblocker?
+
+00:28:36.470 --> 00:28:38.490
+<v Alan Rener>Ja, ja, Hola Unblocker.
+
+00:28:38.440 --> 00:28:38.940
+<v Nejc Žorga Dulmin>Ja,
+
+00:28:40.180 --> 00:28:41.824
+<v Alan Rener>tisto je dovolj.
+
+00:28:41.824 --> 00:28:53.328
+<v Alan Rener>So meni pri tej streamingi, vsi so mi v redu, jaz imam še zmeraj tako način poslušanja glasbe, da grem na album.
+
+00:28:53.328 --> 00:29:04.627
+<v Alan Rener>Meni je te radi, ko se mešajo razne postaje, mislim razne skupine in stili, se mi gre kdaj, ampak jaz najraje.
+
+00:29:04.627 --> 00:29:08.736
+<v Alan Rener>Poslušam album, tako kot bi knjigo bral.
+
+00:29:08.736 --> 00:29:18.700
+<v Alan Rener>Vsi Spotify, mislim tudi Deezer in Rdio, lahko izbereš album in samo ga poslušaš, če se ne motim.
+
+00:29:18.710 --> 00:29:20.110
+<v Nejc Žorga Dulmin>Ja, ja, itak.
+
+00:29:21.680 --> 00:29:22.819
+<v Alan Rener>kar je dobro.
+
+00:29:22.819 --> 00:29:32.281
+<v Alan Rener>Samo potem so tukaj še ene take čudaške, geekovske fore, ki jaz vse to, kar poslušam, si beležim na Last.fm.
+
+00:29:32.281 --> 00:29:37.976
+<v Alan Rener>In z tej streamingi imajo zelo, zelo slabe metapodatke v komadih.
+
+00:29:37.976 --> 00:29:47.175
+<v Alan Rener>Imaš, ne vem, ta in ta album, deluxe special edition v oklepaju in potem, ne vem, remixed, še en oklepaj.
+
+00:29:47.175 --> 00:29:50.943
+<v Alan Rener>In potem je naslov komada minus remastered.
+
+00:29:50.943 --> 00:29:51.468
+<v Alan Rener>Zakaj?
+
+00:29:51.468 --> 00:29:57.075
+<v Alan Rener>Se pravi, to je čisto nepomembno za normalne ljudi, bi se rekel.
+
+00:29:57.075 --> 00:30:17.927
+<v Alan Rener>ne morem ono ker potem mi namreč na Last.fm beležijo vse take čudne komade in čudne čudna imena, ki nimajo veze jaz pa imam rad, da je čisto da je lepo torej si doma kdaj uporabljajo, kaj živne Picard neki Ej, MusicBrainz, Picard je zato.
+
+00:30:17.927 --> 00:30:20.468
+<v Alan Rener>To brez tega ne moreš živeti.
+
+00:30:20.468 --> 00:30:23.359
+<v Alan Rener>To moramo narediti enkrat oddajo.
+
+00:30:23.359 --> 00:30:28.265
+<v Alan Rener>Veš, kako sem užival, ko ste imeli Merlin in Dan oddajo.
+
+00:30:28.265 --> 00:30:32.558
+<v Alan Rener>Wow, back to work in se pogovarja o MusicBrainzu.
+
+00:30:32.558 --> 00:30:35.800
+<v Alan Rener>Cari, se verjetno nek ni noben razum.
+
+00:30:37.180 --> 00:30:40.113
+<v Nejc Žorga Dulmin>Ej, kako se imenuje to, kar si rekel Picard?
+
+00:30:40.113 --> 00:30:40.780
+<v Nejc Žorga Dulmin>Kaj je to?
+
+00:30:40.480 --> 00:30:41.600
+<v Mark Bizilj>Oh, ne.
+
+00:30:42.700 --> 00:31:02.952
+<v Alan Rener>Service je musicbrainz.org, se pravi brains napišeš z Z-jem, to je v bistvu metapodatkovna baza in Picard ti omogoča, da pravilno tegaš.
+
+00:31:02.952 --> 00:31:12.780
+<v Alan Rener>Svoje MP3-e ali MP4-je, ne MP4-je, M4A-je, OGG in podobne se deli.
+
+00:31:13.110 --> 00:31:14.010
+<v Mark Bizilj>FLAC.
+
+00:31:14.810 --> 00:31:15.990
+<v Alan Rener>FLAC, ja.
+
+00:31:15.790 --> 00:31:17.026
+<v Nejc Žorga Dulmin>FLAC ne možda plati.
+
+00:31:17.026 --> 00:31:17.830
+<v Nejc Žorga Dulmin>Bela tudi se.
+
+00:31:18.450 --> 00:31:19.665
+<v Mark Bizilj>Se vse en.
+
+00:31:19.665 --> 00:31:20.165
+<v Mark Bizilj>Ja.
+
+00:31:20.200 --> 00:31:22.271
+<v Alan Rener>Pač lahko tist premeniš.
+
+00:31:22.271 --> 00:31:36.340
+<v Alan Rener>Se v bistvu, ker MusicBrainz Picard skenira, te audiofile se poveže z MusicBrainz bazo, poišče, če je ta glasbeni audio prstni odtis, če je isti in potem te najde.
+
+00:31:36.340 --> 00:31:42.727
+<v Alan Rener>A to je ta komad in ti da pravilne oznake, pravilne avtori, pravilna tako.
+
+00:31:42.727 --> 00:31:46.094
+<v Alan Rener>In imaš potem tudi različne aplikacije.
+
+00:31:46.094 --> 00:32:07.240
+<v Alan Rener>ki ti, ne vem, če se še spomnite CD-ja v unih plastičnih okroglih stvari, no ene si lahko dal, ko si dal not v računalnik, pa določeni programi so bili, ki so se tudi povezali, tako kot so znam znali CD-je, so se povezali na to MusicBrainz bazo.
+
+00:32:07.090 --> 00:32:08.650
+<v Mark Bizilj>Recimo iTunes.
+
+00:32:08.690 --> 00:32:12.610
+<v Alan Rener>Ja, ma iTunes se povežejo v tisti neko drugo.
+
+00:32:12.350 --> 00:32:14.190
+<v Nejc Žorga Dulmin>Neki CDDB, meni se zdi.
+
+00:32:14.200 --> 00:32:18.360
+<v Alan Rener>Ja, neko drugo bazo, no in tako ti potem izpiše komade.
+
+00:32:18.360 --> 00:32:20.324
+<v Mark Bizilj>Mislim, evo, lepo značeno.
+
+00:32:20.324 --> 00:32:36.720
+<v Mark Bizilj>Ja, in po mojih izkušnjah, če tega programa ne vodeš tako dokaj ročno, ti zasere celo knjižnico, zakar mislijo, da so stvari narobe in pač pol v en, pač ti svoje ena pesem ima potem oznako, da je čisto nekaj tretjega.
+
+00:32:36.720 --> 00:32:40.400
+<v Nejc Žorga Dulmin>Ja, ne, ne, vsak album po sebi pregledati in potem rečiš.
+
+00:32:40.200 --> 00:32:45.200
+<v Alan Rener>Ja, ja, tako, tako, vsakega po sebi, ja, ni dobro, da tako, no.
+
+00:32:46.040 --> 00:32:47.740
+<v Mark Bizilj>Ja, nam se deželni ni.
+
+00:32:48.380 --> 00:32:49.384
+<v Nejc Žorga Dulmin>Tako je.
+
+00:32:49.384 --> 00:32:49.884
+<v Nejc Žorga Dulmin>Ja.
+
+00:32:50.240 --> 00:32:52.280
+<v Mark Bizilj>Ne en, ko smo počeli odtegat, ampak, ja.
+
+00:32:52.200 --> 00:32:53.181
+<v Nejc Žorga Dulmin>Ja, iz Rdio.
+
+00:32:53.181 --> 00:32:59.472
+<v Nejc Žorga Dulmin>Jaz imam pa sam še eno odkritje, ki bi ga rad delil z Google Apps uporabniki.
+
+00:32:59.472 --> 00:33:05.764
+<v Nejc Žorga Dulmin>Ker zdaj že vemo, ne, kako je dve leti nekak, so Google Apps plačljivi, a ne?
+
+00:33:05.764 --> 00:33:06.990
+<v Nejc Žorga Dulmin>Torej, kako je?
+
+00:33:06.990 --> 00:33:09.114
+<v Nejc Žorga Dulmin>V bistvu ni toliko poceni.
+
+00:33:09.114 --> 00:33:10.912
+<v Nejc Žorga Dulmin>No, mogoče, če si sam.
+
+00:33:10.912 --> 00:33:15.243
+<v Nejc Žorga Dulmin>Mislim, okolo 50 evrov na let je na uporabnika, a ne?
+
+00:33:15.243 --> 00:33:24.885
+<v Nejc Žorga Dulmin>Ampak, če pa že imaš Google Apps, pa lahko brezplačno dodaš še eno domeno, pa ne kot alias, ampak kot domeno dejansko.
+
+00:33:24.885 --> 00:33:35.099
+<v Nejc Žorga Dulmin>In jaz zdaj, kaj sem pač svoj biznis startil in sem rabil za maile druge, sem uspešno dodal domene in mi vse dela, vse laufa.
+
+00:33:35.099 --> 00:33:36.488
+<v Nejc Žorga Dulmin>Ni, ni plačljivo.
+
+00:33:36.488 --> 00:33:36.988
+<v Nejc Žorga Dulmin>Bravo.
+
+00:33:36.978 --> 00:33:45.885
+<v Nejc Žorga Dulmin>Kar me je ful presenetel, jaz mislim, to je to, jaz ne moram zdaj dodajati domen, če je vse ostalo plačljivo.
+
+00:33:45.885 --> 00:33:55.200
+<v Nejc Žorga Dulmin>Očitno gre to na Google Apps account, zdaj koliko je pa omejitev teh domen, ne vem, ampak zdaj imam tri gori in...
+
+00:33:59.020 --> 00:34:00.620
+<v Mark Bizilj>Izkoriščaš Bogi Google.
+
+00:34:00.620 --> 00:34:02.192
+<v Nejc Žorga Dulmin>Ah, Bogi Google.
+
+00:34:02.192 --> 00:34:10.149
+<v Nejc Žorga Dulmin>Zame se školi, jaz bom jo toliko prometal, te je toliko mailov, da bo čisto noro.
+
+00:34:10.149 --> 00:34:11.033
+<v Nejc Žorga Dulmin>No, tako.
+
+00:34:11.033 --> 00:34:12.900
+<v Nejc Žorga Dulmin>Zdaj pa, WWDC 2014.
+
+00:34:14.120 --> 00:34:15.780
+<v Mark Bizilj>Ki ga še ni bilo.
+
+00:34:16.920 --> 00:34:19.160
+<v Nejc Žorga Dulmin>OS X 10.10, a?
+
+00:34:20.600 --> 00:34:22.760
+<v Alan Rener>OS 10.10.
+
+00:34:22.700 --> 00:34:26.260
+<v Nejc Žorga Dulmin>Zadnč je rekel, da za to rečemo X.
+
+00:34:26.260 --> 00:34:29.880
+<v Mark Bizilj>Jaz se strinjam na OS 10.10.
+
+00:34:29.880 --> 00:34:37.196
+<v Nejc Žorga Dulmin>To je samo zato, da se unimo poslušalcu prikupiš.
+
+00:34:37.196 --> 00:34:40.780
+<v Nejc Žorga Dulmin>Se tle ni neč posebnega.
+
+00:34:41.880 --> 00:34:43.780
+<v Mark Bizilj>Kako ni neč posebnega?
+
+00:34:43.480 --> 00:34:44.780
+<v Alan Rener>Kaj ne, seveda je.
+
+00:34:45.780 --> 00:34:50.420
+<v Mark Bizilj>Se mislim, da bo to najbolj drastična sprememba, odkrat obstaja OS X.
+
+00:34:50.200 --> 00:34:53.240
+<v Nejc Žorga Dulmin>Ja, pardon, misliš, ja, ok.
+
+00:34:53.240 --> 00:34:57.857
+<v Nejc Žorga Dulmin>Verjetno pričakujemo iOS 7.1 prenovo, ne?
+
+00:34:57.857 --> 00:34:58.357
+<v Nejc Žorga Dulmin>Ja.
+
+00:34:58.195 --> 00:35:01.460
+<v Nejc Žorga Dulmin>Ja, ja, to je res, to je res.
+
+00:35:01.440 --> 00:35:05.900
+<v Alan Rener>Zaradi mene bi lahko bil to OS iX.
+
+00:35:06.220 --> 00:35:08.080
+<v Nejc Žorga Dulmin>Jaz se sam malo preveč.
+
+00:35:07.940 --> 00:35:09.200
+<v Alan Rener>Ne, narobe sem rekel.
+
+00:35:09.200 --> 00:35:10.644
+<v Nejc Žorga Dulmin>Jaz se malo preveč.
+
+00:35:10.644 --> 00:35:14.520
+<v Nejc Žorga Dulmin>Malo se bojim, da bi bilo lahko preveč bele povsod.
+
+00:35:14.700 --> 00:35:19.515
+<v Mark Bizilj>Ja, mislim, veliko stvari je zna iti narobe in biti groznih.
+
+00:35:19.515 --> 00:35:20.015
+<v Mark Bizilj>Ja.
+
+00:35:19.755 --> 00:35:27.780
+<v Mark Bizilj>Ker pač meni, tisto, kar mene bolj medaj, to je, kako bojo stara in nova okna zgledala v istem času.
+
+00:35:27.500 --> 00:35:32.829
+<v Nejc Žorga Dulmin>Yes, pa to bo, ta prehod bo trajal dolg časa.
+
+00:35:32.829 --> 00:35:33.895
+<v Nejc Žorga Dulmin>Se bojim.
+
+00:35:33.895 --> 00:35:34.395
+<v Nejc Žorga Dulmin>Ja.
+
+00:35:34.250 --> 00:35:38.040
+<v Nejc Žorga Dulmin>Da boš gledal res staro in novo.
+
+00:35:38.700 --> 00:35:53.336
+<v Mark Bizilj>A veš, v iOSu še pač ta nove pa stare aplikacije nikoli ne vidiš v istem cajtu, te zmero imaš eno ali pa te drugo, pa rečeš, a, to je še zmero ta stara tip ikonca, ko smo v to uporabljali.
+
+00:35:53.336 --> 00:36:04.080
+<v Mark Bizilj>Tukaj pa šmejo pa pač, na levi strani zaslona bo vse lepo in belo, na desni strani zaslona bo vse sivo in gradient krivulje, preliva s to.
+
+00:36:08.240 --> 00:36:10.000
+<v Nejc Žorga Dulmin>Ja, prehod, prehod.
+
+00:36:10.420 --> 00:36:12.940
+<v Mark Bizilj>Preliv, se mi zdi preliv pravilna beseda.
+
+00:36:13.560 --> 00:36:15.300
+<v Nejc Žorga Dulmin>Ja, oboje je po moji.
+
+00:36:15.160 --> 00:36:18.056
+<v Mark Bizilj>Barvni preliv, barvni prehod.
+
+00:36:18.056 --> 00:36:18.755
+<v Mark Bizilj>Prehod.
+
+00:36:18.755 --> 00:36:22.750
+<v Mark Bizilj>Iz svetle sive bo malo biti svetlo sivo.
+
+00:36:22.750 --> 00:36:29.441
+<v Mark Bizilj>Ampak to je temelj, te dve sive so temelj OS X-a, OS10 več al manj.
+
+00:36:29.441 --> 00:36:30.540
+<v Mark Bizilj>Ne, se zdi.
+
+00:36:30.200 --> 00:36:32.202
+<v Nejc Žorga Dulmin>Hvala, da si prorikl x.
+
+00:36:32.202 --> 00:36:34.640
+<v Nejc Žorga Dulmin>Ja, se strinjam, da je to...
+
+00:36:34.740 --> 00:36:37.900
+<v Mark Bizilj>Se mi zdi, da našemu poslušalcu zložilo, da je kdorkoli to omenil.
+
+00:36:41.680 --> 00:36:50.234
+<v Nejc Žorga Dulmin>Ja, ampak, prej, kaj sem rekel, nači tazga, to se strinjam, ta prenova vsakakor bo velika stvar, ne.
+
+00:36:50.234 --> 00:37:05.460
+<v Nejc Žorga Dulmin>Ampak tako funkcionalno, mislim, tudi v rumorih, pa ni bilo neke, razen neke izboljšave prezem nevidih, ampak dobro, to itak pride potem na iOS in itak potem še na OS X, ampak...
+
+00:37:05.700 --> 00:37:31.940
+<v Mark Bizilj>Ja, so pač, ja, OS je nekak, OS X je nekak dokončana, mislim, a je še ni veliko stvari več za narediti, ne, že prejšnji so že so ful stvari zboljšali, ne, takih pod pokrovom, ne, kar se tiče baterije in tega in zdaj pač počas, ne vem, naslednja velika stvar, ki lahko naredijo, da zamenjajo podatkovni sistem, ne.
+
+00:37:32.200 --> 00:37:38.400
+<v Nejc Žorga Dulmin>To, misliš, to, kar Siracusa prosi že sto let.
+
+00:37:38.840 --> 00:37:51.794
+<v Mark Bizilj>Ker pač imamo podatkovni sistem iz osemdesetih, ki je bil potem malo poboljšen, zato da je malo bil modern, ampak proti recimo NTFS-aju, ne?
+
+00:37:51.794 --> 00:37:52.294
+<v Mark Bizilj>Ja.
+
+00:37:52.072 --> 00:37:54.570
+<v Mark Bizilj>Iz Windowsov je za nač, ne?
+
+00:37:54.570 --> 00:38:19.460
+<v Mark Bizilj>O, je z HFS Plus z beleženjem ali ne vem, preču glavnem, ni lih ta najboljša stvar na svetu, no, kar se tiče stabilnosti in tega in imamo en kup novih lepih modernih stvari, ki zelo ful boljši, hitreji in bolj varno delajo, no, tako da, ne vem, no, to je malo žalostno.
+
+00:38:19.360 --> 00:38:25.868
+<v Nejc Žorga Dulmin>Da bi to spremenil, zdaj, kot res vem, je to precej taka temeljna spremenba, ne?
+
+00:38:25.868 --> 00:38:30.180
+<v Nejc Žorga Dulmin>A bi to sploh mogel, bi to sploh šlo prek nadgradnje?
+
+00:38:30.740 --> 00:38:36.120
+<v Mark Bizilj>Ne, ja, teoretično bi lahko šlo, čeprav dovoljno bi šel.
+
+00:38:35.800 --> 00:38:37.120
+<v Nejc Žorga Dulmin>Sam je zelo riskantno, ne?
+
+00:38:36.900 --> 00:38:38.253
+<v Mark Bizilj>Ja, definitivno.
+
+00:38:38.253 --> 00:38:46.960
+<v Mark Bizilj>To verjetno ne bi omenil, kar bi pač omenil, je, da vsi novi, sveži meki pridejo s tem naštimanjem, ne?
+
+00:38:47.200 --> 00:38:50.900
+<v Nejc Žorga Dulmin>In v eni cadi imel vzporedne verzije, ni druge.
+
+00:38:50.600 --> 00:38:52.842
+<v Mark Bizilj>Ja, vsej to pač ni neč tazga.
+
+00:38:52.842 --> 00:39:00.340
+<v Mark Bizilj>Edina stvar, ki je bila, da bi pač, ne vem, starejši Mac OS-i ne bi bral tistih diskov, verjetno.
+
+00:39:01.460 --> 00:39:04.480
+<v Nejc Žorga Dulmin>No, ja, bral bi lahko, pisali ne bi, po moji.
+
+00:39:04.700 --> 00:39:15.237
+<v Mark Bizilj>Ja, mislim, če čisto nek nov sistem, za katerega nimajo niti, pač, a veš, mislim, za update-i bi jih verjetno spravili do tega, da jih berejo, ne, ampak sami po sebi.
+
+00:39:15.237 --> 00:39:15.744
+<v Mark Bizilj>Aha, ja.
+
+00:39:15.744 --> 00:39:28.820
+<v Mark Bizilj>Pač vsi OS desetke bi mogli dobiti update, to bi brali novejši sistem, ne, in tudi Windowsi ga bi mogli dobiti in tudi tisti programi, ki jih imaš na Windowsi, jih zdaj lahko dejansko, ki je tudi Mac diske.
+
+00:39:28.700 --> 00:39:34.131
+<v Nejc Žorga Dulmin>Ja, sej, pa sej, rečmo, da bi ga to že naredilo ob tisti nadgradnji, ne?
+
+00:39:34.131 --> 00:39:39.260
+<v Nejc Žorga Dulmin>A veš, ob isti nadgradnji, ki bo v novih računalnikih v štaconi, ne?
+
+00:39:40.060 --> 00:39:43.040
+<v Mark Bizilj>Ja, ja, ampak dost ljudi ima še ta star sistem.
+
+00:39:43.040 --> 00:39:44.900
+<v Nejc Žorga Dulmin>A, v tem smislu, ja.
+
+00:39:44.920 --> 00:39:52.960
+<v Mark Bizilj>Ja, pač, mislim, ampak to je mala stvar, proti temu, da pač grejo na nov sistem, je to pač malenkost, v bistvu, ne?
+
+00:39:55.200 --> 00:39:59.140
+<v Nejc Žorga Dulmin>To je zelo drug let enkrat naredilo, to je po mojem iz drug let menil mogoče.
+
+00:39:59.420 --> 00:40:31.887
+<v Mark Bizilj>Ma jaz, ne vem, no, pač zdaj se grejo skor tudi nekako abstrakterajo, to je spet Siracusa rekel v reviewju prejšnje, torej trenutne verzije operacijskega sistema, da namesto, da pač so te neke napredne funkcije ugrajene že v operacijski sistem, mislim v datotečni sistem, jih ugrajejo noter v operacijski sistem in potem naredi virtualno, kot da, a veš, recimo tih hibridni diski in tiste zadeve, ne.
+
+00:40:31.887 --> 00:40:32.455
+<v Mark Bizilj>Fusion.
+
+00:40:32.455 --> 00:40:33.348
+<v Mark Bizilj>Ja, fusion.
+
+00:40:33.348 --> 00:40:34.160
+<v Mark Bizilj>V glavnem.
+
+00:40:33.910 --> 00:40:35.375
+<v Nejc Žorga Dulmin>Sam to se sliša, ne.
+
+00:40:35.375 --> 00:40:38.011
+<v Nejc Žorga Dulmin>To ni to, to je kratkoročni rešitev.
+
+00:40:38.011 --> 00:40:48.630
+<v Nejc Žorga Dulmin>Zdaj, jaz ne vem, v kolikih letih bi oni to mogli nadgraditi, ampak ko poslušaš Siracuso, imaš feeling, da bi to mogli biti že pet let nazaj, ne.
+
+00:40:49.700 --> 00:40:51.320
+<v Mark Bizilj>Ja, sej bi.
+
+00:40:51.320 --> 00:40:52.880
+<v Nejc Žorga Dulmin>Ja, sej to.
+
+00:40:52.780 --> 00:41:17.440
+<v Mark Bizilj>Pač, lej, te diski, ki jih imamo zdaj, lahko dobijo napako, ki ampak še zmeram delajo, ampak delajo malo čuden in te napake se več ima ne da popraviti in en dan pač zaženeš un disk utility, ne, daš verify disk in ti reče, da ta disk ne dela več, zato kar zgubi neko povezavo nečesa in potem vse, kar lahko narediš, je, da formatiraš disk.
+
+00:41:17.200 --> 00:41:31.407
+<v Nejc Žorga Dulmin>Je pa še tist mi je hodol, ki je povedal, da se lahko nek košček pokvar in ti skozi backupiraš pokvarjene koščke, namest, da bi imel backup pravih podatkov.
+
+00:41:31.407 --> 00:41:31.907
+<v Nejc Žorga Dulmin>Jep.
+
+00:41:31.772 --> 00:41:32.773
+<v Nejc Žorga Dulmin>Ja, grozen.
+
+00:41:32.773 --> 00:41:38.420
+<v Nejc Žorga Dulmin>Ampak, če bi mogel zej ugibati, jaz rečem, da tega ne bo zale.
+
+00:41:38.320 --> 00:41:41.622
+<v Mark Bizilj>Ne, jaz mislim, da bo večinoma masivna vizualna sprememba.
+
+00:41:41.622 --> 00:41:44.069
+<v Mark Bizilj>Mislim, ker to je že pač zelo velika stvar.
+
+00:41:44.069 --> 00:41:44.569
+<v Mark Bizilj>Ja.
+
+00:41:44.200 --> 00:42:01.980
+<v Nejc Žorga Dulmin>Ja, mislim, ful, mislim, da cej, mislim, je bila sicer revolucija v ESA, ne, ampak bolj je bilo, bolj je bilo s temi gumbi, pa malo sivine, ampak tako, počasna, ne, zdaj to bi bilo pa spet nekaj, ki bo velika razlika, tako kot je bila lani jesen z iOS-om.
+
+00:42:04.180 --> 00:42:08.740
+<v Mark Bizilj>Mislim, čeprav, to je zanimivo, a bo toliko drastična, kot je bila prava ESA, ali ne bo?
+
+00:42:08.900 --> 00:42:10.160
+<v Nejc Žorga Dulmin>Ja, vprašanje, ne.
+
+00:42:10.200 --> 00:42:13.560
+<v Mark Bizilj>A veš, ker tudi iOS nasplošno je bil bolj gumbast.
+
+00:42:13.720 --> 00:42:15.300
+<v Nejc Žorga Dulmin>Potreben prenove, ne?
+
+00:42:15.040 --> 00:42:23.200
+<v Mark Bizilj>Ja, ne, ampak tudi, tako, sami gumbi so bili bolj gumbasti, recimo v tem v iOS-u, kot so bili v OS X, ne?
+
+00:42:22.880 --> 00:42:23.617
+<v Nejc Žorga Dulmin>Ja, to je res.
+
+00:42:23.617 --> 00:42:24.880
+<v Nejc Žorga Dulmin>Ampak tam je bil tudi...
+
+00:42:24.280 --> 00:42:28.697
+<v Mark Bizilj>No, ki čeprav, dobro, v redu, zdaj že malo pozabljam, ko so tri, kako je tri leta nazaj izgledal.
+
+00:42:28.697 --> 00:42:30.700
+<v Mark Bizilj>So bili gumbi kar dost gumbasti tudi takrat.
+
+00:42:30.700 --> 00:42:43.500
+<v Nejc Žorga Dulmin>Ampak, veš, tam je bil tudi že pritisk zaradi pač Androida in Windowsa in tako, ne, ko so že dajali nek moderniši feeling, pa novejši feeling kot ga je iPhone, ne.
+
+00:42:43.860 --> 00:42:46.360
+<v Mark Bizilj>So čutili Windows 8 pritisk.
+
+00:42:46.200 --> 00:42:59.040
+<v Nejc Žorga Dulmin>Ja, mislim dober, pač modernejši dizajn je imel vsekakor, ne, mogoče ne je pritiska, ampak je bil pa v tem flat feelingu pred iPhone.
+
+00:43:00.640 --> 00:43:04.220
+<v Mark Bizilj>Ja, ne vem, če je bila to pozitivna stvar, ampak ja.
+
+00:43:04.900 --> 00:43:05.940
+<v Nejc Žorga Dulmin>Ja.
+
+00:43:07.200 --> 00:43:09.160
+<v Mark Bizilj>Ahoj, Windows Awesome.
+
+00:43:10.180 --> 00:43:12.940
+<v Nejc Žorga Dulmin>Na kitajskem so ga prepovedali, kako je bilo.
+
+00:43:13.200 --> 00:43:14.640
+<v Mark Bizilj>Nikita Hrvatsko.
+
+00:43:14.740 --> 00:43:18.020
+<v Nejc Žorga Dulmin>mislim, what is that all about?
+
+00:43:18.020 --> 00:43:25.180
+<v Mark Bizilj>Če ima svoj lasten uraden Linux, ki ga uporabljajo s državne namene Al kej tazga.
+
+00:43:25.700 --> 00:43:26.640
+<v Nejc Žorga Dulmin>Ja, prav.
+
+00:43:27.820 --> 00:43:30.680
+<v Alan Rener>In toga ljudje hoče uporabljati.
+
+00:43:30.500 --> 00:43:38.500
+<v Mark Bizilj>Ne, mislim, pač lej, Hrvaška je država ne posodoblenih Windows XP računalnikov.
+
+00:43:39.200 --> 00:43:45.480
+<v Nejc Žorga Dulmin>A to pomeni, da so neposodobljeni Windows XP ali da so neposodobljeni računalniki, ki imajo še Windows XP?
+
+00:43:45.940 --> 00:43:52.917
+<v Mark Bizilj>Ne, kot pač Windows XP, ki je nekoli Windows Update, a gor DDoS, tukaj pač so piratizirani.
+
+00:43:52.917 --> 00:43:57.440
+<v Mark Bizilj>S ki pa misliš, da vsi Internet Explorer 6, ki je prihajal.
+
+00:43:57.700 --> 00:44:02.935
+<v Nejc Žorga Dulmin>To je grozno.
+
+00:44:02.935 --> 00:44:16.627
+<v Nejc Žorga Dulmin>Mislim, to mi je najbolj na živce.
+
+00:44:16.627 --> 00:44:21.459
+<v Nejc Žorga Dulmin>Standard je.
+
+00:44:21.459 --> 00:44:25.083
+<v Nejc Žorga Dulmin>Standard.
+
+00:44:25.083 --> 00:44:33.540
+<v Nejc Žorga Dulmin>Ne, pa vsak po svoje.
+
+00:44:33.220 --> 00:44:35.372
+<v Mark Bizilj>Ja, ampak Microsoft ima svoj lasten standard.
+
+00:44:35.372 --> 00:44:36.520
+<v Mark Bizilj>Ja, to je ful dober, ja.
+
+00:44:36.520 --> 00:44:37.020
+<v Nejc Žorga Dulmin>Jej.
+
+00:44:36.937 --> 00:44:42.780
+<v Nejc Žorga Dulmin>Kaj pa spoh rečemo standard, če itak vsak po svoje dela?
+
+00:44:42.780 --> 00:44:44.960
+<v Mark Bizilj>Ja, so kar imajo vsi drugi razen Microsoft.
+
+00:44:45.100 --> 00:44:46.160
+<v Nejc Žorga Dulmin>Ok.
+
+00:44:46.720 --> 00:44:50.020
+<v Mark Bizilj>Mislim, oba dva, oziroma, ok, opera, to tu postaja.
+
+00:44:51.680 --> 00:44:53.720
+<v Alan Rener>Evo, že ki smo pri Windowsih.
+
+00:44:55.880 --> 00:44:56.920
+<v Mark Bizilj>Ja, še dobro.
+
+00:44:56.400 --> 00:44:57.655
+<v Alan Rener>Ja, še doprčan.
+
+00:44:57.655 --> 00:44:59.496
+<v Alan Rener>Teži zgodili, štev da.
+
+00:44:59.496 --> 00:45:00.249
+<v Alan Rener>Ne, bedi.
+
+00:45:00.249 --> 00:45:00.749
+<v Alan Rener>Ja.
+
+00:45:00.340 --> 00:45:02.520
+<v Nejc Žorga Dulmin>Danes je bolj spontana verzija.
+
+00:45:02.260 --> 00:45:05.351
+<v Alan Rener>Prejšnji teden se mi je Windows XP updatal.
+
+00:45:05.351 --> 00:45:09.520
+<v Alan Rener>Ali prejšnji teden, ali dva tedna nazaj, ali tudi, ne vem.
+
+00:45:09.520 --> 00:45:10.665
+<v Mark Bizilj>Čeprav so rekli, da ste ne boli.
+
+00:45:10.665 --> 00:45:11.165
+<v Mark Bizilj>Zakaj?
+
+00:45:11.940 --> 00:45:12.932
+<v Alan Rener>Kaj narobe?
+
+00:45:12.932 --> 00:45:14.375
+<v Alan Rener>Zakaj se updata?
+
+00:45:14.375 --> 00:45:16.540
+<v Alan Rener>Ja, to govorim službeni.
+
+00:45:17.440 --> 00:45:26.903
+<v Mark Bizilj>Ne, ne, še en update so dali ven, zato, ker so se pač počutili slabo, da je dva dni potem, ko so rekli, ne bo več šel, prišel kritičen bug.
+
+00:45:26.903 --> 00:45:30.034
+<v Mark Bizilj>Mislim, kritičen virus, prišel možnost virusa.
+
+00:45:30.034 --> 00:45:31.260
+<v Mark Bizilj>A, res je tako, a?
+
+00:45:31.260 --> 00:45:31.760
+<v Mark Bizilj>Ja.
+
+00:45:31.464 --> 00:45:37.182
+<v Mark Bizilj>Edin pač, naslednja bo prišla čez par dneka, bo pa pol naredil, ne, pač, to je zdaj.
+
+00:45:37.182 --> 00:45:40.927
+<v Mark Bizilj>Ampak, če imaš XP, lahko plačaš za posodobitve, banovi.
+
+00:45:40.927 --> 00:45:41.427
+<v Mark Bizilj>A, res?
+
+00:45:41.403 --> 00:45:42.220
+<v Mark Bizilj>Tudi to, ja.
+
+00:45:42.220 --> 00:45:43.940
+<v Alan Rener>Ja, mogoče so pa plačali.
+
+00:45:44.200 --> 00:45:51.719
+<v Mark Bizilj>Možno, zato pač nekatere države in večje institucije pač ne morajo iti stran od XP, a ni važno, koliko se trudijo.
+
+00:45:51.719 --> 00:45:55.082
+<v Mark Bizilj>Zato so milijarde opreme, ki delajo samo na XP-jih.
+
+00:45:55.082 --> 00:45:59.435
+<v Mark Bizilj>In zato pač Microsoft zdaj omogoča, da lahko plača za posodobitve.
+
+00:45:59.435 --> 00:46:06.360
+<v Mark Bizilj>Tako da, oni dobesedno delajo še zmeraj na posodobitve, ampak jih dajo samo ljudem, ki je plačal za njih.
+
+00:46:07.700 --> 00:46:08.891
+<v Nejc Žorga Dulmin>XP ne moreš hrati.
+
+00:46:08.891 --> 00:46:21.660
+<v Nejc Žorga Dulmin>Ne, meni je prav tako, jaz imam prav v tisto glavi, koliko časa še, koliko časa še, prav vsak dan bi se pošel v neajetvice, koliko časa še, ali še deset let po teh desetih letih XP-jev, mislim.
+
+00:46:22.340 --> 00:46:26.940
+<v Mark Bizilj>Pa kaj ti pravim noro, to je iste čas, ko je OS X ven prišel, ne?
+
+00:46:30.180 --> 00:46:31.880
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:46:32.140 --> 00:46:33.980
+<v Mark Bizilj>Ja, torej, a veš.
+
+00:46:34.340 --> 00:46:35.960
+<v Nejc Žorga Dulmin>Ja, noro.
+
+00:46:35.700 --> 00:46:38.140
+<v Mark Bizilj>Pa ta žantena, ne?
+
+00:46:39.240 --> 00:46:40.489
+<v Nejc Žorga Dulmin>Ja, čisto, čisto.
+
+00:46:40.489 --> 00:46:54.160
+<v Nejc Žorga Dulmin>Ampak zgleda, jaz ne vem, ali to zdaj naključje ali kaj, ampak zdaj, očitno v Internet Explorer 9 v dveh večjih firmah v Sloveniji je tist, na katerem so se IT-jevci ustavili, v glavnem.
+
+00:46:54.600 --> 00:46:58.520
+<v Mark Bizilj>Ja, so kar se mi zdi, da je ta ena novejša, ki dela na XP-ju, kot jaz vem.
+
+00:46:59.700 --> 00:47:02.686
+<v Nejc Žorga Dulmin>Aha, to je možno, ja, ja, ja, imaš prav.
+
+00:47:02.686 --> 00:47:12.540
+<v Nejc Žorga Dulmin>Ja, grozno, in ne veš, in potem je bilo moje jedino rešitev, joj, dejte prosim probati Chrome ali Firefox, in potem je vsak moratel.
+
+00:47:12.300 --> 00:47:16.820
+<v Mark Bizilj>Se lahko drugače dodaš še nekaj vrstice v CSS pa pol tisto dela.
+
+00:47:17.200 --> 00:47:25.674
+<v Nejc Žorga Dulmin>Se ti pravim, to je storitev, ki jo uporabljam, tako da sem obvestil tiste ljudi tam.
+
+00:47:25.674 --> 00:47:26.671
+<v Nejc Žorga Dulmin>Ok, iOS 8.
+
+00:47:26.671 --> 00:47:30.260
+<v Nejc Žorga Dulmin>Ja, stvari, a ne, split screen iPad.
+
+00:47:30.700 --> 00:47:32.580
+<v Mark Bizilj>Split screen iPad.
+
+00:47:32.700 --> 00:47:40.550
+<v Nejc Žorga Dulmin>Ne, ampak bole zmišaš, a veš, to, to, to, Hvala.
+
+00:47:40.550 --> 00:48:06.880
+<v Nejc Žorga Dulmin>S tipkovnico recimo, če boš mogel nekaj natipkati, a gre zaj na sam na pol zaslona, a če je cel zaslon, pa sta e pa pol na četrtinkah, tako, a veš, cel kup enih.
+
+00:48:06.780 --> 00:48:08.890
+<v Mark Bizilj>Kaj se zgodi, kaj home gumb pritisneš?
+
+00:48:08.670 --> 00:48:14.830
+<v Nejc Žorga Dulmin>Ja, ne vse veš, kako je John Moltz rekel, vse je simple rešitev, dva homegumno knofa morajo dati gor.
+
+00:48:16.510 --> 00:48:19.370
+<v Mark Bizilj>Of course, enega na levo stran, enega na desno, ja.
+
+00:48:19.370 --> 00:48:20.870
+<v Nejc Žorga Dulmin>Pa še, pa še.
+
+00:48:20.510 --> 00:48:22.364
+<v Alan Rener>Pa kaj, enega je levo, enega je desno.
+
+00:48:22.364 --> 00:48:22.864
+<v Alan Rener>Ja.
+
+00:48:22.364 --> 00:48:26.634
+<v Nejc Žorga Dulmin>Pa še enega spodaj pa zgor, odvisno kako ga držiš.
+
+00:48:26.634 --> 00:48:45.700
+<v Nejc Žorga Dulmin>Mislim, to bo, upam, da bo poudarek tako na teh med appskimi funkcionalnostmi, ker po mojem to najbolj manjka od vsega, ker vsak app za se so super briljantni, ampak one, videš, videš, da ni one komunikacije vmesne.
+
+00:48:46.200 --> 00:48:52.100
+<v Mark Bizilj>To je tako smešno, vsako, pač, kaj zdi, 3 ali 4 leta, če to upamo, pač, ja.
+
+00:48:51.860 --> 00:49:01.320
+<v Nejc Žorga Dulmin>Ja, ampak, ja, ne vem, sicer verjetno vsak let reči, zdaj pa že cajt, ne, ampak, zdaj pa že cajt.
+
+00:49:03.700 --> 00:49:08.520
+<v Mark Bizilj>Se ja, no jaz vidim pač kot bolj manjše spremembe plus poliranje, ne.
+
+00:49:09.580 --> 00:49:15.620
+<v Nejc Žorga Dulmin>Ja, pa kakšna taka večja kot je ta, ne, mogoče ta je bistvo bolj under the hood, ne, ampak.
+
+00:49:16.700 --> 00:49:21.280
+<v Mark Bizilj>Ja, okej, mislim, ta je definitivno velika in ta ne vem, če se bo zgodila.
+
+00:49:21.580 --> 00:49:22.440
+<v Nejc Žorga Dulmin>Ja.
+
+00:49:24.340 --> 00:49:27.265
+<v Mark Bizilj>To pa Healthbook zadeva je tudi zanimivo, ne.
+
+00:49:27.265 --> 00:49:27.765
+<v Mark Bizilj>Ja.
+
+00:49:27.265 --> 00:49:34.340
+<v Nejc Žorga Dulmin>To je pa ta nek medicinski app, ne, na katerem naj bi ti vodil svoje zdravje in aktivnost.
+
+00:49:34.300 --> 00:49:43.260
+<v Mark Bizilj>Ja, v bistvu je kakor, ko bi rekel, en app, ki zavlada vsem drugim, da vsi appi lahko v njega poročajo svoje podatke, ki jih zberajo.
+
+00:49:43.020 --> 00:49:54.360
+<v Nejc Žorga Dulmin>Samo to je po moji nekaj, kar bo od iPhonea 5S naprej podprto, zato kar on ima tist senzor in po moji predsej stvaritev ni na tist motion senzorju, procesorju.
+
+00:49:54.200 --> 00:50:10.260
+<v Mark Bizilj>SnapIt, čeprav ne vidim toliko velike razloga, ker pač si z drugimi Appi lahko tudi brez tistga senzorja, iste podatke zajemljaš, zajameš, sam pač več baterije porabi, ne?
+
+00:50:11.360 --> 00:50:12.093
+<v Nejc Žorga Dulmin>Ja, velik.
+
+00:50:12.093 --> 00:50:17.520
+<v Nejc Žorga Dulmin>Mislim, jaz te pravim, jaz sem izklopil, ker je bilo pač nekako nevzdržno.
+
+00:50:18.660 --> 00:50:22.020
+<v Mark Bizilj>Ja, jaz zato polnem telefon v benes šestih.
+
+00:50:22.200 --> 00:50:24.640
+<v Nejc Žorga Dulmin>Ja, mislim, da.
+
+00:50:24.540 --> 00:50:45.155
+<v Mark Bizilj>Tisti preview bi bil lahko iCloud based.
+
+00:50:45.155 --> 00:50:58.040
+<v Mark Bizilj>Kako misliš iCloud based?
+
+00:50:58.040 --> 00:51:02.423
+<v Nejc Žorga Dulmin>Ja, a veš, ker ne možeš do failov priti, razen skozi App-e.
+
+00:51:02.423 --> 00:51:02.923
+<v Nejc Žorga Dulmin>Aha,
+
+00:51:04.380 --> 00:51:08.920
+<v Mark Bizilj>ja, kot v bistvu file system za telefon.
+
+00:51:08.920 --> 00:51:09.420
+<v Mark Bizilj>Ja,
+
+00:51:10.520 --> 00:51:15.420
+<v Nejc Žorga Dulmin>ampak za iCloud, ne za vse, za cel telefon.
+
+00:51:15.900 --> 00:51:18.840
+<v Alan Rener>Ja, tako kot je na OS X zdaj.
+
+00:51:23.620 --> 00:51:24.480
+<v Nejc Žorga Dulmin>Ne, če se...
+
+00:51:24.160 --> 00:51:31.560
+<v Alan Rener>če odpreš sam preview, se ti odpre iCloud vsaj meni.
+
+00:51:31.720 --> 00:51:34.532
+<v Nejc Žorga Dulmin>Aha, in imam iCloud for preview?
+
+00:51:34.532 --> 00:51:37.080
+<v Nejc Žorga Dulmin>Ampak te imam je zdaj prazno.
+
+00:51:37.640 --> 00:51:39.300
+<v Alan Rener>Eke, nimaš nič not.
+
+00:51:39.020 --> 00:51:45.592
+<v Nejc Žorga Dulmin>Ja, ampak you can move your existing documents to iCloud by dragging them here from the finder.
+
+00:51:45.592 --> 00:51:46.092
+<v Nejc Žorga Dulmin>Ok.
+
+00:51:46.200 --> 00:51:50.277
+<v Mark Bizilj>Ja, ampak ni tako, kot da je preview pregledovalec za vse iCloud file.
+
+00:51:50.277 --> 00:51:53.305
+<v Mark Bizilj>Ti v preview vidiš samo file, ki jih imaš v preview.
+
+00:51:53.305 --> 00:51:53.805
+<v Mark Bizilj>Ja.
+
+00:51:53.980 --> 00:51:55.269
+<v Alan Rener>Ja, ja, sej.
+
+00:51:55.269 --> 00:51:56.129
+<v Alan Rener>Sej kaj?
+
+00:51:56.129 --> 00:51:58.600
+<v Alan Rener>Tako, kot imaš v Pages.
+
+00:51:58.760 --> 00:52:00.560
+<v Nejc Žorga Dulmin>Ja, ja, ampak jaz govorim...
+
+00:52:00.280 --> 00:52:01.560
+<v Alan Rener>Svoj kontener.
+
+00:52:01.620 --> 00:52:05.395
+<v Nejc Žorga Dulmin>Jaz govorim, da bi bil za vse v iCloud.
+
+00:52:05.395 --> 00:52:07.331
+<v Nejc Žorga Dulmin>A veš, v tem smislu.
+
+00:52:07.331 --> 00:52:15.075
+<v Nejc Žorga Dulmin>Ker to je zdaj trenutno mogo, možno samo prek tega prideti do njih v OS X-u, ne.
+
+00:52:15.075 --> 00:52:23.400
+<v Nejc Žorga Dulmin>Če ga še finderil na text in če imaš kaj še na iCloud file potegan, ga boš tlen videl.
+
+00:52:24.780 --> 00:52:27.060
+<v Mark Bizilj>Kar je norno činja.
+
+00:52:27.060 --> 00:52:27.900
+<v Mark Bizilj>Ja, ja.
+
+00:52:27.900 --> 00:52:46.760
+<v Nejc Žorga Dulmin>Na pokotu sem reč, da je bilo, se mi zdi, da glede na lani je bilo dost mal nekih, ne vem, se mi zdi, da je bilo mal tih leakov pa, pa, pa, pa, kakšnih govoric.
+
+00:52:46.700 --> 00:53:05.260
+<v Mark Bizilj>No, ne vem, no, meni se pa zdi skoro obratno, da letos vemo, mislim, za OS X vemo zelo malo razen to, da naj bi bil redesign, ne, za iOS vemo pa zelo veliko, plus, pač ne vem, za Healthbook so pač prav, mislim, točno tudi kako naj bi zgledal, ne.
+
+00:53:05.260 --> 00:53:08.840
+<v Nejc Žorga Dulmin>Ja, ja, Healthbook je res, ne, ušula, ko bi rekel.
+
+00:53:09.200 --> 00:53:16.940
+<v Mark Bizilj>Ja, pa pač to, da delajo na teh transit, no.
+
+00:53:17.400 --> 00:53:22.560
+<v Nejc Žorga Dulmin>Aha, ja, transit, pač javni promet za zemljevide, ne.
+
+00:53:23.200 --> 00:53:28.680
+<v Mark Bizilj>Ja, čeprav, kaj misliš, koliko je možnost, da bo to delal v Sloveniji?
+
+00:53:28.680 --> 00:53:29.180
+<v Mark Bizilj>Nič.
+
+00:53:28.993 --> 00:53:29.619
+<v Mark Bizilj>Tako je.
+
+00:53:29.619 --> 00:53:32.516
+<v Mark Bizilj>Čeprav od Google pa dela, ampak okej.
+
+00:53:32.516 --> 00:53:41.440
+<v Mark Bizilj>Čeprav dela rahlo čuden in predvideva, da lahko v doskri priješ z eno lokacijo in drugo v nič minutah, ampak okej.
+
+00:53:42.400 --> 00:53:48.600
+<v Nejc Žorga Dulmin>Ja, se strinjam, da lani recimo o iOS 7 izgledu nismo nič vedeli.
+
+00:53:48.600 --> 00:53:49.840
+<v Nejc Žorga Dulmin>Čisto ta maj.
+
+00:53:49.700 --> 00:53:53.080
+<v Mark Bizilj>Tako tri dni prej smo zvedeli.
+
+00:53:53.520 --> 00:53:54.997
+<v Nejc Žorga Dulmin>Ampak videli pa nismo.
+
+00:53:54.997 --> 00:53:58.220
+<v Nejc Žorga Dulmin>Če vsi smo pričakvali en flat look, kar en cajt.
+
+00:53:58.220 --> 00:54:00.240
+<v Mark Bizilj>Ma ne, so bili tudi neki mock-upi.
+
+00:54:00.020 --> 00:54:03.991
+<v Nejc Žorga Dulmin>Ja, mock-upi, ampak ni bilo nobenega zapravga.
+
+00:54:03.991 --> 00:54:07.789
+<v Nejc Žorga Dulmin>Res ne, tisti je bilo čisto skriti do konca.
+
+00:54:07.789 --> 00:54:11.760
+<v Nejc Žorga Dulmin>In to je čisto možno, da se bo z OS X zgodilo.
+
+00:54:11.760 --> 00:54:31.615
+<v Nejc Žorga Dulmin>Vse kot si rekel, prej iOS nekaj vemo, prej OS X je bilo pa razne te javne bete, to je tist, kar tist, tista rdeča zastavca, ne, ki je nekako pokazala, da očitno prihaja neka prnova, kjer bo rabil čim več folka, ki bo testiral to.
+
+00:54:31.615 --> 00:54:33.600
+<v Nejc Žorga Dulmin>Dobro, kaj pa hardware?
+
+00:54:34.930 --> 00:54:39.670
+<v Mark Bizilj>Ne vem, jaz pa ne vem, če bo v nov vljadu cel, kaj hardware je predstavljal.
+
+00:54:39.200 --> 00:54:51.760
+<v Nejc Žorga Dulmin>Ja, mislim, ne bi bilo nič, to sem že prejšnjič rekel, ampak tako, ne vem, po moji tisto upanje v meni, da bo kakšna hardvera, mi tako daje.
+
+00:54:51.440 --> 00:54:53.300
+<v Mark Bizilj>Kaj, recimo MacBook Air.
+
+00:54:53.700 --> 00:55:07.820
+<v Nejc Žorga Dulmin>Ja, recimo tisti z 12-inčena, ne, tisti je bilo že lan konc leta se govorilo, da se kup enih 12-inčnih panelov naročajo, da bo nek vmesnik med Airom pa Projem.
+
+00:55:10.200 --> 00:55:16.560
+<v Mark Bizilj>Če pravi, wow, to je pa res, mislim, če kini placa za še eno stvar vmes, pa tudi tam.
+
+00:55:16.360 --> 00:55:17.740
+<v Nejc Žorga Dulmin>Ja, ne, jaz.
+
+00:55:17.740 --> 00:55:22.160
+<v Mark Bizilj>Ker pač Air pa Pro skor, mislim, razen v teži, sta skor isto velika.
+
+00:55:22.160 --> 00:55:25.020
+<v Mark Bizilj>Pač razen tudi Air od spred, malo del tanek.
+
+00:55:25.200 --> 00:55:35.826
+<v Nejc Žorga Dulmin>Ja, pa, a veš, koliko je un 12, koliko bi bil tist 12-inčen, da je dejansko manjše od tistega 13-ka, a veš, tako, ne vidim ful smisleno.
+
+00:55:35.826 --> 00:55:42.780
+<v Nejc Žorga Dulmin>Ampak takrat je bilo cel kup enega prahu okrog tistih 12-inčnih panelov, tako da, ne vem.
+
+00:55:44.480 --> 00:55:49.220
+<v Mark Bizilj>Razen, če bo pač z tem začel nov Air design, ki bo pač presenetljivo tanjši, ne.
+
+00:55:49.200 --> 00:55:55.800
+<v Nejc Žorga Dulmin>Ja, pa mogoče Air 13 pustijo, pa imaš ti Pro 13, pa 15, pa imaš Air 11, pa 12, ne vem.
+
+00:55:55.640 --> 00:55:58.560
+<v Mark Bizilj>Pa mogoče tudi samo en Air vsaj za stela.
+
+00:55:58.940 --> 00:56:04.160
+<v Nejc Žorga Dulmin>Samo enajstke ne bojo pustili, razen če bo 12 tako do roba glih, ne?
+
+00:56:04.160 --> 00:56:09.380
+<v Nejc Žorga Dulmin>Jaz ne vem, ali se ne vem točno, koliko ima enajstka roba tam okrog.
+
+00:56:09.380 --> 00:56:12.760
+<v Mark Bizilj>Enajstka ima ful roba, enajstka ima tako skor 20 milimetrov.
+
+00:56:12.700 --> 00:56:17.225
+<v Nejc Žorga Dulmin>Teoretično bi lahko tja not dal 12 inčen zaslona.
+
+00:56:17.225 --> 00:56:24.335
+<v Nejc Žorga Dulmin>Zdaj pa samo vprašanje, rabiš veliko baterije in moči, da poganjaš ta retina.
+
+00:56:24.335 --> 00:56:38.464
+<v Nejc Žorga Dulmin>Možem, možem, mogoče pa tiste 12, kar res nadomesti komplet Air linijo, sam ne vem, no, gledaš, kako so cenovno, ne bi rekel, da bi to vavni spreminjali.
+
+00:56:38.464 --> 00:56:39.941
+<v Nejc Žorga Dulmin>Ok, kaj pa iMac?
+
+00:56:39.941 --> 00:56:46.867
+<v Nejc Žorga Dulmin>Mislim, da ni bilo že nekaj, kar lep čas, še ni bilo kakšnega upgradea, ne?
+
+00:56:46.867 --> 00:56:50.930
+<v Nejc Žorga Dulmin>Mislim, tam okolj lan, na koncu leta je bil.
+
+00:56:50.930 --> 00:56:52.818
+<v Mark Bizilj>Ne, je bil okolj lan, ja, no sej.
+
+00:56:52.818 --> 00:56:53.318
+<v Mark Bizilj>Ja.
+
+00:56:52.818 --> 00:57:00.440
+<v Nejc Žorga Dulmin>Ampak, ok, vem, ta nekjerato vlana, ampak tako v smislu teh nadgradenj procesorjev pa tega pa pol še ni doživel, ne?
+
+00:57:01.560 --> 00:57:07.360
+<v Mark Bizilj>Ja, sem mislil, da jih ni, ampak se tudi od takrat še ni neč tazga zgodilo z procesorji, ne?
+
+00:57:07.920 --> 00:57:13.120
+<v Nejc Žorga Dulmin>Ja, ampak se veš, vedno mečken, pač dobijo pohitritve pa take stvari.
+
+00:57:12.820 --> 00:57:13.709
+<v Mark Bizilj>Ja, 100 MHz-ov.
+
+00:57:13.709 --> 00:57:16.080
+<v Mark Bizilj>No ja, ampak to ni nekaj, kar je bilo...
+
+00:57:16.660 --> 00:57:19.764
+<v Nejc Žorga Dulmin>za na dolg rok, se strinjam, ja.
+
+00:57:19.764 --> 00:57:25.100
+<v Nejc Žorga Dulmin>Mac Mini, a je Mac Mini ta, ki je že tako stoletni bil?
+
+00:57:25.940 --> 00:57:27.100
+<v Mark Bizilj>Ja, ja.
+
+00:57:26.840 --> 00:57:29.036
+<v Nejc Žorga Dulmin>Ali je bil kaj potih?
+
+00:57:29.036 --> 00:57:32.800
+<v Nejc Žorga Dulmin>Se pa ne morem spomnit, taj blo kaj.
+
+00:57:33.800 --> 00:57:35.880
+<v Mark Bizilj>Gremo na hitrico na MacRumors.
+
+00:57:36.540 --> 00:57:38.080
+<v Nejc Žorga Dulmin>Ten, ki ima seznam, ja.
+
+00:57:39.200 --> 00:57:49.240
+<v Mark Bizilj>Max, Macbook Air je bil pred 40 dnevi, 200 dni, Mac mini 500 dni.
+
+00:57:49.240 --> 00:57:50.392
+<v Nejc Žorga Dulmin>Ja, evo ga, evo ga.
+
+00:57:50.392 --> 00:57:51.120
+<v Nejc Žorga Dulmin>Ampak dobro.
+
+00:57:50.980 --> 00:57:59.300
+<v Mark Bizilj>Najdlje časa v vsej zgodovini Mac minija, ki niso update.
+
+00:57:59.200 --> 00:58:07.177
+<v Nejc Žorga Dulmin>Ampak lej, to je spet nekaj, ki je, če bi bil, ko bi rekel, normalen upgrade, tega spet ne bi kazal.
+
+00:58:07.177 --> 00:58:11.803
+<v Nejc Žorga Dulmin>Razen, če bo dobil kakšno novo obliko in bo še manjši, ne?
+
+00:58:11.803 --> 00:58:13.319
+<v Nejc Žorga Dulmin>To si predstavljam.
+
+00:58:13.319 --> 00:58:14.117
+<v Nejc Žorga Dulmin>Še manjši.
+
+00:58:14.117 --> 00:58:15.553
+<v Nejc Žorga Dulmin>Ja, še manjši, ja.
+
+00:58:15.553 --> 00:58:19.860
+<v Nejc Žorga Dulmin>Tako, veš, nekaj med Apple TV in pa trenutnim minijem.
+
+00:58:20.460 --> 00:58:24.100
+<v Mark Bizilj>Ne, če, no, ki lahko verjetni lahko zmeram manjši, ampak.
+
+00:58:24.700 --> 00:58:34.281
+<v Nejc Žorga Dulmin>Mislim, to je nekaj, kar imaš za pokazati, ker če bo un klasičen speed boost, pol tega ne bomo videli.
+
+00:58:34.281 --> 00:58:42.546
+<v Nejc Žorga Dulmin>Tako da zdaj itak nam samo še ostane tale že rahlo mitičen Apple TV, torej zaslon, ki...
+
+00:58:42.546 --> 00:58:44.237
+<v Nejc Žorga Dulmin>Gaj, jaz ne vidim.
+
+00:58:44.237 --> 00:58:45.552
+<v Nejc Žorga Dulmin>Pa ta ura, ne?
+
+00:58:45.552 --> 00:58:47.055
+<v Nejc Žorga Dulmin>Kaj je s to uro?
+
+00:58:47.055 --> 00:58:53.160
+<v Nejc Žorga Dulmin>Pa Tim je povedu, da bojo nekaj novi produkti letos, ne, in zdaj.
+
+00:58:54.710 --> 00:58:58.330
+<v Mark Bizilj>Ja, si jih je lahko zgled tudi napovedu, pa se ni ful velik zgodil.
+
+00:58:59.210 --> 00:59:00.945
+<v Nejc Žorga Dulmin>Ja, lani je bil Mac Pro, ne?
+
+00:59:00.945 --> 00:59:03.734
+<v Nejc Žorga Dulmin>Pa iMac je bil, je imel tisto veliko prenovo.
+
+00:59:03.734 --> 00:59:06.770
+<v Nejc Žorga Dulmin>Ni bilo pa novega produkta, to je pa res, mislim.
+
+00:59:06.570 --> 00:59:09.800
+<v Mark Bizilj>Ej, kaj pa, kaj pa ta star Macbook Pro, ne Retina?
+
+00:59:09.800 --> 00:59:11.350
+<v Mark Bizilj>Misliš, da ga bojo ubil?
+
+00:59:11.700 --> 00:59:16.780
+<v Nejc Žorga Dulmin>A ja, kako je že, 13-ka je ostala ali 15-ka je ostala, a ne?
+
+00:59:16.500 --> 00:59:18.240
+<v Mark Bizilj>Oba dva se mislim, da so ostala.
+
+00:59:18.240 --> 00:59:19.900
+<v Nejc Žorga Dulmin>Ne, mislim, da je sam eden ostal.
+
+00:59:19.680 --> 00:59:22.455
+<v Mark Bizilj>Ali pa, možda je sam 13-ka pa, ja.
+
+00:59:22.455 --> 00:59:22.955
+<v Mark Bizilj>Ja.
+
+00:59:24.520 --> 00:59:27.220
+<v Nejc Žorga Dulmin>Ja, po mojega bojo, ja.
+
+00:59:28.340 --> 00:59:31.160
+<v Mark Bizilj>Ker tega tudi že 700 dni niso posodobili.
+
+00:59:30.860 --> 00:59:38.640
+<v Nejc Žorga Dulmin>A to je mogoče to ono, veš, to je res ono, ker če nekdo pride v trgovino in reče, da rab DVD, da imajo glih sam še tega za poriniti.
+
+00:59:39.200 --> 00:59:44.580
+<v Mark Bizilj>Aha, ja, no, ampak obenem pa tudi prodaja zunani, pač, brat, ne?
+
+00:59:44.660 --> 01:00:06.300
+<v Nejc Žorga Dulmin>Ja, ampak, a veš, moja mati, ne, ki je zdaj presedlala, ki sem jo končno porinil na Macbooka, pač, ni šans, ona hoče, ona DVD-je gleda, ona dobi DVD-je od folka, a veš, dobi slike gor in ne bi jaz mogel prepričati, da vzame to, pa pa še eno škatljico zraven, ki bo itak pozabila doma.
+
+01:00:07.700 --> 01:00:08.940
+<v Mark Bizilj>Ok.
+
+01:00:08.940 --> 01:00:10.720
+<v Nejc Žorga Dulmin>Ja, so še ljudje tam zunaj.
+
+01:00:10.840 --> 01:00:22.151
+<v Mark Bizilj>Ja, čudno, pač moja mati ima tudi veliko opravka s slikami, čeprav na srečo jih se dobijo ali preko USB ključka ali pa preko Google Fotos stara Picasa.
+
+01:00:22.151 --> 01:00:22.651
+<v Mark Bizilj>Dobra.
+
+01:00:22.601 --> 01:00:26.946
+<v Mark Bizilj>Nekako sem uspel zdresiru okol mene, da uporabljam Picaso.
+
+01:00:26.946 --> 01:00:35.635
+<v Mark Bizilj>Čeprav zdaj se to izkazuje, da je Picasa ratala zapuščena in da počasno več dela, ampak da je skozi bolj čudno dela.
+
+01:00:35.635 --> 01:00:36.135
+<v Mark Bizilj>Ja.
+
+01:00:35.700 --> 01:00:37.580
+<v Nejc Žorga Dulmin>Meni je taka malo zmedena.
+
+01:00:37.500 --> 01:00:44.443
+<v Mark Bizilj>Na Windowsih ni nobene alternative, kot jaz vem, za nek simple fotomanagement.
+
+01:00:44.443 --> 01:00:46.668
+<v Mark Bizilj>In ne vem, kaj naj rečem.
+
+01:00:46.668 --> 01:00:50.140
+<v Mark Bizilj>Vem, tu je spet malo delč od naše teme.
+
+01:00:50.140 --> 01:00:51.208
+<v Nejc Žorga Dulmin>Ja, ura.
+
+01:00:51.208 --> 01:00:51.741
+<v Nejc Žorga Dulmin>Ura.
+
+01:00:51.741 --> 01:00:55.211
+<v Nejc Žorga Dulmin>Ali kar, mislim, kar koli.
+
+01:00:55.211 --> 01:00:57.880
+<v Nejc Žorga Dulmin>Ura je tudi že cilj.
+
+01:00:59.320 --> 01:01:01.213
+<v Mark Bizilj>Nosilna naprava.
+
+01:01:01.213 --> 01:01:03.105
+<v Mark Bizilj>Nosilna naprava.
+
+01:01:03.105 --> 01:01:03.605
+<v Mark Bizilj>Ne.
+
+01:01:03.700 --> 01:01:07.780
+<v Alan Rener>Kaj se meni, še zmer ta ura tako čudna, si mogoče dobolj, ampak...
+
+01:01:09.700 --> 01:01:10.474
+<v Nejc Žorga Dulmin>Tako čudno.
+
+01:01:10.474 --> 01:01:12.021
+<v Nejc Žorga Dulmin>Mislim, meni ni čudno.
+
+01:01:12.021 --> 01:01:15.818
+<v Nejc Žorga Dulmin>Mislim, sploha veš, če pomisliš na un Healthbooka, ne.
+
+01:01:15.818 --> 01:01:17.435
+<v Nejc Žorga Dulmin>Un Healthbook bo gotov.
+
+01:01:17.435 --> 01:01:19.756
+<v Nejc Žorga Dulmin>Si predstavljam, da rab še nekaj.
+
+01:01:19.756 --> 01:01:26.787
+<v Nejc Žorga Dulmin>Ne da rab, ampak, da je super duper, da imaš nekaj, kaj ni telefon, pa imaš lahko skos na seboj, ne.
+
+01:01:26.787 --> 01:01:31.780
+<v Nejc Žorga Dulmin>Pa se potem magično sinka s telefonom, ki prideta skupaj, prek blututa.
+
+01:01:32.280 --> 01:01:33.160
+<v Alan Rener>Ja.
+
+01:01:33.700 --> 01:01:56.900
+<v Nejc Žorga Dulmin>Ne, ampak res sem ful razdvojen, po vseh nekih takih, ko bi rekel, govoricah, ki bi jim zaupal, vsi pravi, da načeloma, ampak po drugi strani pa tako, nekaj upaš, da bo, pa zdi se ti čuden, da smo že junija, pa letos še neč ni bilo in pa pomisliš, pa bo pa čisto vse jesen, kar bo tudi ful čuden.
+
+01:01:57.480 --> 01:01:59.640
+<v Mark Bizilj>Apple is doomed, doomed.
+
+01:01:59.200 --> 01:02:01.396
+<v Nejc Žorga Dulmin>Ja, sej, sej vsak, sej vsak dan, a ni?
+
+01:02:01.396 --> 01:02:05.960
+<v Nejc Žorga Dulmin>Gotov, lahko, po mojem lahko najdeš za vsak dan članko let, da je Apple doomed.
+
+01:02:06.560 --> 01:02:07.440
+<v Alan Rener>Gotov, ja.
+
+01:02:10.800 --> 01:02:12.245
+<v Nejc Žorga Dulmin>En leč, fino bo.
+
+01:02:12.245 --> 01:02:20.376
+<v Nejc Žorga Dulmin>Pol, druzga, druzga, torej, WWDC je drugega, običajno je to po sedmi zvečer po našem času.
+
+01:02:20.376 --> 01:02:23.628
+<v Nejc Žorga Dulmin>Stream, stream, kako je bilo stream?
+
+01:02:23.628 --> 01:02:24.128
+<v Nejc Žorga Dulmin>Demo?
+
+01:02:24.840 --> 01:02:27.540
+<v Mark Bizilj>Kdaj je, kdaj ni, zdaj niso še neč rekli.
+
+01:02:27.200 --> 01:02:38.023
+<v Nejc Žorga Dulmin>Lan je bil, to je tisto, ko sem jaz mulca merkal in takrat točno ob sedmih, ko je Tim prišel na odr, je bil najglasnejši.
+
+01:02:38.023 --> 01:02:39.364
+<v Nejc Žorga Dulmin>Lan je bil, ja.
+
+01:02:39.364 --> 01:02:46.609
+<v Nejc Žorga Dulmin>Ampak mislim, da pred lan pa ni bilo, tako da upam, da se zdaj štartam, da to bo.
+
+01:02:46.609 --> 01:02:50.634
+<v Nejc Žorga Dulmin>Tako da ti se potem lahko gledaš na safariju.
+
+01:02:50.634 --> 01:02:52.513
+<v Nejc Žorga Dulmin>Na iOS-u ali pa Macu.
+
+01:02:52.513 --> 01:02:57.790
+<v Nejc Žorga Dulmin>Si na PC, pa ne vem, obstaja kakšen hack ali kako je s tem.
+
+01:02:57.790 --> 01:02:58.290
+<v Mark Bizilj>Safari.
+
+01:02:59.250 --> 01:03:02.855
+<v Nejc Žorga Dulmin>Samo se ni več, zase ne delajo več safarija za Macu.
+
+01:03:02.855 --> 01:03:03.410
+<v Nejc Žorga Dulmin>A za PC.
+
+01:03:03.110 --> 01:03:05.210
+<v Alan Rener>Sej ja, una stara dela.
+
+01:03:04.910 --> 01:03:05.690
+<v Mark Bizilj>Aga ne.
+
+01:03:05.690 --> 01:03:09.030
+<v Nejc Žorga Dulmin>Ja, saj te stare ne podpirajo tega, kaj tam je.
+
+01:03:08.910 --> 01:03:09.970
+<v Mark Bizilj>Ja, to spomni se biti.
+
+01:03:09.970 --> 01:03:12.110
+<v Alan Rener>A ne, ne, ne podpirajo, sej ne.
+
+01:03:12.690 --> 01:03:15.850
+<v Nejc Žorga Dulmin>Mark, dobro, da poslušaš Bitne pogovore.
+
+01:03:15.690 --> 01:03:16.516
+<v Mark Bizilj>Ja, sem rečen.
+
+01:03:16.516 --> 01:03:18.050
+<v Mark Bizilj>A smo mi to kdaj poročali?
+
+01:03:18.200 --> 01:03:20.240
+<v Nejc Žorga Dulmin>Pa to so bilo že zdavni.
+
+01:03:20.240 --> 01:03:22.140
+<v Alan Rener>To je bilo še pred bitnimi.
+
+01:03:22.120 --> 01:03:24.240
+<v Nejc Žorga Dulmin>Ja, to je pred našim časom.
+
+01:03:24.240 --> 01:03:27.040
+<v Mark Bizilj>Mislim, ki jaz sem ful uporabljal safari na Windowsih.
+
+01:03:27.580 --> 01:03:28.600
+<v Nejc Žorga Dulmin>Jaz sem ga.
+
+01:03:28.600 --> 01:03:31.680
+<v Mark Bizilj>Sem res, mislim, preden je Chrome prišel, vendar sem ful zavoljal.
+
+01:03:31.680 --> 01:03:34.300
+<v Nejc Žorga Dulmin>Ker je bil pač hitrej load do stvari, ne?
+
+01:03:34.760 --> 01:03:36.480
+<v Mark Bizilj>Ja, pa ni zgledal, kaj rek.
+
+01:03:40.280 --> 01:03:44.511
+<v Nejc Žorga Dulmin>Ok, no, WWDC bo zanimiv, se slišimo 5.
+
+01:03:44.511 --> 01:03:47.740
+<v Nejc Žorga Dulmin>tako da bomo zapakirali tole.
+
+01:03:47.600 --> 01:03:50.540
+<v Mark Bizilj>In naslednjič v dva leti ne bomo imeli priporočil.
+
+01:03:50.700 --> 01:03:56.697
+<v Nejc Žorga Dulmin>Ja, ne, leto se zelo smo spet spustili, ker smo bili precej daljši, kot smo mislili, to je ful zanimivo.
+
+01:03:56.697 --> 01:04:01.540
+<v Nejc Žorga Dulmin>Na začetku daj, misliš, vse nečnava, ne, ful bomo pol ure, ne, dajmo še priporočila.
+
+01:04:01.700 --> 01:04:17.520
+<v Mark Bizilj>Da se enkrat boste zvedeli priporočila, ki se zdaj premikajo z oddaje v oddaje, že ene štiri oddaje, pač od takrat, ko jih te zadnjič nismo imeli, se je ista priporočila počasi pronica naprej čez odaje, tako da enkrat jih boste zvedeli.
+
+01:04:18.460 --> 01:04:20.127
+<v Nejc Žorga Dulmin>Najverjetne je 15.
+
+01:04:20.127 --> 01:04:20.776
+<v Nejc Žorga Dulmin>junija.
+
+01:04:20.776 --> 01:04:24.759
+<v Nejc Žorga Dulmin>Pet iz jih ne, ker smo šli čez cel keynote.
+
+01:04:24.759 --> 01:04:28.280
+<v Nejc Žorga Dulmin>Pa pa pa mogoče, da se malo sprosteja.
+
+01:04:28.280 --> 01:04:30.040
+<v Nejc Žorga Dulmin>Okej, zdaj pa zres.
+
+01:04:30.040 --> 01:04:33.560
+<v Nejc Žorga Dulmin>Alan, povej nam, kje te lahko najdemo.
+
+01:04:34.460 --> 01:04:40.600
+<v Alan Rener>Na Twitterju areneran in nek kako blog na areneran.si
+
+01:04:41.920 --> 01:04:42.649
+<v Nejc Žorga Dulmin>Odlično.
+
+01:04:42.649 --> 01:04:44.380
+<v Nejc Žorga Dulmin>In Mark, kje si ti?
+
+01:04:45.200 --> 01:04:50.640
+<v Mark Bizilj>A, Bizmar, povsod zmeram, večno z vami in tako naprej.
+
+01:05:16.180 --> 01:05:17.206
+<v Nejc Žorga Dulmin>Hvala, hvala.
+
+01:05:17.206 --> 01:05:22.729
+<v Nejc Žorga Dulmin>In če so slučajno v iTunes kakšna ocena in komentar, boste dobrodošli.
+
+01:05:22.729 --> 01:05:26.200
+<v Nejc Žorga Dulmin>Lepo se imajte do naslednjič in lep pozdrav.
+
+01:05:26.350 --> 01:05:27.550
+<v Alan Rener>Nasvidenja.
+
+01:05:27.990 --> 01:05:29.050
+<v Mark Bizilj>Adio.

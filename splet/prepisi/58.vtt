@@ -1,0 +1,1314 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:14.220 --> 00:00:15.627
+<v Nejc Žorga Dulmin>Pozdravljeni.
+
+00:00:15.627 --> 00:00:46.369
+<v Nejc Žorga Dulmin>ok, dan ok, prejšnji teden je bil en, vse ne vem kva SSL bug, a sem prav rekel kaj se imenuje Heartbleed, in takrat je Mark besno nama poslal zalo na sporočilo ej, gremo snimat, to je ful nujno, gremo snimat mi da se vlo v batku ej, sorry Gužva, res ne bo šlo In Mark je bil žalosten.
+
+00:00:46.369 --> 00:01:03.905
+<v Nejc Žorga Dulmin>Ampak danes bomo zdaj o tem govorili, ker mogoče se je sicer majček pozno, no, glede na vročo temo, ampak vse en pol, da predelamo in vidimo, kaj se sploh dogaja.
+
+00:01:03.905 --> 00:01:05.420
+<v Nejc Žorga Dulmin>Tako da, Mark!
+
+00:01:06.200 --> 00:01:14.670
+<v Mark Bizilj>Ja, no sej, mislim, če še kdo ni v tem slišal, pol je, da ok, žive pod skala oziroma strana od interneta.
+
+00:01:14.670 --> 00:01:18.865
+<v Mark Bizilj>Torej, bi verjetno zanimali, kaj to je, ne, oziroma.
+
+00:01:18.865 --> 00:01:19.752
+<v Mark Bizilj>Ja, please.
+
+00:01:19.752 --> 00:01:24.915
+<v Mark Bizilj>Mislim, sej, spet, verjetno večino ljudi že ve na približno, ne.
+
+00:01:24.915 --> 00:01:33.708
+<v Mark Bizilj>Torej, imaš OpenSSL, torej, ok, gremo malo nazaj, tako kot ponavadi, imaš varno povezovanje na internetu, ne?
+
+00:01:33.708 --> 00:01:35.725
+<v Mark Bizilj>To je ono, ko imaš HTTPS.
+
+00:01:35.725 --> 00:01:48.794
+<v Mark Bizilj>Da, ko upišeš geslo, ko se loginjaš na spletno stran, so tvoje pač geslo enkriptirano, zato da, če nekdo prestreže ta podatek, ne more vedeti, kaj je tvoje geslo.
+
+00:01:48.794 --> 00:01:53.230
+<v Mark Bizilj>In temu protokolu se ne reče SSL, ampak se mu reče TLS.
+
+00:01:53.230 --> 00:01:55.812
+<v Mark Bizilj>Včasih se mu rekel SSL, torej...
+
+00:01:55.812 --> 00:02:11.139
+<v Mark Bizilj>SSL je Secure Sockets Layer in to se je včasih uporabljal, zdaj se je pa uporabljal nekaj, ki se imenuje TLS, Transport Layer Security, v bistvu je samo updatena verzija tega z novim imenom.
+
+00:02:11.139 --> 00:02:21.626
+<v Mark Bizilj>Ampak večinoma še zmeram rečemo SSL, torej oboje je ista stvar, sam zdaj imam drug ime, ampak si uporabljam še zmeram ta star ime.
+
+00:02:21.626 --> 00:02:24.207
+<v Mark Bizilj>Ampak je izmenljivo več al menj.
+
+00:02:24.207 --> 00:02:27.192
+<v Mark Bizilj>Če mislim, tehnično je ni izmenljivo.
+
+00:02:27.192 --> 00:02:33.000
+<v Mark Bizilj>Eno je starejše, pa ne dela tako dobro in TLS je novejši in dela boljši.
+
+00:02:33.000 --> 00:02:39.051
+<v Mark Bizilj>Zdaj vse uporablja TLS, ampak mi temu še zmeram rečemo SSL zaradi razlogov.
+
+00:02:39.051 --> 00:02:45.666
+<v Mark Bizilj>Tako da tudi knjižnica, odprta kodna knjižnica, ki to omogoča, se imenuje OpenSSL.
+
+00:02:45.666 --> 00:02:51.151
+<v Mark Bizilj>Pač spet zato, ker je še še iz časov SSL-a in niso spremenili imena.
+
+00:02:51.151 --> 00:03:02.929
+<v Mark Bizilj>In to je tudi taka knjižnica, ki se zelo, zelo počas updatea v smislu vsega par let, ne, ker je pač tudi zelo stabilna in zrela koda v večini, ne.
+
+00:03:02.929 --> 00:03:04.704
+<v Mark Bizilj>In par let nazaj so...
+
+00:03:04.704 --> 00:03:17.530
+<v Mark Bizilj>So imeli, so pač, torej SSL je ta varnost med zadevami in večinoma pač se to uporablja za TCP/IP, torej za ta normalen splet, za spletne strani in tako naprej.
+
+00:03:17.220 --> 00:03:22.355
+<v Mark Bizilj>In zdaj iz brskalniki mi ostanemo dosti dlje časa na spletni strani.
+
+00:03:22.355 --> 00:03:35.948
+<v Mark Bizilj>Ali ni več tako, da vsak ukaz, ki ga narediš v spletno stran, na novo naloada spletno stran, ampak so te podatke, ki se menjavajo sem in tja, brez da v bistvu pošleš novo povezavo.
+
+00:03:35.948 --> 00:03:40.404
+<v Mark Bizilj>In zato pač SSL ima nekaj, da pač konekcija ostane pržgana.
+
+00:03:40.404 --> 00:03:54.299
+<v Mark Bizilj>Ostane pržgana in se izmenjujo stvari, mislim ne konstantno, ampak pač ni tako, da se izmenjujo, pa se zapre, pa se prižge znova, pa se izmenjujo, pa zapre, ampak skozi ostane pržgana.
+
+00:03:54.299 --> 00:03:59.510
+<v Mark Bizilj>Tudi zato, da je ena konekcija, da jih ne treba odpirati pa zapirati.
+
+00:03:59.510 --> 00:04:05.324
+<v Mark Bizilj>Ampak to je nekaj, kar je že vgrajeno v TCP/IP in SSL v bistvu nima nič tega.
+
+00:04:05.324 --> 00:04:18.238
+<v Mark Bizilj>Pol maš pa ta drug protokol UDP, torej tist, kar recimo se zdaj po Skypeu pogovarjamo, ki je pa bolj hiter, bolj tak nepredvidljiv, pa se načeloma ne uporablja zelo velik.
+
+00:04:18.238 --> 00:04:26.998
+<v Mark Bizilj>Razen za nej, pač za stvari, ki morajo biti realne časovne, pa ni pomembno, da se podatki zgubijo, recimo Skype, ne?
+
+00:04:26.998 --> 00:04:27.498
+<v Mark Bizilj>Ja.
+
+00:04:27.224 --> 00:04:31.453
+<v Mark Bizilj>Zato se, ja, podatki zgubijo, kot, kot, vemo, v glavnem.
+
+00:04:31.453 --> 00:04:40.440
+<v Mark Bizilj>Čeprav to nima nobenega smisla, zdaj, ker mi snimamo stvari, tako da nezmerno dobro slište, ker snimamo v svoji strani.
+
+00:04:40.440 --> 00:04:41.480
+<v Nejc Žorga Dulmin>To je res, ja.
+
+00:04:41.480 --> 00:04:43.560
+<v Nejc Žorga Dulmin>Te artefakti ne pridejo v...
+
+00:04:43.640 --> 00:04:45.868
+<v Mark Bizilj>Razen če ima kakšnega gosta.
+
+00:04:45.868 --> 00:04:48.415
+<v Mark Bizilj>To tisga pa dosti, kot ma preks.
+
+00:04:48.415 --> 00:04:49.211
+<v Mark Bizilj>V glavnem.
+
+00:04:49.211 --> 00:04:51.121
+<v Mark Bizilj>To je zdaj na Heartbeat.
+
+00:04:51.121 --> 00:04:58.999
+<v Mark Bizilj>Torej, oni so hoteli, so v bistvu to nek dodatek za OpenSSL, ki omogoča, da imaš prek UDP povezave.
+
+00:04:58.999 --> 00:05:08.071
+<v Mark Bizilj>SSL dlje časa odprt, zato ker UDP paketi so tudi ločeni in torej, da imaš nek ohrambo, neke povezave za dlje časa.
+
+00:05:08.071 --> 00:05:16.189
+<v Mark Bizilj>Preko UDP-ja, ki na sami nivoju protokola sploh ne podpira tega, tako da so si šli oni nekaj zmisliti.
+
+00:05:16.189 --> 00:05:25.420
+<v Mark Bizilj>In je to pač nekaj, v bistvu, nenujen, skoraj nikoli uporabljen del SSL knjižnice, ki je večinoma po defoltu pržgan.
+
+00:05:26.200 --> 00:05:35.100
+<v Nejc Žorga Dulmin>Čak, torej, ta povezava, ki jo ohranja pržgano, v tem primeru, zdaj tukaj, ko mi govorimo, je laufala prek UDP, pa ne, ne prek UDP.
+
+00:05:36.800 --> 00:06:04.278
+<v Mark Bizilj>Mislim, tega Heartbeat funkcionalnosti, torej to, da pač ti si povezan prek UDP-ja strežnikom in ti pač rečeš strežnika s četrem strežnikom, reče ja, strežnika s četrem strežnikom, reče ja, pač Heartbeat, torej pač, ono, a so še povezana, a so še povezana, ne, ker pač tega drugače ni prek UDP-ja, UDP-ja je v eno smeri in potem mogoče je prišlo, mogoče ne bo, ne.
+
+00:06:04.278 --> 00:06:06.996
+<v Mark Bizilj>In zato so pač to dogradili na vrhu.
+
+00:06:06.996 --> 00:06:10.393
+<v Mark Bizilj>Ampak to ni nekaj, kar se kdajkoli uporablja.
+
+00:06:10.393 --> 00:06:16.508
+<v Mark Bizilj>Vesel, v zelo, mogoče ima Skype to, ne vem, ampak Skype ima neko svojo knjižnico.
+
+00:06:16.508 --> 00:06:20.735
+<v Mark Bizilj>To ni nekaj, kar se na spletnih stranih sploh uporablja.
+
+00:06:20.735 --> 00:06:26.623
+<v Mark Bizilj>To je samo neka funkcionalnost strežnika, ki se jo ne uporablja, ampak je tam.
+
+00:06:26.623 --> 00:06:33.266
+<v Mark Bizilj>In je tudi noben ni lih, ki je od blizu pogledal, ker je pač, a veš, ne vem, tako, ko...
+
+00:06:33.266 --> 00:06:35.002
+<v Mark Bizilj>Kaj je bila primerjava?
+
+00:06:35.002 --> 00:06:44.137
+<v Mark Bizilj>Pač skoraj nek dodatek, ki je nekje tam v enem kotu, ki je po šestih menijih dol skrit, ker ga skoraj noben ne uporablja.
+
+00:06:44.137 --> 00:06:45.948
+<v Mark Bizilj>Razumeš, kaj mislim, no?
+
+00:06:45.948 --> 00:06:47.156
+<v Mark Bizilj>Torej, to je to.
+
+00:06:47.156 --> 00:06:52.667
+<v Mark Bizilj>In ta stvar, ta Heartbeat funkcionalnost, ni bila njih najboljš napisana.
+
+00:06:52.667 --> 00:06:54.630
+<v Mark Bizilj>Torej, deluje na ta način.
+
+00:06:54.630 --> 00:06:55.460
+<v Mark Bizilj>Ti rečeš...
+
+00:06:55.460 --> 00:06:56.140
+<v Mark Bizilj>A si tam?
+
+00:06:56.140 --> 00:06:59.310
+<v Mark Bizilj>Zelo ma, v bistvu ti serverju pošleš neki.
+
+00:06:59.310 --> 00:07:02.405
+<v Mark Bizilj>Kar mu pošleš je v bistvu dodeljeno tebi.
+
+00:07:02.405 --> 00:07:04.368
+<v Mark Bizilj>Recimo, da mu pošleš avto.
+
+00:07:04.368 --> 00:07:07.840
+<v Mark Bizilj>Ti mu rečeš avto in potem server ti reče avto.
+
+00:07:07.840 --> 00:07:13.880
+<v Mark Bizilj>In zato veš, ker ti je odgovoril isto besedo, daj še zmeram tam, pa daj ta prav.
+
+00:07:13.880 --> 00:07:17.579
+<v Mark Bizilj>Zelo ma, ne daj ta prav, ampak daj še zmeram tam.
+
+00:07:17.579 --> 00:07:20.674
+<v Mark Bizilj>Ampak ti mu ne rečeš avto, ti mu rečeš...
+
+00:07:20.674 --> 00:07:21.353
+<v Mark Bizilj>Avto, ne?
+
+00:07:21.353 --> 00:07:23.920
+<v Mark Bizilj>Ti mu rečeš avto, štir znaki, tja.
+
+00:07:23.920 --> 00:07:28.223
+<v Mark Bizilj>In potem on reče, aha, štir znaki, ok, avto, avto, nazaj.
+
+00:07:28.223 --> 00:07:33.733
+<v Mark Bizilj>Torej, ti mu pošleš dva podatka, besedilo in koliko je to besedilo dolgo.
+
+00:07:33.733 --> 00:07:34.233
+<v Mark Bizilj>Ok.
+
+00:07:33.960 --> 00:07:36.300
+<v Mark Bizilj>Kar je čuden, se strinjamo, ne?
+
+00:07:36.300 --> 00:07:39.040
+<v Nejc Žorga Dulmin>Ja, sej, se vemo, koliko je dolgo, ne?
+
+00:07:38.700 --> 00:07:41.071
+<v Mark Bizilj>No sej, in tukaj pride problem.
+
+00:07:41.071 --> 00:07:53.691
+<v Mark Bizilj>Če mu ti pošliš avto in mu rečeš tisoč znakov, ti bo on vrnil avto plus naslednjih tisoč znakov, ki jih ima v spominu od programa, ki sploh niso več povezani s tabo.
+
+00:07:53.691 --> 00:08:05.164
+<v Mark Bizilj>Zato ker pač v programu si pač predstaviš, da je to vse ena taka juha pač podatkov, ki grejo v trihutnočni SSL sistem, ne, pač torej vse stvari, ki...
+
+00:08:05.164 --> 00:08:12.812
+<v Mark Bizilj>To je kot neka črna škatla, ki za spletno stran skrbi za to, da se enkriptirane stvari dekriptirajo.
+
+00:08:12.812 --> 00:08:31.245
+<v Mark Bizilj>In noter ima, ko pridejo gesla, pač v to stvar pridejo, recimo, ko ti upišeš geslo od spletne strani, noter pride kriptirana zadeva in potem ven iz tega gre napred v strežnika, mislim, napred od komponent strežnika, to, kar si hote narediti.
+
+00:08:31.245 --> 00:08:46.083
+<v Mark Bizilj>In, ki ti pač pošliš avto plus tisoč, ne, mislim, avto tisoč, dobiš snapshot, mislim, pač sliko, kaj si takrat v strežniku dogajal od besede, mislim, od podatka avto plus še tisoč znakov naprej.
+
+00:08:46.083 --> 00:08:49.448
+<v Mark Bizilj>Pa če te moraš reči, je buffer overflow, ne?
+
+00:08:49.448 --> 00:08:50.366
+<v Mark Bizilj>Nekaj vrste.
+
+00:08:50.366 --> 00:08:52.890
+<v Mark Bizilj>No in to je v bistvu cel problem.
+
+00:08:52.890 --> 00:09:06.810
+<v Mark Bizilj>In ti lahko rečeš pač auto plus, mislim, auto je dolg 64 tisoč znakov in potem dobiš 64 tisoč znakov naprej, mislim, 64 tisoč bajtov, recimo, da so to tisoči znake, ampak recimo, ne?
+
+00:09:06.810 --> 00:09:22.642
+<v Mark Bizilj>Torej, z enim takim napadom, recimo temu napadom, lahko pač dobiš, ti lahko pošleš nič vsebino in sam rečeš, štiriinšestdeset tisoč bajtov je pač dolgo in potem ti pošleš štiriinšestdeset tisoč bajtov nazaj.
+
+00:09:22.642 --> 00:09:44.670
+<v Mark Bizilj>Am, torej, v bistvu, torej, s tem enim ukazom dobiš en košček, ne li RAM-a, ampak predspomina od tega programa nazaj, ono, krat pošle ti ga, prek interneta, pa to ni nikjer zabeleženo v nobenem zapisniku, mislim, log zapisniku, ker, ne, ni, kjer je pač šlo neka random funkcionalnost, ne.
+
+00:09:46.980 --> 00:09:48.695
+<v Mark Bizilj>Zelo fantastično.
+
+00:09:48.695 --> 00:10:13.415
+<v Mark Bizilj>Če ti dobiš, to smo že prej NSA zadeva govorili, če ti dobiš privatne ključe od strežnika, potem, če prestrežeš oziroma si že kdaj v preteklosti prestregu in shranu podatke, ki so šli vmes med strežnikom in klienti, ne, potem jih lahko odkleneš.
+
+00:10:13.415 --> 00:10:35.512
+<v Mark Bizilj>Zdaj, za gesla je malo del tako, da bi nekdo direktno prestregil gesla, najboljša primerjava, ki sem jo videl, je, kukor da bi iz mosta slikal s fotoparatom, zoom objektivom, ljudi v avtih, ki pišejo gesla na telefonih.
+
+00:10:35.512 --> 00:10:48.326
+<v Mark Bizilj>ne, torej moreš lih zadeti pa točno takrat, ko nekdo vpisuje, ne, in sej, če to delaš ono 24h na dan, tisočkrat na sekundo, ne.
+
+00:10:48.326 --> 00:10:53.169
+<v Mark Bizilj>boš verjetno dobil enega uporabnika, skor zihar.
+
+00:10:53.169 --> 00:11:02.956
+<v Mark Bizilj>Ni pa nujno, da boš dobil, mislim, ne boš pa dobil tizga, mislim, ni nobene ciljanosti tukaj, ne.
+
+00:11:02.956 --> 00:11:07.799
+<v Mark Bizilj>Pa če ti pač nekaj naključno vredno lahko dobiš.
+
+00:11:07.799 --> 00:11:09.918
+<v Mark Bizilj>Tako da to je ta del.
+
+00:11:09.918 --> 00:11:15.467
+<v Mark Bizilj>V glavnem, torej, če obnovimo, to je zelo grozen slabo.
+
+00:11:15.467 --> 00:11:24.245
+<v Mark Bizilj>In ena številka, ki je bila po novicah, je, da dve tretjine interneta imajo ta problem.
+
+00:11:24.245 --> 00:11:39.884
+<v Mark Bizilj>Dve tretjine interneta delajo na strežniških sistemih, ki imajo najnovejše verzije teh strežniških sistemov, imajo OpenSSL take verzije, kot je občutljiva.
+
+00:11:39.884 --> 00:11:51.790
+<v Mark Bizilj>Torej, v realnosti pa večino teh spletnih strani ne uporablja SSL-a, zdokrga bi lahko uporabljale, nini ono da ga, ne?
+
+00:11:52.070 --> 00:11:55.470
+<v Alan Rener>V bistvu so dve tretjina je potencialnih.
+
+00:11:55.350 --> 00:11:58.410
+<v Mark Bizilj>Ja, ampak to je, pač...
+
+00:11:58.620 --> 00:12:00.460
+<v Nejc Žorga Dulmin>To je bi lahko poganil to.
+
+00:12:00.700 --> 00:12:11.233
+<v Mark Bizilj>To je lih tko, da rečeš dve tretjine ljudi potencijalno lahko zadane meteor, zaradi tega, ker so trenutno zunej.
+
+00:12:11.233 --> 00:12:13.396
+<v Mark Bizilj>Mislim, ok, ni lih tok.
+
+00:12:13.396 --> 00:12:27.973
+<v Mark Bizilj>Bolj natančna številka, ki so jo pri Netcraft, ki je neka statistična firma za statistiko uporabe interneta, ki se je pogruntal je približno 17% interneta.
+
+00:12:27.973 --> 00:12:40.952
+<v Mark Bizilj>Kar je še zmeraj velik, mislim, 17% od teh 60% v bistvu, tako da tam nekje milijoni in pol spletnih strani recimo, kar je še zmeraj velik.
+
+00:12:40.952 --> 00:12:48.287
+<v Mark Bizilj>In potem pač, potem sem jaz šel malo gledati, kako to kaj v Sloveniji izgleda.
+
+00:12:48.287 --> 00:12:49.980
+<v Mark Bizilj>A si probal banke?
+
+00:13:09.150 --> 00:13:11.743
+<v Mark Bizilj>Recimo izpred dveh, treh let, ne?
+
+00:13:11.743 --> 00:13:17.321
+<v Mark Bizilj>Ker pač ta koda je zelo stabilna in ljudje zelo malo krat updatejo, ne?
+
+00:13:17.321 --> 00:13:24.078
+<v Mark Bizilj>In dost krat so pač ne najnovejše variante na serverih, lih zaradi takih razlogov, ne?
+
+00:13:24.078 --> 00:13:27.299
+<v Mark Bizilj>Rajš maš malo starejše pa bolj testirano.
+
+00:13:27.299 --> 00:13:27.799
+<v Mark Bizilj>Ja.
+
+00:13:27.535 --> 00:13:28.321
+<v Mark Bizilj>V glavnem.
+
+00:13:28.321 --> 00:13:38.849
+<v Mark Bizilj>Ja, no, tudi banke sem probal, potem sem najdel neko listo 15-70 najbolj priljubljenih spletnih strani v Sloveniji, najbolj obiskanih.
+
+00:13:38.849 --> 00:13:41.206
+<v Mark Bizilj>In sem si rekel, super, gremo.
+
+00:13:41.206 --> 00:13:50.477
+<v Mark Bizilj>In sem začel pač, sem šel čez celo listo in zelo nahiter sem ugotovil, da Heartbleed sploh ni tak problem, zato ker...
+
+00:13:50.477 --> 00:13:54.877
+<v Mark Bizilj>Več kot 90% unih stranih sploh nima SSL-a za upisovanje.
+
+00:13:54.877 --> 00:13:55.377
+<v Mark Bizilj>A ja.
+
+00:13:58.030 --> 00:13:59.710
+<v Nejc Žorga Dulmin>Kakšne, smešne.
+
+00:13:59.770 --> 00:14:05.698
+<v Mark Bizilj>Ja, zdaj nasreče večino teh stranih so spletne revije in časopisi.
+
+00:14:05.698 --> 00:14:14.232
+<v Mark Bizilj>Pa večino teh je od eneš treh, štirih ponudnikov, ki imajo pač vse so na istih CMS-ih narejene.
+
+00:14:14.232 --> 00:14:16.567
+<v Mark Bizilj>A veš vse mogoče variante.
+
+00:14:16.567 --> 00:14:30.310
+<v Mark Bizilj>Zdaj ne vem, jih smo več na pamet, ampak, a veš, te razni spletne revije ali ne vem, kaj bi delali, blogi, ki so od TS medije, jih je 30, pa tako naprej.
+
+00:14:30.310 --> 00:14:32.030
+<v Nejc Žorga Dulmin>Ej, kaj pa kakšne štacune?
+
+00:14:32.200 --> 00:14:51.517
+<v Mark Bizilj>Pa kakšen delo, pa to še tudi nisem probal, probal sem samo stvari na tisti listi, recimo na zadnji, ki sem gledal, imela Bolha, problem, potem, kaj sem še gledal, eščeljenski servis so že popravili in to celo tako šest ur potem, ko je ratalo javno.
+
+00:14:51.517 --> 00:14:58.499
+<v Mark Bizilj>In tako naprej, bohaj, tudi pisem, vse, torej vse, vse, kar moram, ok, gremo zdaj do tega.
+
+00:14:58.499 --> 00:15:02.300
+<v Mark Bizilj>Kaj morajo ljudje zdaj narediti, da to popravimo?
+
+00:15:02.530 --> 00:15:05.410
+<v Nejc Žorga Dulmin>Misliš kot administratori ali kot nikoli?
+
+00:15:05.700 --> 00:15:07.147
+<v Mark Bizilj>Uporabniki oboje.
+
+00:15:07.147 --> 00:15:28.507
+<v Mark Bizilj>In mi kot uporabniki pač, no v glavnem, torej upravniki, administratori, kakor koli spletne strani, morajo pač najprej update-ati SSL knjižnico, ki je zdaj pač, torej več ali manj samo update-ati jo moraš, to ni težko in potem moraš restartati server.
+
+00:15:28.507 --> 00:15:30.124
+<v Mark Bizilj>To je te lahek del.
+
+00:15:30.124 --> 00:15:51.569
+<v Mark Bizilj>Zdaj obstaja pač ta mala možnost, da v tem času, ko si bil izpostavljen, oziroma še pred tem, ko je bilo to javno znano, da je nekdo to vedel in da je pač potihoma kradel vse te ključe iz vseh mogočih strani, ker kot smo rekel, se to nikamor ne logira.
+
+00:15:51.569 --> 00:15:56.845
+<v Mark Bizilj>Zato pač to so zdaj vne najboljše, najbolj paranojične prakse.
+
+00:15:56.845 --> 00:16:05.015
+<v Mark Bizilj>Jaz sem zelo presenečen, pač vse te firme, ki sledijo internetu, ki so moderne, ki so odgovorne.
+
+00:16:05.015 --> 00:16:09.951
+<v Mark Bizilj>So vsi zelo na hitrco, so vse prav naredili, menjali, vse.
+
+00:16:09.951 --> 00:16:18.035
+<v Mark Bizilj>Mislim, edin pač najbolj slab primer tega je bil Yahoo, ker se verjetno še zdaj niso popravili.
+
+00:16:18.035 --> 00:16:30.460
+<v Mark Bizilj>Tako da, pač, če že niste že prej, ko ste vse vne NSA stvari izvedli, menjali svojga mail upor zadeve za iz Yahooja stran, potem, zdaj, no, resno.
+
+00:16:30.460 --> 00:16:31.566
+<v Mark Bizilj>Gesla misliš?
+
+00:16:31.566 --> 00:16:35.906
+<v Mark Bizilj>Ne, ne, sam gesla, pač menjati mail upor, pač, lej.
+
+00:16:35.906 --> 00:16:43.565
+<v Mark Bizilj>Yahoo do letošnjega leta ali do konca prejšnjega leta sploh ni imel SSL možnosti za pošto.
+
+00:16:43.565 --> 00:16:51.139
+<v Mark Bizilj>Oziroma, se mi zdi, da imajo, ampak je bila zakopana tako deset nastavitev v nastavitvah.
+
+00:16:51.139 --> 00:16:59.053
+<v Mark Bizilj>In pač NSA so se na vseh slajdih pač zmeram važili, uj, ja, od Yahooja imamo največ podatkov.
+
+00:16:59.053 --> 00:17:00.330
+<v Mark Bizilj>Pač ne vem, no.
+
+00:17:00.330 --> 00:17:02.510
+<v Nejc Žorga Dulmin>Torej menjajte poštnega ponudnika.
+
+00:17:02.200 --> 00:17:08.910
+<v Mark Bizilj>Ja, zdaj pa sploh, ker od vseh velkih tarči je ful najbolj počas popravil.
+
+00:17:08.910 --> 00:17:17.977
+<v Mark Bizilj>Ne vem, če je že, nisem pogledal, ampak verjetno so zdaj že, ampak je še zmeram minilo vsaj 4-5 dni.
+
+00:17:17.977 --> 00:17:25.684
+<v Mark Bizilj>In zato, ker je to stvar tako enostavno zlorabit, pač dobesedno z eno Python skripto.
+
+00:17:25.684 --> 00:17:36.655
+<v Mark Bizilj>Da je pač zdaj milijoni in milijoni 13-letnikov napadajo vse strežnike, kakor le možno in se delajo hekerje, predvidevam.
+
+00:17:36.655 --> 00:17:41.551
+<v Mark Bizilj>V glavnem, gremo nazaj, kaj mora administrator nardit.
+
+00:17:41.551 --> 00:17:45.632
+<v Mark Bizilj>Torej, updatati in potem menjati certifikate.
+
+00:17:45.632 --> 00:17:47.173
+<v Mark Bizilj>To je malo težji.
+
+00:17:47.173 --> 00:18:02.587
+<v Mark Bizilj>Večino firm, ki dajo certifikate, imajo možnost, da zelo poceno oziroma zaston, pač menjaš certifikat, pač tega, kaj ga maš trenutno prekličeš in potem nov ga vzpostaviš.
+
+00:18:02.587 --> 00:18:07.030
+<v Mark Bizilj>In naslednji korak je star certifikat preklicati.
+
+00:18:07.030 --> 00:18:13.286
+<v Mark Bizilj>Zdaj tukaj se stvar zakomplicira in do tega bomo prišli malo kasneje.
+
+00:18:13.286 --> 00:18:20.903
+<v Mark Bizilj>In potem, ko menijo certifikat, pa pride, kaj lahko more korkoli uporabnik narediti.
+
+00:18:20.903 --> 00:18:28.519
+<v Mark Bizilj>In to je zamenjati vsa gesla, kar verjamem, da zna biti dolgotrajni in boleč proces.
+
+00:18:28.519 --> 00:18:38.493
+<v Mark Bizilj>In pač, če ponudnik s predstavljanjem ni zamenjal certifikata, potem je brez veze zamenjati geslo, ne, valjda.
+
+00:18:38.493 --> 00:18:48.648
+<v Mark Bizilj>Ko pa veš, da ga je enkrat zamenjal, potem pa je priporočeno, da se zamenja gesla, če hočeš biti 100% varen, ne.
+
+00:18:48.648 --> 00:18:56.265
+<v Mark Bizilj>Sej zato ste verjetno mnogi poslušalci tudi dobili kakšno pošto o tem, od kogarkoli.
+
+00:18:56.265 --> 00:18:56.990
+<v Mark Bizilj>Sem, ja.
+
+00:18:58.000 --> 00:18:59.520
+<v Alan Rener>Smo dobili, ja.
+
+00:18:59.700 --> 00:19:00.920
+<v Mark Bizilj>Kar je dobro.
+
+00:19:00.920 --> 00:19:07.207
+<v Mark Bizilj>Brskalniki sami po sebi ne pregledujejo, a je certifikat preklican.
+
+00:19:07.207 --> 00:19:17.906
+<v Mark Bizilj>Nekdo se lahko dela, da je ta spletna stran z tem ukradenim certifikatom in brskalnik jo bo sprejel kot legitimno.
+
+00:19:17.906 --> 00:19:29.636
+<v Mark Bizilj>Zato, ker pač je ta prav certifikat in ker ni preveril, če je slučajen preklican, ker brskalniki po po navadi tega ne delajo.
+
+00:19:29.636 --> 00:19:35.830
+<v Mark Bizilj>Tako da to je tudi en problem, ki ga bomo videli še v prihodnosti.
+
+00:19:35.830 --> 00:19:39.020
+<v Mark Bizilj>Torej, v vseh brskalnikih se da...
+
+00:19:39.020 --> 00:19:45.496
+<v Mark Bizilj>Pač tudi pregledajo, pogledajo, če je certifikat preklican, vklopati.
+
+00:19:45.496 --> 00:19:49.062
+<v Mark Bizilj>Pač posod imaš pod nastavitve varnost.
+
+00:19:49.062 --> 00:19:52.722
+<v Mark Bizilj>In zdaj to, tukaj pa zdaj spet problem.
+
+00:19:52.722 --> 00:20:10.927
+<v Mark Bizilj>Zato, ker ti vklopaš pregledanje certifikatov, kar narediš je to, da vsakič, ki se na kjero količ spletno stran povežeš, brskalnik gre v nek register pogledat, če je bil ta certifikat preklican.
+
+00:20:10.927 --> 00:20:30.634
+<v Mark Bizilj>Kar pomeni, da ti eno ti pač doda k hitrosti loadanja spletne strani in drugo pač nekdo, nekje si pač, ne vem če beleži, ampak pač nekje pravši prehajajo vsi vse povezave, kam greš ti na internetu več ali manj.
+
+00:20:30.634 --> 00:20:35.890
+<v Mark Bizilj>In iz teh dveh razlogov pač to ni vklopljeno po defoltu.
+
+00:20:35.890 --> 00:20:45.743
+<v Mark Bizilj>In zato tudi pač ne morem zdaj reči, da je apsolutno dobro to vklopati, tukaj zdaj pač kaj je bolj slabo.
+
+00:20:45.743 --> 00:21:11.550
+<v Mark Bizilj>Zdaj vsi te certifikati, ki so bili preklicani, bojo v roku enega dveh leti tako pretekli, ampak jaz sem pač vklopil to preverjanje certifikatov in zdaj bom, ne vem, ne vem čisto, kako se v tem počutim, bom dal en link do razprave o tem ali pa do enega bloga o tem v zapiske.
+
+00:21:12.200 --> 00:21:25.780
+<v Alan Rener>Pa recimo, to sem še pripomnil, vem koliko je uporabno recimo za naše strani, sej te certifikati, ko so recimo na e-davki, pa ne vem, kaj so še.
+
+00:21:25.780 --> 00:21:27.060
+<v Mark Bizilj>Ja, če so ročno podpisani.
+
+00:21:27.060 --> 00:21:30.500
+<v Alan Rener>Ja, vse so ročno, niso v nobenih registrih.
+
+00:21:31.160 --> 00:21:33.240
+<v Mark Bizilj>Ne, tisto ni uporabno za to.
+
+00:21:32.960 --> 00:21:36.020
+<v Alan Rener>Ja, tisto pač lahko oni rečejo karkoli.
+
+00:21:35.700 --> 00:21:46.620
+<v Mark Bizilj>Ja, mislim, kar narediš je to, da, mislim, večino teh spletnih od vlade tudi vse dela na Microsoftu, tako da ni ranljivo.
+
+00:21:46.620 --> 00:21:55.013
+<v Mark Bizilj>Drž enkrat, ko je to, da stvari delajo na, ne vem, Windowsih 2000 ali nekaj, prišlo prav, ne.
+
+00:21:55.013 --> 00:22:04.399
+<v Mark Bizilj>Drgač pa zmeram lahko klikneš pač na ključavnico v brskalniku in potem imaš tam več podatkov in potem...
+
+00:22:04.399 --> 00:22:15.951
+<v Mark Bizilj>Ko klikneš še na več podatkov o potrdilu, ti piše, od kdaj je bil, od kdaj velja in lahko videš, če je bil updaten pred kratkim.
+
+00:22:15.951 --> 00:22:44.560
+<v Mark Bizilj>to no in zdaj pač gremo še na ta drugo stran stvar tega tretjo ali pa četrto v bistvu ne več ki smo, ampak dobro vsak geslo menjati ne oziroma še eno stvar sem zanazaj Za Firefox obstaja en plugin, ki se imenuje Certificate Patrol, ki je namenjen za to, da, ko ti obiščeš spletno stran, si ta plugin zabeleži, kjer...
+
+00:22:49.100 --> 00:22:55.791
+<v Mark Bizilj>Kater certifikat je na njej in ko jo pač nadaljno obiščeš, če se certifikat zamenja, te obvesti.
+
+00:22:55.791 --> 00:23:03.457
+<v Mark Bizilj>Zato ker ponovno ti nočeš, da se zamenja, zato ker če se zamenjuje, mogoče da nekdo, pač da nekje ni pravilno.
+
+00:23:03.457 --> 00:23:12.727
+<v Mark Bizilj>V tem primeru pa hočeš uporabljati ta plugin na Firefoxu, zato da veš, da zdaj lahko greš menjati gesle, ker so certifikat zamenjali.
+
+00:23:12.727 --> 00:23:14.190
+<v Mark Bizilj>Ok, zdaj pa na gesla.
+
+00:23:14.190 --> 00:23:18.651
+<v Mark Bizilj>Torej, ja, vsak geslo treba zamenjati, če hočeš biti 100% varen.
+
+00:23:18.651 --> 00:23:29.384
+<v Mark Bizilj>Tukaj bi priporočil, če nekdo imel željo, da bi enkrat začel porabljati kakšen sistem za shranjevanje geselji, zdaj je to perfektna priložnost za začetek.
+
+00:23:29.384 --> 00:23:36.214
+<v Mark Bizilj>Se mi zdi, da LastPass je itak, da kdo kaj poceni, 1Password pa se mi zdi ima trenutno 50% akcijo.
+
+00:23:36.214 --> 00:23:54.195
+<v Mark Bizilj>To je ena stvar, a druga, če si že uporabnik LastPass-a, ima oni zelo lepo stvar, da oni ima eno funkcionalnost, ki ti preveri varnost tvojih gesel in to ti preveri čisto na tvojem računalniku, nikoli ne gre k njim, nač se preko JavaScripta v spletni strani.
+
+00:23:54.195 --> 00:24:01.444
+<v Mark Bizilj>V glavnem, oni v bistvu, pač pogledajo vse tvoje strani in potem grejo na vse strani preveriti, če so...
+
+00:24:01.444 --> 00:24:17.265
+<v Mark Bizilj>V bistvu kar preverijo je, kdaj je stran na zadnje, oziroma najprej preverijo, če je pač Heartbleed ranljiva, potem preverijo, kdaj je stran na zadnje zamenjati certifikat in potem preverijo, kdaj si ti na zadnje zamenil geslo.
+
+00:24:17.265 --> 00:24:24.025
+<v Mark Bizilj>In tako ti rečejo, aha, ta stran je ranljiva in so že zamenjati certifikat, pejt zamenjati geslo.
+
+00:24:24.025 --> 00:24:27.789
+<v Mark Bizilj>Ta stran je ranljiva, ampak še niso, torej počaki itd.
+
+00:24:27.789 --> 00:24:43.609
+<v Mark Bizilj>In v bistvu, namest, da pač ugibaš, pa moraš gledati, pa je zelo pač, če bi hotel to pravilno narediti, pa menjati vsak, jaz lahko bi pa mogel vsako stran iti, pa pogledati, ha, so dovolj že zamenjali, so, super, gremo menjati.
+
+00:24:43.609 --> 00:24:53.645
+<v Mark Bizilj>S tisto zadevo imaš potem sam listo in imaš celo lepo linke in sam klikaš, klikaš, klikaš in menjaš se stvari eno za drugo, tako da je kar fajn.
+
+00:24:53.645 --> 00:25:20.060
+<v Mark Bizilj>tako da mi je ratal v nej v eni uri 30 gesel zamenati tako da to je ena stvar za LastPass uporabnike, so kar fajn to da rešijo če si pa nov uporabnik ti pa to v bistvu na prvo ne pride ker pač rabijo neke zgodovinske podatke kdaj si ti nazadnje zameno geslo pa tudi sploh kere akunte imaš Ja, no sej, pa plus rabo še med strani ženo, da ne, nekaj sem tako 370 strani v LastPassu.
+
+00:25:20.060 --> 00:25:21.265
+<v Mark Bizilj>Pa če vse, ne?
+
+00:25:21.265 --> 00:25:22.126
+<v Mark Bizilj>Ja, itake.
+
+00:25:22.126 --> 00:25:36.500
+<v Mark Bizilj>To se, se veš, te one neke spletne trgovine za enkratno uporabo, ker naročiš, ne vem, karte za opero v Dunaju, ne, pa moraš za to narediti uporabniško ime in pa geslo.
+
+00:25:36.540 --> 00:25:38.360
+<v Nejc Žorga Dulmin>Kar je grozen.
+
+00:25:38.240 --> 00:25:41.432
+<v Mark Bizilj>Ja, no sej, in potem se tega nabere skozi leta, ne.
+
+00:25:41.432 --> 00:25:41.932
+<v Mark Bizilj>Ja.
+
+00:25:41.700 --> 00:25:53.100
+<v Nejc Žorga Dulmin>Tako, ampak zdaj počasno tudi na trgovine, ker imaš tam možnost namest kreirati akount, je samo tist one time purchase in tam izpolneš ne pa akount pismo.
+
+00:25:53.200 --> 00:26:10.267
+<v Mark Bizilj>No sej, ampak če je recimo taka stran pač Heartbleed občutljiva, ne, in se nekdo spomne napadati in imaš ti neko geslo, ki ga posod uporabljaš, kjer je pač tvoje geslo, ki ga posod uporabljaš, je pol to problem, ne.
+
+00:26:10.267 --> 00:26:16.300
+<v Mark Bizilj>To pač malo pomisliti, kako rad si ono geslo na vse take butaste strani dal.
+
+00:26:16.300 --> 00:26:17.809
+<v Mark Bizilj>Ja, ok, Heartbleed.
+
+00:26:17.809 --> 00:26:18.603
+<v Mark Bizilj>Bad thing.
+
+00:26:18.603 --> 00:26:24.080
+<v Mark Bizilj>Ampak jaz sem toliko vesel na tem, kako je internet na hitrco odzval.
+
+00:26:24.080 --> 00:26:32.390
+<v Alan Rener>Ja, veliko sem prižgal ta test od LastPass-a, pravi, da je Yahoo menil certifikat pet dni nazaj.
+
+00:26:33.200 --> 00:26:34.106
+<v Nejc Žorga Dulmin>ki je super.
+
+00:26:34.106 --> 00:26:38.335
+<v Nejc Žorga Dulmin>Sedaj pa gremo do enega vprašanja enega poslušalca Žiga.
+
+00:26:38.335 --> 00:26:41.205
+<v Nejc Žorga Dulmin>Tako da, Žiga je poslal eno vprašanje.
+
+00:26:41.205 --> 00:26:47.171
+<v Nejc Žorga Dulmin>Jaz sem poslal vama, pa če ne pet dni nazaj, sem vam forwardal, kaj je problem.
+
+00:26:47.171 --> 00:26:51.400
+<v Nejc Žorga Dulmin>In bomo zdaj malo podebatirali, kako bi lahko to rešili.
+
+00:26:51.400 --> 00:26:52.911
+<v Nejc Žorga Dulmin>Torej, je pa takole.
+
+00:26:52.911 --> 00:26:58.122
+<v Nejc Žorga Dulmin>Žiga pravi, da ima dva gmail akaunta, na katerih nima biznis dodatka.
+
+00:26:58.122 --> 00:26:59.934
+<v Nejc Žorga Dulmin>Torej, v bistvu čisto...
+
+00:26:59.934 --> 00:27:01.444
+<v Nejc Žorga Dulmin>Plain gmail account.
+
+00:27:01.444 --> 00:27:21.080
+<v Nejc Žorga Dulmin>In rad bi imel na aplikacijo po možnosti stock oziroma nek rešitev, da bi lahko oba maila sinhroniziral na iPhone, da bi imel push notification, da bi bilo vse skupaj čim bolje nastavno in pa da bi si lahko nastavili dve različni zvonenje za vsak mail po sebi.
+
+00:27:21.080 --> 00:27:21.580
+<v Nejc Žorga Dulmin>Ja.
+
+00:27:21.306 --> 00:27:21.806
+<v Nejc Žorga Dulmin>Tako.
+
+00:27:21.684 --> 00:27:24.780
+<v Nejc Žorga Dulmin>No, Alan, kar povej, kaj smo ti umislili.
+
+00:27:24.700 --> 00:27:36.004
+<v Alan Rener>Tako je, malo sem preskušal in izpolnjuje vse pogoje, najnostavnejši rešitev, mail app na iPhone.
+
+00:27:36.004 --> 00:27:42.180
+<v Alan Rener>Ker ima push, lahko daš več Google teh akantov noter.
+
+00:27:43.720 --> 00:27:49.740
+<v Nejc Žorga Dulmin>Samo ješ kva, jaz mislim, da on push misli, da imaš un instant sporočilo.
+
+00:27:50.920 --> 00:27:52.700
+<v Alan Rener>Ja, kaj, ga nima?
+
+00:27:52.700 --> 00:27:54.340
+<v Nejc Žorga Dulmin>Ne peti nasmeleč.
+
+00:27:54.140 --> 00:27:57.539
+<v Mark Bizilj>Alan, nekaj novega boš zdaj zvedel.
+
+00:27:57.539 --> 00:28:06.475
+<v Mark Bizilj>Google je pred neki meseci, pač ta push preko exchange-a, preko tistega fake exchange-a, ne?
+
+00:28:06.475 --> 00:28:06.975
+<v Mark Bizilj>Ja.
+
+00:28:06.766 --> 00:28:09.000
+<v Mark Bizilj>Ukinil za nove naprave.
+
+00:28:08.720 --> 00:28:10.500
+<v Nejc Žorga Dulmin>To je bilo že lani, dragi.
+
+00:28:10.200 --> 00:28:11.561
+<v Mark Bizilj>Ja, ali pa lani.
+
+00:28:11.561 --> 00:28:25.252
+<v Mark Bizilj>Če ti že imaš to naštimeno na napravi, to še dela, ampak če imaš pa novo napravo, torej, ko bom jaz menil telefon, ko boš ti menil telefon, pa to ne bo več dela.
+
+00:28:25.252 --> 00:28:29.333
+<v Mark Bizilj>Razen, če si biznis uporabnik, potem pa imaš to.
+
+00:28:29.333 --> 00:28:32.820
+<v Mark Bizilj>Plačljiv biznis uporabnik še celo to, ne?
+
+00:28:33.200 --> 00:28:37.162
+<v Alan Rener>A, ok, torej dobiš potem opozorilo z zamikom.
+
+00:28:37.162 --> 00:28:38.307
+<v Alan Rener>15 minut, ja.
+
+00:28:38.307 --> 00:28:39.980
+<v Alan Rener>Na tisti fetch, ja.
+
+00:28:39.680 --> 00:28:48.160
+<v Nejc Žorga Dulmin>Ja, fetch 15 minut in to bi bilo potem best, časovno bi bilo to najkrajš, kar je možno.
+
+00:28:48.100 --> 00:28:54.646
+<v Alan Rener>Tako, ker tam pa, ker v mail appu lahko nastaviš za vsak akount različne zvonenja.
+
+00:28:54.646 --> 00:28:57.041
+<v Alan Rener>Potem je, kaj druga varijanta.
+
+00:28:57.041 --> 00:28:57.541
+<v Alan Rener>A res?
+
+00:28:57.460 --> 00:29:00.083
+<v Nejc Žorga Dulmin>To pa jaz nisem videl.
+
+00:29:00.083 --> 00:29:02.944
+<v Nejc Žorga Dulmin>I pro pod notifications?
+
+00:29:02.944 --> 00:29:03.540
+<v Nejc Žorga Dulmin>Čaki.
+
+00:29:03.540 --> 00:29:07.200
+<v Alan Rener>Ne vem, me se zdi, da tam pod mail da greš.
+
+00:29:07.200 --> 00:29:08.312
+<v Nejc Žorga Dulmin>Prov pod mail?
+
+00:29:08.312 --> 00:29:11.091
+<v Nejc Žorga Dulmin>Jaz bi rekel, da pod notifications.
+
+00:29:11.091 --> 00:29:12.123
+<v Nejc Žorga Dulmin>Sam da vidim.
+
+00:29:12.123 --> 00:29:12.623
+<v Nejc Žorga Dulmin>Mail?
+
+00:29:20.200 --> 00:29:22.180
+<v Alan Rener>Ok, evo, sem našel.
+
+00:29:22.180 --> 00:29:23.720
+<v Nejc Žorga Dulmin>Ja, no povej, ki?
+
+00:29:23.720 --> 00:29:24.391
+<v Alan Rener>Našel.
+
+00:29:24.391 --> 00:29:32.442
+<v Alan Rener>Ok, v najprej pod nastavitvami se pravi pod Mail, Contacts in Calendars.
+
+00:29:32.442 --> 00:29:43.847
+<v Alan Rener>Se pravi, morata biti recimo vsaj dva akaunta v mail aplikaciji, ki mora pač nastaviš, da dobiva mail.
+
+00:29:43.847 --> 00:30:00.620
+<v Alan Rener>Potem pa greš v Notification Center, greš pod mail in imaš tam dva akaunta, oba na listi in potem pod vsakim posebej imaš Alert Sound, ki ga naštimaš.
+
+00:30:02.180 --> 00:30:04.140
+<v Nejc Žorga Dulmin>Zato jaz ni, a veš kaj, ja.
+
+00:30:04.520 --> 00:30:06.359
+<v Alan Rener>Moraš pa imeti nastavljene noter.
+
+00:30:06.359 --> 00:30:10.540
+<v Alan Rener>Ne moreš, če jih nimaš nastavljenih, v nastavitvah jih ne vidiš, ne najdeš.
+
+00:30:10.960 --> 00:30:11.898
+<v Nejc Žorga Dulmin>Vse, to je fora.
+
+00:30:11.898 --> 00:30:15.181
+<v Nejc Žorga Dulmin>Jaz imam sicer tri akaunte tukaj, ampak samo en je mail.
+
+00:30:15.181 --> 00:30:16.940
+<v Nejc Žorga Dulmin>Zato pa tega nisem zale videl.
+
+00:30:16.940 --> 00:30:21.600
+<v Alan Rener>Tako, tudi jaz sem mogel zdaj dodatno spet upaliti.
+
+00:30:21.720 --> 00:30:23.393
+<v Nejc Žorga Dulmin>A si upalil?
+
+00:30:23.393 --> 00:30:31.478
+<v Nejc Žorga Dulmin>Ok, torej, sync je, push ni, simpel je, pa zvonenja je so.
+
+00:30:31.478 --> 00:30:35.660
+<v Nejc Žorga Dulmin>Torej, tri od štirih si zadel.
+
+00:30:35.660 --> 00:30:39.758
+<v Alan Rener>Ja, in imam še eno variant, ki je tri od štirih.
+
+00:30:39.758 --> 00:30:43.770
+<v Alan Rener>Pač ta je mailbox, ki ga jaz najraj uporabljam.
+
+00:30:43.770 --> 00:30:44.880
+<v Alan Rener>Ta pa nima...
+
+00:30:44.880 --> 00:30:47.200
+<v Nejc Žorga Dulmin>Maš pa push, pa ni zvoka, ne?
+
+00:30:47.300 --> 00:30:50.820
+<v Alan Rener>Maš push, nima pa dveh različnih zvonenj.
+
+00:30:50.700 --> 00:31:11.581
+<v Mark Bizilj>Ja, vsi third party sistemi, ki sem jih pogledal, imajo mailbox, dispatch, CloudMagic ali nekaj tazga, en kup teh drugih mail klientov je, alternativnih mail klientov je in noben nima to, da imaš lahko več različnih zvonenji.
+
+00:31:11.581 --> 00:31:15.107
+<v Mark Bizilj>Ne vem, zakaj ne, ampak na menih nima.
+
+00:31:15.107 --> 00:31:30.142
+<v Mark Bizilj>Mogoče je kakšna tehnična, dejansko kakšna tehnična stvar, da če je lokalna notifikacija, imaš lahko različne zvokove, če je pa push notifikacija, pa zmeram ista.
+
+00:31:30.142 --> 00:31:39.329
+<v Mark Bizilj>Ne vem, ampak mogoče je kakšen razlog, ker bi pomislil, da je to nekaj očitnega, kar bi hotel imel.
+
+00:31:39.329 --> 00:31:45.640
+<v Mark Bizilj>Tako da ja, iz vsemi pač third party dobiš dva, pač dve od treh, ne.
+
+00:31:45.960 --> 00:32:03.490
+<v Nejc Žorga Dulmin>Ja, če uporabljaš en app, a ne, zdaj če bi pa hotel, zdaj pa če probamo v variantu pogledati, da bi imel dva appa, a ne, zdaj mislim, da bi bilo nekaj, ki bi čisto se pokril, bi bilo, da imaš mailbox, pa imaš pa gmail uraden.
+
+00:32:03.490 --> 00:32:19.540
+<v Nejc Žorga Dulmin>in če kombiniraš ta dva imaš različno zvonenja, push, dela zanimino se vsekako da se zaigraš z dvema interfejsoma in se moraš nosati zga navajati ali pa pač skakati med enim pa drugim to pa spet minuso Jep.
+
+00:32:47.700 --> 00:32:49.934
+<v Mark Bizilj>Ok, a dam zdaj še mojo stvar.
+
+00:32:49.934 --> 00:32:50.781
+<v Mark Bizilj>Kar, povej.
+
+00:32:50.781 --> 00:33:00.872
+<v Mark Bizilj>Tudi, jaz tudi uporabljam mailbox, ampak čisto razumem za dost ljudi, pač imaš ene stvari v normalnem mail appu, ki jih drge nimaš.
+
+00:33:00.872 --> 00:33:08.960
+<v Mark Bizilj>Recimo, če dobiš nek dokument, lahko v Mail appu delaš pač akcije z njim, ki jih v drugih appih ne moreš.
+
+00:33:08.960 --> 00:33:10.900
+<v Nejc Žorga Dulmin>Kako misliš, kot?
+
+00:33:12.740 --> 00:33:15.415
+<v Mark Bizilj>To misliš open in in te zadeve.
+
+00:33:15.415 --> 00:33:23.182
+<v Mark Bizilj>In plus, obratno, če si recimo gledaš en PDF v Dropboxu, ga ne moreš openinati v Mailboxu.
+
+00:33:23.182 --> 00:33:26.720
+<v Mark Bizilj>Ga lahko openina samo v obično Mail appu.
+
+00:33:27.480 --> 00:33:28.420
+<v Nejc Žorga Dulmin>Ne.
+
+00:33:29.380 --> 00:33:30.320
+<v Mark Bizilj>Ja.
+
+00:33:31.140 --> 00:33:35.160
+<v Nejc Žorga Dulmin>Čak, če jaz dobim mail, v katerem je PDF, praviš, da imaš...
+
+00:33:34.200 --> 00:33:39.759
+<v Mark Bizilj>Ne, ne, če si v Dropboxu in gledaš PDF-enke, hočeš deliti z nekom.
+
+00:33:39.759 --> 00:33:44.559
+<v Mark Bizilj>Tako da mu pošliš fizičen PDF, ne tako da mu pošliš link.
+
+00:33:44.559 --> 00:33:48.939
+<v Mark Bizilj>Maš share with mail, mislim pa če po mail, pa deliš.
+
+00:33:48.939 --> 00:33:50.539
+<v Mark Bizilj>Pošleš v mailu, ne?
+
+00:33:50.539 --> 00:33:55.761
+<v Mark Bizilj>Ni pa nobenega načina, da isto PDF kot PDF pošleš z mailboxom.
+
+00:33:55.761 --> 00:33:56.940
+<v Mark Bizilj>To je res, ja.
+
+00:33:56.940 --> 00:34:05.025
+<v Mark Bizilj>Ker pač za nekoga, katerega sem pač probal mu zrihtati push notification, pač je bilo no go, ne?
+
+00:34:05.025 --> 00:34:06.541
+<v Mark Bizilj>Kar je razumljivo.
+
+00:34:06.541 --> 00:34:12.015
+<v Mark Bizilj>Če imaš pač, to je recimo ena pač točna stvar, zakaj bi rabo, ne?
+
+00:34:12.015 --> 00:34:18.584
+<v Mark Bizilj>Če hočeš uporabljati recimo iPad je v tem primeru bolj kot cel računalnik, ne?
+
+00:34:18.584 --> 00:34:23.553
+<v Mark Bizilj>In mogoče delaš z ljudmi, ki ne marajo linkov ali pa nekaj.
+
+00:34:23.553 --> 00:34:31.133
+<v Mark Bizilj>Ok, torej moja rešitev, ki je relativno preprosta, ampak ima eno veliko zvezdico na koncu.
+
+00:34:31.133 --> 00:34:33.660
+<v Mark Bizilj>Mi sicer uporabljaš mail, app.
+
+00:34:33.660 --> 00:34:35.590
+<v Nejc Žorga Dulmin>Od iPhone-a tako na...
+
+00:34:35.700 --> 00:34:50.685
+<v Mark Bizilj>In vse notifikacije ne izklopaš in ga uporabljaš samo za gledat, pošiljat in za notifikacije ne uporabljaš ena app, ki se imenuje Boxcar, ki je zaston.
+
+00:34:50.685 --> 00:35:01.799
+<v Mark Bizilj>In kar narediš je to, da Boxcar je sistem, da lahko razne zadeve pošilja pošiljajo notifikacije na tvoj telefon.
+
+00:35:01.799 --> 00:35:12.418
+<v Mark Bizilj>Skoraj kot nek obratni, ne moreš narediti, če je prišel mail v moj mail račun, da bo app ti zablipal nekje.
+
+00:35:12.418 --> 00:35:14.700
+<v Mark Bizilj>Tega ne moreš narediti.
+
+00:35:14.950 --> 00:35:16.331
+<v Nejc Žorga Dulmin>Kaj si rekel?
+
+00:35:16.331 --> 00:35:16.831
+<v Nejc Žorga Dulmin>Če?
+
+00:35:16.700 --> 00:35:25.089
+<v Mark Bizilj>Če je mail prišel v Gmail, da ti bo app push notification naredil.
+
+00:35:25.089 --> 00:35:30.300
+<v Mark Bizilj>Kaj gre app ven iz telefona, ne pa noter?
+
+00:35:30.020 --> 00:35:35.840
+<v Nejc Žorga Dulmin>Ja, gledaj, kar sem šel googljati, da veš, imaš Boxcar channel za IFTTT-ju.
+
+00:35:36.200 --> 00:35:40.920
+<v Mark Bizilj>No sej vem, sej vem, ampak če imaš Boxcar, potem ga ne rabeš, ne?
+
+00:35:40.920 --> 00:35:45.640
+<v Mark Bizilj>Sam pač sem sprašujem, če kaj še možeš, da bi to vse z IFTTT-jem.
+
+00:35:45.640 --> 00:35:48.722
+<v Nejc Žorga Dulmin>A da bi IFTTT app ti pošila, sporočila.
+
+00:35:48.722 --> 00:35:52.593
+<v Nejc Žorga Dulmin>Ne, ne, ne, tisti je sam za menedžirati v bistvu.
+
+00:35:52.593 --> 00:35:55.280
+<v Nejc Žorga Dulmin>Pa kar se tiče fotk, mislim, da...
+
+00:35:55.200 --> 00:35:58.437
+<v Mark Bizilj>Ja, torej stvari grejo ven iz telefona, ne pa noter, ne?
+
+00:35:58.437 --> 00:35:59.362
+<v Mark Bizilj>Ja, ja, tako je.
+
+00:35:59.362 --> 00:35:59.882
+<v Mark Bizilj>Ja, okej.
+
+00:35:59.882 --> 00:36:00.922
+<v Mark Bizilj>Torej zato Boxcar.
+
+00:36:00.922 --> 00:36:05.720
+<v Mark Bizilj>Kaj načeloma pač več ljudi uporabljajo IFTTT, kot Boxcar, zato sem hodil v poročaj.
+
+00:36:05.720 --> 00:36:07.386
+<v Nejc Žorga Dulmin>Ja, pa niste čisto tista, no.
+
+00:36:07.386 --> 00:36:12.040
+<v Nejc Žorga Dulmin>Boxcar je res ono, nekaj se zgodi in jaz ti bom zdaj poslal sporočilo glede tega.
+
+00:36:11.700 --> 00:36:19.942
+<v Mark Bizilj>Ja, in predvsega lahko lih to lahko z IFTTT-jem povežeš, da potem dobiš sporočila, če bo vreme ali pa karkoli.
+
+00:36:19.942 --> 00:36:30.133
+<v Mark Bizilj>Ok, torej, kar ti narediš je to, da narediš pravilo v računu, da ti forwardiš, to je pa zdaj problem, ti forwardira vso pošto na Boxcar.
+
+00:36:30.133 --> 00:36:38.675
+<v Mark Bizilj>In se to, da vsakič, ko pride nova pošta, jo instantno forwardira k njim in oni ti potem pošljo push notification.
+
+00:36:38.675 --> 00:36:49.015
+<v Mark Bizilj>In ti to za vsako tvojih dveh računov narediš in v Boxcarju lahko za vsak ta, oni rečejo, stream notificationov, lahko svoj zvok naštimaš.
+
+00:36:49.015 --> 00:36:50.588
+<v Mark Bizilj>Tako da nekako se da.
+
+00:36:50.588 --> 00:36:54.934
+<v Mark Bizilj>Tako da in s tem v bistvu imaš push notificatione, plus...
+
+00:36:54.934 --> 00:37:02.652
+<v Mark Bizilj>Se mi zdi, da lahko Boxcaru tudi narediš tako, če posvajpaš v notification, ti potem odpreš e-mail app.
+
+00:37:02.652 --> 00:37:07.148
+<v Mark Bizilj>Mislim, najprej odpre Boxcar in potem preklopi v e-mail app.
+
+00:37:07.148 --> 00:37:09.471
+<v Mark Bizilj>Tako da to je tudi poskrbljeno.
+
+00:37:09.471 --> 00:37:31.350
+<v Mark Bizilj>In potem imaš pač ti instant notification iz Boxcara, ki ti potem prejde mail app in sicer potem se more mail app update-ati, ni ono takoj, mislim je, pač si, e-pošta je zelo mejhna stvar, pač mogoče imaš ne vem pol sekunde laga, ampak si tudi če Mailbox recimo odpreš, ne vidiš takojo pošte.
+
+00:37:31.350 --> 00:37:35.546
+<v Mark Bizilj>Tako da ja no, Boxcar plus mail, to se mi zdi najboljša.
+
+00:37:35.546 --> 00:37:40.267
+<v Mark Bizilj>Po mojem mnenju pač rešitev, ko se pokrije, če so ti zvoki res.
+
+00:37:40.267 --> 00:37:57.575
+<v Mark Bizilj>Mislim, plus s tem lahko pa res narediš tako, da si narediš Gmail filter, da recimo, če ti je tisto, kar ti je res pomembno, ne samo dobiš pošto od službe, je, da dobiš pošto od šefa, da ti je to tisto, kar ti je dejansko pomembno.
+
+00:37:57.575 --> 00:38:01.547
+<v Mark Bizilj>Potem lahko narediš pač tak filtr, da ti tja pošilja.
+
+00:38:01.547 --> 00:38:10.613
+<v Mark Bizilj>Samo pošto šefa in da potem dobiš še posebej notifikacijo z rdečimi lučkami pa bolj groznim zvokom, takrat kaj vna pošta.
+
+00:38:10.613 --> 00:38:13.311
+<v Mark Bizilj>Tako da se da to pol še malo bolj...
+
+00:38:13.311 --> 00:38:14.060
+<v Mark Bizilj>Poštelati.
+
+00:38:14.060 --> 00:38:19.155
+<v Mark Bizilj>Edin še enkrat, ker pa tukaj daš tudi svojo pošto forwardiraš nekam.
+
+00:38:19.155 --> 00:38:26.348
+<v Mark Bizilj>Oni so že dolg let obstajajo in so, kakor vemo, čisto fajn in odgovorni na vse, ampak še zmeram.
+
+00:38:26.348 --> 00:38:29.046
+<v Mark Bizilj>Veš, nekaj, kar zaupaš, slabo še je.
+
+00:38:29.046 --> 00:38:29.870
+<v Mark Bizilj>Nekaj tako.
+
+00:38:29.640 --> 00:38:31.620
+<v Mark Bizilj>Večja možnost, da bo stvari...
+
+00:38:32.200 --> 00:38:37.160
+<v Nejc Žorga Dulmin>Ja, mislim se, tudi jaz vem, da so že dolgi in pač bi jim zaupl, če bi to rabo, no, tako da.
+
+00:38:37.160 --> 00:38:41.420
+<v Mark Bizilj>Ja, jaz sem jo dolg časa tako, dokler nisem imel mailbox v semestu, tako zrihtan.
+
+00:38:41.760 --> 00:38:52.933
+<v Nejc Žorga Dulmin>Drgače pa glede zvokov, sem dobil še eno idejo, v bistvu bi se dal tudi, sicer je mogoče malo butast način, ampak je varianta, ne, če bi imel ti, torej mail app.
+
+00:38:52.933 --> 00:38:56.889
+<v Nejc Žorga Dulmin>V bistvu podobno kot tvoj Boxcar, no, samo na drug način.
+
+00:38:56.889 --> 00:38:58.693
+<v Nejc Žorga Dulmin>V bistvu bi imel tri appe.
+
+00:38:58.693 --> 00:39:04.731
+<v Nejc Žorga Dulmin>En bi bil, kjer gledaš pošto, dva bi bilo pa zato, da ti samo bez ti takdaj pride mail.
+
+00:39:04.731 --> 00:39:09.519
+<v Nejc Žorga Dulmin>Zato, ker ti bi vse notificatione izklopil, ki so razen da za cingla.
+
+00:39:09.519 --> 00:39:18.680
+<v Nejc Žorga Dulmin>In bi se cinglalo od enega za en akount, iz drugega za drug akount, pa bi bil v bistvu prv ta tret app, kjer bi gledal vso to pošto.
+
+00:39:20.060 --> 00:39:48.911
+<v Mark Bizilj>torej bi imel gmail pa mailbox samo zato da bi imel notification in potem bi v mailu gledal pošto recimo, ja, no torej, mislim sej, ki neki pošleš z mailbox, isto zaupaš mailboxu sej to vemo ker vsa mailbox stvari grejo čez njihove strežnike pač, imaš druge, pač zato bi bil recimo pač en drug klient, ki ni mailbox ki je dejanski No, nikomaj je pol ura, da nikomaj je vene.
+
+00:39:48.911 --> 00:39:56.780
+<v Mark Bizilj>Vse gmail, pa recimo Dispatch, pa pač še ene tri štetisov, ki so zastonj, ki so tudi pač samo klienti.
+
+00:39:56.780 --> 00:39:58.940
+<v Mark Bizilj>Tako da to bi šlo, ampak ja.
+
+00:40:00.200 --> 00:40:03.260
+<v Nejc Žorga Dulmin>Upam, Žiga, da smo ti kakšno dobro idejo dali.
+
+00:40:03.260 --> 00:40:06.219
+<v Mark Bizilj>Ja no, ampak nažalost ni dobre rešitve, ne.
+
+00:40:06.219 --> 00:40:07.940
+<v Mark Bizilj>Ni pač, ni dobre rešitve.
+
+00:40:07.700 --> 00:40:12.825
+<v Nejc Žorga Dulmin>Ne, mislim, dokler ne bo push podprt direkt v Apple-ovem appu, ne.
+
+00:40:12.825 --> 00:40:16.708
+<v Nejc Žorga Dulmin>Tako, v bistvu, če bi bilo to, bi bilo vse rešeno.
+
+00:40:16.708 --> 00:40:17.208
+<v Nejc Žorga Dulmin>Ja.
+
+00:40:16.941 --> 00:40:31.151
+<v Nejc Žorga Dulmin>Tako pa ni, ampak po drugi strani pa tudi tukaj 15 minut res pomisli, a rabiš instantno vedeti, pa ti skozi folk teži, ali je 15 minut čisto dost bufferja, da se svet ne bo podrl, ne.
+
+00:40:31.151 --> 00:40:35.422
+<v Nejc Žorga Dulmin>Mislim, menj gre počas, email vedno bolj na živce in...
+
+00:40:35.422 --> 00:40:36.975
+<v Nejc Žorga Dulmin>Ne rabim, instantno.
+
+00:40:36.975 --> 00:40:37.475
+<v Nejc Žorga Dulmin>Enako.
+
+00:40:37.441 --> 00:40:37.941
+<v Nejc Žorga Dulmin>Ok.
+
+00:40:37.674 --> 00:40:45.828
+<v Nejc Žorga Dulmin>Kolko imamo še, še majčken, ok, no, zdaj pa še glej, ki smo v mailboxu menili, ki je povezan z Dropboxom?
+
+00:40:45.828 --> 00:40:48.080
+<v Nejc Žorga Dulmin>Dropbox je nekaj stvari delu.
+
+00:40:48.370 --> 00:40:49.390
+<v Mark Bizilj>Ja.
+
+00:40:49.870 --> 00:40:55.890
+<v Nejc Žorga Dulmin>Nekaj galerije za iPhone, ali ne, to sem ful površno povedal.
+
+00:40:56.200 --> 00:41:04.360
+<v Mark Bizilj>En app, ki se imenuje Carousel, ki je on je že kar neki časa bi radi, da ti backupaš svoje fotke na Dropbox.
+
+00:41:04.360 --> 00:41:05.880
+<v Nejc Žorga Dulmin>Yes, to bi ful radi.
+
+00:41:07.120 --> 00:41:14.020
+<v Mark Bizilj>Kar ne vem, no, men to ni super smiselno, zato ker pač Dropbox je, če imaš zastonj variantu, je relativno omejen.
+
+00:41:14.020 --> 00:41:16.980
+<v Nejc Žorga Dulmin>Tako je, v eno tedno bi zafilal.
+
+00:41:16.700 --> 00:41:29.747
+<v Mark Bizilj>Ne, in pač ljudi imamo, mislim, ne, jaz, ko sem bil v prejšnjem življenju profesionalni fotograf, imam mogoče malo več fot, kot drugi ljudi, ampak, pač, ja, no.
+
+00:41:29.747 --> 00:41:44.833
+<v Mark Bizilj>In zdaj, če si nekdo, ki mu to zelo paše, ne, so pač zdaj naredili, da namest, da imaš pač v Dropbox Appu to, pač ne posebej zavihek, za fotke, imaš zdaj ta Carousel App, ki je posebej.
+
+00:41:44.833 --> 00:42:01.223
+<v Mark Bizilj>in ima tako zelo lepo, če Življenjski pregled, ko pač po letih imaš porajeno, zelo je tako lep modern app z lepimi animacijami in tako naprej, z nekim malim socialnim omreženim, ker pač, ja, mora biti.
+
+00:42:01.223 --> 00:42:12.966
+<v Mark Bizilj>In pač teme za to, da lahko na lep in udoben način pregleduješ svoje fotke, svoje, obujaš spomine in tako naprej, zelo lepo reklamo so naredili.
+
+00:42:12.966 --> 00:42:16.635
+<v Mark Bizilj>Filmček in ja, to je nekako približen to, no.
+
+00:42:16.635 --> 00:42:22.180
+<v Mark Bizilj>To, potem updateali so mailbox, čeprav jaz tega, kako vem, še nimam.
+
+00:42:22.380 --> 00:42:24.520
+<v Nejc Žorga Dulmin>Kaj pa so, to sem pa jaz čisto falil.
+
+00:42:24.200 --> 00:42:48.976
+<v Mark Bizilj>Ja, neki je, da stvari, ki so iste, tako je, če si na neki dolgi pošti, ki ima en kup nekih pogovorov med raznimi osebami, jih lahko označiš in potem, ko svajpaš enega, se ti še vsi drugi neprebrani tudi arhivirajo.
+
+00:42:48.976 --> 00:43:03.726
+<v Mark Bizilj>Ja, in pač ti lahko nekaj klikneš, pač to drevo sporočil je tako in potem kaj enega svajpaš, tudi vse druge avtomatska posvajpa.
+
+00:43:03.726 --> 00:43:14.788
+<v Mark Bizilj>Jaz nisem najdel sploh, kje se to vklopi, recimo, ne vem, ali sam še ni bil updated, ne, pa kaj.
+
+00:43:14.788 --> 00:43:21.242
+<v Mark Bizilj>No to pa v bistveni sajtu je še mailbox za Android išel.
+
+00:43:21.242 --> 00:43:42.099
+<v Mark Bizilj>Kolikor vem, to, pol, oznanili so neko stvar, ki jo še niso predstavl, čeprav bo zdaj vsak cajt, da bo v bistvu nek plugin za Office, ki bo Office spremenil v basically Google Docs.
+
+00:43:42.099 --> 00:43:54.660
+<v Mark Bizilj>Tako da boš lahko uživo komentiral, več ljudi bo lahko uživo v Wordu delali zadeve in komentirali ne vem kaj.
+
+00:43:55.200 --> 00:43:55.837
+<v Nejc Žorga Dulmin>Dropbox.
+
+00:43:55.837 --> 00:43:59.980
+<v Nejc Žorga Dulmin>Torej ti imaš Word-o-file na Dropboxu in komentiraš.
+
+00:43:59.680 --> 00:44:08.040
+<v Mark Bizilj>Ja, in nekako se to ugnezdi v Word program in ti doda v živo editanje in komentarje.
+
+00:44:08.040 --> 00:44:11.540
+<v Nejc Žorga Dulmin>Aha, to mora biti prav pol dodatek za Word, ne, si rekel.
+
+00:44:11.260 --> 00:44:20.180
+<v Mark Bizilj>Ja, oni zdaj pač gradijo ta Dropbox for business, ne, ker pač zelo veliko firm uporablja Dropbox, ki ga na načeloma ne bi smel, ne.
+
+00:44:20.200 --> 00:44:23.780
+<v Nejc Žorga Dulmin>Zaradi njihovih pogojev, porabe znotraj firme.
+
+00:44:23.600 --> 00:44:25.372
+<v Mark Bizilj>Ja, in tako naprej.
+
+00:44:25.372 --> 00:44:43.562
+<v Mark Bizilj>In zdaj v bistvu gradijo na tem, pač se je nekaj novo spletno stran so zdelal Dropbox for Business in pač gradijo zdaj to za, pač vidijo to kot nek velik trg in ga zdaj hočejo pač še če ono smer.
+
+00:44:43.562 --> 00:44:45.054
+<v Mark Bizilj>To, kaj še tega?
+
+00:44:45.054 --> 00:44:46.360
+<v Mark Bizilj>Kaj še kaj še?
+
+00:44:46.700 --> 00:44:49.620
+<v Nejc Žorga Dulmin>Beta verzija Mac Appa Mailbox.
+
+00:44:49.540 --> 00:44:51.022
+<v Mark Bizilj>A ja, točen, ja.
+
+00:44:51.022 --> 00:44:53.060
+<v Mark Bizilj>Čeprav je zaprta beta.
+
+00:44:53.060 --> 00:44:55.140
+<v Nejc Žorga Dulmin>Mislim, se dogaja.
+
+00:44:55.140 --> 00:44:57.900
+<v Mark Bizilj>Mail lahko not napišeš, pa ti mogoče pošljo.
+
+00:44:57.900 --> 00:45:09.109
+<v Nejc Žorga Dulmin>Se tlele na The Verge v zapiskih, ki jih najdete na bitnipogovori.si poševnica 58, je fajn link, mislim slikce je cool tlele na Verge-u.
+
+00:45:09.109 --> 00:45:10.180
+<v Nejc Žorga Dulmin>Lušno zgleda.
+
+00:45:09.880 --> 00:45:11.993
+<v Mark Bizilj>Zgleda na sklačni.
+
+00:45:11.993 --> 00:45:12.580
+<v Mark Bizilj>Čist.
+
+00:45:12.200 --> 00:45:14.720
+<v Nejc Žorga Dulmin>Ampak je, ne vem, no, clean.
+
+00:45:17.180 --> 00:45:23.280
+<v Mark Bizilj>To, a ja, pa drugo, ki so najel, kaj že, Condoleezzo Rice, kot eno izmed deli v...
+
+00:45:24.000 --> 00:45:26.900
+<v Nejc Žorga Dulmin>Za odnose s tujino, je se ti nekaj tazga, no?
+
+00:45:27.040 --> 00:45:34.540
+<v Mark Bizilj>Ja, ne vem, no, to makes no sense, tol, itd., tako da jaz ne znam niti komentirati, ampak ja.
+
+00:45:34.200 --> 00:45:42.188
+<v Nejc Žorga Dulmin>Sest, ne, ampak pač, ne vem, za Dropbox v international vodah, I guess, za pogajanje in tak.
+
+00:45:42.188 --> 00:45:45.400
+<v Nejc Žorga Dulmin>To je pa tudi vse, kar jaz lahko vem.
+
+00:45:46.820 --> 00:46:01.680
+<v Mark Bizilj>Ja, ogledam, pač, nekateri ljudje očitno ne marajo, verjetno iz dobrih razlogov in so šli v pisati jezne bloge in tako naprej in delat peticije, nehajte porabljati Dropbox in tako naprej.
+
+00:46:03.740 --> 00:46:04.584
+<v Nejc Žorga Dulmin>In to je to.
+
+00:46:04.584 --> 00:46:05.640
+<v Nejc Žorga Dulmin>Čeprav jaz sem.
+
+00:46:05.640 --> 00:46:07.620
+<v Alan Rener>Ja, sem hotel lih reči.
+
+00:46:07.620 --> 00:46:11.581
+<v Alan Rener>Čeprav sem dosti stvari z BitSync-om preselil.
+
+00:46:11.581 --> 00:46:20.793
+<v Alan Rener>Mislim, selil iz dropboxa na BitSync, pač za določene stvari, ki pač bi lahko uporabil BitSync na ta način.
+
+00:46:20.793 --> 00:46:29.920
+<v Alan Rener>Ker mi ni nujno, da so nekje na nekem strežniku, važno, da imam med nekaterimi računalniki sinkronizirano.
+
+00:46:29.700 --> 00:46:44.580
+<v Mark Bizilj>Vse tiste stvari, ki jih tako nočeš javno, ki ti ni pomembno, da lahko direktno tako link dobiš, pa da niso velike, pa da mogoče jih hočeš uporabljati zaje s napravami, če ni kaj od tega, potem je BitTorrent Sync zakon.
+
+00:46:47.360 --> 00:46:49.360
+<v Nejc Žorga Dulmin>In na to bom šel.
+
+00:47:06.700 --> 00:47:18.400
+<v Mark Bizilj>Če kdo pozabim, ja.
+
+00:47:18.400 --> 00:47:24.740
+<v Nejc Žorga Dulmin>Bomo naslednjič povedali, pa natače.
+
+00:47:24.640 --> 00:47:35.140
+<v Mark Bizilj>Poslušajte naslednjič za exciting conclusion.
+
+00:47:37.620 --> 00:47:49.196
+<v Nejc Žorga Dulmin>Moje ime je Nejc, na Twitteru me najdete pod vzdevkom NadesD, sicer se ukvarjam z e-izobraževanjem, tako da če se najdete v e-izobraževalnih vodah in kaj potrebujete, kliknite mene.
+
+00:47:49.196 --> 00:48:01.220
+<v Nejc Žorga Dulmin>Vse, kaj smo danes menili, najdete na bitnipogovori.si, na Twitteru smo pod afnabitnipogovori, e-pošta je bitnipogovori.afna gmail.com, tako da lepo se imejte do naslednjič in lep pozdrav!
+
+00:48:01.220 --> 00:48:01.720
+<v Nejc Žorga Dulmin>Adio!
+
+00:48:01.400 --> 00:48:02.840
+<v Alan Rener>Nasvidenje!
+
+00:48:21.200 --> 00:48:23.080
+<v Mark Bizilj>Ha, prekti vse te.

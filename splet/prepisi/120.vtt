@@ -1,0 +1,2712 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.260 --> 00:00:06.116
+<v Nejc Žorga Dulmin>Dobro dan in dobrodošli v 120.
+
+00:00:06.116 --> 00:00:08.495
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:08.495 --> 00:00:09.542
+<v Nejc Žorga Dulmin>Danes je 4.
+
+00:00:09.542 --> 00:00:10.684
+<v Nejc Žorga Dulmin>januar 2016.
+
+00:00:10.684 --> 00:00:16.110
+<v Nejc Žorga Dulmin>Moje ime je Žorga Dulmin, z mano pa sta danes Alan Rener.
+
+00:00:16.110 --> 00:00:17.252
+<v Nejc Žorga Dulmin>Lep pozdrav.
+
+00:00:17.252 --> 00:00:18.680
+<v Nejc Žorga Dulmin>In Mark Bizilj.
+
+00:00:18.360 --> 00:00:19.560
+<v Mark Bizilj>Živjo Nejc.
+
+00:00:19.700 --> 00:00:22.394
+<v Nejc Žorga Dulmin>In danes imamo totalno random oddajo.
+
+00:00:22.394 --> 00:00:30.842
+<v Nejc Žorga Dulmin>Sicer je nekaj zapisko, ampak jaz sem si napisal nekaj, ki bi rad govoril, pa vajo vprašal, pa da malo podebatiramo.
+
+00:00:30.842 --> 00:00:38.633
+<v Nejc Žorga Dulmin>Pa Marku se je nekaj zgodil, pa tako naprej, pa bom videl, koliko nas odnese, eno urco snimamo in to je to.
+
+00:00:38.633 --> 00:00:44.823
+<v Nejc Žorga Dulmin>Prva novoletna je taka, izi, randomna, naključna, oziroma stvari, ki bih radi omenil.
+
+00:00:44.823 --> 00:00:45.323
+<v Nejc Žorga Dulmin>Povej.
+
+00:00:45.020 --> 00:00:47.120
+<v Alan Rener>V bistvu je pseudo random.
+
+00:00:48.920 --> 00:00:52.687
+<v Nejc Žorga Dulmin>Tak random, kot si običajna človek predstavlja, ne?
+
+00:00:52.687 --> 00:00:53.500
+<v Nejc Žorga Dulmin>Kaj narobe.
+
+00:00:55.520 --> 00:00:56.593
+<v Alan Rener>Kaj smo našli?
+
+00:00:56.593 --> 00:01:00.732
+<v Alan Rener>Smo našli kakšno lepšo besedo za random v slovenščini?
+
+00:01:00.732 --> 00:01:03.414
+<v Alan Rener>Mislim, slovensko besedo za random.
+
+00:01:03.414 --> 00:01:05.100
+<v Alan Rener>Ma je točno naključno?
+
+00:01:05.640 --> 00:01:06.470
+<v Nejc Žorga Dulmin>Ja.
+
+00:01:06.470 --> 00:01:07.299
+<v Nejc Žorga Dulmin>Ja?
+
+00:01:07.299 --> 00:01:08.129
+<v Nejc Žorga Dulmin>Ja.
+
+00:01:08.129 --> 00:01:12.000
+<v Nejc Žorga Dulmin>Mislim, da je.
+
+00:01:12.000 --> 00:01:14.440
+<v Alan Rener>Ne vem, vse mogoče je res, samo...
+
+00:01:14.700 --> 00:01:18.820
+<v Nejc Žorga Dulmin>A zato, ker je na ključe, ti to ni všeč?
+
+00:01:19.660 --> 00:01:23.060
+<v Alan Rener>Ne, ne vem, se mi je všeč delo.
+
+00:01:22.800 --> 00:01:25.479
+<v Mark Bizilj>Izbral je naključno tablico.
+
+00:01:25.479 --> 00:01:30.360
+<v Mark Bizilj>Meni se zdi, da je to dovolj isti pomen kot random.
+
+00:01:30.600 --> 00:01:33.640
+<v Alan Rener>Poi sem pa to imel, ne vem, zakaj sem imel.
+
+00:01:33.580 --> 00:01:41.660
+<v Mark Bizilj>Ne, ker vse je na ključ, je pač, kot bi rekel, koren besede ni isti, ampak pomen v uporabi je pa isti.
+
+00:01:42.200 --> 00:01:42.864
+<v Alan Rener>Aha, ja.
+
+00:01:42.864 --> 00:01:47.680
+<v Alan Rener>Ok, mogoče me je to, ker nekaj me je begalo, da reši tako.
+
+00:01:47.420 --> 00:01:51.152
+<v Nejc Žorga Dulmin>Maš tudi, veš, generator naključnih številki, ne?
+
+00:01:51.152 --> 00:01:51.652
+<v Nejc Žorga Dulmin>Ja.
+
+00:01:51.380 --> 00:01:52.800
+<v Alan Rener>Ja, torej je.
+
+00:01:52.800 --> 00:01:53.300
+<v Nejc Žorga Dulmin>Je.
+
+00:01:52.860 --> 00:01:53.360
+<v Alan Rener>Ok.
+
+00:01:53.193 --> 00:01:53.860
+<v Alan Rener>Dobro.
+
+00:01:53.860 --> 00:01:56.527
+<v Alan Rener>Napaka v možganih nekaj.
+
+00:01:56.527 --> 00:01:57.027
+<v Alan Rener>Ok.
+
+00:01:56.860 --> 00:01:59.560
+<v Nejc Žorga Dulmin>Dobro, eno stvar smo že rešili, slišno.
+
+00:01:59.920 --> 00:02:02.197
+<v Alan Rener>Ja, dobro smo začeli.
+
+00:02:02.197 --> 00:02:04.800
+<v Alan Rener>Bolj naključno kot tako.
+
+00:02:05.200 --> 00:02:10.818
+<v Nejc Žorga Dulmin>Ja, mislim, da nas en poslušalc enkrat vprašal, kako so nastali bitni.
+
+00:02:10.818 --> 00:02:16.516
+<v Nejc Žorga Dulmin>Ja, en file smo dal v MP3, pa smo vrgal na internet, pa XML dal zraven.
+
+00:02:16.516 --> 00:02:19.887
+<v Nejc Žorga Dulmin>Ampak verjetno to ni odgovor, kaj ga želi.
+
+00:02:19.887 --> 00:02:21.251
+<v Nejc Žorga Dulmin>Zelo verjetno ne.
+
+00:02:21.251 --> 00:02:21.751
+<v Nejc Žorga Dulmin>Ne.
+
+00:02:21.492 --> 00:02:24.060
+<v Nejc Žorga Dulmin>In ne, jaz sem, jaz sem vegač...
+
+00:02:24.060 --> 00:02:44.125
+<v Nejc Žorga Dulmin>Že pri Jabuki, ki sem tam pisal s tistim timom, smo bili v bistvu tri, a smo bili te glavni, ki smo pisali, in že tam sem izhodil nek podcast, katerega delovno ime, ne bom povedal, ker je še vedno dost dober ime, pa bomo mogoče kaj druge uporabljali.
+
+00:02:44.125 --> 00:02:45.810
+<v Nejc Žorga Dulmin>A ga boš nam povedal?
+
+00:02:45.810 --> 00:02:46.854
+<v Nejc Žorga Dulmin>Pol, ja, pol.
+
+00:02:46.854 --> 00:02:54.799
+<v Nejc Žorga Dulmin>In smo se dosti o tem pogovarjali pa to, ampak nekak se nismo ujeli po formatu, kako bi to laufalo.
+
+00:02:54.799 --> 00:03:01.300
+<v Nejc Žorga Dulmin>Jaz sem hotel tako, pač tako, kaj imamo mi zdaj, neke teme pa diskusije tako izi.
+
+00:03:01.300 --> 00:03:12.215
+<v Nejc Žorga Dulmin>Tam so bile pa želje nekaj po nekaj fulbelo, nekaj strogi strukturi, pa video bi bil še celo, nekaj smo se matrali z enim snimanjem sam.
+
+00:03:12.215 --> 00:03:14.061
+<v Nejc Žorga Dulmin>Ah, potem ni uspel, no.
+
+00:03:14.061 --> 00:03:35.008
+<v Nejc Žorga Dulmin>Tako da pa sem pa ne vem, kakšen let kasnej sem pa vama rekel, oziroma še prej, pred Alanom, pred Alanom smo mi, jaz, Mark pa en prijatelj Matic, ki mislim, da je on takrat glih zaključil gimnazijo, torej dosti mlad mulc, ampak pač brihten, pa geek pa tako, ne.
+
+00:03:35.008 --> 00:03:38.780
+<v Nejc Žorga Dulmin>Mislim, da smo celo dva dela posneli, ne, Mark?
+
+00:03:38.780 --> 00:03:40.740
+<v Mark Bizilj>Ja, jaz se tega spodnesu.
+
+00:03:40.740 --> 00:03:41.240
+<v Mark Bizilj>A res?
+
+00:03:41.040 --> 00:03:44.020
+<v Nejc Žorga Dulmin>Jaz se tike spomne še halen.
+
+00:03:43.700 --> 00:04:09.736
+<v Alan Rener>Jaz se spomnim, da sem poslušal enega, zdaj ne vem, če sta bila dva, jaz se spomnim enega, se spomnim, sem bil lih na trajektu nekje, tam v Hrvaški nekje in ste govorili o Google Glass, takrat so prvič, mislim, da se je prvič pojavilo, to je bilo akrat po leti, kaj je bilo, tisto po leti je preden smo začeli.
+
+00:04:09.736 --> 00:04:10.660
+<v Alan Rener>Tako, tako.
+
+00:04:10.200 --> 00:04:21.440
+<v Nejc Žorga Dulmin>Po moji, da smo, juli mislim, da je bila ena, pa zdaj ne vem, ali je bilo, Alan, mi nismo testne delali, ne, mi smo kar začeli pol.
+
+00:04:21.700 --> 00:04:23.460
+<v Alan Rener>Mi nismo imeli testne.
+
+00:04:23.160 --> 00:04:28.020
+<v Nejc Žorga Dulmin>Aha, ja, jaz sem tisto je zihar, da smo dve posneli takrat z Maticem, čisto kot testno.
+
+00:04:28.020 --> 00:04:30.640
+<v Mark Bizilj>Ampak ne dve enourne, ampak krajše.
+
+00:04:31.580 --> 00:04:33.160
+<v Alan Rener>Ja, kratko je bilo.
+
+00:04:33.200 --> 00:04:35.207
+<v Nejc Žorga Dulmin>Ja, saj, verjetno, če bo test.
+
+00:04:35.207 --> 00:04:38.820
+<v Nejc Žorga Dulmin>Jaz se strinjam, totalno, to tudi fajlov nimam, ker...
+
+00:04:38.820 --> 00:04:40.960
+<v Alan Rener>Uh, celo to.
+
+00:04:40.960 --> 00:04:46.840
+<v Nejc Žorga Dulmin>Mislim, da ne, ker sem kaj, jaz sem brisil vse staro, tudi zadnjih, zadnjih deset imam, to je to, ostalo gre na net.
+
+00:04:46.840 --> 00:04:50.840
+<v Alan Rener>Jaz vem, da si Zvem, da si bil šparitesni poslušalec.
+
+00:04:52.820 --> 00:04:59.872
+<v Nejc Žorga Dulmin>Ja, je neč, pa pa v bistvu Matic šel na faks, pa ga je malo odnesel, pa je bonej, da se gliv.
+
+00:04:59.872 --> 00:05:08.289
+<v Nejc Žorga Dulmin>Tako da, neč, ne, pa se z Markom vedela, da jih rabimo tretjega člana, ne, in potem so se le na Alana spomnili.
+
+00:05:08.289 --> 00:05:10.488
+<v Nejc Žorga Dulmin>In, neč, pa smo oposnili, ne.
+
+00:05:10.488 --> 00:05:19.360
+<v Nejc Žorga Dulmin>Če prav se spomnim, Alan, tvoj, tvoj ta prvi feeling je, ne vem, malo si se ustrašal, ko ne rečem, v ta prvi epizodi.
+
+00:05:19.200 --> 00:05:23.021
+<v Alan Rener>Ja, ja, si tako, to je bilo čisto nekaj novega za me.
+
+00:05:23.021 --> 00:05:28.860
+<v Alan Rener>Še prav sem jaz, ko sem poslušal, Hahahaha se je bilo, ja, mogoče razen za Nejca.
+
+00:05:29.920 --> 00:05:34.920
+<v Nejc Žorga Dulmin>Ja, se je bilo tudi meni čisto novo, ne, ampak, ja, če hotel sem poriniti, pa mi je bilo treba.
+
+00:05:34.700 --> 00:05:47.611
+<v Alan Rener>Ja, sej, mislim, je prav smešno pomisliti zdaj tukaj, kako čisto mirno sedim za mikrofonom in nekaj blebetam in takrat, ko sem bil v strtinu, kaj bom rekel, kaj bom rekel.
+
+00:05:47.611 --> 00:06:05.807
+<v Alan Rener>Ja, ne, bo je, ko sem poslušal to testno epizodo, sem imel par idej za del, mislim, tem, o katerih bi se rad pogovarjal, zato sem ti potem neče rekel, ej, idej, če boste imeli kdaj kakšno tako tematsko epizodo, bi jaz rad povedal par stvari.
+
+00:06:05.807 --> 00:06:06.487
+<v Alan Rener>Mhm, mhm.
+
+00:06:06.487 --> 00:06:14.490
+<v Alan Rener>In boš se spomnil, da si ti kar rekel, ma ja, veš, saj Matic ne bo mogel, pa kar pridi ti, pa bomo začeli.
+
+00:06:14.490 --> 00:06:16.680
+<v Alan Rener>In da vemi, od takrat sem tu.
+
+00:06:16.700 --> 00:06:35.923
+<v Nejc Žorga Dulmin>Jaz se spomnim, jaz ne vem, ali si po snimanju al med, ki smo snimal v Skype napisu, kako je že tista, kaj je tist meme tistega psa, ki je v laboratoriju, v kemijskem laboratoriju, pa je spodi tekst, stajam, no idea what I'm doing.
+
+00:06:35.923 --> 00:06:38.420
+<v Nejc Žorga Dulmin>Mislim, da si ta stav povedal.
+
+00:06:38.920 --> 00:06:40.060
+<v Alan Rener>Ja, ja.
+
+00:07:01.760 --> 00:07:02.260
+<v Mark Bizilj>Ja.
+
+00:07:03.200 --> 00:07:06.531
+<v Nejc Žorga Dulmin>In malo si, ja, ja, skoraj si čisto prav povedal.
+
+00:07:06.531 --> 00:07:20.125
+<v Nejc Žorga Dulmin>Mislim, da je bilo tako, da jaz sem hotel neki pogovori, tako da je tako mečkaj čim bolj širše in mislim, da so bili tudi digitalni in pa ne vem kaj vse in če se prav spomnim, se ima tic spomnobitnih.
+
+00:07:20.125 --> 00:07:30.388
+<v Nejc Žorga Dulmin>In to je bil ta zadn predlog v našem Google Docs za imena in potem res, čez ene 14 dni ali kukarkol smo rekli, ne, ne, kar ta, ta je najboljši od vseh.
+
+00:07:30.388 --> 00:07:33.311
+<v Nejc Žorga Dulmin>Gremo kar s tem imenom in pa smo to zbrali.
+
+00:07:33.311 --> 00:07:34.942
+<v Nejc Žorga Dulmin>Mislim, da je bilo tako.
+
+00:07:34.942 --> 00:07:35.894
+<v Nejc Žorga Dulmin>Ampak je cool.
+
+00:07:35.894 --> 00:07:39.700
+<v Nejc Žorga Dulmin>Všeč mi je ime in se mi zdi, da smo dobro zbrali takrat.
+
+00:07:40.050 --> 00:07:44.419
+<v Alan Rener>Vse, ko se jaz prišel, je bilo že ime izbrano.
+
+00:07:44.419 --> 00:07:47.173
+<v Alan Rener>Ja, spohodili se mi v desede.
+
+00:07:47.173 --> 00:07:52.396
+<v Alan Rener>si tudi nekako ti si mi rekel, daj prideš še ti zraven.
+
+00:07:52.396 --> 00:07:55.910
+<v Alan Rener>Zakaj jaz, kaj če jaz zdaj ne zraven?
+
+00:07:55.910 --> 00:07:56.480
+<v Alan Rener>Zakaj?
+
+00:07:59.980 --> 00:08:03.065
+<v Nejc Žorga Dulmin>Ja, in zdaj pa 120 epizod kasneje, ne?
+
+00:08:03.065 --> 00:08:04.120
+<v Nejc Žorga Dulmin>Ne, ni slabo.
+
+00:08:04.680 --> 00:08:08.380
+<v Mark Bizilj>Ok, a zdaj še, kako se jaz originalno poznamo?
+
+00:08:08.680 --> 00:08:13.120
+<v Nejc Žorga Dulmin>Ja, to je pa kako, kakšen let prej, kaj pa vem.
+
+00:08:13.200 --> 00:08:15.503
+<v Alan Rener>To je pa prequel zdaj.
+
+00:08:15.503 --> 00:08:16.340
+<v Alan Rener>Prequel.
+
+00:08:16.020 --> 00:08:17.640
+<v Nejc Žorga Dulmin>To je pa v bistvu...
+
+00:08:17.860 --> 00:08:22.820
+<v Mark Bizilj>Se poznamo čisto ne preko nekega Apple ali tehnološkega ali pa česa koli takega.
+
+00:08:22.820 --> 00:08:25.860
+<v Nejc Žorga Dulmin>Čeprav Mark, ti si mene najprej najdel na Twitterju, a ne?
+
+00:08:26.060 --> 00:08:27.160
+<v Mark Bizilj>Ja.
+
+00:08:27.160 --> 00:08:28.500
+<v Nejc Žorga Dulmin>Alan pa tudi.
+
+00:08:28.360 --> 00:08:31.880
+<v Alan Rener>Ja, enako je bilo povezavi zaradi...
+
+00:08:31.540 --> 00:08:33.812
+<v Nejc Žorga Dulmin>Zaradi znanosti...
+
+00:08:33.812 --> 00:08:34.312
+<v Nejc Žorga Dulmin>Ne.
+
+00:08:34.191 --> 00:08:34.691
+<v Nejc Žorga Dulmin>Ne.
+
+00:08:34.570 --> 00:08:35.580
+<v Nejc Žorga Dulmin>Apple-a?
+
+00:08:35.460 --> 00:08:39.040
+<v Alan Rener>Ja, mislim, da si jaz zaradi jabolka te našel.
+
+00:08:39.200 --> 00:08:43.800
+<v Nejc Žorga Dulmin>Aha, ti smo našli zaradi jabolka Mark, Mark, to je povej, kako si me našel?
+
+00:08:43.800 --> 00:08:45.860
+<v Alan Rener>Ja, mi se zdi, da zaradi tega.
+
+00:08:47.220 --> 00:08:51.950
+<v Mark Bizilj>Zdaj treba celo Skeptik.si zadevo razložiti, najprej, da ma to kar koli smisla.
+
+00:08:51.950 --> 00:08:59.015
+<v Mark Bizilj>Jaz sem tebe našel zaradi tega, ker sem hotel registrirati spletno stran skeptik.si in potem sem videl, da že nekdo...
+
+00:08:59.015 --> 00:08:59.515
+<v Mark Bizilj>Jo, mam.
+
+00:08:59.494 --> 00:09:05.181
+<v Mark Bizilj>In potem sem šel na WHOIS pogledat in sem videl, da je to nek Nejc bla bla, ne, mislim, pa člo.
+
+00:09:05.181 --> 00:09:15.120
+<v Mark Bizilj>In potem jaz tebi googlam in vidim, da si bil ene dve let pred mano na isti šoli, ki sem jaz in da si delal diplomo iz iste zadeve, ki sem jaz hotel narediti diplomo.
+
+00:09:15.030 --> 00:09:17.450
+<v Nejc Žorga Dulmin>Iz kar je, iz podcasta v bistvu.
+
+00:09:17.150 --> 00:09:25.150
+<v Mark Bizilj>Ja, tako da potem sem te počas začel stalkati prek Twitterja in tako naprej, ja, v glavnem.
+
+00:09:25.700 --> 00:09:29.380
+<v Nejc Žorga Dulmin>Ja, ja, ja, tako da prek Twitter je bilo najprej, ne, popa.
+
+00:09:29.380 --> 00:09:31.610
+<v Alan Rener>Jo, zdaj sem pa jaz čisto pomešal.
+
+00:09:31.610 --> 00:09:39.743
+<v Alan Rener>Vem, da sem ti najprej začel slediti na Twitteri, ampak se ne spomnim, ali je bilo tudi zaradi Skeptik.si ali zaradi Jabuke.
+
+00:09:39.743 --> 00:09:48.860
+<v Alan Rener>Zato, ker to dvoje sem jaz začel hkrati spremljati, tako da si mi je, in itak ti si bil tudi v obeh in si še vedno v obeh zadevah, tako da.
+
+00:09:49.280 --> 00:09:51.420
+<v Nejc Žorga Dulmin>Jabuka, no, jabuka je ugasneno.
+
+00:09:51.420 --> 00:09:54.558
+<v Alan Rener>Ne, jabuka, ampak, dejmo, Apple.
+
+00:09:54.558 --> 00:10:02.500
+<v Alan Rener>Ja, in sem pomešal tako, da ne vem več kaj je bilo prej, ali skeptika ali Jabuke.
+
+00:10:02.220 --> 00:10:04.260
+<v Nejc Žorga Dulmin>Ja, sej meni se je tudi zablural vse.
+
+00:10:05.720 --> 00:10:07.140
+<v Alan Rener>Ampak je bil Twitter.
+
+00:10:07.280 --> 00:10:09.640
+<v Nejc Žorga Dulmin>Ampak Twitter je pa bil, ja, to pa ziher.
+
+00:10:09.340 --> 00:10:17.540
+<v Alan Rener>Ja, in si, ne vem, si ti začel slediti, potem si pa ti naredil tisto prvo skeptično srečanje, ki zdaj treba tudi to malo razložiti.
+
+00:10:18.200 --> 00:10:25.440
+<v Nejc Žorga Dulmin>Ja, enkrat na teden so srečanja, veno v znanosti in kritičnega razmišljanja.
+
+00:10:25.660 --> 00:10:29.740
+<v Alan Rener>Ja, tako, najbolj preprosto povedano in tudi točno.
+
+00:10:29.740 --> 00:10:35.020
+<v Alan Rener>In takrat si organiziral tisto prvo sreč, mislim si, s ta, s Majo.
+
+00:10:35.020 --> 00:10:36.860
+<v Alan Rener>Takrat jaz to bila, da.
+
+00:10:37.300 --> 00:10:41.660
+<v Mark Bizilj>A ni bilo ta prv bolj tako skor twitteraško srečanje?
+
+00:10:41.540 --> 00:10:43.711
+<v Nejc Žorga Dulmin>Meni se zdi, da jih je bilo dost.
+
+00:10:43.711 --> 00:10:45.881
+<v Nejc Žorga Dulmin>Ja, ja, ja, v bistvu je bilo, ja.
+
+00:10:45.881 --> 00:10:47.460
+<v Nejc Žorga Dulmin>Twitter folk je bil, ja.
+
+00:10:48.600 --> 00:10:54.978
+<v Mark Bizilj>Kar ja, ti se bo zanimil, ker bo mislil prvič, ko sem prišel videl, ful folkaj z Twitterja.
+
+00:10:54.978 --> 00:10:56.800
+<v Mark Bizilj>In tebe in Alana in sveto.
+
+00:10:58.100 --> 00:11:01.502
+<v Nejc Žorga Dulmin>Meni se je ful dobro zdelo, kako se je Alan s Kopra pripelil.
+
+00:11:01.502 --> 00:11:03.900
+<v Nejc Žorga Dulmin>Tako uno, uu, kako se je ta daleč pripelil.
+
+00:11:04.980 --> 00:11:07.180
+<v Alan Rener>Ja, pa jaz skozi pravim, da ni daleč.
+
+00:11:07.600 --> 00:11:08.960
+<v Nejc Žorga Dulmin>Ja, ja, in tako se.
+
+00:11:09.200 --> 00:11:18.580
+<v Alan Rener>V bistvu, lik takrat sem prišel z drugega konca sveta nazaj, sem bil malo okoli in potem, kaj, tlej, s Kopra v v Ljubljano, koliko pa je to?
+
+00:11:18.460 --> 00:11:30.017
+<v Nejc Žorga Dulmin>To, te občutke imam jaz zdaj po tem rimu, ne, ono, ono, a sto kilometrov, za šalo.
+
+00:11:30.017 --> 00:11:31.285
+<v Nejc Žorga Dulmin>The best.
+
+00:11:31.285 --> 00:11:33.118
+<v Nejc Žorga Dulmin>In, prazniki?
+
+00:11:33.118 --> 00:11:36.500
+<v Nejc Žorga Dulmin>A ste se kaj prenajedli?
+
+00:11:36.700 --> 00:11:37.375
+<v Alan Rener>Mal pa.
+
+00:11:37.375 --> 00:11:38.340
+<v Alan Rener>Kot vedno.
+
+00:11:39.440 --> 00:11:44.348
+<v Nejc Žorga Dulmin>No, mi smo se najprej fajn prenajedli, pa pa, pa smo se pa fotkal.
+
+00:11:44.348 --> 00:11:47.174
+<v Nejc Žorga Dulmin>Ne, sem jaz naštimal timer na iPhoneu.
+
+00:11:47.174 --> 00:11:47.674
+<v Nejc Žorga Dulmin>Mhm.
+
+00:11:47.471 --> 00:11:49.256
+<v Nejc Žorga Dulmin>In so bile fajne slikce.
+
+00:11:49.256 --> 00:11:55.279
+<v Nejc Žorga Dulmin>In veš kaj sem ugotovil, ker sploh se mi ni sanjalo, to je očitno od šest naprej.
+
+00:11:55.279 --> 00:12:00.038
+<v Nejc Žorga Dulmin>Kaj imaš tajmer na fotkanju, potem ti naredi burst desetih slik.
+
+00:12:00.038 --> 00:12:00.707
+<v Nejc Žorga Dulmin>Da, okej.
+
+00:12:00.707 --> 00:12:01.897
+<v Nejc Žorga Dulmin>A ste to vedela?
+
+00:12:01.897 --> 00:12:02.397
+<v Nejc Žorga Dulmin>Ne.
+
+00:12:02.120 --> 00:12:10.449
+<v Nejc Žorga Dulmin>Ja, jaz tudi ne, ker jaz grem pa, až jaz pa pogledam fotke in tako, pismo mami, za kva se premikaš, a ne, a veš.
+
+00:12:10.449 --> 00:12:13.795
+<v Nejc Žorga Dulmin>In je pa že, je bilo pa, se je pa premaknila.
+
+00:12:13.795 --> 00:12:25.172
+<v Nejc Žorga Dulmin>Ma deveset, stotin kasneja, ne, kot, kaj deset slik naredil, ne, in pri deseti je bila ona že zablurjena, kaj je ustala od mize, pač tam, kjer smo stali.
+
+00:12:25.172 --> 00:12:32.237
+<v Nejc Žorga Dulmin>In meste, ko pismo, pa kako pa, saj, in spremljali smo vsi primer, ne, in pa vidim tako bursts.
+
+00:12:32.237 --> 00:12:39.896
+<v Nejc Žorga Dulmin>In maš in ti telefon naredi, deset in izbereš ono, kaj kul, ne, kaj folk, pa muzika, pa ne vem kaj vse.
+
+00:12:39.896 --> 00:12:42.127
+<v Nejc Žorga Dulmin>In idealna rešitev, ne, super.
+
+00:12:42.127 --> 00:12:44.060
+<v Nejc Žorga Dulmin>In se mi sploh ni sanjalo.
+
+00:12:44.200 --> 00:12:49.690
+<v Mark Bizilj>Jaz tudi ne, ker nikoli timer ne napravim, ampak mislim, da je to dober hint na splošno.
+
+00:12:49.690 --> 00:12:56.489
+<v Mark Bizilj>Če slikaš skupino ljudi, vklopi burst mode in potem moli, da boš pač najdel eno, ki vsi gledajo v istem času.
+
+00:12:56.489 --> 00:13:01.480
+<v Mark Bizilj>Oziroma advanced verzija, potem sfotoshopiraj skupi, da gledajo vsi, tudi če ne.
+
+00:13:02.680 --> 00:13:07.255
+<v Nejc Žorga Dulmin>A, imaš, dobro, dobro, ja, dobro, ker to sploh ni težko, ne, ker imaš vse porovnan.
+
+00:13:07.255 --> 00:13:07.755
+<v Nejc Žorga Dulmin>Ja.
+
+00:13:07.255 --> 00:13:18.860
+<v Mark Bizilj>Več in mnj, no, približno malo je, malo je kaj, ne, ampak mislim, kdaj je treba tako še v glavo zamenjati, ker se nekdo odločuje, zvom tem, če je to bilo toliko pogledal, ne.
+
+00:13:18.860 --> 00:13:28.174
+<v Mark Bizilj>Pač, ja, biti fotograf v prejšnjem življenju je bilo tako, na kaj situaciji, ki pač, ono, ni niti ene uporabne fotke, o te, ne vem, poroke.
+
+00:13:28.174 --> 00:13:29.380
+<v Mark Bizilj>Ok, pa, Photoshop.
+
+00:13:31.860 --> 00:13:37.320
+<v Alan Rener>To je tako, ko slikaš otroke, ki so itak skozi.
+
+00:13:37.160 --> 00:13:38.680
+<v Nejc Žorga Dulmin>Burst, ja, burst.
+
+00:13:39.060 --> 00:13:40.460
+<v Alan Rener>Ja, burst reši, ja.
+
+00:13:40.460 --> 00:13:44.070
+<v Alan Rener>Še tudi tajmerja nisem nikoli uporabu na iPhoneu.
+
+00:13:44.070 --> 00:13:46.280
+<v Alan Rener>Ne na štirki, ne na zdaj temu.
+
+00:13:46.280 --> 00:13:52.740
+<v Mark Bizilj>Kaj se tudi problem preč, da ga moraš nekako pritrditi na iPhone, da lahko spoh slikaš skupino, če uporaboš tajmerja?
+
+00:13:52.320 --> 00:13:53.320
+<v Nejc Žorga Dulmin>To je največji problem, ja.
+
+00:13:53.640 --> 00:13:56.640
+<v Mark Bizilj>Ker spoh šestka ne stoji več samo od sebe, ne?
+
+00:13:56.700 --> 00:14:00.134
+<v Nejc Žorga Dulmin>No, šest plus, pa še bolj ne.
+
+00:14:00.134 --> 00:14:04.633
+<v Nejc Žorga Dulmin>Ej, škoja sem jaz dobil konc novembra.
+
+00:14:04.633 --> 00:14:07.949
+<v Nejc Žorga Dulmin>Ne, lažem, začetek decembra.
+
+00:14:07.949 --> 00:14:10.080
+<v Nejc Žorga Dulmin>Kindle Paperwhite.
+
+00:14:09.860 --> 00:14:13.480
+<v Mark Bizilj>Vem, ker je spoiler v zapiski.
+
+00:14:13.200 --> 00:14:14.342
+<v Nejc Žorga Dulmin>Kaj je spoiler?
+
+00:14:14.342 --> 00:14:15.864
+<v Nejc Žorga Dulmin>Sem po mojem omenil.
+
+00:14:15.864 --> 00:14:31.389
+<v Nejc Žorga Dulmin>Je bil Black Friday in sem se spomnil na unga prijaznega poslušalca, ki nam je enkrat rekel, da lahko kaj nam dostavi z Nemčije, tako da sem pol z Nemčije naročil in mi ga je pripelil in je bil 100 evrov.
+
+00:14:31.389 --> 00:14:35.651
+<v Nejc Žorga Dulmin>To, kaj poštine sploh nimajo v Nemčiji, je nad 29 evrov.
+
+00:14:35.651 --> 00:14:43.642
+<v Nejc Žorga Dulmin>In je zakon in to je treta generacija, dosti zihar, da je treta in super, no tista lučka je res da besta.
+
+00:14:43.642 --> 00:14:59.700
+<v Nejc Žorga Dulmin>To je to zakon, vesel sem, ker prejšen s tistim tipkam je zelo neroden in mi je zelo všeč, da lahko tapniš gor na besedo in dobiš definicijo, ne, angliško, angliške slovarje, ko je to ful prav pride v vsake tok.
+
+00:14:59.910 --> 00:15:04.430
+<v Alan Rener>Ja, to je malo bolj prijazno in hitrejše, verjetno.
+
+00:15:04.200 --> 00:15:05.980
+<v Nejc Žorga Dulmin>Ja, tako da tudi zdaj.
+
+00:15:05.980 --> 00:15:08.820
+<v Alan Rener>Ja, kaj pa, glede hitrosti, se to nima niti nekaj tako bistvo.
+
+00:15:08.700 --> 00:15:09.645
+<v Nejc Žorga Dulmin>hit za mene.
+
+00:15:09.645 --> 00:15:10.590
+<v Nejc Žorga Dulmin>Sej hitreje?
+
+00:15:10.590 --> 00:15:16.259
+<v Nejc Žorga Dulmin>Ja, ker jaz sem imel še enega s tipkovnico, ja, to imel še en brez 3G-a.
+
+00:15:16.259 --> 00:15:19.015
+<v Nejc Žorga Dulmin>In je hitrej, no hit stran za mene.
+
+00:15:19.015 --> 00:15:26.653
+<v Nejc Žorga Dulmin>Celo na fotki, če imaš ti fotko, pa pozumiraš, celo multi-touch dela, pa lahko zoom in out delaš.
+
+00:15:26.653 --> 00:15:30.591
+<v Nejc Žorga Dulmin>In kar dost hit osvežuje, da videš, kaj se dogaja.
+
+00:15:30.591 --> 00:15:31.299
+<v Nejc Žorga Dulmin>No, tako.
+
+00:15:31.299 --> 00:15:37.677
+<v Nejc Žorga Dulmin>Mislim, sej ni nekaj, da trgal reviju, pač fajna prava lučka, ful prav pride res.
+
+00:15:37.677 --> 00:15:47.048
+<v Nejc Žorga Dulmin>In zdaj pač zvečer poskušam tako, da dam telefon filet, pa ga pustim izven spalnice in grem sam s Kindlom v postlo, ne.
+
+00:15:47.048 --> 00:15:51.300
+<v Nejc Žorga Dulmin>Kaj drgač, drgač sem na njem goril tako, čist predolg.
+
+00:15:52.700 --> 00:15:57.330
+<v Alan Rener>Ja, vidiš, jaz sem pa se čisto pokvaril z zvočnimi knjigami.
+
+00:15:57.330 --> 00:15:59.876
+<v Alan Rener>Vem, ali sem rekel en ali boljše.
+
+00:15:59.876 --> 00:16:04.120
+<v Alan Rener>Potem so druge frustracije najt dobrega bravca in tako.
+
+00:16:04.200 --> 00:16:29.718
+<v Nejc Žorga Dulmin>Ja, maj, jaz tlele imam trenutno eno buklo o potem, kar delam, kar je v bistvu ta instructional design, ne, za razvijanje tečajev in je buklo glih o tem, ker v bistvu to delam že ful dolga, ne, ampak itak neke formalne izobrazbe za to ni in je zanimivo tole brat, kaj videš, pač stvari, ki jih že itak delaš, ampak tle so tako v neki strukturi napisani.
+
+00:16:29.718 --> 00:16:30.802
+<v Nejc Žorga Dulmin>In je fajn, no.
+
+00:16:30.802 --> 00:16:38.320
+<v Nejc Žorga Dulmin>Pa itak take bukle, taka, jo raje berem, no, ker še so tako neke stvari potočene, pa to pa se kaj vrneš.
+
+00:16:38.320 --> 00:16:40.200
+<v Nejc Žorga Dulmin>Ni glih za avdio knjigami.
+
+00:16:40.150 --> 00:16:43.114
+<v Alan Rener>Ja, in ne so take, ko ne morejo biti.
+
+00:16:43.114 --> 00:16:56.970
+<v Alan Rener>Recimo, lih to Getting Things Done, še angliška varijanta je, imam Kindle, imam avdio, še nisem prebral, ker sem začel z avdiom in mogoče ni najboljša bila izbira s tem šta.
+
+00:17:22.060 --> 00:17:23.140
+<v Nejc Žorga Dulmin>A bere David Allen?
+
+00:17:22.200 --> 00:17:25.654
+<v Alan Rener>Ja, ali pa kaj še enkrat prebrati, vidiš.
+
+00:17:25.654 --> 00:17:36.520
+<v Alan Rener>Mislim, jaz sem imel te, ko sem prvič poslušal, je bilo tako, no, sem se dosti vračal nazaj, no, ne zato, ker je bil nerazumljiv.
+
+00:17:36.520 --> 00:17:45.196
+<v Alan Rener>Potem sem še enkrat slišal, da se bolj zapomnim, ampak mi je bilo v zvočni obliki malo težje to delati.
+
+00:17:45.196 --> 00:17:47.471
+<v Alan Rener>Po sem šel na Kindle in ...
+
+00:17:47.471 --> 00:17:51.261
+<v Alan Rener>A prav so bile druge stvari, da nisem končal.
+
+00:17:51.261 --> 00:17:53.620
+<v Alan Rener>Ja, lihko pritoprali knjigi.
+
+00:17:54.670 --> 00:17:57.753
+<v Nejc Žorga Dulmin>No, Getting Things Done, imaš zdaj v slovenščini, ali?
+
+00:17:57.753 --> 00:17:58.253
+<v Nejc Žorga Dulmin>Ja, vem.
+
+00:17:59.310 --> 00:18:00.830
+<v Alan Rener>Gremo to narediti.
+
+00:18:00.750 --> 00:18:02.253
+<v Nejc Žorga Dulmin>Gremo to dokončati?
+
+00:18:02.253 --> 00:18:03.044
+<v Nejc Žorga Dulmin>Dokončati.
+
+00:18:03.044 --> 00:18:04.943
+<v Nejc Žorga Dulmin>So moj prvot vzela, veš?
+
+00:18:04.943 --> 00:18:05.497
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:18:05.497 --> 00:18:06.526
+<v Nejc Žorga Dulmin>Mislim, vzel.
+
+00:18:06.526 --> 00:18:10.323
+<v Nejc Žorga Dulmin>Niso ga vzela, ampak so se nekako spomenili, ja.
+
+00:18:10.323 --> 00:18:13.330
+<v Nejc Žorga Dulmin>Tako en let kasneje, ali ne, a še več.
+
+00:18:13.200 --> 00:18:20.583
+<v Alan Rener>To je ena zgodovina, kot več različnih genijev v istom misli.
+
+00:18:20.583 --> 00:18:24.940
+<v Alan Rener>Vse kot s Darwinom in z onim drugim.
+
+00:18:25.700 --> 00:18:26.643
+<v Nejc Žorga Dulmin>Ja, ja, ja.
+
+00:18:26.643 --> 00:18:30.587
+<v Nejc Žorga Dulmin>Sej tudi za telefon se kregejo, kdo ga je kao.
+
+00:18:30.587 --> 00:18:35.387
+<v Nejc Žorga Dulmin>Neki je, mislim, da je američan ali pa italijan je krek.
+
+00:18:35.387 --> 00:18:42.160
+<v Nejc Žorga Dulmin>Ja, in kaj je, da sem pač naročil pri Amazona, kjer je tudi Mark nekaj naročil.
+
+00:18:42.200 --> 00:18:46.563
+<v Mark Bizilj>Ja, jaz sem tudi nekaj naročil, res je neizhala.
+
+00:18:46.563 --> 00:18:56.380
+<v Mark Bizilj>A veš, kar sem priporočil za, ne vem, darila z deve en polnilec, za pet in lahko pa one pet stvari naenkrat.
+
+00:18:56.380 --> 00:18:58.460
+<v Nejc Žorga Dulmin>Ja, Anker, verjetno.
+
+00:18:58.200 --> 00:19:10.300
+<v Mark Bizilj>In sem, zgleda nespametno preko Amazon.de naročil, pač ne preko našega prijaznega poslušalca, ampak direktno, ker sem pozabil še nanj, in to je bilo 3.
+
+00:19:10.300 --> 00:19:11.822
+<v Mark Bizilj>decembra, mislim 3.
+
+00:19:11.822 --> 00:19:15.668
+<v Mark Bizilj>decembra so stvar odposlali, stvar še ni prišla.
+
+00:19:15.668 --> 00:19:26.646
+<v Mark Bizilj>In to je prvi, če v bistvu, ko se mi življenje zgodilo, pa sem verjetno naročil že 51 stvari po pošti, da se nekaj dejansko ni prikazalo.
+
+00:19:26.646 --> 00:19:42.913
+<v Mark Bizilj>Ali pa, mislim, ne, mogoče se bo prikazalo čez en teden, ampak, pač, ki sem poslal v Amazonu support, pač, ki je stvar, so sam, ono, pet minut nazaj, pet minut kasnej, ali fajn, dali smo ti denar izvoli.
+
+00:19:42.913 --> 00:19:50.044
+<v Mark Bizilj>Mislim, ne bomo ubadali s tem več ali manj rešitev, ampak pač so mi dali denar nazaj, ne.
+
+00:19:50.044 --> 00:19:58.698
+<v Mark Bizilj>A, tako da ne vem, kaj se je zgodilo, ampak ja, to je prvič v življenju, ko je neki zginil po pošti, kar je.
+
+00:19:58.698 --> 00:19:59.820
+<v Mark Bizilj>Ja, neki novo.
+
+00:19:59.600 --> 00:20:02.568
+<v Nejc Žorga Dulmin>Pa koliko morajo oni tega imeti, aj?
+
+00:20:02.568 --> 00:20:08.833
+<v Nejc Žorga Dulmin>Mislim, tako, pa če je ful majhen procent, je to apsolutno velika cifra, ne?
+
+00:20:08.833 --> 00:20:09.333
+<v Nejc Žorga Dulmin>Ja.
+
+00:20:10.200 --> 00:20:13.630
+<v Alan Rener>Meni se je zgodilo nekaj podobnega.
+
+00:20:13.630 --> 00:20:20.687
+<v Alan Rener>Sem tudi naročil ene zadeve v novembru in jih kar nekaj časa še ni bilo.
+
+00:20:20.687 --> 00:20:24.705
+<v Alan Rener>In sem kar naenkrat videl, da so mi na...
+
+00:20:24.705 --> 00:20:52.342
+<v Alan Rener>Poslali en mail, da so oni skenslali naročilo, mi vrnili dnar in ko grem gledati notri v račun in tam, ko greš, slediš s svojim zadevam, da je nekaj bilo narobe, nič ne piše kaj, zakaj zadeva ni prišla, samo oni to so vse sami videli, da nekaj narobe so skenslali in mi vrnili dnar.
+
+00:20:52.342 --> 00:20:54.498
+<v Alan Rener>No, dobro, ok, pridni.
+
+00:20:54.498 --> 00:20:59.693
+<v Alan Rener>Evo še ena o Amazonovih, ki sem danes slučajno videl.
+
+00:20:59.693 --> 00:21:13.805
+<v Alan Rener>En znanec, ali ne morem reči niti znanec, ki razen online ga še nisem srečal, je eno knjigo izdal preko Amazona, tako da se da kupiti na Kindlu.
+
+00:21:13.805 --> 00:21:16.549
+<v Alan Rener>Dal je ceno 3 dolarje, 2,99.
+
+00:21:16.549 --> 00:21:23.606
+<v Alan Rener>Ampak zaradi nekih čudnih razlogov so v različnih državah različne cene.
+
+00:21:23.606 --> 00:21:27.624
+<v Alan Rener>V Sloveniji to pride 6 dolarjev pa nekaj.
+
+00:21:27.624 --> 00:21:31.152
+<v Alan Rener>In je malo poizvedoval, zakaj to je.
+
+00:21:31.152 --> 00:21:38.110
+<v Alan Rener>Pisal v Amazonu, kako to on je dal ceno 3 dolarje, zakaj v Sloveniji 6.
+
+00:21:38.110 --> 00:21:41.443
+<v Alan Rener>Da bi rad dal tudi tukaj, da je 3.
+
+00:21:41.443 --> 00:21:45.951
+<v Alan Rener>Oziroma pač ekvivalentno v evrih, pridaj šest.
+
+00:21:45.951 --> 00:22:08.296
+<v Alan Rener>Najprej so se nekaj dopisovali, je dobil nič jasnega in ta zadnji uraden odgovor je bil, da pač imajo tako politiko, da dajo različne cene druge, ampak ne bojo povedali zakaj ne in tudi ne smejo povedati zakaj ne smejo povedati.
+
+00:22:08.296 --> 00:22:08.796
+<v Alan Rener>Ok.
+
+00:22:10.980 --> 00:22:12.320
+<v Nejc Žorga Dulmin>Ok.
+
+00:22:12.660 --> 00:22:16.200
+<v Alan Rener>A link do knjiga, tako da malo za reklamo, bo v zapiskih.
+
+00:22:17.500 --> 00:22:18.900
+<v Nejc Žorga Dulmin>No, cool.
+
+00:22:19.980 --> 00:22:21.840
+<v Alan Rener>Ja še nisem brav, tako da.
+
+00:22:23.540 --> 00:22:24.560
+<v Nejc Žorga Dulmin>O, ja.
+
+00:22:24.900 --> 00:22:25.792
+<v Mark Bizilj>Wow.
+
+00:22:25.792 --> 00:22:27.800
+<v Mark Bizilj>Cool, ne?
+
+00:22:28.200 --> 00:22:29.595
+<v Nejc Žorga Dulmin>Nov podcast pride.
+
+00:22:29.595 --> 00:22:30.602
+<v Nejc Žorga Dulmin>A sta videla?
+
+00:22:30.602 --> 00:22:35.483
+<v Nejc Žorga Dulmin>Vse vemo tako nič, ne, ampak glih videl sem danes na Twitterju.
+
+00:22:35.483 --> 00:22:41.217
+<v Nejc Žorga Dulmin>Viticci je objavil, da bo pršu podcast z naslovom Canvas, ki ga bo snimal.
+
+00:22:41.217 --> 00:22:58.727
+<v Nejc Žorga Dulmin>Ja, z Fraserjem Speirsom o iOS produktivnosti oziroma produktivnosti na splošno, čeprav mislim, da bo iOS bolj fokus glede na to, da je Federico tam, kar je dost cool, ker mislim, da se da kakšne fajne ideje tam le vam dobiti.
+
+00:22:58.727 --> 00:23:06.320
+<v Nejc Žorga Dulmin>Začne, ni pa še uradno naznanje, ni rekel, da bo formal announcement, torej enkrat konc tedna, no.
+
+00:23:06.200 --> 00:23:11.500
+<v Mark Bizilj>A po cel podcast bojo workflowji in mislim aplikacijo workflow.
+
+00:23:11.400 --> 00:23:13.808
+<v Nejc Žorga Dulmin>Po moj to, pa še zih je zanimivo.
+
+00:23:13.808 --> 00:23:30.740
+<v Nejc Žorga Dulmin>Tako da, na to se bom naročil, čeprav sem pred kratkim ful spucal res, res velik, ker je bilo too much in sem se šel malo CGP Grey pa ta digital cleanse ali kakor koli on ti mu rekel, ker je bilo preveč in nisem šel pucati podcaste.
+
+00:23:30.700 --> 00:23:36.460
+<v Mark Bizilj>Jaz sem ta ful velik problem, da vsakič, ko se hočem znebiti en kup podkastov, jih dodam še pet.
+
+00:23:36.460 --> 00:23:38.620
+<v Mark Bizilj>Ne vem, kako to rata, ampak tako je.
+
+00:23:41.900 --> 00:23:47.831
+<v Nejc Žorga Dulmin>Pa lahko povem, da pri Hello Internet sem zdaj že pri 25, tako da počas lovim.
+
+00:23:47.831 --> 00:23:56.118
+<v Nejc Žorga Dulmin>Zdaj je ful smišen, ker ste zdaj govorila o teaser trailerju za te nove Star Wars, ki je letno zajman prišel.
+
+00:23:56.118 --> 00:24:04.178
+<v Nejc Žorga Dulmin>No in zdaj, ker glih govorimo o tem čiščenju podcastov, ne, zdaj se bomo malo priskočili, ta lahko seznam.
+
+00:24:04.178 --> 00:24:07.143
+<v Nejc Žorga Dulmin>Tle je napisano Nejčev januarski izziv.
+
+00:24:07.143 --> 00:24:21.589
+<v Nejc Žorga Dulmin>In to je, da bom ekskluzivno na avdioknigah cel januar in nobenega podcasta nam poslušal, da malo preklopam, da kaj drugega poslušam in da vidim, koliko knjih mi rata poslušati v eno mesecu.
+
+00:24:21.589 --> 00:24:25.163
+<v Nejc Žorga Dulmin>In trenutno poslušam biografijo od Elona Muska.
+
+00:24:25.163 --> 00:24:29.572
+<v Nejc Žorga Dulmin>Essentialism sem pa glih zaključil in Katlan sem ga začel.
+
+00:24:29.572 --> 00:24:36.872
+<v Nejc Žorga Dulmin>essentializem je v CGP Grey predlagal tudi, mislim, da pred kratkim, ker se mene novej še slišu.
+
+00:24:36.872 --> 00:24:37.860
+<v Nejc Žorga Dulmin>A se spomniš?
+
+00:24:38.340 --> 00:24:40.715
+<v Alan Rener>Ne, ne, essentializem, ne.
+
+00:24:40.715 --> 00:24:41.720
+<v Alan Rener>Kul je, no.
+
+00:24:41.720 --> 00:24:47.200
+<v Alan Rener>Jaz se spomnem samo tiste, ki je priporočal o singularnosti.
+
+00:24:48.160 --> 00:24:49.820
+<v Nejc Žorga Dulmin>Aha, ne, to pa ne vem.
+
+00:24:49.820 --> 00:24:52.680
+<v Alan Rener>Ki se pozabim naslovi, moram izželj gledat, kaj je že bilo.
+
+00:24:52.680 --> 00:24:54.600
+<v Nejc Žorga Dulmin>Daj poišč, daj poišč, me zanima.
+
+00:24:54.700 --> 00:25:15.660
+<v Alan Rener>Pa je rekel, da je taka zanimiva, da prva poglavja knjigete, ko bi rekel, da tiste, ki še mislijo, da umetne inteligence ne bo, probajo poskušati prepričati, zakaj je zelo verjetno, da bo in potem v scenarije, kaj se lahko zgodi.
+
+00:25:15.700 --> 00:25:19.574
+<v Mark Bizilj>To je verjetno Superintelligence, ampak ta ni o...
+
+00:25:19.574 --> 00:25:20.194
+<v Mark Bizilj>A ni to?
+
+00:25:20.194 --> 00:25:25.463
+<v Mark Bizilj>Je pač, je o umetni inteligenci, superinteligenca, ne o singularity.
+
+00:25:25.463 --> 00:25:31.120
+<v Mark Bizilj>Mislim, verjetno je to tudi v nekakšnem poglavi, no, ta nekaj pa to tema.
+
+00:25:31.560 --> 00:25:33.378
+<v Alan Rener>Ja, sem zamešal jaz.
+
+00:25:33.378 --> 00:25:37.195
+<v Alan Rener>Je o umetni inteligenci, ne o singularity.
+
+00:25:37.195 --> 00:25:37.695
+<v Alan Rener>Ja.
+
+00:25:37.468 --> 00:25:38.740
+<v Alan Rener>Sem zariv, ok.
+
+00:25:38.940 --> 00:25:40.280
+<v Nejc Žorga Dulmin>Kaj si zariv?
+
+00:25:40.200 --> 00:25:40.722
+<v Alan Rener>Zariv.
+
+00:25:40.722 --> 00:25:41.245
+<v Alan Rener>Zariv.
+
+00:25:41.245 --> 00:25:43.770
+<v Alan Rener>Ja, to smo mi tukaj govorili.
+
+00:25:43.770 --> 00:25:48.560
+<v Alan Rener>Ne vem, se je zdaj uporabljal več, ampak en čas, zariv.
+
+00:25:49.380 --> 00:25:51.848
+<v Nejc Žorga Dulmin>Mark, a si reku super intelligence.
+
+00:25:51.848 --> 00:25:52.348
+<v Nejc Žorga Dulmin>Ja.
+
+00:25:51.848 --> 00:25:54.120
+<v Mark Bizilj>Ja, to imam tudi jaz na listi za probrat.
+
+00:25:54.100 --> 00:25:57.431
+<v Nejc Žorga Dulmin>Vidim, da je na Audible.
+
+00:25:57.431 --> 00:25:58.264
+<v Nejc Žorga Dulmin>Ma ni!
+
+00:25:58.264 --> 00:26:04.094
+<v Nejc Žorga Dulmin>zdaj, zdaj, zdaj, zdaj, zdaj kaj spohodim.
+
+00:26:04.094 --> 00:26:10.340
+<v Nejc Žorga Dulmin>Ne vem, posle kamar zamenil, ne vem zakaj pa.
+
+00:26:10.340 --> 00:26:19.079
+<v Alan Rener>Ja, jaz sem zamenil nazaj zato, ker potem pa ene zadeve, ko sem bil v Ameriki, nisem mogel kupiti to.
+
+00:26:19.079 --> 00:26:19.579
+<v Alan Rener>Kva?
+
+00:26:19.425 --> 00:26:22.540
+<v Alan Rener>Ja, ko sem dolgo časa bil v Ameriki.
+
+00:26:22.540 --> 00:26:23.760
+<v Nejc Žorga Dulmin>Ja, ja, ok.
+
+00:26:23.760 --> 00:26:27.565
+<v Alan Rener>In potem nisem mogel neameriških knjih kupiti.
+
+00:26:27.565 --> 00:26:31.700
+<v Alan Rener>Mislim, jih ameriških, z ameriškim naslovom nisem.
+
+00:26:31.200 --> 00:26:32.154
+<v Nejc Žorga Dulmin>mogo kupiti.
+
+00:26:32.154 --> 00:26:32.790
+<v Nejc Žorga Dulmin>Razumem.
+
+00:26:32.790 --> 00:26:36.447
+<v Nejc Žorga Dulmin>Ok, bom, bom, bom, bom preveril še enkrat, ja.
+
+00:26:36.447 --> 00:26:38.435
+<v Nejc Žorga Dulmin>Cool, super intelligence.
+
+00:26:38.435 --> 00:26:44.795
+<v Nejc Žorga Dulmin>Ja, pa imam pa še The Martian, imam tudi downloaden že, sem ga že zdavnaj kupil.
+
+00:26:44.795 --> 00:26:49.645
+<v Nejc Žorga Dulmin>Tako da hočem to najprej poslušati, preden grem film gledati.
+
+00:26:49.645 --> 00:26:52.666
+<v Nejc Žorga Dulmin>Da, mi po mojem bom to po Elonu Musku.
+
+00:26:52.666 --> 00:26:55.370
+<v Nejc Žorga Dulmin>Glih fajn, lepo povezan, malo veš.
+
+00:26:55.370 --> 00:26:56.244
+<v Nejc Žorga Dulmin>Ja, ja, ja.
+
+00:26:56.244 --> 00:27:19.380
+<v Nejc Žorga Dulmin>Zagaj se pa dobro začne biografija, ker ni tako, ne vem, ker začne s tega vidika, tega novinarja, kako je se jen srečo z njim, pa tako, pa kažna je bila scena v San Francisco, je dobro, no, tako te fajn zapele, ni tako od nekih, no, tukaj imamo pa desetletnega maska, ki ne vem kaj dela, ne.
+
+00:27:19.280 --> 00:27:21.630
+<v Mark Bizilj>Ja, kdaj je ta knjiga objavljena?
+
+00:27:21.700 --> 00:27:22.972
+<v Nejc Žorga Dulmin>Ej, ful zale.
+
+00:27:22.972 --> 00:27:23.852
+<v Nejc Žorga Dulmin>Maj 2015.
+
+00:27:23.852 --> 00:27:24.928
+<v Nejc Žorga Dulmin>Ok, v redu.
+
+00:27:24.928 --> 00:27:25.613
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:27:25.613 --> 00:27:26.298
+<v Nejc Žorga Dulmin>Ta, ta.
+
+00:27:26.298 --> 00:27:33.732
+<v Nejc Žorga Dulmin>Edina, pri kateri je sodeloval, vsaj glede na to, kar sem na začetku slišal.
+
+00:27:33.732 --> 00:27:36.080
+<v Nejc Žorga Dulmin>A ti si kakšno starejši?
+
+00:27:35.700 --> 00:27:36.514
+<v Mark Bizilj>še poslušal?
+
+00:27:36.514 --> 00:27:51.500
+<v Mark Bizilj>Ne, nisem, sam se je zanjal me kdaj, ker pač kot vsi nas geke, pač je Musk zanimiva osebnost, da spremljate, ampak ne do te mere, da bi šel brat biografijo, ker se mi zdi, da dost vem sam s tem, da berem članke in zadeve.
+
+00:27:51.700 --> 00:27:56.439
+<v Nejc Žorga Dulmin>Da ti bom vse povedal, kaj oni povejo v knjigi.
+
+00:27:56.439 --> 00:27:58.455
+<v Nejc Žorga Dulmin>Ok, BitTorrent Sync.
+
+00:27:58.455 --> 00:28:07.630
+<v Nejc Žorga Dulmin>Mi ga imamo za Sync podcasta, jaz ga imam tudi pri sebi in z Majo imamo posynkano eno mapo.
+
+00:28:07.630 --> 00:28:13.680
+<v Nejc Žorga Dulmin>In vidva, ga še kaj uporabljate razen samo to, kar imamo mi?
+
+00:28:13.380 --> 00:28:15.640
+<v Mark Bizilj>Ne, v bistvu ne zdaj.
+
+00:28:15.700 --> 00:28:29.470
+<v Alan Rener>Jaz tudi zdaj na pauzi, ampak zato, ker se mi je nekaj zamešalo na Raspberry Pi-ju, ki sem ga imel za privatni oblak in še nisem popravil, tako da zdaj stoji.
+
+00:28:29.470 --> 00:28:36.180
+<v Alan Rener>Sem v bistvu samo na prenosniku, tako da ne rabim niti sinkronizirati stvari.
+
+00:28:36.200 --> 00:28:36.714
+<v Nejc Žorga Dulmin>z vama.
+
+00:28:36.714 --> 00:28:37.376
+<v Nejc Žorga Dulmin>A ja, ja.
+
+00:28:37.376 --> 00:28:47.813
+<v Nejc Žorga Dulmin>No, zato, to je fajn, ja, jaz sem imel, no, sem imel prav no zato, ker imam zdaj toliko majhne SSD v MacBooku, da nimam posinkanih dokumentov.
+
+00:28:47.813 --> 00:28:51.120
+<v Nejc Žorga Dulmin>No, ampak z Maja imamo zdaj posinka na nekaj.
+
+00:28:51.120 --> 00:28:56.780
+<v Nejc Žorga Dulmin>Maja zdaj meni dost pomaga, tako, ma e-learning, tim smo zdaj malo razširili.
+
+00:28:56.780 --> 00:28:58.029
+<v Nejc Žorga Dulmin>Tlele je prlicej.
+
+00:28:58.029 --> 00:28:58.617
+<v Nejc Žorga Dulmin>In je...
+
+00:28:58.617 --> 00:29:09.936
+<v Nejc Žorga Dulmin>In je bilo nekaj ful čuden, tako, prav, jaz mislim, da je bil BitTorrent Sync, sam me čudi, da bi bil BitTorrent Sync, glede na to, kakšen problem je bil.
+
+00:29:09.936 --> 00:29:13.023
+<v Nejc Žorga Dulmin>Fora v tem, da smo imeli en kors in tečaj.
+
+00:29:13.023 --> 00:29:18.535
+<v Nejc Žorga Dulmin>ki v bistvu ima to svojo vsebino, ima v nekem njihovi verziji zipa, rečemo.
+
+00:29:18.535 --> 00:29:22.136
+<v Nejc Žorga Dulmin>In noter je cel kup koščkov enih interaktivnosti.
+
+00:29:22.136 --> 00:29:25.223
+<v Nejc Žorga Dulmin>In ti v bistvu ne videš tiste notranjosti.
+
+00:29:25.223 --> 00:29:29.413
+<v Nejc Žorga Dulmin>Ti odpreš un kors in porečeš, jaz bom pa to stvar urejal.
+
+00:29:29.413 --> 00:29:34.999
+<v Nejc Žorga Dulmin>Jaz bom pa to stvar urejel in potem vrže nekam in to urediš in prideš nazaj.
+
+00:29:34.999 --> 00:29:36.910
+<v Nejc Žorga Dulmin>In skozi te koščke ureješ.
+
+00:29:36.910 --> 00:29:42.495
+<v Nejc Žorga Dulmin>Vsak ta košček je en file not v tistmu zipu, ki je nekaj drugega, ki ni zip.
+
+00:29:42.495 --> 00:30:01.311
+<v Nejc Žorga Dulmin>In se je zgodilo, da pač Maja odpre ta tečaj, midva smo imeli to posinkano, in Maja odpre ta tečaj, ne vem, par dni kasnej in pogleda notam, da neki edita, ker je en rekel, da neki manjka in pogleda in je šlo tako na prejšnjo verzijo, kar je ona popravila.
+
+00:30:01.311 --> 00:30:06.823
+<v Nejc Žorga Dulmin>Kaj da bi moji fajli, ki so bili te stari, pripisali to, kaj je ona delala?
+
+00:30:06.823 --> 00:30:10.057
+<v Nejc Žorga Dulmin>Zgubila je za dni, dneve, kar v luft je šlo.
+
+00:30:10.057 --> 00:30:12.556
+<v Nejc Žorga Dulmin>Nikjer jaz nisem teh verzi najdel.
+
+00:30:12.556 --> 00:30:23.140
+<v Nejc Žorga Dulmin>In zdaj po mojem, zato, ker je tak paketek in je skozi malo zapisovanje not, jaz ne vem, ampak mi je še vedno nenavadno, kako se to lahko zgodi.
+
+00:30:23.140 --> 00:30:29.718
+<v Mark Bizilj>Ja, ne, ker meni se zdi, da BitTorrent Sync dejansko inteligentno razstavijo fajle in Sinka samo dele, ki se spremenijo.
+
+00:30:29.718 --> 00:30:33.720
+<v Mark Bizilj>Spoh, če je to pa zip, je tudi mogoče nekaj, kar lahko razume notranjost.
+
+00:30:33.700 --> 00:30:36.960
+<v Nejc Žorga Dulmin>Ja, sem, še vedno so napake pol.
+
+00:30:37.040 --> 00:30:46.532
+<v Mark Bizilj>Ja, mislim, pri sinku je to zmeram problem, pač ti edge case, kar se tiče časa in sinkronizacije in tega.
+
+00:30:46.532 --> 00:30:54.126
+<v Mark Bizilj>Koliko vemo, BitTorrent Sync, ne vem kaj so prej rekli, sam vem, da je bil zunarobe.
+
+00:30:54.126 --> 00:30:57.200
+<v Mark Bizilj>BitTorrent Sync, neko skrito mapo.
+
+00:30:57.200 --> 00:30:59.420
+<v Nejc Žorga Dulmin>Sem pogledal noter.
+
+00:30:59.420 --> 00:31:01.060
+<v Mark Bizilj>Kaj so stvari noter?
+
+00:31:01.060 --> 00:31:03.747
+<v Nejc Žorga Dulmin>Ja, kaj oddeletati pa to pa ni.
+
+00:31:03.747 --> 00:31:05.220
+<v Nejc Žorga Dulmin>Starej, što tako?
+
+00:31:05.240 --> 00:31:08.220
+<v Mark Bizilj>Time machine, Backblaze, nekaj.
+
+00:31:07.240 --> 00:31:08.500
+<v Nejc Žorga Dulmin>Tako WTF.
+
+00:31:08.960 --> 00:31:11.520
+<v Alan Rener>A uporabljaš vedno ena štiri?
+
+00:31:11.440 --> 00:31:14.740
+<v Nejc Žorga Dulmin>Ne, ne, obasno na dve neki zdaj.
+
+00:31:16.000 --> 00:31:27.904
+<v Mark Bizilj>Zanj, mislim, da pač tu je nekaj, kar moram jaz štetati, da pa pogledače, pa če govoriš, da je open source, veš, da je BitTorrent Sync, ne, ki so novi Syncthing in ...
+
+00:31:27.904 --> 00:31:47.436
+<v Mark Bizilj>Zdaj zgodi, lahko pa ni, zdaj se jem pogledal in zdaj zgleda, kot da je dosti bolj uporabna, ker ima uporabniški vmesnik, kar je zelo v redu za normalne ljudi, da ga ima, ne, pa jo inštaleraš tako, da pač jo preneseš, ne, tako da jo kompajneš preko terminale in tako naprej.
+
+00:31:47.436 --> 00:32:15.094
+<v Mark Bizilj>In tako da bomo mi to probali, pa bomo videli, mogoče lahko menjamo, ker mislim, vse isto sem, da je open source, pa da je bolj razvidno, zato ker BitTorrent in SYNC so zelo, ne vem, nočjo nič povedati točno, ko njihova stvar dela, ne vem točno zakaj, ampak mislim, da tudi, ne vem, ta BitTorrent je v bistvu firma, ki služi, ki so v bistvu nekak edini, ki prodajo BitTorrent tehnologijo.
+
+00:32:15.094 --> 00:32:16.306
+<v Mark Bizilj>ker jo imajo oni.
+
+00:32:16.306 --> 00:32:21.937
+<v Mark Bizilj>Mislim, vsaj v neki osnovi so pač oni naredili protokol v osnovni varianti, ne.
+
+00:32:21.937 --> 00:32:23.791
+<v Mark Bizilj>Ampak, ne vem, nisem čist.
+
+00:32:23.791 --> 00:32:26.286
+<v Mark Bizilj>Jaz sto procentno zaupljiv do njih.
+
+00:32:26.286 --> 00:32:27.141
+<v Mark Bizilj>Tako da, ja.
+
+00:32:27.141 --> 00:32:33.200
+<v Mark Bizilj>Ampak, čez mera bi bil do zdaj tudi najboljšo stvarno, če si hotel tako s internetom.
+
+00:32:33.200 --> 00:32:34.627
+<v Alan Rener>Bom tudi jaz testiral.
+
+00:32:34.627 --> 00:32:35.860
+<v Alan Rener>Me zanima ta stvar.
+
+00:32:35.700 --> 00:32:50.946
+<v Nejc Žorga Dulmin>Po mojem, da se je zgodilo zaradi tega paketa, ki je bilo noti vse kup file-ov, ker druge razlage nisem videl, res ne, ker so stalo ištimal, mislim, no, pri njej se niso mogli file-i kar zamenjati.
+
+00:32:50.946 --> 00:32:53.500
+<v Nejc Žorga Dulmin>Meni sink problem je bil, ugibam.
+
+00:32:53.700 --> 00:33:07.241
+<v Alan Rener>Jaz sem imel z BitSyncom eno podobno stvar, ni šli, sicer šlo že za te zip-e, oziroma te zaprte, kaj so kot neke folderje ali kar kole že so.
+
+00:33:07.241 --> 00:33:15.020
+<v Alan Rener>Sem imel z temi, veste, ko so tagi v tej tagi, značke v meku, ko lahko daš barve.
+
+00:33:15.740 --> 00:33:17.080
+<v Nejc Žorga Dulmin>Vem, kaj misliš.
+
+00:33:17.200 --> 00:33:21.342
+<v Alan Rener>Sinkronizira z Windows mašino, ni delalo lepo.
+
+00:33:21.342 --> 00:33:24.584
+<v Alan Rener>Je bilo, skozi je bilo nekaj narobe.
+
+00:33:24.584 --> 00:33:33.678
+<v Alan Rener>Nekaj error unifile ali pa sync error, niti se ne spomnim več katerih, ker sem jehal uporabljati tam.
+
+00:33:33.678 --> 00:33:38.180
+<v Alan Rener>Ampak ja, čim sem dajal te značke, je bilo narobe.
+
+00:33:39.240 --> 00:33:40.320
+<v Nejc Žorga Dulmin>Ja.
+
+00:33:41.200 --> 00:33:44.478
+<v Alan Rener>Ker ne vem, kaj sploh je ta značka.
+
+00:33:44.478 --> 00:33:48.880
+<v Alan Rener>Kaj kar vidi najboljše samo Mac sistem ali kaj?
+
+00:33:48.700 --> 00:34:12.404
+<v Mark Bizilj>Ja, mislim, ti se, je, datoteka, taka, mislim, se ni datoteka, pač, ja, metadata tag napisan zraven, zraven, datoteke, ne, ampak je nekaj, ki je v bistvu narejeno na tak način, če se prav spomnim, da v bistvu v Windowsi tega ne bi smeli ni videti in bi mogli postiti primer, tako da je mogoče pa v Sync to nekaj.
+
+00:34:12.404 --> 00:34:23.496
+<v Mark Bizilj>Naredil to, se nekaj napol spomnim, ampak v enem Siracusa review je bil cel ta sistem polov razložen, kam to piše, ker so pač extended attributes.
+
+00:34:23.496 --> 00:34:46.136
+<v Mark Bizilj>Kaj je kakor nek sistem v OS X-u, kaj pač OS10, kakor končnica, pa ne vem, pač kdaj je bil datoteka narejena, pa pač vse te, te take metapodatki so v tem nekam Extended Attributes zapisu napisani na fajle, ne, in zdraveni so tega, ali pa recimo kaj je njegovo stanje v time Machinu, pa take stvari.
+
+00:34:46.136 --> 00:34:46.636
+<v Mark Bizilj>Yes.
+
+00:34:46.560 --> 00:34:47.060
+<v Alan Rener>Ok.
+
+00:34:47.005 --> 00:34:49.820
+<v Alan Rener>Hvala za pojasnilo.
+
+00:34:49.700 --> 00:34:50.906
+<v Mark Bizilj>Ni bilo v bistvu.
+
+00:34:50.906 --> 00:35:00.480
+<v Mark Bizilj>Meni se je enkrat podobno s fast Dropboxem zgodilo, da so se je priško dva fajla posinkala en čez drugega in nisem večnočno zajdel bil.
+
+00:35:00.480 --> 00:35:19.984
+<v Mark Bizilj>Hhh, ne spomnim se, zakaj jaz nisem tega zohistorijal, ali verjetno je bilo nekaj ta, ne vem, ne vem točno, kaj je bil Headswatch, ampak vem, da sem prvič v življenju videl od Dropboxa nek okenček, ki je pisal konflikt, ja ali ne, in sem jim znal, ki bo tevr, sem kliknul ja.
+
+00:35:19.984 --> 00:35:33.956
+<v Mark Bizilj>In potem je prepisal in potem sem bil žalosten in nisem mogel rešiti, tako da ne vem tudi zakaj ali kako ali pa zakaj nisem mogel iti, pač Dropbox sem nazaj skoščel, ali pa kar koli, ampak ni bilo.
+
+00:35:33.956 --> 00:35:34.456
+<v Mark Bizilj>Yes.
+
+00:35:35.360 --> 00:35:37.660
+<v Alan Rener>Niti z Backblaze-om nisi rešil.
+
+00:35:37.200 --> 00:35:41.377
+<v Mark Bizilj>Ne, ker se mislim, da je bilo tako novo, da se je še ni šlo nikam.
+
+00:35:41.377 --> 00:35:41.877
+<v Mark Bizilj>Ni šlo.
+
+00:35:41.820 --> 00:35:43.212
+<v Mark Bizilj>Ker se je tudi sinkal.
+
+00:35:43.212 --> 00:35:51.440
+<v Mark Bizilj>Ja, točno, to je bilo tudi novo, da se je spoh ni sinkal na pač gor na internet, ker je bil pač to nek videofajl, ki je bil velik.
+
+00:35:53.580 --> 00:35:54.080
+<v Nejc Žorga Dulmin>Ok.
+
+00:35:53.858 --> 00:35:54.358
+<v Nejc Žorga Dulmin>Yes.
+
+00:35:54.230 --> 00:35:55.901
+<v Nejc Žorga Dulmin>Naslednja vrstica.
+
+00:35:55.901 --> 00:35:58.128
+<v Nejc Žorga Dulmin>Ful nimamo zapisko, veš.
+
+00:35:58.128 --> 00:36:05.554
+<v Nejc Žorga Dulmin>No, ampak dobro, ti smo se mi že prej malo pogovarjali na Slacku v naši skupini.
+
+00:36:05.554 --> 00:36:08.338
+<v Nejc Žorga Dulmin>You need a budget, so updated.
+
+00:36:08.338 --> 00:36:09.174
+<v Nejc Žorga Dulmin>Upgraded.
+
+00:36:09.174 --> 00:36:10.845
+<v Nejc Žorga Dulmin>Updated, upgraded.
+
+00:36:10.845 --> 00:36:13.258
+<v Nejc Žorga Dulmin>Spremenili poslovni model.
+
+00:36:13.258 --> 00:36:14.001
+<v Nejc Žorga Dulmin>To tudi.
+
+00:36:14.001 --> 00:36:18.920
+<v Nejc Žorga Dulmin>Torej prej bil, v bistvu, app, ki si ga kupil enkrat.
+
+00:36:19.200 --> 00:36:21.380
+<v Mark Bizilj>No, kupil si vsak nov update.
+
+00:36:21.380 --> 00:36:38.951
+<v Nejc Žorga Dulmin>Ja, no, to je bilo, kaj je bilo to, četrt, četrta verzija, mislim, da je bila softvera, jaz si teh prejšnjih nisem doživel, smo šele pri četrti vleteli vse skupaj, v glavnem kupil si in to je bilo to, ne, ni bilo naročnine, ni bilo treba plačati za support, vse je bilo free.
+
+00:36:38.951 --> 00:36:40.740
+<v Nejc Žorga Dulmin>No, a zdaj pa to malo drgač.
+
+00:36:41.200 --> 00:37:09.363
+<v Mark Bizilj>Mislim, tisto, kar je, pač tudi, lih tko, ko smo mi prišli notri, smo liht prišli v ta hecen obdobje, ko v bistvu so na tem Appu, je bil pač recimo že en let star, ko sem jaz tja prišel, ne, in takrat so ga v bistvu, od takrat, ko sem jaz pač začel porabljati YNAB, so ga nehal update-ati, verjetno, ker so v skrivnosti, pač v tišini delali ta nov sistem, ne, ampak.
+
+00:37:09.363 --> 00:37:20.982
+<v Mark Bizilj>Ker hočem reči, da pač za ljudi, ki so bili prej, ki so šli čez variante, so približno vsako leto pač je bila nova verzija, katero si mogel nadgraditi.
+
+00:37:20.982 --> 00:37:29.292
+<v Mark Bizilj>Tako da ni bilo, kakor pač ni čisto 100% fer, zdaj reči, prej si enkrat plačal, zdaj pa pač je subscription.
+
+00:37:29.292 --> 00:37:38.911
+<v Mark Bizilj>Sam, takrat, ko smo mi noter vleteli, je bilo pač ful dlh časa ena in ista stvar, zato so v bistvu nehali program update-ati.
+
+00:37:38.911 --> 00:37:39.411
+<v Mark Bizilj>Ja.
+
+00:37:39.141 --> 00:37:39.641
+<v Mark Bizilj>Ja?
+
+00:37:39.372 --> 00:37:39.872
+<v Mark Bizilj>Ok.
+
+00:37:39.603 --> 00:37:41.065
+<v Mark Bizilj>Sam, da smo nehali.
+
+00:37:41.065 --> 00:37:41.681
+<v Mark Bizilj>Smislno.
+
+00:37:41.681 --> 00:37:46.990
+<v Mark Bizilj>Sorry, njihove forume so vreli in so precej crazy, ker ljudje norijo.
+
+00:37:48.010 --> 00:37:49.670
+<v Nejc Žorga Dulmin>Ej, Mark, zakaj pa norijo?
+
+00:37:50.970 --> 00:37:52.430
+<v Mark Bizilj>Ker so sprejeli model.
+
+00:37:53.700 --> 00:37:56.600
+<v Nejc Žorga Dulmin>Ja, torej v bistvu zdaj je naročnina, ne?
+
+00:37:56.600 --> 00:38:00.500
+<v Mark Bizilj>Aha, kjer je tudi, zdaj ni več aplikacija, ampak je...
+
+00:38:00.500 --> 00:38:03.300
+<v Nejc Žorga Dulmin>Ni več, ampak je spletni vmesnik.
+
+00:38:03.300 --> 00:38:08.440
+<v Mark Bizilj>Ja, če ne bi tudi prihala aplikacija v prihodnje, mislim pač nek report, koliko gre slag.
+
+00:38:08.440 --> 00:38:13.440
+<v Nejc Žorga Dulmin>Ja, to je fajn, da ni tam en zavihek, to imam raj ločeno.
+
+00:38:13.600 --> 00:38:16.186
+<v Mark Bizilj>Ja, jaz tudi.
+
+00:38:16.186 --> 00:38:32.100
+<v Mark Bizilj>To je tisto, ki mi je ful všeč na Chromu, čeprav je totalno ne sledi na sistemu.
+
+00:38:32.100 --> 00:38:33.480
+<v Nejc Žorga Dulmin>A te vpraša?
+
+00:38:33.480 --> 00:38:38.322
+<v Mark Bizilj>Mislim, drži nekaj časa, da se vgasne, ne veš kaj mislim.
+
+00:38:38.322 --> 00:38:41.550
+<v Mark Bizilj>Kaj pač, kaj ti Command Q stisneš, ne?
+
+00:38:41.550 --> 00:38:42.050
+<v Mark Bizilj>Ja.
+
+00:38:41.804 --> 00:38:48.600
+<v Mark Bizilj>Kaj pač se ti tako tak, ne vem, za eno sekundo se pojavi hold to quit na Chromu.
+
+00:38:49.640 --> 00:38:51.360
+<v Nejc Žorga Dulmin>Nikoli tega nisem videl.
+
+00:38:51.200 --> 00:38:55.820
+<v Mark Bizilj>A ti ne zapiraš stvari s Command Q-jem, jih zapiraš, ti na meniju klikneš?
+
+00:38:55.460 --> 00:38:57.429
+<v Nejc Žorga Dulmin>Vedno vse zaprem s Command Q-jem.
+
+00:38:57.429 --> 00:39:02.740
+<v Nejc Žorga Dulmin>Mark, prosim, seveda vse zaprem s Command Q-jem, ampak jaz tega nisem še videl na Chromu.
+
+00:39:02.500 --> 00:39:03.000
+<v Mark Bizilj>Ok.
+
+00:39:02.986 --> 00:39:04.120
+<v Mark Bizilj>Res ne.
+
+00:39:04.440 --> 00:39:06.280
+<v Nejc Žorga Dulmin>Pa ga imam skozi, zato ker...
+
+00:39:06.280 --> 00:39:07.180
+<v Mark Bizilj>Ok, zapri ga zdaj.
+
+00:39:07.940 --> 00:39:09.840
+<v Nejc Žorga Dulmin>Ful nočem, ker mam tolko zavihkov.
+
+00:39:09.800 --> 00:39:11.960
+<v Mark Bizilj>Vsi se bo odprli nazaj.
+
+00:39:11.960 --> 00:39:14.240
+<v Nejc Žorga Dulmin>Ja, vsi, vsi kliknem, pa vedno v historiji pa.
+
+00:39:14.200 --> 00:39:19.960
+<v Mark Bizilj>Držiš Command Q razen če moraš računalnik unikati, te vpraša, pač piše hold to.
+
+00:39:19.720 --> 00:39:28.524
+<v Nejc Žorga Dulmin>Ok, lej, zdaj sem na Audible, tukaj imam pred sabo belo stran Command Q in nič ne piše in tukaj stoji in zdaj je zdaj to zaprlo.
+
+00:39:28.524 --> 00:39:31.000
+<v Nejc Žorga Dulmin>Je pa stalo tako eno sekundo do dve.
+
+00:39:31.020 --> 00:39:35.396
+<v Mark Bizilj>Ampak ne kuja se, če ti sam tapneš Q, se ne bo ugasno.
+
+00:39:35.396 --> 00:39:41.880
+<v Mark Bizilj>Je to edina aplikacija, ki moraš v bistvu držati tako nekaj cajta, da se ugasne.
+
+00:39:41.700 --> 00:39:46.977
+<v Nejc Žorga Dulmin>Ne, ne, jaz sem tapnil na Q in koliko je običajno in se je zaprl.
+
+00:39:46.977 --> 00:39:48.520
+<v Nejc Žorga Dulmin>Nikoli ne ti rečem.
+
+00:39:48.240 --> 00:39:51.638
+<v Mark Bizilj>Ne vem, a imaš, jaz sem definitivno normalen Chrome.
+
+00:39:51.638 --> 00:40:04.052
+<v Mark Bizilj>Mogoče je to nek setting, ki imaš to izklopljen ali pa da so to, da imaš Chrome že tako časa, da ko so dodali to možnost je bilo pri tebi po defaultu izklopljeno, ker si bil navajen od prej.
+
+00:40:04.052 --> 00:40:04.901
+<v Mark Bizilj>I don't know.
+
+00:40:04.901 --> 00:40:05.401
+<v Mark Bizilj>Ok.
+
+00:40:05.097 --> 00:40:06.600
+<v Mark Bizilj>Meni se to definitivno.
+
+00:40:08.880 --> 00:40:15.118
+<v Nejc Žorga Dulmin>Saj imamo cajt, tako imamo mi settings odprl, pa pogledamo.
+
+00:40:15.118 --> 00:40:24.740
+<v Nejc Žorga Dulmin>Prijava, obzor, ono, videz, išči, dodatne nastavitve, zasebnost, gesla in obrazci, spletna.
+
+00:40:28.700 --> 00:40:31.280
+<v Alan Rener>Tukaj, kaj si je rekel Mark, da je treba držati?
+
+00:40:31.200 --> 00:40:39.640
+<v Mark Bizilj>Ja, če greš na Chrome meni, ali mogoče v meniju piše Warn before quitting.
+
+00:40:39.740 --> 00:40:42.660
+<v Nejc Žorga Dulmin>Obvestilo pred izhodom, nimam kljukice.
+
+00:40:42.520 --> 00:40:44.860
+<v Alan Rener>Aha, tudi jaz ne.
+
+00:40:44.680 --> 00:40:47.783
+<v Nejc Žorga Dulmin>Zdaj imam kljukico, evo, uu, rešil smo.
+
+00:40:47.783 --> 00:40:55.900
+<v Nejc Žorga Dulmin>In še mogoče komu pomagali, ker očitno ima tvoj Mac, ne, ne, ne, škodito, tvoj Mac ne štima že zdavni.
+
+00:40:56.200 --> 00:40:59.207
+<v Mark Bizilj>To sem pa zavestno naštimal, ja, toči smožno.
+
+00:40:59.207 --> 00:41:23.200
+<v Mark Bizilj>Mislim, da, meni je to ful všeč, ker pač to, da držiš eno sekunde, je tako, kot da držiš pač un gumb za sklopat na računalniku, ne, pač moraš biti zihar, da ga res hočeš ugasniti, ka pač Command, ki, mislim se, je, okej, ni spet to, ki je nevstavno, ampak recimo, da hočeš spoh na na Safarju ali pa Chromu, hočeš Command W pritisniti, da se zapreš kakšen tab.
+
+00:41:23.200 --> 00:41:26.608
+<v Mark Bizilj>Povseč, kaj kneš v Command Q, ne, in potem gre vse.
+
+00:41:26.608 --> 00:41:39.373
+<v Mark Bizilj>Mislim se, jepa, zdaj, browseri so hitri, pa te prej vsa okna nazaj, to je vse kool, ampak, recimo, Safari vsaj, ne vem, če zmeram, ampak dost sklad, če imaš ti en kup oknov, čez več namizij.
+
+00:41:39.373 --> 00:41:48.128
+<v Mark Bizilj>ali pa ful screen, ne, pa ne vem kaj, ne, kaj ga odpreš nazaj ti vse pač na polno namizje pokaže, ne vrže ti jih nazaj čez namizje.
+
+00:41:48.128 --> 00:41:49.799
+<v Mark Bizilj>V glavnem, ja, command Q.
+
+00:41:49.799 --> 00:41:50.935
+<v Mark Bizilj>Ok, kje smo bili?
+
+00:41:50.935 --> 00:41:52.539
+<v Mark Bizilj>Spletna aplikacija zdaj.
+
+00:41:52.539 --> 00:41:55.680
+<v Mark Bizilj>Zgleda tako, ka iPad ali pa telefonski vmesnik.
+
+00:41:55.560 --> 00:41:57.475
+<v Nejc Žorga Dulmin>Ja, ima v redu, je.
+
+00:41:57.475 --> 00:41:58.180
+<v Nejc Žorga Dulmin>Mislim.
+
+00:41:58.700 --> 00:42:09.020
+<v Alan Rener>Kaj so pa bistvene spremembe, nekaj ste omenjali pri kreditnih karticah?
+
+00:42:08.720 --> 00:42:10.180
+<v Nejc Žorga Dulmin>Ja, kreditne so cool.
+
+00:42:10.380 --> 00:42:13.020
+<v Mark Bizilj>Jaz pa ne razumem, kako to dela.
+
+00:42:13.200 --> 00:42:28.390
+<v Nejc Žorga Dulmin>Ej, ja, če jaz prav razumem, v bistvu, kaj ti upisuješ noter kreditno, kar kol si kupil, v bistvu ti neč ne vpliva na badžet.
+
+00:42:28.390 --> 00:42:46.860
+<v Nejc Žorga Dulmin>Zato, ker gre tja na uno kreditno, ampak imaš potem kredit card payment vrstico in potem zbadžetiraš to nazaj notra, da si pripravljen potem na plačilo.
+
+00:42:46.750 --> 00:42:48.850
+<v Mark Bizilj>To je v bistvu narobe.
+
+00:42:49.810 --> 00:42:52.390
+<v Nejc Žorga Dulmin>Kaj se mene tiče, bi že skozi mogel smogl biti.
+
+00:42:52.390 --> 00:42:53.890
+<v Mark Bizilj>Več pa to pomembno rove.
+
+00:42:54.940 --> 00:43:08.780
+<v Nejc Žorga Dulmin>Meni je pa ful uradio, zato ker zakaj boš meni tukaj spremenil budžet, če to nek cash iz prihodnosti, ki ne vpliva na stanje casha v ta trenutek in pač zbudžetiraš za kasneje.
+
+00:43:09.060 --> 00:43:12.980
+<v Alan Rener>Meni je to tudi smiselno, ker jaz sem mislil, da tako deluje na začetku.
+
+00:43:12.700 --> 00:43:20.476
+<v Nejc Žorga Dulmin>Jaz sem že dvakrat, jaz sem kar parkrat že tukaj moj Mastercard nekaj gor dal in je budget skozi nula.
+
+00:43:20.476 --> 00:43:22.153
+<v Nejc Žorga Dulmin>Over, over, nič nimam.
+
+00:43:22.153 --> 00:43:30.919
+<v Nejc Žorga Dulmin>Piše, koliko je funds for januar in budget je januar in je ista cifra in nič nisem overspent, a ne, to je decembar.
+
+00:43:30.919 --> 00:43:32.520
+<v Nejc Žorga Dulmin>Pa nič ni future, ja.
+
+00:43:32.680 --> 00:43:37.112
+<v Alan Rener>Ok, ja, kaj pa je to, da ne moreš vnašati naprej prihodkov?
+
+00:43:37.112 --> 00:43:38.840
+<v Alan Rener>Mark, to si ti povedal?
+
+00:43:38.700 --> 00:43:44.265
+<v Mark Bizilj>Lahko jih vnašaš v naprej, ampak se potem pojavijo kot, kako da so recurring.
+
+00:43:44.265 --> 00:43:53.878
+<v Mark Bizilj>Pač niso še, če jih daš za naprej stvari noter, pač ne vpliva na tvoj badžet, dokler se tista minuta ne zgodi, pa tisti dan ne zgodi.
+
+00:43:53.878 --> 00:43:54.456
+<v Mark Bizilj>Aha, ok.
+
+00:43:54.456 --> 00:44:13.537
+<v Mark Bizilj>Ne moreš planirati, ne moreš planirati badžeta s tem, pač to, kar naprej daš noter, ne vpliva na tvoj badžet, torej ne moreš pač ti že, kot bi rekel, razporediti badžeta tako, da boš upoštev, mislim, lahko ga pač na pamet razporediš, ne moreš ga pa pač z sistemom.
+
+00:44:13.537 --> 00:44:14.983
+<v Mark Bizilj>Razumeš, kaj mislim?
+
+00:44:14.983 --> 00:44:15.850
+<v Mark Bizilj>Razumem, ja.
+
+00:44:15.850 --> 00:44:16.850
+<v Alan Rener>Razumem.
+
+00:44:17.200 --> 00:44:21.700
+<v Mark Bizilj>Zdaj, lih tko, kako jaz upravljam kreditno kartico?
+
+00:44:21.700 --> 00:44:24.170
+<v Mark Bizilj>Meni se zdi to tako logično.
+
+00:44:24.170 --> 00:44:28.140
+<v Mark Bizilj>Jaz se delam, da odloženo plačilo ne obstaja.
+
+00:44:28.140 --> 00:44:31.620
+<v Nejc Žorga Dulmin>Ja, pa ko zbadžetiraš?
+
+00:44:31.700 --> 00:44:37.373
+<v Mark Bizilj>Tako je pač in potem tisto, kar kupam, dam v tiste kategorije, za kar sem porabil.
+
+00:44:37.373 --> 00:44:47.196
+<v Mark Bizilj>Torej, če jaz s kreditno karco, ki jo uporabljam 100% samo za kupovanje preko spleta, večinoma gre v kategorijo, ki se imenuje spletni nakupi.
+
+00:44:47.196 --> 00:45:00.133
+<v Mark Bizilj>In potem na kartici, v stranski vrstici piše, da je minus, ampak jaz sem videl, da je vse to porabil za tisto kategorijo, ki sem porabil in potem na koncu meseca, mislim takrat, ko je 18.
+
+00:45:00.133 --> 00:45:08.711
+<v Mark Bizilj>kaj sem priplačilo, sem naredil transfer iz bančnega računa na kreditno kartico, to, kar je bilo takrat plačeno in to je to.
+
+00:45:08.711 --> 00:45:12.378
+<v Mark Bizilj>In transferite, ki takrat ne gre v nobeno kategorijo.
+
+00:45:12.378 --> 00:45:12.878
+<v Mark Bizilj>Ok.
+
+00:45:12.586 --> 00:45:13.969
+<v Mark Bizilj>A ni to ful logično?
+
+00:45:13.969 --> 00:45:26.560
+<v Mark Bizilj>Kaj, ker imaš eno kategorijo za kreditno kartico, ki potem, ki pišeš kaj, kaj, dejansko, če ti kupiš oblačila, če ti kupiš avto, ali pa če ti kupiš sladoled, je vse kreditna kartica.
+
+00:45:26.560 --> 00:45:32.927
+<v Nejc Žorga Dulmin>Ne, ne, ne, sam ti, to ni isto, ne, ti govoriš, da se delaš, kot da ni odloženo plačilo.
+
+00:45:32.927 --> 00:45:34.880
+<v Nejc Žorga Dulmin>Ampak je, glih, to je fora.
+
+00:45:36.200 --> 00:45:40.371
+<v Mark Bizilj>Ja, ampak zame za vse potrebe in zadeve ni.
+
+00:45:40.371 --> 00:46:01.320
+<v Mark Bizilj>Je samo, zato ker mora biti, ker pač ne moram dobiti kreditne kartice, ki ni, zato ker hočem imeti kartico, ki ima buffer za plačevanje prek interneta, zato hočem imeti debitne kartice, ki je tudi visa v istem cajtu.
+
+00:46:01.140 --> 00:46:03.620
+<v Nejc Žorga Dulmin>Kaj čakaj se je, ko nočeš imeti debitne?
+
+00:46:03.700 --> 00:46:06.100
+<v Mark Bizilj>Ne vem točno, kako se reče.
+
+00:46:05.900 --> 00:46:06.416
+<v Nejc Žorga Dulmin>19.5.
+
+00:46:06.416 --> 00:46:08.480
+<v Nejc Žorga Dulmin>to je Visa Electron.
+
+00:46:08.220 --> 00:46:19.174
+<v Mark Bizilj>Ja, no sej, jaz pač, ampak, všeč mi je, da je v bistvu ločeno, da se pač kreditne kartice, stvari, ki so na internetu, nikoli ne dotikajo mojega dejanskega bančnega računa.
+
+00:46:19.174 --> 00:46:25.160
+<v Mark Bizilj>Plus banke, pri kateri sem, mi ne ponuja debetne kartice, tako da itak je tako, rabim, da vej.
+
+00:46:25.500 --> 00:46:27.360
+<v Alan Rener>Nejc, hoče nekaj povedati?
+
+00:46:27.200 --> 00:46:44.202
+<v Nejc Žorga Dulmin>Ja, sem hotel sem reči, da, zdaj mi tole ni čisto jasno, tukaj le gledam, da vam sem malo več nekaj vzel, ki je bilo za hišo in jaz sem v 20 evrov tukaj naštiman za hišo in je šlo, kupil sem za 43 in jaz sem zdaj kategorijo minus 23.
+
+00:46:44.202 --> 00:46:50.916
+<v Nejc Žorga Dulmin>Je pa ta cash, ja, seveda, ta je pa cash, je pa zdaj tukaj gora velja, bolj pri Mastercardu.
+
+00:46:50.916 --> 00:46:53.543
+<v Nejc Žorga Dulmin>In zdaj se lahko tako to prešafljam.
+
+00:46:53.543 --> 00:46:56.827
+<v Nejc Žorga Dulmin>Zdaj to mi je všeč, kar so zdaj tukaj dodale.
+
+00:46:56.827 --> 00:47:00.767
+<v Nejc Žorga Dulmin>Recimo klikneš tukaj na cash, ker imam ta minus 23,98.
+
+00:47:00.767 --> 00:47:04.635
+<v Nejc Žorga Dulmin>In se ti odpre okenček, cover this overspending with.
+
+00:47:04.635 --> 00:47:07.845
+<v Nejc Žorga Dulmin>S kje boš zdaj cash vzel, da gre to na nulo.
+
+00:47:07.845 --> 00:47:10.108
+<v Nejc Žorga Dulmin>In bom rekel z Mastercarda, ok.
+
+00:47:10.108 --> 00:47:11.640
+<v Nejc Žorga Dulmin>Tada, in smo na nuli.
+
+00:47:11.700 --> 00:47:17.274
+<v Mark Bizilj>Ja, sej, mogoče jaz še čisto ne razumem, kaj sem sam prekonverteril in potem sem pustil pri miru.
+
+00:47:17.274 --> 00:47:29.282
+<v Mark Bizilj>In sem videl, pač in plus, ne vem, jaz sem porabil na kreditni karti, ne vem, 40 evrov, ampak tam v kategoriji za pač za kreditno kartico pa je 7 evrov noter, tako da mi spoh ni čisto jasno, kaj se tam dogaja.
+
+00:47:29.282 --> 00:47:36.522
+<v Mark Bizilj>In pač piše 7 evrov in je zeleno, tako da I don't really know, kako to funkcionira in bom počakal, do 18-ega dam takrat nekak.
+
+00:47:36.522 --> 00:47:39.740
+<v Mark Bizilj>Poštej, ker sem prebral vse in še zanimiram, da razumem.
+
+00:47:40.850 --> 00:47:47.250
+<v Nejc Žorga Dulmin>Vse priznam, da jaz tudi ne, ampak dela mi vse ene bolj logično.
+
+00:47:47.700 --> 00:47:48.332
+<v Mark Bizilj>Ok, cool.
+
+00:47:48.332 --> 00:47:59.435
+<v Mark Bizilj>Vem, da je bilo ful izmedenih s tem, jaz nikoli nisem bil, ampak ker verjetno jaz uporabljam, pač spet kreditne karce na bolj enostaven način, kot vločila le.
+
+00:47:59.435 --> 00:48:11.240
+<v Mark Bizilj>To, aja, vglavnem, kar so še dodali, so cilji, da lahko rečeš, da neko kategorijo hoče imeti čez toliko časa, toliko dalje noter, ali vsak mesec, ali pa pač na splošno.
+
+00:48:11.200 --> 00:48:17.080
+<v Nejc Žorga Dulmin>Do datuma ali pa vsak mesec, tako nekako, ali pa nasplošno, koliko keša želiš zbrati.
+
+00:48:17.080 --> 00:48:30.580
+<v Mark Bizilj>Torej recimo pač še zomev, ne vem, kategorijo kupi novo računalnik, ne, za enkrat v prihodnosti in potem mi pač tem lepo sam, pač jaz dodam vsak mesec nekaj narej in potem vidim, koliko sem blizu cilja, ne.
+
+00:48:31.700 --> 00:48:35.119
+<v Nejc Žorga Dulmin>Ja, meni je všeč tole, da lahko mesece določiš.
+
+00:48:35.119 --> 00:48:44.940
+<v Nejc Žorga Dulmin>Jaz sem dal ono že za poletne počitnice in sem rekel, juli letos, toliko pa toliko keša, zdaj pa in ti pove, toliko pa toliko na mesec.
+
+00:48:45.200 --> 00:49:00.043
+<v Mark Bizilj>Plus za kakšne stvari, kot so, ne vem, dok si tudi preprosto tudi to narediš, da če imaš neke, jaz sem pač eno kategorijo, ono, mesečni stroški za, ne vem, pač, ala, Google Music, pa te zadeve, ne, pač razne spletne storitve, iCloud Drive itd., ne.
+
+00:49:00.043 --> 00:49:11.894
+<v Mark Bizilj>In vse to je zmeram pa čista cifra, ne, in zdaj jaz sem ponavad copy-paste, mislim, zdaj sem si to isto cifro krepel do vzacil, zato da zmeram in kaj je, mislim, se lahko bi šel ten mesec nazaj, ne.
+
+00:49:11.894 --> 00:49:17.520
+<v Mark Bizilj>Ja, pa zdaj v tem pogledu, saj na mojem računalniku, zdaj vidiš za en mesec, ne za tri mesece.
+
+00:49:17.520 --> 00:49:18.375
+<v Nejc Žorga Dulmin>V badžetu.
+
+00:49:18.375 --> 00:49:20.770
+<v Nejc Žorga Dulmin>Ja, en je, en pogled je, ja.
+
+00:49:20.850 --> 00:49:22.490
+<v Mark Bizilj>Mislim, za en mesec, ne za tri.
+
+00:49:22.190 --> 00:49:24.790
+<v Nejc Žorga Dulmin>Za en mesec pa naslednjega lahko pogledaš.
+
+00:49:24.700 --> 00:49:28.714
+<v Mark Bizilj>Kul, mislim lahko greš naprej pa nazaj, kako hočeš.
+
+00:49:28.714 --> 00:49:30.052
+<v Mark Bizilj>Ja, enega naprej.
+
+00:49:30.052 --> 00:49:32.020
+<v Mark Bizilj>Bez, mislim, te hlav veš.
+
+00:49:32.020 --> 00:49:32.520
+<v Mark Bizilj>No.
+
+00:49:32.256 --> 00:49:33.121
+<v Mark Bizilj>A ne, okej.
+
+00:49:33.121 --> 00:49:39.890
+<v Mark Bizilj>Ampak meni, pač jaz ful nisem štekal, zakaj si videl tri mesece na enkrat včasih, ker.
+
+00:49:39.890 --> 00:49:40.598
+<v Mark Bizilj>Ja, vsej.
+
+00:49:40.598 --> 00:49:43.353
+<v Mark Bizilj>Stili se mi malo nepotrebno, ampak.
+
+00:49:43.353 --> 00:49:44.061
+<v Mark Bizilj>Ja, vsej.
+
+00:49:44.061 --> 00:49:49.177
+<v Mark Bizilj>Ker se pa tiče oblike aplikacije, imel pa smisel, ker pač oblike.
+
+00:49:49.177 --> 00:49:55.080
+<v Mark Bizilj>To in potem so še dodali to idejo Age of Money, ki je tudi precej uporabna.
+
+00:49:55.080 --> 00:50:05.750
+<v Nejc Žorga Dulmin>Ja, to je tisto njihov pravil živeti na cashu od prejšnjega meseca in potem tukaj šteje, koliko je star denar.
+
+00:50:05.750 --> 00:50:08.330
+<v Mark Bizilj>Koliko je poprečno star tvoj.
+
+00:50:08.200 --> 00:50:20.397
+<v Nejc Žorga Dulmin>Jaz tudi mislim, da mora biti to poprečno, ker mislim, pri mojih prihodkih je to, to, kaj pla vsake dni, tednov, kakorkoli je.
+
+00:50:20.397 --> 00:50:24.560
+<v Nejc Žorga Dulmin>Jaz tudi mislim, da mora biti nek poprečje.
+
+00:50:24.420 --> 00:50:27.100
+<v Mark Bizilj>Ja, si ima razloženo, kako je.
+
+00:50:27.560 --> 00:50:30.560
+<v Nejc Žorga Dulmin>Količina, pa dnevi, ki so narazen.
+
+00:50:30.200 --> 00:50:37.854
+<v Mark Bizilj>Ja, mislim, oziroma se mi zdi, da pa tudi vsak nakup, vsakič, ko nekaj kupiš iz vsake kategorije, pa nekako to.
+
+00:50:37.854 --> 00:50:46.474
+<v Mark Bizilj>Mislim, vse je nekaj cilja, dokaj impresivna formula, ki je razložena na spletni strani, kako bi se to nekako popreči delalo.
+
+00:50:46.474 --> 00:50:55.783
+<v Mark Bizilj>Ne sam na podlagi, pač zdaj sem delal bo toliko, pa toliko, ampak tudi v katero kategorijo je šlo, pa kako je šlo ven, pa nekaj, nekaj.
+
+00:50:55.783 --> 00:50:59.162
+<v Mark Bizilj>Čeprav zame ta cifra tako smešno velika trenutno.
+
+00:50:59.162 --> 00:51:05.506
+<v Mark Bizilj>Tako da nisem, mislim, ne vem, a je to zato, ker sem pač importal vse ta stare stvari noter.
+
+00:51:05.506 --> 00:51:06.006
+<v Mark Bizilj>Ne vem.
+
+00:51:05.988 --> 00:51:08.471
+<v Mark Bizilj>Ampak ta cifra je tako, ne, 240 dni.
+
+00:51:08.471 --> 00:51:14.332
+<v Mark Bizilj>In jaz vem, da pač nisem večino denarja, ki ga imam trenutno, imel pred 240-mi dnevi.
+
+00:51:14.332 --> 00:51:19.987
+<v Mark Bizilj>Mislim, se je stvar dokaj obrnila, pač šla gor in dol in levo in desno v tem času.
+
+00:51:19.987 --> 00:51:29.020
+<v Mark Bizilj>Tako da nisem čisto zihar, ko so to preračunavali in sumim, da je mogoče nekaj zvezi s tem, da se jaz importal stare podatke noter.
+
+00:51:29.920 --> 00:51:31.720
+<v Nejc Žorga Dulmin>Jaz sem šel pa na fresh.
+
+00:51:33.280 --> 00:51:38.100
+<v Mark Bizilj>Meni je prav što, da sem vam vse zapiske stvari...
+
+00:51:38.100 --> 00:51:44.220
+<v Nejc Žorga Dulmin>Ja, ne, fora je, da sem jaz prekinil decembra in potem sem rekel, gremo na nul iz začetka.
+
+00:51:44.200 --> 00:52:03.309
+<v Mark Bizilj>Se jaz sem tudi, na dva meseca ga skoro nisem porabil, a ne, pa sem, ne vem, z decembera sem začel v bistvu spet, mislim pa če veš, tudi tistka, pač moraš vse pisati in potem pozabim enkrat napisati, pozabim drugič, napisati na telefonu in potem pač gre, ne, in potem si ima, ok.
+
+00:52:03.309 --> 00:52:08.583
+<v Mark Bizilj>Ej, li tako, kako v Sloveniji funkcionira to, da iz banke CSV noter importaš?
+
+00:52:08.583 --> 00:52:09.405
+<v Mark Bizilj>Nimam pojma.
+
+00:52:09.405 --> 00:52:10.158
+<v Mark Bizilj>Za mesečno?
+
+00:52:10.158 --> 00:52:18.720
+<v Mark Bizilj>Ko zdaj v Ameriki so tudi v web verzi dodal to, da si lahko prijavaš v banko in ti je avtomatsko importa, edin sam v Ameriki.
+
+00:52:19.470 --> 00:52:21.690
+<v Alan Rener>Ja, no to mora banko omogočati.
+
+00:52:21.700 --> 00:52:46.029
+<v Mark Bizilj>Ne, oni uporabljajo nek third party zadevo, ki je v bistvu neka firma, ki sodeluje s praktično vsemi bankami v Ameriki in so oni posrednik za te podatke, tako da ti, pa če vajne bi naredil nek sistema za loginanje, oni samo uporabljajo eno firmo, ki so oni naredili sistem za loginanje za vse banke in so čakala velika firma.
+
+00:52:46.029 --> 00:52:46.529
+<v Mark Bizilj>Cool.
+
+00:52:46.403 --> 00:52:48.200
+<v Mark Bizilj>Ja, ampak sam z Ameriko.
+
+00:52:48.200 --> 00:53:00.990
+<v Alan Rener>No, jaz sem v tej priložnosti, tej spremembi YNABA, malo premislil svoje vodenje financ, ker mogoče sem od nas treh imel jaz še najbolj komplicirano.
+
+00:53:00.990 --> 00:53:10.948
+<v Alan Rener>Zdaj se niti ne upam odpreti YNABA, koliko kategorij in koliko različnih računov sem imel, kako sem ta denar pred...
+
+00:53:10.948 --> 00:53:21.592
+<v Alan Rener>Prenašal gor in dol in skrbno vsak mesec pregledal bančne izpiske in potem dal tisti reconcile, kakorkoli se to že prevedlo.
+
+00:53:21.592 --> 00:53:29.060
+<v Alan Rener>In hotel sem imeti vso zgodovino svojo, vedno to nositi s sabo, nikoli začeti na sveže.
+
+00:53:28.750 --> 00:53:31.090
+<v Mark Bizilj>Ja, no sej, jaz se s tem vsem strinjam.
+
+00:53:31.200 --> 00:53:49.114
+<v Alan Rener>Ja, čakaj, jaz sem bil še tako, najprej sem jaz hodil z celo svojo zgodovino iz prejšnjih programov v YNAB, ampak mi je rekel na začetku, ne, ne, to ni pametno narediti, daj začni na novo tle, če imaš že YNAB.
+
+00:53:49.114 --> 00:53:53.828
+<v Alan Rener>In sem takrat začel na novo in zdaj spet začel na novo.
+
+00:53:53.828 --> 00:54:23.827
+<v Alan Rener>In ostalno tudi mi je sem sfalil ne en mesec, ne dva, jaz mislim, da sem bil kar ene tri ali štiri mesece, ker res nisem našel časa, da bi to vodil, niti na telefonu, pač sem bil ali toliko zaseden ali pa toliko len, v ber kombinaciji ste se pojavljale, da nisem niti na telefonu vodil, kaj sem, koliko sem porabil in dobival, sem samo tako na pamet.
+
+00:54:23.827 --> 00:54:30.512
+<v Alan Rener>Ja, ugotovu sem, da je moj sistem preveč kompliciran in ga treba poenostaviti.
+
+00:54:30.512 --> 00:54:45.940
+<v Alan Rener>In tudi zdaj teh YNAB-ovih načel, tistih štirih pravil, še starih zdaj, al novih, ne vem, katere so, ampak tistih starih načel sem se probal držati, ampak mi ni uspevalo najboljše.
+
+00:54:45.940 --> 00:54:48.940
+<v Alan Rener>Sprav to pravilo dej vsakemu centu.
+
+00:54:48.940 --> 00:54:49.711
+<v Alan Rener>No, evro.
+
+00:54:49.711 --> 00:54:50.211
+<v Alan Rener>Delo.
+
+00:54:51.680 --> 00:54:52.909
+<v Nejc Žorga Dulmin>Kone, to je pa easy.
+
+00:54:52.909 --> 00:54:55.920
+<v Nejc Žorga Dulmin>To gre tako en, dva, tri, štir, pa ni več dnarja.
+
+00:54:56.060 --> 00:54:59.047
+<v Alan Rener>Ja, ampak to je treba, to seveda, da gre.
+
+00:54:59.047 --> 00:55:03.855
+<v Alan Rener>Zame, jaz sem hotel dati neko delo, ampak oni so našli druga delo.
+
+00:55:03.855 --> 00:55:08.080
+<v Alan Rener>So fušali in so delali na črno in je to vse tako izginilo.
+
+00:55:08.080 --> 00:55:10.441
+<v Nejc Žorga Dulmin>Ja, no, to je pa roll with the punches, a ne?
+
+00:55:10.441 --> 00:55:12.540
+<v Nejc Žorga Dulmin>Drugo ali tretje pravilo, ne vem kaj že.
+
+00:55:12.540 --> 00:55:14.340
+<v Alan Rener>Ja, pa so samo rolov.
+
+00:55:15.440 --> 00:55:17.680
+<v Nejc Žorga Dulmin>Ja, to je pojnt, ne?
+
+00:55:17.680 --> 00:55:22.515
+<v Alan Rener>To zdaj ugotavljam, takrat mi je bilo všeč.
+
+00:55:22.515 --> 00:55:57.823
+<v Alan Rener>Ampak zdaj, ki sem iščem način, kako res stvari pa poenostaviti, zdaj sem dal šanso še enkrat Toshlu, ker kot sem se spomnil, takrat, ko sem ga prvič probal, je Toshl bil zelo enostaven, za moje takratne potrebe preenostaven, ampak zdaj, ki je neka, oziroma zdaj, kaj zvem, kdaj je bil to zdaj, ko se je spremenil.
+
+00:55:57.823 --> 00:55:58.323
+<v Alan Rener>Dva
+
+00:56:00.130 --> 00:56:01.170
+<v Mark Bizilj>tedne nazaj, ja.
+
+00:56:02.200 --> 00:56:04.680
+<v Alan Rener>A res je pa to tudi tako hrib?
+
+00:56:04.680 --> 00:56:07.500
+<v Mark Bizilj>Ja, to še 2.01, teden, ko 12.00 je izšlo.
+
+00:56:07.200 --> 00:56:14.267
+<v Alan Rener>Ja, veš, jaz to odprem, vidim, o, vidi, to je vse novo tukaj, tudi nov app je.
+
+00:56:14.267 --> 00:56:20.519
+<v Alan Rener>In samo za Androida ga še ni, vsej, vsej par dni nazaj ga še ni bilo.
+
+00:56:20.519 --> 00:56:30.939
+<v Alan Rener>Ja, no, in sem, pravim, dal novo šansu Toshlu in tale proračun, budget, dal za vse račune in vse kategorije hkrati.
+
+00:56:30.939 --> 00:56:32.027
+<v Alan Rener>In zaenkrat.
+
+00:56:32.027 --> 00:56:49.333
+<v Alan Rener>Po teh nekaj dnevih porabe mi je to zelo praktično, ker vidim v bistvu vse naenkrat, koliko imam stroškov, ne razdeljene na vsako zadevo, toliko za obleke, toliko za čevlje, toliko za glasbo.
+
+00:56:49.333 --> 00:56:54.407
+<v Alan Rener>Imam vse v enem kosu, toliko imam, toliko lahko porabim.
+
+00:56:54.407 --> 00:56:56.672
+<v Alan Rener>Zdaj, kam bom to porabil?
+
+00:56:56.672 --> 00:57:10.717
+<v Alan Rener>Jaz bi rad dal točno delo vsakemu evru, ampak so divji in delajo po svoje, tako da, lejte, tle je ta vreča, iz tle lahko to vzamete in gre lahko kamorkoli.
+
+00:57:10.717 --> 00:57:15.428
+<v Alan Rener>In ko je prazna, je prazna, nimaš več kaj vzeti več.
+
+00:57:15.428 --> 00:57:18.328
+<v Alan Rener>No, se bom, če vaju bo zanimalo.
+
+00:57:18.328 --> 00:57:35.543
+<v Alan Rener>Bom še poroča, ko gre, ampak res sem, ne bom šel zdaj v podrobnosti, kako in zakaj sem poenostavil, ampak sem nekako združil moj prejšnji kompliciran sistem, kar pomeni, da imam več računov.
+
+00:57:35.543 --> 00:57:43.970
+<v Alan Rener>YNABO v načelu se pravi, bađetiraj, no se to ni samo YNABO, bolj poudarek na bađet, tako bom.
+
+00:57:43.700 --> 00:57:49.540
+<v Nejc Žorga Dulmin>Ampak, čak, a sem tako razumel, da imaš tudi en koš samo?
+
+00:57:49.260 --> 00:57:51.280
+<v Mark Bizilj>Ja, kako lahko bač te razenam?
+
+00:57:51.280 --> 00:57:55.560
+<v Nejc Žorga Dulmin>Mislim, vsej pol je dosti, če na bančno kartico pogledaš, kako je dnare gor.
+
+00:57:55.920 --> 00:58:03.800
+<v Alan Rener>Ne, ki imam več računov, konkretno imam svoj transakcijski in SP račun zdaj.
+
+00:58:03.740 --> 00:58:04.413
+<v Mark Bizilj>Ja, ja.
+
+00:58:04.413 --> 00:58:10.760
+<v Mark Bizilj>Torej imaš v bistvu to nek združen pogled, ki ti je tudi pomemben.
+
+00:58:10.700 --> 00:58:11.417
+<v Alan Rener>Ja, tako.
+
+00:58:11.417 --> 00:58:17.467
+<v Alan Rener>In v tem, se pravim, še kašen mesec nazaj bi, a, to je nemogoče tako delati.
+
+00:58:17.467 --> 00:58:24.473
+<v Alan Rener>Ampak zdaj imam skupen pregled vsega skupaj in ne bađetiram za vsako kategorijo po sebi.
+
+00:58:24.473 --> 00:58:26.862
+<v Alan Rener>Ja, zdaj, to je tako, začetek.
+
+00:58:26.862 --> 00:58:36.256
+<v Alan Rener>Če bom videl, da je potreba, da bi to je boljše, da bi bilo boljše, da bi, bom seveda šel, ker to tudi to šele mogoče.
+
+00:58:36.256 --> 00:58:44.775
+<v Alan Rener>Ampak na začetku te vpraša, ali boš enotni mesečni proračun za vse račune, za vse stroške ali za posamezne.
+
+00:58:44.775 --> 00:58:46.686
+<v Alan Rener>Se pravi, se odločiš ti.
+
+00:58:46.686 --> 00:58:53.532
+<v Alan Rener>Lahko v tem programu bi isto delal kot z YNAB-om, ker ima to možnost, da se to naredi.
+
+00:58:53.532 --> 00:58:56.080
+<v Alan Rener>Ampak jaz sem naredil vse v eno.
+
+00:58:58.150 --> 00:58:59.750
+<v Nejc Žorga Dulmin>Ja, čudno je to.
+
+00:58:59.750 --> 00:59:01.554
+<v Alan Rener>Malo nor, vem, da je čudno.
+
+00:59:01.554 --> 00:59:02.690
+<v Alan Rener>Je čudno še meni.
+
+00:59:03.200 --> 00:59:16.123
+<v Nejc Žorga Dulmin>Zakaj pa nimaš saj, a veš, teh rednih mesečnih v enem košu, da imaš ti za štrom, pa vodo, pa internet, pa telefon, ono, kaj itak vsak mesec.
+
+00:59:16.123 --> 00:59:18.800
+<v Nejc Žorga Dulmin>Ta, mislim, da veš, pa vrtac.
+
+00:59:18.700 --> 00:59:35.251
+<v Alan Rener>Ja, sej pravim, da če jaz sem te stroške, ki imam vsak mesec, ki se bojo ponavljali, recimo prispevki, pri SPJ-u, pa akontacija, to je tako več onaprej, to sem vse vnesel not, kot ponavljajoči strošek.
+
+00:59:35.251 --> 00:59:41.921
+<v Alan Rener>In mi je avtomatsko vidim takoj, tudi če ne ustvarim proračuna, vidim koliko, tj.
+
+00:59:41.921 --> 00:59:45.544
+<v Alan Rener>koliko bom mogel zaslužiti, da ono pokrijem.
+
+00:59:45.544 --> 00:59:50.073
+<v Alan Rener>Pol tem naredim še proračun in je to tudi všteto noter.
+
+00:59:50.073 --> 00:59:54.601
+<v Alan Rener>Tako mi všteje in tako mi ga pokaže koliko je na voljo.
+
+00:59:54.601 --> 00:59:57.483
+<v Alan Rener>In že odšteje, vse vnaprej odšteje.
+
+00:59:57.483 --> 01:00:01.930
+<v Alan Rener>Šteje kot porabljeno, se pravi na koncu meseca recimo.
+
+01:00:02.200 --> 01:00:03.123
+<v Nejc Žorga Dulmin>Ja, razumem.
+
+01:00:03.123 --> 01:00:05.354
+<v Nejc Žorga Dulmin>No lej, samo da deluje zatej.
+
+01:00:05.354 --> 01:00:06.201
+<v Nejc Žorga Dulmin>Ja, ja, si.
+
+01:00:06.201 --> 01:00:09.740
+<v Nejc Žorga Dulmin>Mislim, boš mogel še kaj povedat, ampak kolje.
+
+01:00:09.740 --> 01:00:11.036
+<v Alan Rener>Si, si, si, to je to.
+
+01:00:11.036 --> 01:00:12.640
+<v Alan Rener>To sem volel tvoj povedat.
+
+01:00:12.640 --> 01:00:16.280
+<v Alan Rener>Ne pravim kaj boljše, kaj slabše, gre ono kar deluje zatej.
+
+01:00:17.380 --> 01:00:47.729
+<v Nejc Žorga Dulmin>je meni bilo pa ful dober ker takrat zdaj iskreno morva z Majo malo nazaj noter padeti ampak ne vem, enkrat sva se tako ful držala noro striktno par mesecov in je bilo, zdaj vem, ne sliši se ful velik, ampak vem, da tistih par mesecov je bilo res toliko dober, ker dejansko sploh ni bilo važno, koliko je bilo keša na banki, ampak si ti pogledal tlele v kategorijo, pa si videl, kva dogaja.
+
+01:00:47.729 --> 01:00:49.830
+<v Nejc Žorga Dulmin>In sam to je bilo pomemben.
+
+01:00:49.830 --> 01:00:52.321
+<v Nejc Žorga Dulmin>In je bil res tak dober feeling.
+
+01:00:52.321 --> 01:00:57.068
+<v Nejc Žorga Dulmin>Res dober sistem, ti moraš določiti prioritete, kam gre cash.
+
+01:00:57.068 --> 01:01:04.694
+<v Nejc Žorga Dulmin>Zdaj upam, da nazaj noter pridem, ker da te pun sistem deluje, super, jaz pa moram tole poštimati.
+
+01:01:04.694 --> 01:01:12.320
+<v Nejc Žorga Dulmin>Marka, ste imeli ta feeling, glede na to, praviš, da ga imaš tudi že, no imel si eno lukno, ampak.
+
+01:01:12.200 --> 01:01:19.297
+<v Mark Bizilj>Ma ja, mislim, meni je to zelo tako kot, ki se spravaš hujšati, zakaj v bistvu slediš kalorijam.
+
+01:01:19.297 --> 01:01:22.402
+<v Mark Bizilj>Mislim, tist, kar sem jaz najljudej brz...
+
+01:01:22.402 --> 01:01:30.682
+<v Mark Bizilj>In bolj pomembno kot to, da pač vse točno nulo napišeš, je to, da dejansko spoh imaš zavedanje, da nekaj počneš.
+
+01:01:30.682 --> 01:01:44.432
+<v Mark Bizilj>In ta, mislim pač to, da ti kategoriziraš, pa gledaš, pa prepisuješ, pa opisuješ, ti vse da, pač ti prisili, da v tem ful bolj razmišljaš, kot če pač gre skozi življenje, da, da, da, ne.
+
+01:01:44.432 --> 01:01:44.932
+<v Mark Bizilj>True.
+
+01:01:44.802 --> 01:01:45.615
+<v Mark Bizilj>Ja, res je.
+
+01:01:45.615 --> 01:02:05.945
+<v Mark Bizilj>In ta del, vse pri meni, skor, mislim, ta del najbolj pomaga, potem to, da delaš kategorije, pa daš notri, pa se pa držiš tega, pa pač rečeš, ok, dobro, pač ta mesec sem porabil, cool, dost je, ne, pač, no, ali pač eno ino, pač malo prestavaš stvari okol, ne, to vse je cool.
+
+01:02:05.945 --> 01:02:11.933
+<v Mark Bizilj>In je en izmed unih pač, jaz sem se to že odločil, torej zdaj sem pač tega držal.
+
+01:02:11.933 --> 01:02:21.396
+<v Mark Bizilj>En izmed takih pač, če si tako čudna psihološka fora, pač da, če se sprijazno s tem, da tako je, potem ti je ful laži to delati.
+
+01:02:21.396 --> 01:02:24.205
+<v Mark Bizilj>Ne vem, če sem to zelo dobro razložil.
+
+01:02:24.205 --> 01:02:24.705
+<v Mark Bizilj>Ja.
+
+01:02:24.427 --> 01:02:35.220
+<v Mark Bizilj>Tako da, to je cool, ampak tisto, kar je vsaj men najbolj pomembno, je pač to, da preprosto si prisiljen, da pogledaš številke in da imaš pregled.
+
+01:02:35.220 --> 01:02:35.720
+<v Mark Bizilj>Ja.
+
+01:02:35.442 --> 01:02:39.508
+<v Mark Bizilj>Ker drugače pa še še še, aja, vse je cool, vse je cool.
+
+01:02:39.508 --> 01:02:40.008
+<v Mark Bizilj>Ja.
+
+01:02:40.200 --> 01:03:01.264
+<v Nejc Žorga Dulmin>Ja, in ej, tist, kako, včasih, ne vem, pač komu, kaj razlagaš, YNAB, ne, in kaj fora, in če slišim odgovor, ja, s tome so vse v glavi, ej, totalno vem, ne, nimaš, nimaš, noben nima, preveč je tega, toliko številek ne moreš imeti v glavi, in vsak totalno presenečen, koliko je, koliko je šlo kam keša, recimo, ne.
+
+01:03:01.264 --> 01:03:02.547
+<v Nejc Žorga Dulmin>Al pa kam mora iti.
+
+01:03:02.547 --> 01:03:12.066
+<v Nejc Žorga Dulmin>In potem takole vržeš, a veš, imaš ti neko plačo, ne vem, kakor koli že vržeš tukaj v te kategorije, pa ti je hitro jasno, kako je ura lahko.
+
+01:03:12.066 --> 01:03:12.566
+<v Nejc Žorga Dulmin>Ja.
+
+01:03:12.269 --> 01:03:17.400
+<v Nejc Žorga Dulmin>A greš zdaj res lahko še nekaj za 100 evrov kupiti ali bo treba malo paziti?
+
+01:03:17.200 --> 01:03:31.680
+<v Mark Bizilj>Vse načeloma maš se v glavi, ampak je tudi tako, kot pri GTD-u je ta stvar, da ne vem, če napišeš, če imaš nekje pregledno, se rešiš nekega stresa.
+
+01:03:31.700 --> 01:03:48.287
+<v Nejc Žorga Dulmin>Ja, ja, ja, točno to, ne, pa tudi tlele, ne, ti zbadžetiraš recimo, pa daš sebi, ne vem, 30, 50 evrov, ono, fun money, whatever, ne, in pa lahko brez slabe vesti to zagoneš, ker veš, da ves ostal cash ima že svoje naloge določene.
+
+01:03:48.287 --> 01:03:56.220
+<v Nejc Žorga Dulmin>In ta aspekt je meni tudi ful všeč, ne, ono, brez stresa, ok, vem, to lahko zagonem, ni problem, ostalo laufa.
+
+01:03:57.320 --> 01:04:10.729
+<v Mark Bizilj>Moj največji problem s tem pač v temi sistemovi je to, da pač nimam še zmeram nekih stalnih zadev kot freelancer in je pač to tako en mesec ful, en mesec neč in tako naprej.
+
+01:04:10.729 --> 01:04:23.441
+<v Mark Bizilj>Povem, bi so neko kategorijo, ki se imenuje za naprej in potem da pač večino odmaljati ja in potem na daljne mesece, če ni nobenih novih prihodkov, jaz tam jemljem.
+
+01:04:23.441 --> 01:04:30.804
+<v Mark Bizilj>Tako da ni čisto stoprocentno, pač ful boljš to funkcionira, če imaš nek stalen relativno isti.
+
+01:04:30.804 --> 01:04:36.230
+<v Mark Bizilj>Prihodek, ampak v bistvu tudi brez tega se da, ampak je bolj za tisto.
+
+01:04:36.230 --> 01:04:56.460
+<v Mark Bizilj>Ampak plus pač, vaj ne, bi sam ena stvar, pač načelo malo spohni, pač metodologija odzad je cool, občasno se sliša lahko cool ta stotko, ko je GTD, ampak v bistvu pač lahko celo stvar tudi z enim blokcem rešiš, ni spet aplikacija, ta najbolj ina stvar na svetu.
+
+01:04:57.200 --> 01:05:05.459
+<v Nejc Žorga Dulmin>Ja, I guess, ampak zelo pomaga, ker če ti to lepo sprot vodaš na telefonu po nakupih, imaš zelo malo dela.
+
+01:05:05.459 --> 01:05:13.640
+<v Nejc Žorga Dulmin>Vsak je to, ki treba preveriti, da se ujema z bančnim računom, popraviti par evrov tu in tam in to je to.
+
+01:05:13.700 --> 01:05:33.701
+<v Mark Bizilj>Ja, jaz sem zdaj probal iz banke importati, ker sem prebral dokumentacijo dejansko, če ti pišeš s telefonom in potem importaš CSV iz banke, bo on pač avtomatsko merge-al skupaj to in potem te, mislim, ne avtomatsko te vpraša, a je to ista stvar, je to ista stvar, aha, to pa manjka, da dodam to.
+
+01:05:33.701 --> 01:05:40.820
+<v Mark Bizilj>Ni tako, da boš imel potem en kup duplikatov in boš mogel na roke brisati, ampak pač ugotovi kaj, kaj in.
+
+01:05:40.820 --> 01:05:42.848
+<v Nejc Žorga Dulmin>Združi pravilno.
+
+01:05:42.848 --> 01:05:45.130
+<v Nejc Žorga Dulmin>Kje pa uvoziš CSV?
+
+01:05:45.950 --> 01:05:47.410
+<v Mark Bizilj>Ne vem.
+
+01:05:47.150 --> 01:05:49.724
+<v Nejc Žorga Dulmin>Ker če grem pod akount, tle ni nač.
+
+01:05:49.724 --> 01:05:53.990
+<v Nejc Žorga Dulmin>Tle imaš add a transaction na roke in to je to, reconcile.
+
+01:05:54.970 --> 01:05:57.890
+<v Mark Bizilj>Čak na spletni strani še bolj ne vem, kukor na...
+
+01:05:59.930 --> 01:06:01.010
+<v Nejc Žorga Dulmin>Kukor kje?
+
+01:06:01.010 --> 01:06:03.550
+<v Mark Bizilj>Kukor v aplikaciji to stari, ne?
+
+01:06:03.790 --> 01:06:06.059
+<v Nejc Žorga Dulmin>Ni na spletni strani, sploh po moje.
+
+01:06:06.059 --> 01:06:07.130
+<v Nejc Žorga Dulmin>Po moje še pride.
+
+01:06:07.200 --> 01:06:15.777
+<v Mark Bizilj>Ja, čakaj, ja, to je zelo možno, da, ker se ima nekaj en tak, mali roadmap, kaj bo počelo kmalu, kot recimo bližnjice na tipkovnici.
+
+01:06:15.777 --> 01:06:17.271
+<v Mark Bizilj>Aha, aha, ja, ja, cool.
+
+01:06:17.271 --> 01:06:20.520
+<v Mark Bizilj>Ker tudi, ne vem, jaz ful pogrešam desno klikanje.
+
+01:06:22.020 --> 01:06:24.920
+<v Nejc Žorga Dulmin>A ja, pa veš, da, a ne, ne, se ne dela.
+
+01:06:24.700 --> 01:06:39.415
+<v Mark Bizilj>To pa še ena stvar, ki včasih dela, pa se mislim, da zdaj ne dela, ker je bila super, je to, da si v bistvu vsa okenčka si lahko kalkulator, recimo, če si imel že nekaj 20 evrov, si lahko rekel, da je samo plus 10 in jaz vzal 10 ali pa minus 20 ali pa kakoli.
+
+01:06:39.415 --> 01:06:40.211
+<v Mark Bizilj>Tist je zakon.
+
+01:06:40.211 --> 01:06:45.836
+<v Mark Bizilj>In se mi zdi, da zdaj na spletni aplikaciji vsaj, ki sem jo probal, to prvo dan ni to funkcioniral.
+
+01:06:45.836 --> 01:06:46.336
+<v Mark Bizilj>Ne, ne.
+
+01:06:46.233 --> 01:06:48.676
+<v Mark Bizilj>Tako da je ena par tih malih stvari, ki so.
+
+01:06:48.676 --> 01:06:52.540
+<v Mark Bizilj>Ampak dobro, ker je spletna aplikacija, pač se vse to hitro razvija.
+
+01:06:52.700 --> 01:07:00.369
+<v Nejc Žorga Dulmin>Ampak pomaga pa to, ne, zdaj tukaj, ko klikneš na znesek, pa lahko rečeš move, ne, pa rečeš, daj 20 euro z te kategorije v tisto, ne.
+
+01:07:00.369 --> 01:07:04.060
+<v Nejc Žorga Dulmin>To je pa tudi dost lažje, prej si mogel minus 20, potem plus 20.
+
+01:07:04.060 --> 01:07:05.700
+<v Mark Bizilj>A, spošli, če kaj imaš tam?
+
+01:07:05.700 --> 01:07:08.139
+<v Nejc Žorga Dulmin>Klikneš na desni, ko imaš zelene.
+
+01:07:08.139 --> 01:07:14.940
+<v Nejc Žorga Dulmin>Klikam gor, move, rečeš, da 10 euro bom vrgel v štroma, ne, iz, ne vem, whatever, zdravstva.
+
+01:07:14.640 --> 01:07:16.120
+<v Mark Bizilj>A, ok, cool.
+
+01:07:16.200 --> 01:07:16.743
+<v Nejc Žorga Dulmin>Ja, ja.
+
+01:07:16.743 --> 01:07:25.902
+<v Nejc Žorga Dulmin>In na vrhu, na vrhu imaš to be budgeted, lahko tudi klikneš na konc, ki ti ostane par evrov in vržeš v eno kategorijo.
+
+01:07:25.902 --> 01:07:26.988
+<v Nejc Žorga Dulmin>Aha, cool, ja.
+
+01:07:26.988 --> 01:07:27.488
+<v Nejc Žorga Dulmin>Yeah.
+
+01:07:27.376 --> 01:07:35.836
+<v Nejc Žorga Dulmin>Mark, prej, ko si rekel za freelance, da gre jasno prihodki gor-dola, zelo varira, ej, to sem hotel pošerati.
+
+01:07:35.836 --> 01:07:40.648
+<v Nejc Žorga Dulmin>In potem vzameš malo več dela, kot bi ga naenkrat si ga želel.
+
+01:07:40.648 --> 01:07:42.278
+<v Nejc Žorga Dulmin>In potem vzameš nejc.
+
+01:07:42.278 --> 01:07:49.263
+<v Nejc Žorga Dulmin>Ja, ampak, pač glih za to, ne, ono, ker ne vem, kaj bo za naprej, moram zdaj malo več, ne.
+
+01:07:49.263 --> 01:07:55.860
+<v Nejc Žorga Dulmin>Ampak kaj še kaj sem šel gotovo, vsaj v zadnje pol leta, ker je bilo kar neki stvari.
+
+01:07:55.860 --> 01:08:03.000
+<v Nejc Žorga Dulmin>To spoh ni tak problema, ne, ker jasno, potem mogoče ne moreš vse čisto v roku narediti, ne.
+
+01:08:03.000 --> 01:08:05.639
+<v Nejc Žorga Dulmin>Ampak kar zakaj to ni tak problem?
+
+01:08:05.639 --> 01:08:10.451
+<v Nejc Žorga Dulmin>Ker skor vedno tudi on, s katerim dela, bo z nečim bo zamujal.
+
+01:08:10.451 --> 01:08:13.633
+<v Nejc Žorga Dulmin>In cel projekt se bo itak zavleku, a veš?
+
+01:08:13.633 --> 01:08:25.275
+<v Nejc Žorga Dulmin>Tako da sploh ni problem, če imaš malo več in zgleda na vid, da to pa navš mogo novembra narediti, ker pač je omejeno število ur, ker se tako zavleče.
+
+01:08:25.275 --> 01:08:27.060
+<v Nejc Žorga Dulmin>Čakam, jaz bi mogel 17.
+
+01:08:27.060 --> 01:08:37.227
+<v Nejc Žorga Dulmin>novembra nekaj zaključiti, en tečaj in še kar tist kviz pacajo, da ga notr dam in zalej januar in ga še kar nimam do tistega kviza.
+
+01:08:37.227 --> 01:08:44.057
+<v Nejc Žorga Dulmin>In jasno, da se je takrat mudil, pa ne vem kaj, pa sem rekel, ja, ok, bom naredil do 17.
+
+01:08:44.057 --> 01:08:45.687
+<v Nejc Žorga Dulmin>in sem pol meseca 18.
+
+01:08:45.687 --> 01:08:48.714
+<v Nejc Žorga Dulmin>res končal, ampak lej, še nismo ferdik.
+
+01:08:48.714 --> 01:09:15.180
+<v Nejc Žorga Dulmin>Mislim, da se lahko vsak malo menj sekira in malo več ozame, ker tako se nekaj zavleče, ker takoj, ker nisi samo v projektu, pa si še od koga druga odvisen, pa recimo, da ni v tvojem timu, če je na drugi strani pač ona, mu pač ne more ti težiti, vse je cool, projekt se je zavlekel, ja, kaj češ, tako da, ej, vzem, vse kar pride in to je to.
+
+01:09:15.200 --> 01:09:25.790
+<v Mark Bizilj>Ja, jaz sem malo drugače probleme s tem, moj problem je tak, ne vem, firma je kupla na RTV-ju reklamo od tega pa do tega dneva.
+
+01:09:25.790 --> 01:09:33.629
+<v Mark Bizilj>Reklamo pripravljajo najprej kreativni ljudje, do tri dni preden so oni začeli kupati čas, ne?
+
+01:09:33.629 --> 01:09:45.220
+<v Mark Bizilj>In potem oni pričakujo, da v mesecu teh treh dneh naredim in jaz ne bom imel nekaj zamude, zato so prednji dan meni toliko časa zavlačvali.
+
+01:09:45.190 --> 01:09:48.110
+<v Nejc Žorga Dulmin>A, ja, ja, to je pa ono, hočemo do včeraj, ja.
+
+01:09:48.200 --> 01:09:55.460
+<v Mark Bizilj>In potem moj cilj je pa dejansko čist na koncu linije, ker je dejansko super pomembno, da te zakrtu končano.
+
+01:09:56.040 --> 01:09:58.600
+<v Nejc Žorga Dulmin>Kaj se je, kot da je tvoj cilj čist na koncu?
+
+01:09:58.200 --> 01:10:25.791
+<v Mark Bizilj>In moj deadline je pa čisto na koncu linije prejšnjega dne na televizijo, ne, in takrat, ker je uno za naprej že plačeno, takrat je pa res pomembno, ne, dokor ne pride do mene, ni to zelo pomembno, ker ni tako, da bom na reklami šel čez en mesec, ne, mislim, na televiziji še en mesec in potem pač se meni zgodi, da so pač te, ono, ja, in potem še, potem sem jaz tak, da pač, ok, super, zdaj to treba narediti in potem pošljam.
+
+01:10:25.791 --> 01:10:31.995
+<v Mark Bizilj>Predlog in potem oseba pač je všla iz službe, a veš, mi hočemo to čez tri dni na televiziji, ne?
+
+01:10:31.995 --> 01:10:32.495
+<v Mark Bizilj>Ja.
+
+01:10:32.188 --> 01:10:40.524
+<v Mark Bizilj>In pošlo predlog ob, ne vem, šestih zvečer, ker sem pač delal do šestih in potem dobim šele naslednji dan zjutri pač odgovor, ne?
+
+01:10:40.524 --> 01:10:41.024
+<v Mark Bizilj>Ja, ja.
+
+01:10:40.976 --> 01:10:47.115
+<v Mark Bizilj>Ali pa pomoči čez dva dni, pač spoh vikendov na šmer gleda, pa to gre ob pondelj na televizijo.
+
+01:10:47.115 --> 01:10:50.798
+<v Mark Bizilj>Mislim pač, daj so, pač, ok, to se še ne izgodilo, ampak.
+
+01:10:50.798 --> 01:10:51.298
+<v Mark Bizilj>Ja, ja.
+
+01:10:51.250 --> 01:11:08.826
+<v Mark Bizilj>kdaj so rahlo neodzivni, pa pa še cela druga stvar, da pač je to tavžen nekih posrednikov in potem mora tudi meni do kreativne agencije, s kreativne agencije, da zadeva in potem še to in to in pač da dejansko pride do neke osebe, ki to karkoli odloča, lahko traja tri dni.
+
+01:11:08.826 --> 01:11:09.602
+<v Mark Bizilj>Fantastično.
+
+01:11:09.602 --> 01:11:10.700
+<v Mark Bizilj>Tako da, ja, fun.
+
+01:11:13.120 --> 01:11:18.500
+<v Nejc Žorga Dulmin>Ja, samo ne vem, no, to bi ti mogel takoj feedback dobiti, ne?
+
+01:11:18.500 --> 01:11:24.400
+<v Nejc Žorga Dulmin>Ne vem, mislim, da ne vejo, kaj, mislim, kajšno so pričakovanja tle.
+
+01:11:24.700 --> 01:11:32.961
+<v Mark Bizilj>Ja, problem je tem, da ponovno začnejo z najboljšimi nameni in potem se stvari zavlečejo in grejo in se zgodijo in tako.
+
+01:11:32.961 --> 01:11:40.190
+<v Mark Bizilj>Pač mislim, dobro, še zdaj sem jaz tudi v worst case scenariji, te govor, večinoma ni tako, sam se zgodi.
+
+01:11:40.190 --> 01:11:43.495
+<v Mark Bizilj>Ali pa pač, povej pa še druga možnost, da pač...
+
+01:11:43.495 --> 01:11:56.300
+<v Mark Bizilj>Jim je totalno vseen, da tudi če je bila prej ne vem kakšna panika, im je občasno totalno vseen, da so pač zamudili za tri dni, čeprav so plačali za tisto reklamo, ki pač niso dostavili.
+
+01:12:00.830 --> 01:12:03.530
+<v Nejc Žorga Dulmin>Ja, nema, ne moreš še iti za več kot tri dni.
+
+01:12:03.700 --> 01:12:07.770
+<v Mark Bizilj>Ja, pravim, da takrat nekako skor do mene še pridejo.
+
+01:12:07.770 --> 01:12:11.994
+<v Mark Bizilj>Vse ni tri dni, tri dni je zdaj pretiravanje ekstremno.
+
+01:12:11.994 --> 01:12:22.668
+<v Mark Bizilj>Pokrej smo 12 dni in potem predvidimo, da bo projekt trajal šest dni, ampak potem je pa še tako veliko popravkov, da pride že zelo do roba.
+
+01:12:22.668 --> 01:12:31.960
+<v Mark Bizilj>In potem, ker so te popravki, ljudje mislijo, da se to tako ne bodo in lahko si vzamejo en ali pa dva dni, da odgovorijo.
+
+01:12:31.960 --> 01:12:38.794
+<v Mark Bizilj>In potem tisti, ki odgovorijo, spremljajo to, da jaz rabim še dva dne delati, pa karkoli.
+
+01:12:38.794 --> 01:12:44.400
+<v Mark Bizilj>Ja, mislim se, spet, večinoma je ok, ampak so pa občasno krezi situacije.
+
+01:12:44.700 --> 01:13:03.385
+<v Nejc Žorga Dulmin>Ja, sam mislim, jaz pač ne pustit, da kar pričakujejo, da boš pa ti čaral tiste tri dni, pa cel Harry Potter bil ali kaj, mislim, lej, to ti rabiš cajt za naredit, pa ne samo za naredit, za naredit kvalitetno, a ne.
+
+01:13:03.385 --> 01:13:13.380
+<v Nejc Žorga Dulmin>To je dobro skomunicirati, da ni potem nekih fantazijskih pričakovanj, kako bo Mark zdej tle nek čaral, ne vem kaj.
+
+01:13:13.380 --> 01:13:23.374
+<v Nejc Žorga Dulmin>Razen, če se zmeneš, lej, vsak en dan manj, ko smo zmeneni, toliko pa toliko više urna postavka, pa pa ni problema.
+
+01:13:23.374 --> 01:13:25.721
+<v Nejc Žorga Dulmin>No, pač vedno lahko kaj ne.
+
+01:13:25.721 --> 01:13:28.154
+<v Nejc Žorga Dulmin>Če nekaj rasturaš, pa se da.
+
+01:13:28.154 --> 01:13:29.719
+<v Nejc Žorga Dulmin>Pa se da pogajati.
+
+01:13:29.719 --> 01:13:30.240
+<v Nejc Žorga Dulmin>A kar?
+
+01:13:30.720 --> 01:13:31.614
+<v Mark Bizilj>A bomo še kaj?
+
+01:13:31.614 --> 01:13:32.380
+<v Mark Bizilj>Ja, lih tko.
+
+01:13:32.380 --> 01:13:37.042
+<v Mark Bizilj>MX Master Miška, ki se je omenil, meni je še zmeram cool, še zmeram dela.
+
+01:13:37.042 --> 01:13:38.256
+<v Mark Bizilj>Dela je zelo boljš.
+
+01:13:38.256 --> 01:13:41.768
+<v Mark Bizilj>Zdaj se je v bistvu nehala diskonektati in dela v redu.
+
+01:13:41.768 --> 01:13:47.260
+<v Mark Bizilj>Zdaj imam kajne tri mesece in sem imel, v četiri sem imel ta tretjič v življenju filo.
+
+01:13:47.660 --> 01:13:49.020
+<v Nejc Žorga Dulmin>U, nice.
+
+01:13:49.020 --> 01:13:51.177
+<v Mark Bizilj>Kar je v redu in ja.
+
+01:13:51.177 --> 01:13:51.677
+<v Mark Bizilj>Ej.
+
+01:13:51.200 --> 01:14:05.300
+<v Nejc Žorga Dulmin>A maš še kakšen predlog za eno, jaz rabim nekaj, ki ni Magic Mouse, za občasno, ki first person shooter špilam, pa ne bi glih dal ful dnare, ker je res občasno, pa glih ne na cenejši Logitech, pa tudi ne, nekaj vmes.
+
+01:14:05.100 --> 01:14:08.685
+<v Mark Bizilj>Ja, ne vem, jaz bi ti rekel, da na cenejši Logitech, ja.
+
+01:14:08.685 --> 01:14:15.600
+<v Mark Bizilj>Mislim, da je, če hočeš brezžično laptop, miško, odlične kvalitete stane 17 evrov ali 19 evrov, nekaj tazga.
+
+01:14:15.920 --> 01:14:18.760
+<v Nejc Žorga Dulmin>Mislim, brezžično je ni nujno, no.
+
+01:14:18.700 --> 01:14:38.900
+<v Mark Bizilj>Ja, ampak mislim skoraj pač, razen če se ne vem kakšen purist, ne rabiš iti na miške, ne, ker v bistvu, ne vem, jaz sem nisem tako v svetu mišk, da bi tih lahko nekaj rekel, ampak zihar je kakšna gaming, logitech miška pač nižjega nivoja, stane ne vem, 20-30 evrov verjetno, pa mogoče ima celo kabel.
+
+01:14:38.900 --> 01:14:41.000
+<v Nejc Žorga Dulmin>Koliko je že ta Master, 91, ne?
+
+01:14:40.700 --> 01:14:44.769
+<v Mark Bizilj>Ja, pri kameru sem ga dobila za ene 70 nekaj tega.
+
+01:14:44.769 --> 01:14:50.140
+<v Mark Bizilj>Ampak lahko kupiš eno generacijo nazaj, pa se mi zdi ene 50 evrov.
+
+01:14:50.140 --> 01:14:52.281
+<v Nejc Žorga Dulmin>Aha, takoj povem.
+
+01:14:52.281 --> 01:14:54.800
+<v Nejc Žorga Dulmin>66, lej, na nemškem.
+
+01:14:54.600 --> 01:14:56.580
+<v Mark Bizilj>A Master ali no?
+
+01:14:56.540 --> 01:15:00.057
+<v Nejc Žorga Dulmin>MX Master wireless, mas for Windows.
+
+01:15:00.057 --> 01:15:01.816
+<v Nejc Žorga Dulmin>Znižan z 99 na 66.
+
+01:15:01.816 --> 01:15:02.402
+<v Nejc Žorga Dulmin>Super.
+
+01:15:02.402 --> 01:15:02.902
+<v Nejc Žorga Dulmin>Najs.
+
+01:15:02.891 --> 01:15:05.040
+<v Nejc Žorga Dulmin>Ah, to pa ni to hodno.
+
+01:15:04.700 --> 01:15:14.797
+<v Mark Bizilj>Ja, ampak to, mislim, lahko pač okej iš, koli pač gaming iš, Miško, v resni kablo odločiš, tega lahko dobiš za 20-30 evrov.
+
+01:15:14.797 --> 01:15:15.700
+<v Mark Bizilj>Ne, nispet.
+
+01:15:16.100 --> 01:15:20.000
+<v Nejc Žorga Dulmin>Mislim, saj, ne vem, mogo bi videti, a veš, saj mogoče bi...
+
+01:15:19.760 --> 01:15:22.180
+<v Mark Bizilj>Ker Master v bistvu ni gaming, Miška, ne?
+
+01:15:22.180 --> 01:15:24.257
+<v Nejc Žorga Dulmin>Aha, za Portal bo že v redu.
+
+01:15:24.257 --> 01:15:24.757
+<v Nejc Žorga Dulmin>Ja.
+
+01:15:25.180 --> 01:15:27.100
+<v Mark Bizilj>Portal lahko s trackpadom skorik.
+
+01:15:27.100 --> 01:15:27.769
+<v Nejc Žorga Dulmin>Ne, to ne.
+
+01:15:27.769 --> 01:15:30.715
+<v Nejc Žorga Dulmin>Ampak z Magic Mousom pa res ne moreš špilat.
+
+01:15:30.715 --> 01:15:31.920
+<v Nejc Žorga Dulmin>To pa je nemogoče.
+
+01:15:32.200 --> 01:15:34.320
+<v Mark Bizilj>sem, portal sem z Magic Mousem.
+
+01:15:34.060 --> 01:15:35.660
+<v Nejc Žorga Dulmin>Grazie.
+
+01:15:36.040 --> 01:15:39.160
+<v Mark Bizilj>Vsi ne nabavaš nikoli dveh portalov na enkrat med počkanjih.
+
+01:15:39.300 --> 01:15:42.262
+<v Nejc Žorga Dulmin>Evo, evo, sem najdel eno drugo, lej, 40.
+
+01:15:42.262 --> 01:15:44.705
+<v Nejc Žorga Dulmin>Tako je, tako je, čisto normalno.
+
+01:15:44.705 --> 01:15:47.667
+<v Nejc Žorga Dulmin>Eno tako sem imel pred svojih PC-cajtih.
+
+01:15:47.667 --> 01:15:49.740
+<v Nejc Žorga Dulmin>M705 Optical Mouse Cordless.
+
+01:15:49.700 --> 01:15:52.626
+<v Mark Bizilj>Zmeram se razerje in zmeram se en gumb pokvari.
+
+01:15:52.626 --> 01:15:54.929
+<v Mark Bizilj>Ponavadi srednji, ker jaz pa usmežim.
+
+01:15:54.929 --> 01:16:01.900
+<v Mark Bizilj>Mislim, ker verjetno srednjega nisem tako zesteral, ampak jaz sem pač konstantno tabe odpiral s srednjim gumbom.
+
+01:16:01.900 --> 01:16:08.630
+<v Nejc Žorga Dulmin>A si, a maš ti naštima na MX Masterju, da gre za namizja levo-desno?
+
+01:16:08.630 --> 01:16:09.130
+<v Nejc Žorga Dulmin>Jep.
+
+01:16:09.026 --> 01:16:11.500
+<v Nejc Žorga Dulmin>A to s tem stranskim gor?
+
+01:16:11.200 --> 01:16:28.638
+<v Mark Bizilj>Ne, z, pač jaz pritisnem na tem, kjer palec odložiš, je en gumb in ti ga v bistvu not pritisneš in ta gumb jaz pritisnem in potem, če jaz premaknem miško levo, desno, je kukor, da bi dal pet prstov na tabelco in potem ena protijena premikam na namizje.
+
+01:16:28.638 --> 01:16:38.880
+<v Mark Bizilj>Če ga samo kliknem, potem se odpre Exposé, če ga kliknem, pa miško gor pritisnem, je kukor, da bi s petimi prstami gor porinul, a veš, na trackpadu.
+
+01:16:38.700 --> 01:16:40.640
+<v Nejc Žorga Dulmin>Najs, s štirimi, no.
+
+01:16:40.640 --> 01:16:45.612
+<v Mark Bizilj>In če ga pritisnem in grem z miško levo, desno, torej celo miško premikam, ne?
+
+01:16:45.612 --> 01:16:46.112
+<v Mark Bizilj>Ja.
+
+01:16:45.804 --> 01:16:47.142
+<v Mark Bizilj>In potem med namizji.
+
+01:16:47.142 --> 01:16:48.609
+<v Mark Bizilj>In je, pač, super dela.
+
+01:16:48.609 --> 01:16:53.900
+<v Mark Bizilj>To sem, tega sem se najbolj bal, ko sem kupil master, ampak to dejansko dela super.
+
+01:16:54.200 --> 01:16:56.433
+<v Nejc Žorga Dulmin>Ok, slišiš, da kar ureba.
+
+01:16:56.433 --> 01:17:02.685
+<v Nejc Žorga Dulmin>In na tej noti, dajmo zapakirati random, ne, ne random, naključno 120.
+
+01:17:02.685 --> 01:17:05.186
+<v Nejc Žorga Dulmin>epizodo, hvala Alan in Mark.
+
+01:17:05.186 --> 01:17:08.580
+<v Nejc Žorga Dulmin>Alan, povej nam, kje te lahko najdemo?
+
+01:17:08.860 --> 01:17:13.760
+<v Alan Rener>Na Twitterju sem areneran, tam sem najbolj aktiven.
+
+01:17:14.100 --> 01:17:15.240
+<v Nejc Žorga Dulmin>Fantastično.
+
+01:17:15.240 --> 01:17:16.000
+<v Nejc Žorga Dulmin>In Mark?
+
+01:17:16.200 --> 01:17:19.468
+<v Mark Bizilj>Ja, tudi lahko na Twitteru, afna, bizmar.
+
+01:17:19.468 --> 01:17:32.300
+<v Mark Bizilj>No, greste, moraš na spletno stran pogledati, ki je velika, ne vem, 50 kilo nekaj tazga, pa ima gor dva, ko je se že SVG datoteke, pa tri črke, pa en easter egg.
+
+01:17:33.860 --> 01:17:34.514
+<v Nejc Žorga Dulmin>Ok, done.
+
+01:17:34.514 --> 01:17:39.163
+<v Nejc Žorga Dulmin>Moje ime je pa Nejc, na Twitterju me najdete pod vzdevkom NejcD.
+
+01:17:39.163 --> 01:17:44.684
+<v Nejc Žorga Dulmin>Če vas slučajno kaj zanima e-learning, pa lahko obiščete licej.si oziroma...
+
+01:17:44.684 --> 01:17:56.452
+<v Nejc Žorga Dulmin>E-izobraževanje.si Vse, kar smo danes omenili, najdete na bitnipogovori.si poševnica 120, par linkov bo, Alan ti si ene bukle dolžen, oziroma se nekaj smo najdel.
+
+01:17:56.452 --> 01:18:04.660
+<v Nejc Žorga Dulmin>Na Twitterju smo pod Bitnipogovori in pošta bitnipogovori@gmail.com Lepo se imejte, do naslednjič in lep pozdrav.
+
+01:18:04.550 --> 01:18:05.610
+<v Alan Rener>Adio.
+
+01:18:06.210 --> 01:18:07.182
+<v Mark Bizilj>Nasvidenje.
+
+01:18:07.182 --> 01:18:09.038
+<v Mark Bizilj>Kaj še ti rečeš, Mat?
+
+01:18:09.038 --> 01:18:10.275
+<v Mark Bizilj>Pozdravljenje.
+
+01:18:10.275 --> 01:18:11.601
+<v Mark Bizilj>Ja, nasvidenje.
+
+01:18:11.601 --> 01:18:13.810
+<v Mark Bizilj>Na svedenje, na ven klet.

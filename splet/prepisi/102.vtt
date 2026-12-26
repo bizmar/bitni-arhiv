@@ -1,0 +1,2760 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:05.380 --> 00:00:07.677
+<v Nejc Žorga Dulmin>Zdravo in dobrodošli v 102.
+
+00:00:07.677 --> 00:00:09.804
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:09.804 --> 00:00:10.740
+<v Nejc Žorga Dulmin>Danes je 2.
+
+00:00:10.740 --> 00:00:11.590
+<v Nejc Žorga Dulmin>juli 2015.
+
+00:00:11.590 --> 00:00:16.780
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa sta še Matevž Luzar.
+
+00:00:16.540 --> 00:00:18.190
+<v Matevž Luzar>Živjo.
+
+00:00:18.190 --> 00:00:18.740
+<v Matevž Luzar>In
+
+00:00:19.740 --> 00:00:20.240
+<v Mark Bizilj>Živjo.
+
+00:00:20.171 --> 00:00:24.120
+<v Mark Bizilj>In pozdravljam tudi naša naključna poslušalka Kristina.
+
+00:00:45.260 --> 00:00:47.640
+<v Nejc Žorga Dulmin>Fantastično.
+
+00:00:47.700 --> 00:01:06.540
+<v Matevž Luzar>V bistvu, ja, v tem en tednu zdaj že v bistvu uporabljam to Apple Watch in je tako, v bistvu, men sem bil srečen lastnik, pa nesrečen lastnik, pa hotu sem jo že prodati, pa jo spet nočem prodati, pa tako, v bistvu, v osnovi je tako, da spet nosim po dvestih letih uro.
+
+00:01:06.540 --> 00:01:08.460
+<v Nejc Žorga Dulmin>Ja, sej, tako kot si.
+
+00:01:08.200 --> 00:01:12.767
+<v Matevž Luzar>Kaj si mislil, da ne bom nikoli več, ker sem bil telefon.
+
+00:01:12.767 --> 00:01:22.303
+<v Matevž Luzar>In nikoli nisem imel nekaj ljubitelj ur in tudi na osnovi nisem nekega hajpa imel, ki je Apple predstavil, Apple Watch.
+
+00:01:22.303 --> 00:01:29.755
+<v Matevž Luzar>Ni bilo tako, kot kar prvem iPhone ali pa kakšnem drugem, ne vem, MacBook Pro ali pa kar kol.
+
+00:01:29.755 --> 00:01:33.040
+<v Matevž Luzar>Tako, zdaj pa kar naenkrat to uporabljam.
+
+00:01:33.200 --> 00:01:36.700
+<v Nejc Žorga Dulmin>V kjer državo si se odpeljal?
+
+00:01:37.360 --> 00:01:40.753
+<v Matevž Luzar>Nisem se odpeljal, v bistvu je dubel sem jaz z Nemčije.
+
+00:01:40.753 --> 00:01:47.970
+<v Matevž Luzar>Z Nemčije je v bistvu nek frend, ki je bil gor, ki je lihko položal za sebe, pa pa me je poprašal, če bi jaz tut mel.
+
+00:01:47.970 --> 00:01:49.820
+<v Matevž Luzar>Pa sem jaz rekel, ja, why not?
+
+00:01:49.760 --> 00:01:51.660
+<v Nejc Žorga Dulmin>In kako da si izbral zlato?
+
+00:01:53.220 --> 00:02:16.040
+<v Matevž Luzar>lej, sport ni bilo pa tele navaden Apple Watcha ni bilo, pa sem pa vzel to edition ja, kaj lihko stalo so Nemci lihko ne kupujejo bolj grke rešujejo, tako da sem vzel to edition no, drugače pa resno Hvala.
+
+00:02:15.200 --> 00:02:16.900
+<v Mark Bizilj>Kjero si vzel?
+
+00:02:16.900 --> 00:02:27.425
+<v Matevž Luzar>Vzel sem 42 valne, vzel sem kar tolo sport, srebrno, tako je anodiziran, alumini, pa bel pasek.
+
+00:02:27.425 --> 00:02:46.149
+<v Matevž Luzar>Razlog, zakaj sem se odločil za to kombinacijo, je zaradi tega, ker tale varianta s aluminijem se mi zdi, da bolj bo pasala tudi na kakšen drug pasek, kakor recimo črna.
+
+00:02:46.149 --> 00:02:56.785
+<v Matevž Luzar>Malo mi je cool ta Milanese loop, v bistvu pasek, ki bi tudi lahko na črnem gor pasal na to uro.
+
+00:02:56.785 --> 00:02:59.111
+<v Matevž Luzar>Tako je bolj iz tega.
+
+00:02:59.111 --> 00:03:04.540
+<v Matevž Luzar>Pa tudi bela je le Apple barva, tako da ni slabo.
+
+00:03:04.700 --> 00:03:20.749
+<v Nejc Žorga Dulmin>Ja, no, danes sva se midva, drgač, popovdne srečala in jaz sem zelo težko zadržal vsa svoja vprašanja, glede ure in da sva jih pustila v mir, da so misli čiste za naslednji podcast, ampak se veš, kako je bilo.
+
+00:03:20.749 --> 00:03:29.580
+<v Nejc Žorga Dulmin>Jaz sem videl tisto uro in pogledam uro in tako, pismo, to sploh ni tako veliko in te vprašam, je to 38 mm ali kaj?
+
+00:03:29.700 --> 00:03:33.042
+<v Matevž Luzar>Torej, ti smo vprašali, valjda, to je 38, ne?
+
+00:03:33.042 --> 00:03:37.720
+<v Matevž Luzar>Si reka, prav prepričan si bil, ne, prepričan si bil, da je 38.
+
+00:03:37.360 --> 00:03:38.720
+<v Nejc Žorga Dulmin>Ja, to bi ugibal, ja.
+
+00:03:38.700 --> 00:04:06.380
+<v Matevž Luzar>in to je bila moja ista reakcija, ker sem videl prvič uro na rok, to tudi enega frenda isto se rekel, je to 38mm tako se ti zdi, na prvi pogled se ti zdi majhna, ker imajo te Android Watch so ful nekaj, so kar ogromne v bistvu, ker imaš pa na rok, v bistvu jaz prvič imam občutek, ki imam na rok uro da je prave velikosti, da ni preveljka pa da ni premalo ja, ja Hvala.
+
+00:04:06.380 --> 00:04:07.580
+<v Matevž Luzar>Se strinjam, ja.
+
+00:04:07.580 --> 00:04:10.000
+<v Nejc Žorga Dulmin>Mislim, tvoje roke zgledajo čist super dobro.
+
+00:04:09.720 --> 00:04:11.820
+<v Matevž Luzar>Ja, tako, prvič sem happy, no.
+
+00:04:11.820 --> 00:04:16.160
+<v Matevž Luzar>Pa sem imel kar neki ur, ki sem nosil, ki so te mnogo predalo.
+
+00:04:16.520 --> 00:04:17.940
+<v Mark Bizilj>Tudi po debeljini?
+
+00:04:18.200 --> 00:04:19.641
+<v Matevž Luzar>Tudi po debelini, ja.
+
+00:04:19.641 --> 00:04:28.080
+<v Matevž Luzar>V bistvu, prvič, jaz, ko sem vseeno, ko sem prvič videl črno, sem bil malo presenečen, da je debelina, da je predebela, no.
+
+00:04:28.080 --> 00:04:37.960
+<v Matevž Luzar>Potem pa v bistvu, ko pa gledaš, ko je primerjava z drugimi urami, navadnimi urami, temi moškimi, recimo, ali pa kar koli, debelina je ista, ne.
+
+00:04:37.960 --> 00:04:43.380
+<v Matevž Luzar>Niti neka, da bi zdaj rekel, da je ful debelejš, od kjere koli navadne ure, no.
+
+00:04:44.200 --> 00:04:49.240
+<v Mark Bizilj>Jaz se jaz ni z mojo uro primerjal, ker je tako relativno tanka in je 2 mm debelejša.
+
+00:04:49.740 --> 00:04:52.640
+<v Matevž Luzar>To je druga stvar, odvisno kako uro imaš.
+
+00:04:52.340 --> 00:04:55.286
+<v Mark Bizilj>Ne, 2 mm je čist sprejemljiva debeljina.
+
+00:04:55.286 --> 00:05:01.913
+<v Mark Bizilj>Ej, še ena stvar me zanima, ker smo bili pri tem pašček, kamo odspo tisto železno bunkico.
+
+00:05:01.913 --> 00:05:11.339
+<v Mark Bizilj>Če recimo tipkaš na laptopu ali pa imaš roke na mizi in tipkaš, a ti smo teče, a daš uro dol, če moraš tipkati kaj, ali je cool?
+
+00:05:11.339 --> 00:05:11.839
+<v Mark Bizilj>Ne.
+
+00:05:11.339 --> 00:05:12.426
+<v Matevž Luzar>Ne, kul mi je.
+
+00:05:12.426 --> 00:05:16.279
+<v Matevž Luzar>V bistvu sploh nije nobenega problema s tem.
+
+00:05:16.279 --> 00:05:22.233
+<v Matevž Luzar>Mislim, imam, drugače imam dva kompa, en je Mac Mini, pa Air-a imam.
+
+00:05:22.233 --> 00:05:25.648
+<v Matevž Luzar>Tako da nimam nikjer problema v bistvu.
+
+00:05:25.648 --> 00:05:28.888
+<v Matevž Luzar>Ponavad dajem kakšne stvari v bistvu.
+
+00:05:28.888 --> 00:05:33.354
+<v Matevž Luzar>Pričakoval sem, da jim dejo več dolno, to bi rekel.
+
+00:05:33.354 --> 00:05:35.280
+<v Matevž Luzar>Tako da jaz pohne mod.
+
+00:05:34.960 --> 00:05:43.735
+<v Mark Bizilj>Mislim, ker recimo, če na laptopu tipkaš, ne, je kaj tazgo, da z železom drsaš po železu od laptopa, ne?
+
+00:05:43.735 --> 00:05:46.520
+<v Mark Bizilj>Če te ne moti, očitno te ne moti.
+
+00:05:46.520 --> 00:05:55.760
+<v Matevž Luzar>Ne, veš kaj me ne moti, veš kaj, jaz imam pač slepo tipkanje iz srednje šole, izobrazba, tako da v bistvu ne smem sloneti.
+
+00:05:56.700 --> 00:05:58.660
+<v Mark Bizilj>To je pravilno, ja.
+
+00:06:21.200 --> 00:06:25.828
+<v Matevž Luzar>Kaj tako zgleda, kaj da bi bil neki indikator na spodni strani še, no?
+
+00:06:25.828 --> 00:06:27.877
+<v Matevž Luzar>Poleg tistih senzorjev gor, no.
+
+00:06:27.877 --> 00:06:28.377
+<v Matevž Luzar>Ne vem.
+
+00:06:28.680 --> 00:06:30.420
+<v Nejc Žorga Dulmin>Ja, nič ni bilo.
+
+00:06:30.200 --> 00:06:34.621
+<v Matevž Luzar>Ne, nič ni bilo povedano, ampak tako zgleda, ker nekino, ne vem.
+
+00:06:34.621 --> 00:06:44.639
+<v Matevž Luzar>Je pa pasek v bistvu prvič, ko ga daš gor, si največji idiot, ker ga ne znaš gor dati, v bistvu, ker je kar zakompliciran prvič, ampak sam prvič.
+
+00:06:44.639 --> 00:06:49.889
+<v Matevž Luzar>Pol ko pa v bistvu poštekaš, je pa tako simple, kot vsaka Appleva stvar, no.
+
+00:06:49.889 --> 00:06:54.864
+<v Matevž Luzar>Res je najbolj simple varijanta, ki pa ga prvič gor devaš in si pa lost.
+
+00:06:54.864 --> 00:07:02.048
+<v Matevž Luzar>Sploh ne veš, kako on to, lih danes en friend, sem bil tudi na kavi, pa ga gor devo, je to čisto narobe.
+
+00:07:02.048 --> 00:07:06.194
+<v Matevž Luzar>Najprej devo v to zanko noter, pol šele, v bistvu pripenilo.
+
+00:07:06.194 --> 00:07:08.059
+<v Matevž Luzar>Tako da je bilo prav hecen.
+
+00:07:08.059 --> 00:07:13.862
+<v Matevž Luzar>Ampak pa, ko se navadiš, v bistvu je pa ful praktično in ful hitro je dol, v bistvu.
+
+00:07:13.862 --> 00:07:16.280
+<v Matevž Luzar>Tako, samo primeš, pa potegneš dol.
+
+00:07:16.200 --> 00:07:24.900
+<v Nejc Žorga Dulmin>To zdaj, ker še niso tako razširjene ure, vsakeč, ko boš eno dal, daj posnemi to, veš, tako kolekcijo, ko se folk lomi.
+
+00:07:27.980 --> 00:07:37.380
+<v Matevž Luzar>Res je zabavno, v bistvu, res, ne moreš verjeti, tako da, ampak povek, ko poslujiš, je pa ful simpel, ful, tako naprav, tako na Apple način simpel.
+
+00:07:38.000 --> 00:07:41.660
+<v Nejc Žorga Dulmin>In zdaj si se že navadil, da pač gledaš na uro.
+
+00:07:41.700 --> 00:07:52.437
+<v Matevž Luzar>Ja, v bistvu presenetljivo, v dveh dneh sem se ful navadil, tako da lih dons nekaj sem popoldne delal, pa nisem mel ure gor, sem par krat tko pogledal na uro.
+
+00:07:52.437 --> 00:07:58.213
+<v Matevž Luzar>Ker fora je v tem, da se ura prižge, moraš vedeti, da ura je večinoma časa zatemnena.
+
+00:07:58.213 --> 00:08:02.562
+<v Matevž Luzar>In ko narediš ta gib, v bistvu, da pogledaš uro, se zmer prižge.
+
+00:08:02.562 --> 00:08:05.960
+<v Matevž Luzar>Niti enkrat ni bilo tako, da se mi ne bi prižgala.
+
+00:08:06.700 --> 00:08:10.220
+<v Nejc Žorga Dulmin>A res to, z vsem hvala, da praša tega, če smo kaj teh failov.
+
+00:08:09.700 --> 00:08:18.400
+<v Matevž Luzar>Ne, edin za volanom, ampak za volanom je drug gib, to bo po moje rešilke, v bistvu za volanom, ker si čisto manjši premik narediš.
+
+00:08:18.760 --> 00:08:20.900
+<v Nejc Žorga Dulmin>Kaj še na avto vozaš, ker nima ure?
+
+00:08:23.540 --> 00:08:24.480
+<v Matevž Luzar>Jugata.
+
+00:08:30.100 --> 00:08:34.540
+<v Nejc Žorga Dulmin>No, kako pa fitness, redno zdaj med sestanki ustaneš, pa tako?
+
+00:08:34.700 --> 00:08:42.240
+<v Matevž Luzar>Med sestanki ne, ker v bistvu jaz nimam s tem problemom stajanjem, zato, ker itak uporabljam standing desk že par let.
+
+00:08:42.240 --> 00:08:43.654
+<v Nejc Žorga Dulmin>A stoje delaš?
+
+00:08:43.654 --> 00:08:44.154
+<v Nejc Žorga Dulmin>Ja.
+
+00:08:43.957 --> 00:08:45.876
+<v Nejc Žorga Dulmin>Aha, mi dva sediva.
+
+00:08:45.876 --> 00:08:46.376
+<v Nejc Žorga Dulmin>Aha.
+
+00:08:48.720 --> 00:08:56.914
+<v Matevž Luzar>Tako da uporabljam standing desk, tako da ni tako panikem, ampak včas pa jaz pone, no, ki se vozim.
+
+00:08:56.914 --> 00:08:58.570
+<v Matevž Luzar>Kaj pa drugi krogci?
+
+00:08:58.570 --> 00:09:02.460
+<v Matevž Luzar>Drugi krogci vsak dan skor zafilem ta activity.
+
+00:09:02.700 --> 00:09:05.960
+<v Nejc Žorga Dulmin>Kako grejo te tri krogci?
+
+00:09:05.960 --> 00:09:09.521
+<v Matevž Luzar>Ja, te prve so kalorije, to je ta rdeče.
+
+00:09:09.521 --> 00:09:24.568
+<v Matevž Luzar>In pri teh kalorijah v bistvu si nastaviš, na začetki si nastaviš, mislim, lahko si Apple Watch to praša, ali si ful aktiv, ali nisi bolj nekaj srednje, ali pa nisi nič.
+
+00:09:24.568 --> 00:09:28.664
+<v Matevž Luzar>In potem ti nastavi, koliko imaš to aktivnost.
+
+00:09:28.664 --> 00:09:33.738
+<v Matevž Luzar>Zeleni krogec je v bistvu exercise, je v bistvu kot vaja.
+
+00:09:33.738 --> 00:09:39.882
+<v Matevž Luzar>Ne vem, da imaš tukaj nek ta osnovni 30 minut nekak exercise per day.
+
+00:09:39.882 --> 00:09:47.361
+<v Matevž Luzar>Ta je din, ki ga nimam vsak dan polnega, ki mi zmanjam pride do 20 ali pa tam nekaj.
+
+00:09:47.361 --> 00:09:51.367
+<v Matevž Luzar>Pa ta moder je v bistvu, kdaj imaš vstajanje.
+
+00:09:51.367 --> 00:09:53.860
+<v Matevž Luzar>Tega imam pa zmer zafilanga.
+
+00:09:54.740 --> 00:09:57.620
+<v Nejc Žorga Dulmin>Aha, pa potem, mislim...
+
+00:09:57.480 --> 00:10:14.254
+<v Matevž Luzar>To so v bistvu krogci, ne, ker tako v bistvu Glances preklaplaš, pa paš pač, pač ti piše prav natančno število, koliko kalorij si porabil, koliko korakov si naredil in koliko dolžine si prehodil.
+
+00:10:14.254 --> 00:10:15.200
+<v Matevž Luzar>Tako da to.
+
+00:10:15.200 --> 00:10:16.317
+<v Nejc Žorga Dulmin>Mislim, poga ne.
+
+00:10:16.317 --> 00:10:27.000
+<v Nejc Žorga Dulmin>Mislim, ne točno, kako gleda tisto vstajanje, ker ti, če ti skozi stojiš, ne, pa ni tega giba, a pač gleda, če si se tako premikal na uro, je to čisto...
+
+00:10:26.700 --> 00:10:48.467
+<v Matevž Luzar>Ja, takrat me ne spomne, recimo, ko se pa nekam pelem, ker recimo uro pa pol ali pa kar kol, ali pa sem v nekem kafiču, pa sedim, ne, takrat mi pa v bistvu tapne, dej vstan, ne, tako da je malo šumes, ampak zmanj je bilo tako, da sem bil na nekem sestanku, takrat me tapnu.
+
+00:10:48.467 --> 00:10:51.736
+<v Matevž Luzar>Meni, da bi tako rekel, čez dan upozoril.
+
+00:10:51.736 --> 00:10:56.600
+<v Matevž Luzar>Recimo, če stojim, pa delam, mene upozori, ker ve, da stojim.
+
+00:10:57.870 --> 00:10:59.310
+<v Nejc Žorga Dulmin>Je zanimivo.
+
+00:10:59.200 --> 00:11:16.500
+<v Matevž Luzar>Ampak še ena najboljša stvar v bistvu, se spomneta v bistvu, ki je na iPad prišel, klicenje, pa messagi, pa vse istočasno ti zvonil, pa notification in vse to, ki se ti vse potroja.
+
+00:11:16.750 --> 00:11:18.270
+<v Nejc Žorga Dulmin>Ja, se je to še vedno delal.
+
+00:11:18.700 --> 00:11:19.770
+<v Matevž Luzar>Vse posveti.
+
+00:11:19.770 --> 00:11:23.691
+<v Matevž Luzar>No, z Apple Watch so oni to v bistvu rešili.
+
+00:11:23.691 --> 00:11:30.822
+<v Matevž Luzar>Odkar imam Apple Watch, pa na iPhone nikoli ne vidim istga notifikacija dvakrat.
+
+00:11:30.822 --> 00:11:36.882
+<v Matevž Luzar>On točno ve, kdaj jaz kaj vidim na iPhone-u ali pa na Apple Watch-u.
+
+00:11:36.882 --> 00:11:45.350
+<v Matevž Luzar>In ni tega podvajanja, da bi, ne vem, dvakrat mi vibrirali za isti notification ali pa piskali.
+
+00:11:45.350 --> 00:11:50.430
+<v Matevž Luzar>On prav v bistvu tako prav ve, katero napravo uporabljam.
+
+00:11:50.430 --> 00:12:00.501
+<v Matevž Luzar>In to je ful dober, v bistvu to je nekak tist, kar je do zdaj najbolj manjkala, ker si imel ful notification vse.
+
+00:12:00.501 --> 00:12:09.860
+<v Matevž Luzar>In potem v bistvu jaz, ko nekaj pogledam na Apple Watchu, to mi ni treba še enkrat pogledati na telefono.
+
+00:12:32.080 --> 00:12:33.140
+<v Matevž Luzar>Ja, ja.
+
+00:12:32.200 --> 00:12:43.820
+<v Nejc Žorga Dulmin>Dobro, ker si imel tapke pa vstajanje, kako je s temi tapki, kako je bilo na začetku, kaj so prvič uleteli v tvoje zapestje?
+
+00:12:43.760 --> 00:12:47.313
+<v Matevž Luzar>Bizarno, zanimivo je, ker to ni vibriranje.
+
+00:12:47.313 --> 00:12:51.774
+<v Matevž Luzar>Ta tapkanje je res tapkanje, prav čutiš tako tapkanje.
+
+00:12:51.774 --> 00:12:57.393
+<v Matevž Luzar>Edino če tam ne stavaš noter v nastavitvah na telefonu, da ne čutiš.
+
+00:12:57.393 --> 00:13:08.381
+<v Matevž Luzar>tapkanje, ti pol tako v bistvu kaj ne vem kaj piše, da ti povdar to tapkanje, je tako, da ti ura najprej zavibrira, potem pa potapka.
+
+00:13:08.381 --> 00:13:08.881
+<v Matevž Luzar>Aha.
+
+00:13:08.712 --> 00:13:14.991
+<v Matevž Luzar>Ampak ni, da bi ti močneje tapkala, ampak v bistvu zavibrira, potem potapka.
+
+00:13:14.991 --> 00:13:20.857
+<v Matevž Luzar>Ampak meni je sredstvima nimam problema s tem, da ne bi čutil tapkanja.
+
+00:13:20.857 --> 00:13:22.923
+<v Matevž Luzar>Prav tako zelo diskretno.
+
+00:13:22.923 --> 00:13:35.647
+<v Matevž Luzar>In se lahko, recimo, ko se pogovarjaš pa nekaj, ni tako kot lahko je bil v tem video The Verge, v bistvu, ki je on govora vmes, o, zdaj pa moram pogledat.
+
+00:13:35.647 --> 00:13:45.065
+<v Matevž Luzar>V bistvu, ti lahko normalno komuniciraš in tako nežno začutiš, da te potapka in veš, da si dobil nek notification.
+
+00:13:45.065 --> 00:13:49.031
+<v Matevž Luzar>To je tudi en od razlogov, zakaj sem se odločil.
+
+00:13:49.031 --> 00:14:02.499
+<v Matevž Luzar>Jaz na začetku res nisem bil tako navdušen nad Apple Watchom kot mogoče drugi in en od razlogov je bil to, da probam res to, da bi mogoče manj imel telefona v rok.
+
+00:14:02.499 --> 00:14:05.143
+<v Matevž Luzar>Ker sem dejansko preveč ga imel.
+
+00:14:05.143 --> 00:14:10.761
+<v Matevž Luzar>Vsaka stvar, ki mi je zavibriral, ali pa z signal dal, sem preveril.
+
+00:14:10.761 --> 00:14:12.083
+<v Matevž Luzar>Zdaj pa tega ni.
+
+00:14:12.083 --> 00:14:15.883
+<v Matevž Luzar>V tem tednu sem si že vzpostavil nek workflow.
+
+00:14:15.883 --> 00:14:18.610
+<v Matevž Luzar>In ta tapkan je res super zadeva.
+
+00:14:19.700 --> 00:14:27.700
+<v Nejc Žorga Dulmin>No zdaj, kar si te notifikacije omenil, pa da manj gledaš na telefon, verjetno si kar malo spucal število obvestil, ki prileti na uro.
+
+00:14:27.820 --> 00:14:28.740
+<v Matevž Luzar>Definitivno, ja.
+
+00:14:29.760 --> 00:14:32.400
+<v Nejc Žorga Dulmin>Kako je šel ta proces, kaj si odstranil?
+
+00:14:32.400 --> 00:14:44.472
+<v Matevž Luzar>V bistvu sem tako, da si na začetku dal, na začetku, ko se poveže z uro, je super, ker je nek tak krog, pa sam s kamero greš čez in se tako z iPhone-om poveže.
+
+00:14:44.472 --> 00:14:48.800
+<v Matevž Luzar>Tako je QR koda in je res tako instant, si povezan z uro.
+
+00:14:48.800 --> 00:15:01.480
+<v Matevž Luzar>In potem v bistvu te tako, v bistvu delaš nekak prvi zagon ure, te vpraša, bi rad imel vse aplikacije, ki imajo podporo Apple Watch, da so tudi na Apple Watchu ali ne.
+
+00:15:01.480 --> 00:15:10.212
+<v Matevž Luzar>In sem tam dal, sem priporočen tudi vstal, da tam dajo v bistvu vse novo, da bojo later to, da bi kasneje v bistvu.
+
+00:15:10.212 --> 00:15:11.350
+<v Matevž Luzar>To si nastavlj.
+
+00:15:11.350 --> 00:15:19.778
+<v Matevž Luzar>Zato, ker sem hotel, sem videl, da vidim, kaj bom uporabljal nekak, pa potem v bistvu sem se tako malo doziral.
+
+00:15:19.778 --> 00:15:24.334
+<v Matevž Luzar>Pa ene sem sam za en dan vklopil, pa sem jih potem izklopil.
+
+00:15:24.334 --> 00:15:30.560
+<v Matevž Luzar>In sem v bistvu tako zelo selektivno delal, kjer so tiste, ki jih hočem imeti gor.
+
+00:15:30.500 --> 00:15:32.120
+<v Nejc Žorga Dulmin>In Twitter leti gor?
+
+00:15:33.580 --> 00:15:36.260
+<v Matevž Luzar>Twitter, čak da pogledam, ampak v bistvu ne.
+
+00:15:37.080 --> 00:15:37.580
+<v Nejc Žorga Dulmin>Ne?
+
+00:15:37.350 --> 00:15:39.330
+<v Nejc Žorga Dulmin>Mentioni ne grejo gor?
+
+00:15:39.330 --> 00:15:39.830
+<v Nejc Žorga Dulmin>Ne.
+
+00:15:39.330 --> 00:15:44.956
+<v Matevž Luzar>Ne, mentioni grejo, pardon, mentioni grejo gor, Twitter gre gor, ja.
+
+00:15:44.956 --> 00:15:59.262
+<v Matevž Luzar>Ene stvari imam tako, da imam v bistvu kar mirroring telefona, v bistvu te notifikacije, ki imam vklopljene na telefonu, mi je avtomatsko pa tudi na Apple Watchu pokaže.
+
+00:15:59.262 --> 00:16:04.764
+<v Matevž Luzar>Potem pa določene, v bistvu vklopljene, da mi je v bistvu bolj...
+
+00:16:04.764 --> 00:16:06.119
+<v Matevž Luzar>spomnejo na uri.
+
+00:16:06.119 --> 00:16:14.414
+<v Matevž Luzar>Recimo, veder zjutri, ko ostavim Breaking News od New York Timesa pa Guardiana, to je recimo cool.
+
+00:16:14.414 --> 00:16:22.202
+<v Matevž Luzar>Zato, ker se dogaja ta grška kriza v to, ki je malo zanimivo, ekonomsko, tako nekako slediš.
+
+00:16:22.202 --> 00:16:23.980
+<v Matevž Luzar>Kaj mam še kaj tazga?
+
+00:16:23.980 --> 00:16:29.313
+<v Matevž Luzar>V bistvu vse te neke Instagram, pa to, to sem vse izklopil, no.
+
+00:16:29.313 --> 00:16:32.360
+<v Matevž Luzar>Ker so v bistvu pointless nekako ...
+
+00:16:31.700 --> 00:16:34.740
+<v Nejc Žorga Dulmin>Ja, mislim, če itak neč ne možeš z njimi tam narediti.
+
+00:16:34.740 --> 00:16:53.858
+<v Matevž Luzar>Ja, neč ne možeš narediti, vse to z mailom v osnovi ne možeš neč narediti, razen to, da ga arhiviraš, recimo, če uporabeš mailbox, ga lahko arhiviraš, ali pa da te naslednji dan, v bistvu, ti spet preleti v inbox in to je cool, v bistvu, da sam na hitro preveriš.
+
+00:16:53.858 --> 00:16:57.420
+<v Matevž Luzar>Se pa itak, če hočeš karkoli več, greš na iPhone.
+
+00:16:58.700 --> 00:16:59.960
+<v Nejc Žorga Dulmin>Ja, itak.
+
+00:17:28.200 --> 00:17:37.522
+<v Matevž Luzar>Drugi variant je pa, da držiš ta gumb Crown, Digital Crown, kako se reče, in se ti sproži, dve opcije imaš.
+
+00:17:37.522 --> 00:17:42.575
+<v Matevž Luzar>In je presenetljivo dost bolj uporabljeno, kot na iPhoneu.
+
+00:17:42.575 --> 00:17:46.495
+<v Matevž Luzar>Jaz se na iPhoneu sem bolj uporabljal v avtu.
+
+00:17:46.495 --> 00:17:51.200
+<v Matevž Luzar>Siri, za muziko plejat, za reminderje, pa za klicanje.
+
+00:17:51.200 --> 00:17:52.660
+<v Nejc Žorga Dulmin>To imam misli, da je.
+
+00:17:52.660 --> 00:18:00.043
+<v Matevž Luzar>Tle pa dost več uporabljam, v bistvu tudi, ne vem, kdaj me ne izbudi te...
+
+00:18:00.043 --> 00:18:09.521
+<v Matevž Luzar>Je pa še ena stvar, ki sem opazu, da ljudje, nekak eni, ki dobijo uro, pa to so kar razočarani.
+
+00:18:09.521 --> 00:18:15.108
+<v Matevž Luzar>Ampak v osnovi je ta razočaranje zaradi tega, ker oni...
+
+00:18:15.108 --> 00:18:16.505
+<v Matevž Luzar>Ura ni iPhone.
+
+00:18:16.505 --> 00:18:18.700
+<v Matevž Luzar>Apple Watch ni iPhone.
+
+00:18:18.600 --> 00:18:19.820
+<v Nejc Žorga Dulmin>Ni mehen iPhone.
+
+00:18:19.820 --> 00:18:30.702
+<v Matevž Luzar>Ni mehen iPhone, lahko kličeš z njo, tako kot David Hasselhoff, lahko odgovarjaš SMS, ampak Apple ura je podaljšek iPhone.
+
+00:18:30.702 --> 00:18:35.518
+<v Matevž Luzar>In ga v bistvu še dodatno ga na nek načinu bogati, no.
+
+00:18:35.518 --> 00:18:44.527
+<v Matevž Luzar>In to je tist, kar je ključno v bistvu, kar razmišljaš, ali bi kupo Apple Watch ali ne, v bistvu tem.
+
+00:18:44.527 --> 00:18:47.024
+<v Matevž Luzar>Če hočeš nekaj, kar ti bo...
+
+00:18:47.024 --> 00:18:58.441
+<v Matevž Luzar>V bistvu, da bi bilo podaljšek telefona, pa lija, če pa hočeš nekaj, da boš z njim delal isto, kar z iPhone-om, pa pač ne moreš.
+
+00:18:58.441 --> 00:19:07.182
+<v Matevž Luzar>Tudi ekran, zakaj bi delal na tem nekaj ekranu iste stvari, kot na iPhone-u ali pa na kompjuterju.
+
+00:19:07.182 --> 00:19:08.520
+<v Matevž Luzar>To je nonsense.
+
+00:19:08.230 --> 00:19:09.990
+<v Nejc Žorga Dulmin>Ja, ki imam, ki imam.
+
+00:19:13.740 --> 00:19:17.415
+<v Mark Bizilj>Ej, prej si rekel, da si vmes že hotev skor prodati uro, ne?
+
+00:19:17.415 --> 00:19:20.600
+<v Mark Bizilj>Kaj se je potem zgodilo, da si se odločil, da je le?
+
+00:19:21.180 --> 00:19:23.800
+<v Nejc Žorga Dulmin>Najprej, zakaj si jo hotev prodati in kaj se je potem spremenil?
+
+00:19:24.200 --> 00:19:40.972
+<v Matevž Luzar>Ne, jaz pa zmer mam te, v bistvu second doubt, vsak gadget, ki ga kupim, ker v bistvu jaz tako, na nek način sem za določene gadgete tako early adopter, ampak v bistvu zaradi tega, ker hočem takoj preverit, a je to neki...
+
+00:19:40.972 --> 00:19:51.850
+<v Matevž Luzar>Ker mogoče, da bi dobil kakšno idejo za kakšno ali novo app ali pa določeno uporabo, ali pa da vidim, a je to ta nek future, v katerem govorijo.
+
+00:19:51.850 --> 00:19:57.214
+<v Matevž Luzar>Ne vem, kako se je v Google Glassu govorilo, pa zdaj kar vse zvodenelo.
+
+00:19:57.214 --> 00:19:58.650
+<v Matevž Luzar>Ta ura, v bistvu...
+
+00:19:58.650 --> 00:20:18.519
+<v Matevž Luzar>Je tudi nekaj tazga v nek načini, malo testiranje Apple-a in sem hotel pač videti, da je tukaj nek future ali ni in to je pač ta drugi dan mi je bil tako, pa lej, v 20 let nisem nosil ure, zdaj tukaj neko uro nosim, pa še malo je botrovali tem, da drug dan sem...
+
+00:20:18.519 --> 00:20:29.095
+<v Matevž Luzar>Nosil uro, tako, z vsakim, ki sem se dubil, ne glede na to kaj ne se stavim, kaj sem bil, ali pa kar kol, 20 minut časa je šlo govora o uri.
+
+00:20:29.095 --> 00:20:37.028
+<v Matevž Luzar>In je bilo tako malo, vsak, mislim, tudi če ni gadget freak, v bistvu vsak reče, u, to je pa Apple Watch.
+
+00:20:37.028 --> 00:20:39.521
+<v Matevž Luzar>V bistvu takoj, ljudje so tako...
+
+00:20:39.521 --> 00:20:41.032
+<v Matevž Luzar>Kako je prepoznaven?
+
+00:20:41.032 --> 00:20:53.573
+<v Matevž Luzar>Pojme, bilo že tako, sem šel na tretji sestank, se pravi, sem dal kar uro dol, da je bilo normalno, da nisem šel tretjič govorit o uri, tako malo mi je bilo too much.
+
+00:20:53.573 --> 00:20:58.030
+<v Matevž Luzar>Tako sem rekel, pa pejt na YouTube, pa lahko vse tam vidiš.
+
+00:20:58.030 --> 00:21:00.606
+<v Nejc Žorga Dulmin>Ja, lej, ne more, to ni isto.
+
+00:21:00.606 --> 00:21:04.160
+<v Nejc Žorga Dulmin>Zakaj misliš, da imamo mi zdaj tebe tle?
+
+00:21:05.480 --> 00:21:07.040
+<v Matevž Luzar>To je res, ja.
+
+00:21:08.200 --> 00:21:10.260
+<v Nejc Žorga Dulmin>Vem pa, da to je moglo biti moteče.
+
+00:21:10.260 --> 00:21:12.090
+<v Matevž Luzar>Ja, ful je bilo moteče.
+
+00:21:12.090 --> 00:21:17.022
+<v Matevž Luzar>To je bil takrat dost velik razlog, ki sem jaz rekl, maj, dej.
+
+00:21:17.022 --> 00:21:18.932
+<v Matevž Luzar>Ne morem, ne gre več to.
+
+00:21:18.932 --> 00:21:20.762
+<v Matevž Luzar>Ampak zdaj je že kulno.
+
+00:21:20.762 --> 00:21:28.240
+<v Matevž Luzar>Pa pa je v bistvu ta uporabnost, vse stvari, od fitnessa, notifikacij, te izi odgovori na SMS.
+
+00:21:29.340 --> 00:21:32.040
+<v Nejc Žorga Dulmin>Ja, kako to pride prav v Sloveniji?
+
+00:21:32.200 --> 00:21:32.700
+<v Matevž Luzar>Ful.
+
+00:21:32.591 --> 00:21:41.883
+<v Matevž Luzar>Fora v tem, ti si v aplikaciji Apple Watch, ki imaš na iPhone, si jih ti v bistvu svoj napišeš.
+
+00:21:41.883 --> 00:21:51.469
+<v Matevž Luzar>In potem v bistvu imaš on ti ponudi te njihove originalne ameriške, OK, Thanks, pa še nekaj druge.
+
+00:21:51.469 --> 00:21:58.022
+<v Matevž Luzar>Potem imaš naslednjih pet ali ne vem kako imaš pa svojih odgovorov.
+
+00:21:58.022 --> 00:21:59.000
+<v Matevž Luzar>Če ne več.
+
+00:21:59.200 --> 00:22:03.968
+<v Nejc Žorga Dulmin>A je en od tvojih beseda komot?
+
+00:22:03.968 --> 00:22:04.468
+<v Nejc Žorga Dulmin>Ja.
+
+00:22:04.430 --> 00:22:06.429
+<v Nejc Žorga Dulmin>Je, je vganu.
+
+00:22:06.429 --> 00:22:07.660
+<v Nejc Žorga Dulmin>Le kako.
+
+00:22:07.800 --> 00:22:08.788
+<v Matevž Luzar>Le kako, ja.
+
+00:22:08.788 --> 00:22:16.360
+<v Matevž Luzar>V bistvu, takrat, ki smo prvič kontaktirali, so bili vsi odgovori te kratki z Apple Watchem.
+
+00:22:16.200 --> 00:22:27.767
+<v Nejc Žorga Dulmin>Ja, sedaj te najprej, ko sem jih pripravil s tistim čudnim smeškotom tam zapne, mislim, da sem ga videl na uri, pa mi ni bilo čist jasno, kva gledam.
+
+00:22:27.767 --> 00:22:30.639
+<v Nejc Žorga Dulmin>Je taka majhna, čakaj, samo da vidim.
+
+00:22:30.639 --> 00:22:45.000
+<v Nejc Žorga Dulmin>Ja, zdaj lej, vidim, v tlele na telefonu je to dost, rečmo, normalno majhen balonček, medtem, ker tle je na Macu, ker sem gledal messages, pa tako, celo, kot da bi screenshot ure dobil.
+
+00:22:44.710 --> 00:22:47.370
+<v Matevž Luzar>Ja, ja, ja, tako, ful.
+
+00:22:47.130 --> 00:22:51.610
+<v Nejc Žorga Dulmin>Ja, čisto, huge, pa tako mal mega, tako čisto.
+
+00:22:51.290 --> 00:22:54.890
+<v Mark Bizilj>Tiri retina, ne, in ti ga komp kaže z dvokratno velikost.
+
+00:22:55.700 --> 00:22:57.878
+<v Matevž Luzar>Ali greš to, pa nisem pomislil.
+
+00:22:57.878 --> 00:22:58.378
+<v Matevž Luzar>A miš.
+
+00:22:58.460 --> 00:22:59.603
+<v Nejc Žorga Dulmin>Skor ziher.
+
+00:22:59.603 --> 00:23:03.137
+<v Nejc Žorga Dulmin>Sam, to je več, kot dvakrat večje.
+
+00:23:03.137 --> 00:23:04.280
+<v Nejc Žorga Dulmin>No, ne vem.
+
+00:23:04.280 --> 00:23:08.020
+<v Matevž Luzar>No, pa če pa klikneš na njega, imaš še neko animacijo, ne?
+
+00:23:07.840 --> 00:23:13.166
+<v Nejc Žorga Dulmin>Vse, animacija je, a ja, na tle, la, kaj povečan, a mogoče je to razlika.
+
+00:23:13.166 --> 00:23:16.741
+<v Nejc Žorga Dulmin>Tle imam, kaj na telefonu imam moram gor tapkati.
+
+00:23:16.741 --> 00:23:19.440
+<v Nejc Žorga Dulmin>Tukaj pa že razširjen na računalniku.
+
+00:23:19.200 --> 00:23:30.740
+<v Matevž Luzar>Ma je tako, v bistvu mora miga ponavati, ta v bistvu od Apple Watcha, imaš pa pa še te druge emotikone, ki jih nekako ljudje največ uporabljajo.
+
+00:23:30.740 --> 00:23:39.080
+<v Nejc Žorga Dulmin>A tisti, tole je tele reply na SMS-e, potem ni ta prvi reply nekaj, ki hoče Apple Watch vgant?
+
+00:23:39.200 --> 00:23:54.501
+<v Matevž Luzar>Ne, v bistvu, prvi reply je, mislim, ja, prvi reply je to, recimo, če bi ti mene vprašal, ne vem, samo mora biti v angliščini, ali gremo levo ali gremo desno.
+
+00:23:54.501 --> 00:24:03.024
+<v Matevž Luzar>Bi pa Apple Watch pri odgovorih prve tri odgovore ponudil levo, desno, pa ne vem, oboje.
+
+00:24:03.024 --> 00:24:04.476
+<v Matevž Luzar>Nekaj takšnega.
+
+00:24:04.476 --> 00:24:05.832
+<v Matevž Luzar>Ali pa ne vem.
+
+00:24:05.832 --> 00:24:11.740
+<v Matevž Luzar>To je v bistvu, če bi ti z vprašanjem vprašal, bi on ponudil.
+
+00:24:11.740 --> 00:24:21.715
+<v Matevž Luzar>Če pa ni tega, imaš pa potem te default ameriške odgovore, plus te svoje, ki si jih nastaviš v telefon.
+
+00:24:21.715 --> 00:24:24.620
+<v Matevž Luzar>Torej mislim, ful je uporabno.
+
+00:24:26.100 --> 00:24:28.334
+<v Nejc Žorga Dulmin>To sem pa hotel še prej.
+
+00:24:28.334 --> 00:24:35.500
+<v Nejc Žorga Dulmin>Tale pašček, koliko tesno pa imaš gor, da tist tracking za srčni utrip laufa?
+
+00:24:35.480 --> 00:24:39.140
+<v Matevž Luzar>V bistvu zanimivo je tako, ker če vizualno pogledaš...
+
+00:24:38.940 --> 00:24:41.800
+<v Nejc Žorga Dulmin>Dones ni zgledal, da imaš nekaj ful zategnen.
+
+00:24:41.700 --> 00:24:47.925
+<v Matevž Luzar>Ne, nimam ful zategen, imam v bistvu na peti lukni in ni ful zategen.
+
+00:24:47.925 --> 00:24:52.166
+<v Matevž Luzar>Ni pa tako, da bi mi ful gor pa dol skakal, no.
+
+00:24:52.166 --> 00:24:53.971
+<v Matevž Luzar>Mislim, premikaš ga.
+
+00:24:53.971 --> 00:24:59.023
+<v Matevž Luzar>Ni treba, da je ful zategen, da bi ti srčni utrip zmerl.
+
+00:24:59.023 --> 00:25:03.534
+<v Matevž Luzar>Tudi moja roka je kar dobro poraščena in še zmerl.
+
+00:25:03.534 --> 00:25:09.218
+<v Matevž Luzar>Tako da, ni treba, da je neki ful pritisnjen, da je zmer točno.
+
+00:25:09.218 --> 00:25:28.436
+<v Matevž Luzar>In tak ti pa ona sama, tudi če ti ne pritisneš, imaš pol, v bistvu greš v Health app in v bistvu znotraj Health appa prav vidiš, on ti večkrat na dan zmer srčni utrip in Prvič imam nadzor na svojem srčnemu utripu.
+
+00:25:28.436 --> 00:25:28.936
+<v Matevž Luzar>Ja.
+
+00:25:28.707 --> 00:25:33.940
+<v Matevž Luzar>Ampak ta potencijal je v bistvu hud, ta health potencijal.
+
+00:25:33.940 --> 00:25:37.020
+<v Nejc Žorga Dulmin>Ja, tukaj so oni ful enega poudarka dali.
+
+00:25:36.760 --> 00:25:43.980
+<v Matevž Luzar>Ja, ta HealthKit, če bo to enkrat zaživelo, recimo to v naslednjih šterih letih do petih, to bo res huge.
+
+00:25:44.940 --> 00:25:47.640
+<v Nejc Žorga Dulmin>A se to že laufa?
+
+00:25:47.700 --> 00:25:55.020
+<v Matevž Luzar>Je to laufa, ampak mislim, govorim tem, laufa, to, da bomo v zdravstvenem domu Zagorje, bo to moj doktor to uporabljal.
+
+00:25:54.820 --> 00:25:59.600
+<v Nejc Žorga Dulmin>Ja, to, dobro, čeprav HealthKit je bolj za raziskave, ne?
+
+00:25:59.600 --> 00:26:00.880
+<v Matevž Luzar>No, ja, ampak nekako.
+
+00:26:00.880 --> 00:26:02.680
+<v Nejc Žorga Dulmin>Ampak ta Health pa, ja.
+
+00:26:02.200 --> 00:26:08.314
+<v Matevž Luzar>Moraš vedeti, da v septembra, ko pride aplikacija gor na Apple Watch, bo to nora.
+
+00:26:08.314 --> 00:26:11.031
+<v Matevž Luzar>To bo tudi health aplikacija in kup.
+
+00:26:11.031 --> 00:26:11.710
+<v Matevž Luzar>Ja, true.
+
+00:26:11.710 --> 00:26:24.240
+<v Matevž Luzar>Tako, mislim, tako, ko nobeni vedo, da ti lahko na iPhone srčni utrip imeš s tem, da daš svoj prst na lečo, tako boš enkrat na Apple Watch in kup drugih stvari počel.
+
+00:26:25.200 --> 00:26:34.941
+<v Nejc Žorga Dulmin>Je tle samo tisto omejitev, veš, ker oni ne smijo trditi, kva lahko vse merijo, drugače postanejo medical device, ki ima pa cel kup enih zakonskih omejitev.
+
+00:26:34.941 --> 00:26:35.691
+<v Nejc Žorga Dulmin>Točno to je.
+
+00:26:35.691 --> 00:26:39.500
+<v Nejc Žorga Dulmin>To je tako malo nerodno, čeprav mislim, it benefits everyone.
+
+00:26:44.200 --> 00:26:44.700
+<v Matevž Luzar>Tu?
+
+00:26:44.666 --> 00:26:46.840
+<v Matevž Luzar>Prašte še kaj.
+
+00:26:46.840 --> 00:26:49.840
+<v Nejc Žorga Dulmin>Ja, Mark, ti, ti, ti imaš zdej še kaj?
+
+00:26:50.100 --> 00:26:52.500
+<v Mark Bizilj>Ma ne, se mi zdi, da smo kar v redu.
+
+00:26:52.500 --> 00:26:54.780
+<v Nejc Žorga Dulmin>Ja, smo na sedemindvajset minut.
+
+00:26:54.700 --> 00:27:00.051
+<v Matevž Luzar>Mislim, jaz bi rekel ta Digital Crown, ne, ko to govori o tem.
+
+00:27:00.051 --> 00:27:05.661
+<v Matevž Luzar>To je v bistvu Digital Crown je home button, kolikor koli obrneš.
+
+00:27:05.661 --> 00:27:16.880
+<v Matevž Luzar>Malo je konfuzno, ki je še zraven ta button v bistvu za te friende pa za Apple Pay, ne, ampak v osnovi je kar uporabna zadeva, no.
+
+00:27:16.880 --> 00:27:20.780
+<v Mark Bizilj>A če z vm gumb, moraš zdi kar en kresel tape čez.
+
+00:27:23.840 --> 00:27:33.300
+<v Matevž Luzar>Ne, viš kaj, če ga enkrat stisneš, greš do, v bistvu, friendo, teh, ki jih imaš favorites, če pa dvakrat stisneš, je pa Apple Pay.
+
+00:27:34.100 --> 00:27:37.900
+<v Mark Bizilj>Ej, še ena stvar, navigiranje po unim...
+
+00:27:38.800 --> 00:27:40.140
+<v Matevž Luzar>Tapkanje, levo, desno.
+
+00:27:39.700 --> 00:27:43.433
+<v Mark Bizilj>Ne, ne, a veš tisto, ki imaš aplikacije in so vsi v njih balončki, ne?
+
+00:27:43.433 --> 00:27:43.933
+<v Mark Bizilj>Ja.
+
+00:27:43.593 --> 00:27:47.060
+<v Mark Bizilj>Koliko se je izi navigerati, tam sem pa tja, da zadaneš ta pravo.
+
+00:27:47.060 --> 00:27:52.180
+<v Mark Bizilj>Oziroma, ali si tisto, ki je potem preuredil, a imaš v obliki Batmana, ti je zdaj nastalo nekaj.
+
+00:27:52.180 --> 00:27:52.980
+<v Mark Bizilj>Batman, Batman.
+
+00:27:53.260 --> 00:27:54.740
+<v Nejc Žorga Dulmin>Ne, ne bi bil Batman danes.
+
+00:27:54.700 --> 00:28:05.434
+<v Matevž Luzar>Ne, ni, v bistvu imam v nekem šestkotniku nastavljan, ampak se kar samo tako poravnal, da bi na ene appu zdaj kvaril šestkotnik.
+
+00:28:05.434 --> 00:28:10.968
+<v Matevž Luzar>Ampak v osnovi ni tako težko, v bistvu, ker vsi nekaj to odlapajo.
+
+00:28:10.968 --> 00:28:15.832
+<v Matevž Luzar>Ti tako zaskrolaš, dotjaka v red in potem tapneš na njega.
+
+00:28:15.832 --> 00:28:21.702
+<v Matevž Luzar>Ali pa, na bistvu, jaz tapnem, nikoli ne grem z digitalno krono noter.
+
+00:28:21.702 --> 00:28:27.571
+<v Matevž Luzar>Bolj tapnem, ampak to je verjetno zato, ker bolj na iPhone uporabljam.
+
+00:28:27.571 --> 00:28:36.544
+<v Matevž Luzar>Je pa res, da je pa ena stvar s temi aplikacijami, ki se preden se povežejo z iPhonem, je res neki čakanje.
+
+00:28:36.544 --> 00:28:41.240
+<v Matevž Luzar>Tako da v osnovi več uporabljam Glances, kot aplikacije.
+
+00:28:41.140 --> 00:28:44.630
+<v Nejc Žorga Dulmin>Ja, appi bojo bolj uporabni jeseni.
+
+00:28:44.370 --> 00:28:50.190
+<v Matevž Luzar>Jesen, ampak to bo potem noro, v bistvu, če bo to uredo, bo vrhunsko.
+
+00:28:52.200 --> 00:28:52.877
+<v Nejc Žorga Dulmin>To bo.
+
+00:28:52.877 --> 00:28:54.909
+<v Nejc Žorga Dulmin>Jaz sem jo še eno.
+
+00:28:54.909 --> 00:29:01.680
+<v Nejc Žorga Dulmin>To, kjera watch face imaš in kjera je Glances se uporabljaš?
+
+00:29:01.540 --> 00:29:04.280
+<v Matevž Luzar>Aha, watch face imaš...
+
+00:29:04.280 --> 00:29:08.120
+<v Nejc Žorga Dulmin>Ne, pardon, complications, complications se hotu reči, ampak Glances se tudi lahko veš.
+
+00:29:08.120 --> 00:29:09.360
+<v Matevž Luzar>Kaj so complications?
+
+00:29:09.360 --> 00:29:11.940
+<v Nejc Žorga Dulmin>Te dodatne informacije na uri.
+
+00:29:11.640 --> 00:29:14.040
+<v Matevž Luzar>Aha, na uri, ki jih imaš, ja.
+
+00:29:14.040 --> 00:29:16.275
+<v Matevž Luzar>V bistvu uporabljam simple.
+
+00:29:16.275 --> 00:29:17.020
+<v Matevž Luzar>To je le.
+
+00:29:16.700 --> 00:29:19.880
+<v Mark Bizilj>A lahko narediš screenshot, pa nam ga šeraš.
+
+00:29:20.560 --> 00:29:23.120
+<v Nejc Žorga Dulmin>V chat, pa še v zapiske gre.
+
+00:29:24.060 --> 00:29:27.927
+<v Matevž Luzar>Že nerem, je že metapni, da je nerem.
+
+00:29:27.927 --> 00:29:33.885
+<v Matevž Luzar>Imam simple v bistvu ta watch face, ki mi je cool nekako.
+
+00:29:33.885 --> 00:29:40.992
+<v Matevž Luzar>Veliko, imel sem eno uro, ki mi je bila cool, je bila ta od, kaj že.
+
+00:29:40.992 --> 00:29:53.534
+<v Matevž Luzar>Tako izgleda k Mondaine, tako izgleda k železniške ure na železniški postaji in tam je tako podobno, tako da mi je cool.
+
+00:29:53.534 --> 00:30:03.568
+<v Matevž Luzar>Nekako tam fulje teh nekih, v bistvu uporabljal sem kar dosti tudi tolo Color opcijo na začetki.
+
+00:30:03.568 --> 00:30:09.526
+<v Matevž Luzar>Prvi tri dni sem to opcijo uporabljal, ki je tudi simple.
+
+00:30:09.526 --> 00:30:27.190
+<v Matevž Luzar>Te complications, ki jih pa imam gor, so pa lih pr tem simple, pa pr Color, ki imaš temperaturo, zgori levo, desno luno, ker sem lunatik in ponavad, ki je luna, ne spim.
+
+00:30:27.190 --> 00:30:28.339
+<v Matevž Luzar>We'll talk.
+
+00:30:28.339 --> 00:30:29.280
+<v Matevž Luzar>Hahahaha.
+
+00:30:32.700 --> 00:30:35.280
+<v Nejc Žorga Dulmin>Koledar imaš zahodno za naslednji več.
+
+00:30:35.280 --> 00:30:36.026
+<v Matevž Luzar>Ne, ne, ne.
+
+00:30:36.026 --> 00:30:41.041
+<v Matevž Luzar>V bistvu imam levo spodaj, imam fitness tracker, desno imam pa kolendarja.
+
+00:30:41.041 --> 00:30:42.939
+<v Matevž Luzar>Potem pa v sredini še datum.
+
+00:30:42.939 --> 00:30:46.260
+<v Matevž Luzar>Tist na uri, znotraj ura, v bistvu znotraj kroga.
+
+00:30:47.460 --> 00:30:51.140
+<v Nejc Žorga Dulmin>Potem koledar je, kaj, za vsem številka dneva, torej.
+
+00:30:51.200 --> 00:31:07.370
+<v Matevž Luzar>Ne, znotraj ure je tako, kot bi imel na čisto analogni uri, ki si imel notar datum, ki so si ti vsak dan spremenili, ali pa če je bil 30 dni, imel mesec, si mogel za en dan prevrteti naprej.
+
+00:31:07.370 --> 00:31:15.880
+<v Matevž Luzar>V spodi imaš pa v bistvu to kalendar, ki pa v bistvu sam piše ura naslednjega sestanka, ki ga imamo.
+
+00:31:15.720 --> 00:31:17.500
+<v Nejc Žorga Dulmin>Aha, samo ura naslednjega sestanka.
+
+00:31:17.200 --> 00:31:26.860
+<v Matevž Luzar>Sam ura, ampak potem, fora od tega, da te štere v bistvu vsi, complications, jaz kliknem na njega gor in grem v bistvu v kolendar in tako vidim kaj.
+
+00:31:26.860 --> 00:31:29.620
+<v Nejc Žorga Dulmin>Ja, se v bistvu je dost, tako da veš, da naslednja stvar je.
+
+00:31:29.800 --> 00:31:32.485
+<v Matevž Luzar>Razen luna, razen luna.
+
+00:31:32.485 --> 00:31:32.985
+<v Matevž Luzar>Ja.
+
+00:31:32.836 --> 00:31:34.120
+<v Matevž Luzar>Razen luna.
+
+00:31:37.600 --> 00:31:41.940
+<v Nejc Žorga Dulmin>Ja, cool, Mark, imaš ti še kaj, če ne gremo pa kar naprej, tako da.
+
+00:31:41.700 --> 00:31:43.419
+<v Matevž Luzar>U, še dve story bi povedal.
+
+00:31:43.419 --> 00:31:44.246
+<v Matevž Luzar>Ok, normalno.
+
+00:31:44.246 --> 00:31:45.264
+<v Matevž Luzar>Tri oziroma tri.
+
+00:31:45.264 --> 00:31:45.901
+<v Matevž Luzar>Tekst, ja.
+
+00:31:45.901 --> 00:31:57.740
+<v Matevž Luzar>Tako, ker na živce mi gre ponavad, ker Bitne poslušam, ki so sami na uro dolg, jaz pa ponavad se peljem v Ljubljano, pa nazaj, pa ponavad en podcast, je lih super, če Ljubljana, Zagorje.
+
+00:31:57.740 --> 00:31:59.340
+<v Nejc Žorga Dulmin>Si boš podaljšal to epizodo.
+
+00:31:59.200 --> 00:32:02.269
+<v Matevž Luzar>Hahahaha, verjetno je namo poslušali.
+
+00:32:02.269 --> 00:32:07.247
+<v Matevž Luzar>Ampak, prva stvar, če jaz sem pa vzal, kaj sem hotu povedat.
+
+00:32:07.247 --> 00:32:08.159
+<v Matevž Luzar>Tri stvari.
+
+00:32:08.159 --> 00:32:09.403
+<v Matevž Luzar>Tri stvari, ja.
+
+00:32:09.403 --> 00:32:13.800
+<v Matevž Luzar>Baterija, ki je bilo to govora, baterija je zelo kul.
+
+00:32:14.540 --> 00:32:17.620
+<v Nejc Žorga Dulmin>Ja, en večer si mi napisal, da imaš tako 50%.
+
+00:32:17.700 --> 00:32:22.783
+<v Matevž Luzar>Ja, in vsaki dan je bilo tako tam 46% do 52%, pa ful uporabljam.
+
+00:32:22.783 --> 00:32:26.356
+<v Matevž Luzar>Tako da načeloma in dva dni zdržala baterije.
+
+00:32:26.356 --> 00:32:39.380
+<v Matevž Luzar>Tako da to sem zelo presenečen, pa na začetku eno od razlogov, zakaj nisem bil tako na hajpa na uro, ker nisem hotel imeti enega device, ki ga moram filati začetek.
+
+00:32:39.380 --> 00:32:44.463
+<v Matevž Luzar>To mi je šlo najbolj, to mi je v bistvu tako, brezveze mi je to.
+
+00:32:44.463 --> 00:32:53.358
+<v Matevž Luzar>Ampak fora je v tem, da itak ti greš spati, daš uro dol in jo na ta hockey puck gor položiš in je v bistvu cool.
+
+00:32:53.358 --> 00:32:55.740
+<v Matevž Luzar>Spravno ne veš, da se se fila.
+
+00:32:56.550 --> 00:32:57.970
+<v Nejc Žorga Dulmin>Pač jo odložiš.
+
+00:32:57.670 --> 00:33:02.040
+<v Matevž Luzar>Ja, in upam, da to tudi v iPhone dajo čim pre.
+
+00:33:02.040 --> 00:33:07.265
+<v Matevž Luzar>Zdaj bojo vsi oni Android-juzeri rekli, mi že imamo to.
+
+00:33:07.265 --> 00:33:11.350
+<v Matevž Luzar>Ampak nimate, ker nimajo vsi telefoni tega.
+
+00:33:11.350 --> 00:33:14.360
+<v Nejc Žorga Dulmin>A ja, res, ja.
+
+00:33:14.360 --> 00:33:16.186
+<v Matevž Luzar>Ker moraš to doplačati.
+
+00:33:16.186 --> 00:33:21.981
+<v Matevž Luzar>In po mojem bo, če bo dal Apple kdaj to noter, bo dal tako za vse device.
+
+00:33:21.981 --> 00:33:29.840
+<v Matevž Luzar>In to je v bistvu tist, ki bo tudi po mojem na MacBooku, ta nov, spremenilo v naslednji generaciji.
+
+00:33:33.180 --> 00:33:35.020
+<v Nejc Žorga Dulmin>Zelo mi je všeč ta napoved.
+
+00:33:35.020 --> 00:33:36.240
+<v Matevž Luzar>Ja, nekaj tazga.
+
+00:33:36.240 --> 00:33:37.308
+<v Matevž Luzar>Čakaj se zdaj.
+
+00:33:37.308 --> 00:33:41.120
+<v Matevž Luzar>Zdaj sem pa eno stvar povedal, dve sem pa pozabil.
+
+00:33:41.100 --> 00:33:44.740
+<v Mark Bizilj>Jaz sem hotel za baterijo vprašati, tako da se ne moram pomagati.
+
+00:33:48.580 --> 00:33:50.660
+<v Matevž Luzar>Ne, bom pa petetal.
+
+00:33:51.060 --> 00:33:54.442
+<v Nejc Žorga Dulmin>Zdaj si še lepre goštupljam, še malo rabeš.
+
+00:33:54.442 --> 00:33:55.543
+<v Nejc Žorga Dulmin>Še malo rabeš.
+
+00:33:55.543 --> 00:33:57.509
+<v Nejc Žorga Dulmin>Če proti igraš, če veriš.
+
+00:33:57.509 --> 00:33:59.160
+<v Nejc Žorga Dulmin>Se ne vem, kaj igraš.
+
+00:33:59.200 --> 00:33:59.914
+<v Matevž Luzar>Kaj je?
+
+00:33:59.914 --> 00:34:07.670
+<v Matevž Luzar>Definitivno je pa pri Apple Watchu občutek isti, ki je bil pri prvem iPhone.
+
+00:34:07.670 --> 00:34:10.119
+<v Matevž Luzar>Ne vem, če ste ga imeli.
+
+00:34:10.119 --> 00:34:10.619
+<v Matevž Luzar>Ne.
+
+00:34:10.426 --> 00:34:19.304
+<v Matevž Luzar>Ampak pri iPhone je bil občutek to super device, dela ene stvari super, ampak ima edge.
+
+00:34:19.304 --> 00:34:21.039
+<v Matevž Luzar>Ne, ni imel tega.
+
+00:34:21.039 --> 00:34:26.142
+<v Matevž Luzar>V bistvu je ful se čuti, da je to prva generacija.
+
+00:34:26.142 --> 00:34:31.244
+<v Matevž Luzar>Zelo dobra prva generacija, ampak prva generacija.
+
+00:34:31.244 --> 00:34:38.796
+<v Matevž Luzar>In naslednji, pa isto bo, ka po mojem iPadu, naslednji Apple Watch bo hit.
+
+00:34:38.796 --> 00:34:40.123
+<v Matevž Luzar>To je smisel.
+
+00:34:40.123 --> 00:34:42.980
+<v Matevž Luzar>Pa cenovno verjetno tudi pa.
+
+00:34:43.700 --> 00:34:45.714
+<v Nejc Žorga Dulmin>Ja, za ceno ne vem, no.
+
+00:34:45.714 --> 00:34:46.853
+<v Nejc Žorga Dulmin>Je kar dožel.
+
+00:34:46.853 --> 00:34:49.480
+<v Nejc Žorga Dulmin>Mogoče pa ta star model, a ne?
+
+00:34:49.180 --> 00:34:52.902
+<v Matevž Luzar>Ne, ja, jaz mislim, da zna to za 100 evrov pade dol.
+
+00:34:52.902 --> 00:34:54.620
+<v Matevž Luzar>Kaj se zgodi z iPad-ama?
+
+00:34:54.980 --> 00:34:58.412
+<v Nejc Žorga Dulmin>Z iPad-i še vedno 500 evrov?
+
+00:34:58.412 --> 00:34:58.912
+<v Nejc Žorga Dulmin>Ne.
+
+00:34:59.040 --> 00:35:01.552
+<v Matevž Luzar>No, ampak na začetku je ni bilo, ne?
+
+00:35:01.552 --> 00:35:02.877
+<v Matevž Luzar>Na začetku je bilo.
+
+00:35:02.877 --> 00:35:04.971
+<v Matevž Luzar>Oziroma, pardon, pri iPhone-u.
+
+00:35:04.971 --> 00:35:06.854
+<v Matevž Luzar>iPhone je bila nabita cena.
+
+00:35:06.854 --> 00:35:08.180
+<v Matevž Luzar>To sem bolj mislil.
+
+00:35:08.200 --> 00:35:14.280
+<v Nejc Žorga Dulmin>Ja, to je tam dobro, tisti prv let je bil tak mal, jaz bi ga kot anomalijo odštel.
+
+00:35:14.280 --> 00:35:17.246
+<v Matevž Luzar>No sej, tako zna biti tudi tukaj.
+
+00:35:17.246 --> 00:35:37.378
+<v Matevž Luzar>Je pa zanimivo, če kdo razmišlja, zakaj se njegov sport edition vzela, je v bistvu o tem, če greš gledati ta Apple Watch navadn, ki je ful lep, ki je v bistvu brušen jeklo okrog, vsi juzeri po en tedno imajo ful skrečov gor.
+
+00:35:37.378 --> 00:35:39.984
+<v Matevž Luzar>Na tistem, na kovinskem delu.
+
+00:35:39.984 --> 00:35:41.422
+<v Matevž Luzar>Na tem pa nimaš.
+
+00:35:41.422 --> 00:35:45.646
+<v Matevž Luzar>To je bilo tudi razlog, zakaj sem to tega vzel.
+
+00:35:45.646 --> 00:35:52.656
+<v Matevž Luzar>Ker nimam lih razloga, da bi nek govoril nek ovitek, da je ono na Apple Watch.
+
+00:35:52.656 --> 00:35:53.915
+<v Matevž Luzar>A da je nekaj.
+
+00:35:53.915 --> 00:35:57.240
+<v Matevž Luzar>No, obstajajo taki ljudje na YouTube.
+
+00:35:57.830 --> 00:36:00.090
+<v Nejc Žorga Dulmin>Na YouTube so veliko ljudi.
+
+00:36:03.520 --> 00:36:12.400
+<v Mark Bizilj>Črn normalen Apple Watch je najbolj scratch resistant, ampak je tudi draži, ker ima nek poseben diamanten coating ali nekaj.
+
+00:36:13.440 --> 00:36:14.960
+<v Matevž Luzar>Kjer to misliš?
+
+00:36:14.680 --> 00:36:16.960
+<v Nejc Žorga Dulmin>A sport s aluminijom črnem?
+
+00:36:16.380 --> 00:36:18.820
+<v Mark Bizilj>Ne sport, pač je klen črn.
+
+00:36:18.580 --> 00:36:24.606
+<v Matevž Luzar>Ja, sem pravil, da je najboljš se vid, ta antirefleksni, ne?
+
+00:36:24.606 --> 00:36:25.106
+<v Matevž Luzar>Ja.
+
+00:36:24.907 --> 00:36:27.619
+<v Matevž Luzar>Sonce je pa sport najboljš.
+
+00:36:27.619 --> 00:36:28.119
+<v Matevž Luzar>Ja.
+
+00:36:27.700 --> 00:36:35.960
+<v Mark Bizilj>Ker safir ima večji refrakcijski indeks, oziroma pač bolj odbija svetlobo in se teži večje se slon.
+
+00:36:38.360 --> 00:36:42.958
+<v Matevž Luzar>A, še ena stvar, fitness tracker, da ne bomo sam hvalil.
+
+00:36:42.958 --> 00:36:56.833
+<v Matevž Luzar>Zdaj ne, že par dni spremljam, pa ni se še odkrel, v bistvu pa nikjer noben ni tega nekak izpostavil od reviju, od teh vseh pametnih ljudi, ki dela recenzije teh stvari.
+
+00:36:56.833 --> 00:37:00.610
+<v Matevž Luzar>Ali pa mogoče je to sam stvar slovenskih cest.
+
+00:37:00.610 --> 00:37:11.611
+<v Matevž Luzar>Jaz, ki se vsedem v avto in se pelam vsak dan v Ljubljano, fitness tracka jaz pokuram takoj 300 kalorij ki mi nameno smene a res tako?
+
+00:37:11.611 --> 00:37:23.270
+<v Matevž Luzar>In zdaj ne vem, ali je to zaradi slabih slovenskih cest, ki tako trese, ali je zato, ki je Apple narobe naredil, kako treka premikanje userja.
+
+00:37:23.270 --> 00:37:30.002
+<v Matevž Luzar>Sumim, zdaj sem dva dni, tri dni to opazil in sumim to, da je pač narobe to treka.
+
+00:37:30.002 --> 00:37:34.600
+<v Matevž Luzar>Ali pa jaz tako kaloriji porabim, ki vozim avto, ne vem.
+
+00:37:34.340 --> 00:37:36.900
+<v Nejc Žorga Dulmin>Ja, to šaltanje je to nekaj tako, ne?
+
+00:37:36.900 --> 00:37:38.440
+<v Matevž Luzar>Ja, ni avtomatike.
+
+00:37:38.200 --> 00:37:40.660
+<v Nejc Žorga Dulmin>No, vidiš, there's a problem.
+
+00:37:41.240 --> 00:37:49.281
+<v Matevž Luzar>No, to je ena tako stvar, ker me je tako malo zmedla in sem malo zaupanje zgubil v ta activity.
+
+00:37:49.281 --> 00:37:50.805
+<v Matevž Luzar>Ampak bomo videli.
+
+00:37:50.805 --> 00:37:58.000
+<v Matevž Luzar>A pa še eno, to, pa še stvari o tem, ful dober je ta do not disturb pa airplane mode.
+
+00:37:58.000 --> 00:37:59.540
+<v Nejc Žorga Dulmin>A, ker je mirror, ne?
+
+00:37:59.540 --> 00:38:08.591
+<v Matevž Luzar>Ja, in dejansko, jaz na uri to naredim in vem, da je tudi telefon, u, da sem pa na svet sprožal tale Find My iPhone.
+
+00:38:08.591 --> 00:38:15.380
+<v Matevž Luzar>Ampak, v bistvu, ta mirroring je cool, v bistvu, na uri narediš, greš na sestanki in...
+
+00:38:15.700 --> 00:38:17.234
+<v Nejc Žorga Dulmin>In vse nekje štartaš?
+
+00:38:17.234 --> 00:38:17.819
+<v Nejc Žorga Dulmin>Vse, ne.
+
+00:38:17.819 --> 00:38:24.321
+<v Nejc Žorga Dulmin>Torej ti greš na sestank in na uri rečeš, no do not disturb in se še na telefonu vklopne.
+
+00:38:24.321 --> 00:38:24.821
+<v Nejc Žorga Dulmin>Ja.
+
+00:38:24.540 --> 00:38:25.254
+<v Matevž Luzar>In obratno.
+
+00:38:25.254 --> 00:38:25.968
+<v Matevž Luzar>In obratno.
+
+00:38:25.968 --> 00:38:26.878
+<v Matevž Luzar>Ja, super, ja.
+
+00:38:26.878 --> 00:38:28.631
+<v Matevž Luzar>Tako da to je ful uporabno.
+
+00:38:28.631 --> 00:38:34.020
+<v Matevž Luzar>Tukaj vidiš ta, v bistvu to organska nekako povezava med Apple Watchem pa iPhoneom.
+
+00:38:34.260 --> 00:38:40.107
+<v Nejc Žorga Dulmin>To je, saj to, to je ta prav level, ki mora biti.
+
+00:38:40.107 --> 00:38:40.607
+<v Nejc Žorga Dulmin>Da.
+
+00:38:40.465 --> 00:38:42.732
+<v Nejc Žorga Dulmin>Ok, a nam je uspel?
+
+00:38:42.732 --> 00:38:44.641
+<v Nejc Žorga Dulmin>Čez Apple Watch?
+
+00:38:44.641 --> 00:38:45.834
+<v Nejc Žorga Dulmin>Mojem, ja.
+
+00:38:45.834 --> 00:38:51.920
+<v Nejc Žorga Dulmin>Torej v bistvu naj drugače vprašam, a gremo naprej?
+
+00:38:52.080 --> 00:38:53.180
+<v Matevž Luzar>Ja, pejmo.
+
+00:38:53.760 --> 00:38:57.249
+<v Nejc Žorga Dulmin>Ok, the best, hvala za ves info in to.
+
+00:38:57.249 --> 00:39:03.309
+<v Nejc Žorga Dulmin>Če pa slučajno se je še kaj vmes spomnil, tem pa kar prašu, ker...
+
+00:39:03.309 --> 00:39:03.809
+<v Nejc Žorga Dulmin>Kar?
+
+00:39:03.676 --> 00:39:04.594
+<v Nejc Žorga Dulmin>Pol, znaš.
+
+00:39:04.594 --> 00:39:08.634
+<v Nejc Žorga Dulmin>Ja, en govori, pa pa počakaš, pa pa pozabiš.
+
+00:39:08.634 --> 00:39:15.061
+<v Nejc Žorga Dulmin>Dobro, čez Apple Watch smo šli, zdaj pa gremo na Apple Watch 2, sveda.
+
+00:39:15.061 --> 00:39:21.580
+<v Nejc Žorga Dulmin>Naslednjo generacijo na 9to5Mac je neki novic o tem in Mark ma detajle.
+
+00:39:22.700 --> 00:39:24.279
+<v Mark Bizilj>Markiš čuta protev.
+
+00:39:24.279 --> 00:39:24.779
+<v Mark Bizilj>Ok.
+
+00:39:24.528 --> 00:39:33.420
+<v Mark Bizilj>Ja, sej ni nič ful tazga, pač ena stvar je, da so pač testirali modele, ki imajo FaceTime kamero tukaj eno.
+
+00:39:33.420 --> 00:39:50.955
+<v Mark Bizilj>ne kamero, ki gleda ala Samsung ura, ki je zdaj dela nek ripi slik, ne, ampak je pač kamera, ki jo usmeri na vate, ne, torej bi so veni zaslona, mislim, pač v to smer, da bi lahko delal FaceTime klice preko ure.
+
+00:39:50.955 --> 00:39:56.440
+<v Mark Bizilj>Če bo to pa šlo ven, pač ne vemo, ampak pač testirajo, ne, mogoče.
+
+00:39:57.700 --> 00:40:03.976
+<v Matevž Luzar>To bi bilo logično, glede na to, da je to neki fičer od Appla, ki ponuja FaceTime.
+
+00:40:03.976 --> 00:40:12.700
+<v Matevž Luzar>Se mi zdi, da je logično, da bi slej ko prej imel kamero, bolj za klice, kaj pa da bi delal fotografijo z njo, no.
+
+00:40:12.500 --> 00:40:16.395
+<v Nejc Žorga Dulmin>Ja, itak, pa sej, kako boš delal v roko na ta način.
+
+00:40:16.395 --> 00:40:20.440
+<v Nejc Žorga Dulmin>Sej tudi ne bi, mislim, razen selfiejev, odpade drugo.
+
+00:40:20.200 --> 00:40:36.984
+<v Matevž Luzar>Čeprav ni toliko uporabno, da bi zdaj cel pogovor tako uro držal, ker čar tega, da imaš ti mikrofon gor tudi na uri, je v tem, da ti lahko nekaj delaš, pa te on, ta drug vseen sliši normalno.
+
+00:40:36.984 --> 00:40:48.319
+<v Matevž Luzar>Jaz sem bil presenečen, ker sem govoril, ko sem testiral ta klicanje, da koliko v bistvu so rekli ljudje, da so me dobro slišali.
+
+00:40:48.319 --> 00:40:53.679
+<v Matevž Luzar>Seveda, če je bil telefon v istem prostoru, kjer sem bil jaz.
+
+00:40:53.679 --> 00:41:07.212
+<v Matevž Luzar>Tako je, ker sem bil v spodnem štuku, pa sem ga imel na hladilniku, ko imam ta x-vida magnet na hladilniku, pa ga dam gor, pa potem doma imam gor telefon.
+
+00:41:07.212 --> 00:41:12.045
+<v Matevž Luzar>In ko sem šel en strop nižje, je pa že malo prekinjalo.
+
+00:41:12.045 --> 00:41:18.020
+<v Matevž Luzar>Če sem bil po dnevnih sobah oziroma v kuhni, so mi pa super slišali.
+
+00:41:18.700 --> 00:41:23.108
+<v Mark Bizilj>To druga stvar je večja neodvisnost od telefona.
+
+00:41:23.108 --> 00:41:32.384
+<v Mark Bizilj>Nek napreden Wi-Fi, če bo ura povezana na Wi-Fi, bo lahko dobila notifikacije, message, e-maili, itd.
+
+00:41:32.384 --> 00:41:35.230
+<v Mark Bizilj>Tudi, če ne bo telefona zraven.
+
+00:41:35.230 --> 00:41:42.302
+<v Mark Bizilj>Dosta teh funkcij bi skor videl, kako bi bila lahko tudi sam software update.
+
+00:41:42.302 --> 00:41:45.057
+<v Mark Bizilj>Ampak pravijo, da bo hardware.
+
+00:41:45.057 --> 00:41:52.220
+<v Mark Bizilj>To pač boljše trianguliranje pozicije samo preko Wi-Fi, da ni treba met GPS-a.
+
+00:41:51.990 --> 00:41:54.050
+<v Nejc Žorga Dulmin>GPS-a pa moraš še doknov.
+
+00:41:53.890 --> 00:41:55.690
+<v Mark Bizilj>Ja, ne GPS-a.
+
+00:41:55.690 --> 00:41:57.710
+<v Matevž Luzar>To je nevrstno v bistvu, če tako gledaš.
+
+00:41:57.490 --> 00:42:05.102
+<v Mark Bizilj>Mislim, sij, ki si imaš, ja, mislim, imaš Garmin ure, ki imajo, ali pa Polar ure, pač športne ure, ki imajo GPS na to gre.
+
+00:42:05.102 --> 00:42:07.910
+<v Mark Bizilj>In tako da, to ne porab toliko elektrike, ne.
+
+00:42:08.150 --> 00:42:08.717
+<v Nejc Žorga Dulmin>Ne?
+
+00:42:08.717 --> 00:42:09.663
+<v Nejc Žorga Dulmin>Okej.
+
+00:42:09.663 --> 00:42:10.230
+<v Nejc Žorga Dulmin>Ne.
+
+00:42:10.510 --> 00:42:11.710
+<v Matevž Luzar>Samo gledaš.
+
+00:42:11.700 --> 00:42:13.374
+<v Mark Bizilj>Sam GPS, tako res, ja.
+
+00:42:13.374 --> 00:42:33.540
+<v Mark Bizilj>To, baterija ne bi bila ista, kot je zdaj, pač se se nekako vidi, da so oni že zdaj isto uro, pač akval, da bo prejel, ste delali aplikacije noter in so naredili baterijo, ki je trenutno mogoče še preveč velika, ne, ker bojo pa aplikacije, pa upamo, da bo lih prav.
+
+00:42:33.260 --> 00:42:37.424
+<v Matevž Luzar>Ja, pa si bojo vsi po internetu žile rezali, v bistvu.
+
+00:42:37.424 --> 00:42:39.429
+<v Matevž Luzar>Ah, moje ure več ne zdrži!
+
+00:42:39.429 --> 00:42:39.929
+<v Matevž Luzar>Ja.
+
+00:42:39.700 --> 00:42:42.100
+<v Nejc Žorga Dulmin>Iz 33% je zdaj na 28 konc dneva.
+
+00:42:42.100 --> 00:42:42.775
+<v Nejc Žorga Dulmin>Ja, fajn.
+
+00:42:42.775 --> 00:42:46.900
+<v Nejc Žorga Dulmin>Ne, še enkrat moraš nekaj drugo reči, ker to bo zbipan.
+
+00:42:47.100 --> 00:42:55.082
+<v Matevž Luzar>O, ja, jaz, kaj, ne moreš, jaz zvorec na podcastih preklinjam, tako, no, ti, to je fajn.
+
+00:42:55.082 --> 00:42:59.980
+<v Matevž Luzar>Boš, ker na radio, na radio ne smeš reči, da pa lahko.
+
+00:43:00.420 --> 00:43:04.500
+<v Nejc Žorga Dulmin>Evo, kam je Mark pošel po snetek, bom prvo pogledal, kaj je tle naredil.
+
+00:43:05.940 --> 00:43:07.580
+<v Mark Bizilj>Skaj im so okremni.
+
+00:43:12.020 --> 00:43:13.260
+<v Nejc Žorga Dulmin>Ja, baterija.
+
+00:43:14.080 --> 00:43:24.680
+<v Mark Bizilj>Ne vem, tisto, kar sem jaz tudi še videl, je to, da bojo mogoče v več materialih, pa večjih, pač ne bo sam Sport normalen pa edition, ampak da bo še kaj drugega.
+
+00:43:24.680 --> 00:43:30.000
+<v Nejc Žorga Dulmin>Aha, titanium, tungsten, palladium, ali platinum.
+
+00:43:30.200 --> 00:43:31.444
+<v Matevž Luzar>To je s foljdom.
+
+00:43:31.444 --> 00:43:37.900
+<v Matevž Luzar>Že zdaj je preveč, v bistvu zdaj je to edini device, ki ima toliko različnih opcij.
+
+00:43:38.000 --> 00:43:38.500
+<v Mark Bizilj>Ja.
+
+00:43:38.295 --> 00:43:44.578
+<v Mark Bizilj>Ampak to je nekako obljuba ure, ne, da je lahko prilagodit zase.
+
+00:43:44.578 --> 00:43:45.078
+<v Mark Bizilj>Ja.
+
+00:43:44.873 --> 00:43:45.560
+<v Mark Bizilj>Recimo.
+
+00:43:45.560 --> 00:43:48.569
+<v Matevž Luzar>Ker je kaj, najbolj personal device.
+
+00:43:48.569 --> 00:43:49.069
+<v Matevž Luzar>Ja.
+
+00:43:49.160 --> 00:43:51.360
+<v Nejc Žorga Dulmin>Okej, torej, se...
+
+00:43:51.200 --> 00:44:06.760
+<v Mark Bizilj>A pa ok, to je nekako to, ne vemo, mislim, nič super revolucionarnega ni, ne, tako da zdaj ali sam pač oni še tudi ne vejo, ali pa pač bo v bistvu dokaj ne pač, ono, ne bo tak velik preskok med modeli, no, to hočem.
+
+00:44:06.760 --> 00:44:09.800
+<v Nejc Žorga Dulmin>Naredimo pol follow-up marca 2017, prav?
+
+00:44:10.720 --> 00:44:11.427
+<v Matevž Luzar>Velja.
+
+00:44:11.427 --> 00:44:11.927
+<v Matevž Luzar>Ja.
+
+00:44:11.700 --> 00:44:28.240
+<v Mark Bizilj>To je meni pomembno, ker se pač, jaz bi tudi imel Apple uro, in te novice mi pravijo, da mogoče pa verzija 1.0 ni to grozna, v smislu, da mogoče se ne bom to grozno počutil, ko bo nova prišla, čeprav še zmeram, imam počutek, da bom počakal.
+
+00:44:28.580 --> 00:44:32.380
+<v Nejc Žorga Dulmin>To se itak, no, to nimaš kaj, to je ne glede na to.
+
+00:44:32.200 --> 00:44:32.984
+<v Matevž Luzar>kaj imaš.
+
+00:44:32.984 --> 00:44:49.795
+<v Matevž Luzar>Ampak ja, to si mislil, da bi vprašal, da bi omela, ne vem kakšno, v tem smislu, ko ste prvič slišali za Apple Watcha, je to to, ker vam je nek tečin manj, da ste pogrešali ali niste pogrešali.
+
+00:44:49.795 --> 00:44:55.980
+<v Matevž Luzar>Ker jaz recimo tega nisem imel, nisem spoh, bil nekaj na hajpa, na uro.
+
+00:44:55.700 --> 00:45:08.520
+<v Nejc Žorga Dulmin>Ne sedj tle, tudi ne, če greš poslušati, isto, ko so prvič predstavljali, je bilo, z nami je bila cool, ampak ne glih nekaj, kaj bi začel šparati v to.
+
+00:45:09.760 --> 00:45:13.280
+<v Mark Bizilj>Mene športne stvari nabrzo nima, no, v bistvu.
+
+00:45:13.600 --> 00:45:17.800
+<v Nejc Žorga Dulmin>Mene obvestila pa naslednji koledar, naslednji dogodek.
+
+00:45:17.800 --> 00:45:21.220
+<v Matevž Luzar>U, to pa, to pa bo.
+
+00:45:21.220 --> 00:45:27.880
+<v Matevž Luzar>Misliš, ta time travel, v bistvu, ok.
+
+00:45:27.880 --> 00:45:28.420
+<v Matevž Luzar>Ne.
+
+00:45:30.060 --> 00:45:32.752
+<v Nejc Žorga Dulmin>Ne, čakaj, kar sem jaz rekel, misliš?
+
+00:45:32.752 --> 00:45:33.252
+<v Nejc Žorga Dulmin>Ja.
+
+00:45:32.970 --> 00:45:39.737
+<v Nejc Žorga Dulmin>Ne, ne, samo to, da vidim, kjer je dogodek naslednji, pa obvestila nasplošno te notifikacije.
+
+00:45:39.737 --> 00:45:51.742
+<v Nejc Žorga Dulmin>Jaz sem jo tudi kar dost imel včasih, je kar noro in da bi to lahko prej pač se spucal, ali pač tako, kot si ti videl, kako ti je to olajšal manj gledat na telefona.
+
+00:45:51.742 --> 00:45:52.242
+<v Nejc Žorga Dulmin>Ja.
+
+00:45:51.742 --> 00:46:04.304
+<v Matevž Luzar>Ja, je pa v bistvu v jesem pa pride to, da boš ta Digital Crown v bistvu skrolal in se ti bo v bistvu menjal tudi, kjer imaš pa naslednji sestanek ali pa naslednji previr.
+
+00:46:04.304 --> 00:46:11.674
+<v Matevž Luzar>To je pa ena stvar, ki pomeni, da ne rabiš iti znotraj v aplikacijo, ampak lahko že kar vidiš takoj.
+
+00:46:11.674 --> 00:46:12.780
+<v Matevž Luzar>To je pa super.
+
+00:46:12.540 --> 00:46:18.120
+<v Nejc Žorga Dulmin>Ja, ok, gremo kar naprej še na naslednjo napravo, ki je še ni zuni iPhone 6s.
+
+00:46:18.200 --> 00:46:24.320
+<v Mark Bizilj>Ja, v zapiskih, ki jih najdete na naslovu Nejc.
+
+00:46:24.620 --> 00:46:27.040
+<v Nejc Žorga Dulmin>A Matevž, še veš, kje najdemo zapiske?
+
+00:46:27.460 --> 00:46:31.220
+<v Matevž Luzar>Neki bitni pogovori, slash številka epizode.
+
+00:46:31.220 --> 00:46:34.140
+<v Nejc Žorga Dulmin>E, bravo, zvesti poslušalec ve.
+
+00:46:35.480 --> 00:46:37.280
+<v Mark Bizilj>Close enough, ok.
+
+00:46:37.900 --> 00:46:39.500
+<v Matevž Luzar>Mark Stroke.
+
+00:46:40.700 --> 00:47:07.260
+<v Mark Bizilj>V glavnem, pač 9to5Mac, ker mi smo dokaj pač zvočna oblika 9to5Mac-a občasno, so dobili slike od svojih prijateljev z Kitajske o ohišju naslednjega iPhona, z katerega se ne da razbrati ful velik, razen to, da je isti, ki je zdajšnj, da ima pač notranjo konfiguracijo malo drgačno, da je še zmeram ena kamera taka, ki je, da bo štrlela še zmeram ven, kako je zdaj.
+
+00:47:07.700 --> 00:47:13.539
+<v Nejc Žorga Dulmin>Samo malo glede, kako iz teh slik vidiš, da bo kamera štrlela ven?
+
+00:47:13.539 --> 00:47:15.220
+<v Nejc Žorga Dulmin>Saj sam luknja tam?
+
+00:47:15.260 --> 00:47:18.214
+<v Mark Bizilj>Zato, ker v članku tako piše.
+
+00:47:18.214 --> 00:47:18.714
+<v Mark Bizilj>Ok.
+
+00:47:23.720 --> 00:47:25.120
+<v Nejc Žorga Dulmin>V redu.
+
+00:47:25.740 --> 00:47:51.739
+<v Mark Bizilj>To no in potem, v bistvu danes je bil še en lik stvari od izvora, ki je menj verjabil, menj siguren ko korporation, ker tukaj so pač detali, kjer jo kamero bo uporablj, in je sprednja bo 5 megapikslov in zadnja bo 12 megapikslov, včasih naj bi testirali 16 megapikslov kamero, ampak so se odločili za 12 in naj bi imela tudi 4K video.
+
+00:47:51.739 --> 00:47:53.140
+<v Mark Bizilj>To pa Force Touch.
+
+00:47:53.760 --> 00:47:54.620
+<v Matevž Luzar>ne bo.
+
+00:47:54.620 --> 00:47:56.895
+<v Nejc Žorga Dulmin>Ne bo, pa to pa res ni treba.
+
+00:47:56.895 --> 00:47:57.680
+<v Nejc Žorga Dulmin>Pa tudi...
+
+00:47:57.680 --> 00:48:02.040
+<v Mark Bizilj>Pa si že zdaj še ne lahko snima 4K, sam pač ne uklopljam, zato ker kaj bi s tem, ne?
+
+00:48:02.120 --> 00:48:15.916
+<v Matevž Luzar>Pa je tak ne rab, mislim, lej, 4K, ne vem, nek user ne rab, v bistvu, obični user, ne vem, to je bolj tak, jaz s tem 4K imam občutek, da je isto tako, ki je bilo včasih.
+
+00:48:15.916 --> 00:48:20.733
+<v Matevž Luzar>26 megapikslov kamera, da je v bistvu nek prodajni element.
+
+00:48:20.733 --> 00:48:21.957
+<v Matevž Luzar>Ja, se strinim.
+
+00:48:21.957 --> 00:48:28.651
+<v Matevž Luzar>In tudi ta front facing kamera, v bistvu, ko si govoril, o, tukaj slaba kvaliteta.
+
+00:48:28.651 --> 00:48:34.692
+<v Matevž Luzar>Pol bodo te pa jamrali, ko bom pokuril, v bistvu, pretok, pretok podatkov.
+
+00:48:34.692 --> 00:48:36.325
+<v Matevž Luzar>Ne, pretok podatkov.
+
+00:48:36.325 --> 00:48:41.060
+<v Matevž Luzar>FaceTime, če nisi na Wi-Fi, prek 3G greš, bo večji pretok.
+
+00:48:42.200 --> 00:49:01.020
+<v Nejc Žorga Dulmin>če več resolucija več resolucija, več pretok podatkov ok, odvisno kaj dela on iz kompresije ampak če boš ti to snemel v tele otroke, mislim, 10 minut pa bo vse zafilen mislim, že zdaj, kaj je full HD je treba kar paziti
+
+00:49:02.200 --> 00:49:09.792
+<v Mark Bizilj>Ok, to v glavnem pol naj bi obstajala varijanta z roza anodiziranim aluminijom.
+
+00:49:09.792 --> 00:49:15.846
+<v Mark Bizilj>Zdaj dva različna vira sta potrdila, da je to res, bomo videli.
+
+00:49:15.846 --> 00:49:17.960
+<v Mark Bizilj>Ampak ne, zakaj pa ne.
+
+00:49:17.960 --> 00:49:20.460
+<v Nejc Žorga Dulmin>Ampak nobene druge barve?
+
+00:49:20.460 --> 00:49:24.400
+<v Mark Bizilj>Ja, te, ki so zdaj, ne, pač plus ta.
+
+00:49:24.260 --> 00:49:28.400
+<v Matevž Luzar>Po mojem se do noga iPoda videl, tač.
+
+00:49:29.240 --> 00:49:30.340
+<v Mark Bizilj>Ja.
+
+00:49:30.200 --> 00:49:30.700
+<v Matevž Luzar>Ja, si.
+
+00:49:30.691 --> 00:49:32.868
+<v Matevž Luzar>Pa bomo imeli MacBooka rozarka.
+
+00:49:32.868 --> 00:49:33.640
+<v Matevž Luzar>Pa si, jaz.
+
+00:49:34.980 --> 00:49:58.920
+<v Mark Bizilj>no sej ne vem, če so dodali eno barvo zakaj pa niso dodali več, to mi tudi ni čisto jasno sta ampak pač, okej, mislim nimam posebnega mnenja tukaj no to, 2 GB rama ampak še zmeram 16 GB default storage in Touch ID naj bi bil 30% hitrejši, torej da rabiš manj kot eno sekundo da prepozna tvoj prst
+
+00:50:00.200 --> 00:50:06.105
+<v Matevž Luzar>Ja, ta Touch ID, jaz ga prej nisem uporabljal, v bistvu mi je tako.
+
+00:50:06.105 --> 00:50:07.780
+<v Matevž Luzar>ne morem brez tega.
+
+00:50:08.280 --> 00:50:13.460
+<v Nejc Žorga Dulmin>Groza, ne, ker štartaš telefon in potem spet hoče geslo, ali moraš upisati, kot žival, ne.
+
+00:50:14.340 --> 00:50:15.159
+<v Matevž Luzar>Čist groza.
+
+00:50:15.159 --> 00:50:21.937
+<v Matevž Luzar>Ja pa, v bistvu se pa veselim, če bodo naslednje na mojem fonu v bistvu ta force touch, no.
+
+00:50:21.937 --> 00:50:22.437
+<v Matevž Luzar>Ja.
+
+00:50:23.700 --> 00:50:30.900
+<v Mark Bizilj>Pri Force Touchu, Force Touch je samo en del, ki razume, koliko fajn si pritisnul.
+
+00:50:30.900 --> 00:50:36.432
+<v Mark Bizilj>To, da ti da feedback, je Taptic Engine in ni del Force Toucha.
+
+00:50:36.432 --> 00:50:41.700
+<v Mark Bizilj>Tukaj govorimo samo o tem, da razume, da si močno pritisnul.
+
+00:50:42.700 --> 00:50:44.980
+<v Nejc Žorga Dulmin>To jaz vidim za 6s.
+
+00:50:44.980 --> 00:50:51.986
+<v Matevž Luzar>Na Apple ure Force Touch je drug feeling, kot na Macbooku.
+
+00:50:51.986 --> 00:50:59.596
+<v Matevž Luzar>Meni osebno je dost bolj te zavedel na kompjuterju, na laptopu.
+
+00:50:59.596 --> 00:51:05.515
+<v Matevž Luzar>Na Apple Watchu ni isti feeling, kot na Macbooku.
+
+00:51:05.515 --> 00:51:10.589
+<v Matevž Luzar>Na Macbooku imaš res občutek, da premikaš.
+
+00:51:10.589 --> 00:51:13.609
+<v Matevž Luzar>Na Apple Watchu je pa ni.
+
+00:51:13.609 --> 00:51:15.300
+<v Matevž Luzar>Nekje je vmes.
+
+00:51:16.090 --> 00:51:20.603
+<v Nejc Žorga Dulmin>Jaz nisem videl, da je na Apple Watchu tudi kakšen feedback, da ga pritisneš.
+
+00:51:20.603 --> 00:51:22.830
+<v Nejc Žorga Dulmin>Sem mislil, da moraš močno pritisniti.
+
+00:51:22.610 --> 00:51:24.610
+<v Matevž Luzar>Ne, pritisneš in imaš feedback.
+
+00:51:26.320 --> 00:51:30.270
+<v Mark Bizilj>Če je force touchnu, imaš feedback, da si force touchnu.
+
+00:51:30.270 --> 00:51:34.220
+<v Mark Bizilj>Cel je zaslon, se je tako not animiral, pa to vse zgodi.
+
+00:51:33.940 --> 00:51:39.200
+<v Nejc Žorga Dulmin>Ok, ja, Force Touch za iPhone 6s, jaz rečem ja.
+
+00:51:39.660 --> 00:51:49.908
+<v Matevž Luzar>Ja, pa to bo, v bistvu končno bomo lahko po mojem notifikacije na enkrat kilali vse, v tem, kaj je notifikacij v windowi.
+
+00:51:49.908 --> 00:51:51.601
+<v Matevž Luzar>Ker to je res super.
+
+00:51:51.601 --> 00:51:56.852
+<v Matevž Luzar>In lahko s tem Force Touch-em na enkrat v bistvu se da širiti.
+
+00:51:56.852 --> 00:52:00.240
+<v Matevž Luzar>To bo naslednji, po mojem, feature tudi.
+
+00:52:00.600 --> 00:52:02.580
+<v Nejc Žorga Dulmin>S to mogo biti v iOS 9.
+
+00:52:02.860 --> 00:52:03.780
+<v Matevž Luzar>Ja.
+
+00:52:06.700 --> 00:52:11.140
+<v Nejc Žorga Dulmin>Ja, pa se ne spomnim, da bi kdo o tem poročal, kar so bete gor dali.
+
+00:52:11.140 --> 00:52:13.500
+<v Matevž Luzar>Sej nikoli ne poročajo o vsem.
+
+00:52:13.500 --> 00:52:17.352
+<v Nejc Žorga Dulmin>Vem, ampak folk pol, dajo bete gor, pa povej, kva so vse najdli.
+
+00:52:17.352 --> 00:52:18.736
+<v Nejc Žorga Dulmin>In tega nisem zasledil.
+
+00:52:18.736 --> 00:52:19.880
+<v Nejc Žorga Dulmin>Upam, da imaš prav.
+
+00:52:20.120 --> 00:52:22.440
+<v Matevž Luzar>In jih ne dajo sanatorstvo.
+
+00:52:24.700 --> 00:52:26.660
+<v Nejc Žorga Dulmin>Sej ti pravim, upam, da imaš prav.
+
+00:52:30.400 --> 00:52:43.583
+<v Matevž Luzar>Ne, ker ponavad v bistvu lih Apple pri teh 6S oziroma pri S serijah vnaša neke v bistvu novitete, ki niso dizajn.
+
+00:52:43.583 --> 00:52:44.633
+<v Matevž Luzar>internal.
+
+00:52:44.633 --> 00:52:49.300
+<v Matevž Luzar>Recimo Siri se je tudi s 4S-om pojavila.
+
+00:52:49.400 --> 00:52:50.613
+<v Mark Bizilj>Ja, Touch ID.
+
+00:52:50.613 --> 00:52:51.640
+<v Mark Bizilj>Ja, ja, ja.
+
+00:52:51.200 --> 00:52:52.067
+<v Matevž Luzar>maš pravo.
+
+00:52:52.067 --> 00:52:58.653
+<v Matevž Luzar>V bistvu nekaj, kar je povezan z nekaj novo funkcionalnosti, je pri S-verzi.
+
+00:52:58.653 --> 00:53:02.640
+<v Matevž Luzar>Tako da, če bo kaj tazga, bo sigurno pri 6S-u.
+
+00:53:02.640 --> 00:53:04.020
+<v Nejc Žorga Dulmin>Ja, ja, maš pravo, ja.
+
+00:53:04.020 --> 00:53:05.780
+<v Matevž Luzar>Vse enko pride novi dizajn.
+
+00:53:06.200 --> 00:53:07.546
+<v Nejc Žorga Dulmin>Ja, tako.
+
+00:53:07.546 --> 00:53:09.940
+<v Nejc Žorga Dulmin>Resnična zgodba.
+
+00:53:11.200 --> 00:53:12.220
+<v Matevž Luzar>piše življenje.
+
+00:53:13.680 --> 00:53:16.397
+<v Nejc Žorga Dulmin>Mamo show title.
+
+00:53:16.397 --> 00:53:23.360
+<v Nejc Žorga Dulmin>Ja, v iOS 8.4 je pa izginil Home Sharing.
+
+00:53:24.040 --> 00:53:25.660
+<v Mark Bizilj>Kaj že Home Sharing?
+
+00:53:25.660 --> 00:53:35.840
+<v Nejc Žorga Dulmin>V bistvu to, da ti vse naprave, ki so pač, ko rečem, registrirane v Home Sharing, to je s tvojim Apple ID-em, si lahko delijo to iTunes knjižnico.
+
+00:53:35.940 --> 00:53:39.415
+<v Matevž Luzar>To nisem vedel, dokler nisem pripravljen.
+
+00:53:39.415 --> 00:53:39.915
+<v Matevž Luzar>A
+
+00:53:40.520 --> 00:53:42.060
+<v Mark Bizilj>če kaj pa video?
+
+00:53:42.720 --> 00:53:43.951
+<v Matevž Luzar>Video gre čez.
+
+00:53:43.951 --> 00:53:45.094
+<v Matevž Luzar>Video pa gre.
+
+00:53:45.094 --> 00:53:46.940
+<v Matevž Luzar>Video pa lahko šeraš.
+
+00:53:46.940 --> 00:53:52.454
+<v Mark Bizilj>Ker je to edina stvar, ki jaz to uporabljam, je, da na iPadu gledam stvari iz iTunes knjižnice.
+
+00:53:52.454 --> 00:54:00.580
+<v Mark Bizilj>To je edina razlog, zakaj sploh dajem TV serije v iTunes knjižnico, da občasno, ko sem izjemno len, jih lahko gledam na iPadu preko Wi-Fi-a.
+
+00:54:00.700 --> 00:54:04.409
+<v Nejc Žorga Dulmin>No, mislim, da smo še nismo povedali, kaj točno je odstranjen.
+
+00:54:04.409 --> 00:54:13.680
+<v Nejc Žorga Dulmin>Odstranjen je, torej ne moreš poslušati več glasbe, zaradi Apple Music, do katerega danes pol bomo pa šli, čeprav je bil skor ta glavni topik, poleg Apple.
+
+00:54:13.680 --> 00:54:14.940
+<v Mark Bizilj>Bomo, bomo, bomo.
+
+00:54:14.940 --> 00:54:16.480
+<v Nejc Žorga Dulmin>Ne, ne, ne, ne moremo danes.
+
+00:54:16.480 --> 00:54:23.980
+<v Mark Bizilj>Si, si, vej, zdaj vem, da piše ena ura na tvojem posnetku, ampak vsaj 15 minut je ven za zavreč.
+
+00:54:23.680 --> 00:54:25.148
+<v Nejc Žorga Dulmin>Vem, da si ti hardcore.
+
+00:54:25.148 --> 00:54:28.020
+<v Nejc Žorga Dulmin>Ja, okej, no do ura 13 gremo, pa bomo videli.
+
+00:54:27.700 --> 00:54:30.100
+<v Matevž Luzar>Le v nek letvico bo sam manj porezel.
+
+00:54:30.420 --> 00:54:31.546
+<v Nejc Žorga Dulmin>Kaj pa ura manj?
+
+00:54:31.546 --> 00:54:43.021
+<v Nejc Žorga Dulmin>Čakaj zdaj, torej Home Sharinga ni več, ker je Apple Music tukaj in očitno pač tiste licence ne dovoljujejo streamanja preko Wi-Fi doma in to je pač umaknen v iOS.
+
+00:54:43.021 --> 00:54:47.174
+<v Nejc Žorga Dulmin>Na Macih pa Apple TV to še vse laufa tako, kaj prej laufal.
+
+00:54:47.174 --> 00:54:52.102
+<v Nejc Žorga Dulmin>No, Mark, kaj, še preden skočimo na Apple Music, kaj je novega v OS X?
+
+00:54:52.102 --> 00:54:53.580
+<v Nejc Žorga Dulmin>Desetpike, desetpike.
+
+00:54:53.200 --> 00:54:57.480
+<v Mark Bizilj>Ok, tisto, kar je najpomembnejše, je to, da discoveryd ni več.
+
+00:54:57.480 --> 00:55:01.760
+<v Mark Bizilj>To je tisto, ki je delal vse probleme z Wi-Fi-om in z omrežji.
+
+00:55:01.680 --> 00:55:11.877
+<v Nejc Žorga Dulmin>To, veš, da jaz potem, ko je izšel podcast, sem slišel, da je nekaj s tem narobe in potem mi je tako kliknilo, zato mene Wi-Fi in printer heca.
+
+00:55:11.877 --> 00:55:16.440
+<v Nejc Žorga Dulmin>Ker sem mislil, da je printer začel hecat, ampak je bilo to, ne?
+
+00:55:16.240 --> 00:55:18.233
+<v Matevž Luzar>Točno, pa je tudi to mene.
+
+00:55:18.233 --> 00:55:19.000
+<v Matevž Luzar>No, vidiš.
+
+00:55:18.700 --> 00:55:26.200
+<v Mark Bizilj>In oni so naredili za Yosemite nov sistem in zdaj so ga stran vrgel in dal te starga nazaj.
+
+00:55:26.200 --> 00:55:28.520
+<v Nejc Žorga Dulmin>Ja, mečken updatinga, kako se naredi.
+
+00:55:28.520 --> 00:55:29.971
+<v Mark Bizilj>Mečken updatinga, ja.
+
+00:55:29.971 --> 00:55:37.016
+<v Mark Bizilj>To, ok, ta druga stvar, ki je velika, recimo, je to, da zdaj lahko v sistemu enabla TRIM na SSD diski.
+
+00:55:37.016 --> 00:55:45.720
+<v Mark Bizilj>Ni ti treba imeti posebej appa, ni ti treba ne vem kaj delati, samo v terminalu napišeš trimforce enable, enter, boom in dela.
+
+00:55:46.200 --> 00:55:49.320
+<v Nejc Žorga Dulmin>In to je kaj za boljše zdravje vašega SSD-ja?
+
+00:55:49.260 --> 00:55:50.184
+<v Mark Bizilj>Neki tazga, ja.
+
+00:55:50.184 --> 00:56:05.529
+<v Mark Bizilj>Mislim, sej na dostih SSD-jih ni to pomembno, ampak če že lahko, pa je boljš, čeprav jaz bi za vsake SSD-ji googlil, če je to cool, zato ker tam ti da tako zelo veliko opozorilo na začetku, mi nismo odgovorni, če ti boljši računalnik eksplodiru, ne?
+
+00:56:05.529 --> 00:56:08.240
+<v Mark Bizilj>Ker pa še nismo testirali tega na tem disku.
+
+00:56:08.240 --> 00:56:10.193
+<v Nejc Žorga Dulmin>Ja, v bistvu to je za third party zadeve, ne?
+
+00:56:10.193 --> 00:56:10.693
+<v Nejc Žorga Dulmin>Tako da.
+
+00:56:10.200 --> 00:56:23.155
+<v Mark Bizilj>Mogoče so kakšni diski, ki pač ne delajo v redu s tem, ampak pač verjetno ima Trim Enabler stran, ki naredi to isto stvar, ki je produkt, ki je do zdaj bil za denar, zdaj pa to zastonj.
+
+00:56:23.155 --> 00:56:34.359
+<v Mark Bizilj>Verjetno ima oni zelo lepo bazo podatkov, kjeri diski dobro delajo, kjer pa ne, tako da pejte ja, izberite svoje podatke in potem ne kupite pa ampak to zastonj.
+
+00:56:34.359 --> 00:56:36.180
+<v Mark Bizilj>Tako da to je v bistvu to.
+
+00:56:36.200 --> 00:56:39.540
+<v Nejc Žorga Dulmin>Zelo dobro, ni bilo dva stavka, ampak si se kar dobro odrezel.
+
+00:56:39.240 --> 00:56:40.480
+<v Mark Bizilj>Sem hitro govoril.
+
+00:56:41.620 --> 00:56:42.760
+<v Nejc Žorga Dulmin>Apple Music.
+
+00:56:42.760 --> 00:56:45.326
+<v Nejc Žorga Dulmin>Presenečeni nismo nad ceno.
+
+00:56:45.326 --> 00:56:45.826
+<v Nejc Žorga Dulmin>Ja.
+
+00:56:45.611 --> 00:56:46.111
+<v Nejc Žorga Dulmin>Full.
+
+00:56:46.087 --> 00:56:47.322
+<v Nejc Žorga Dulmin>Totalno full.
+
+00:56:47.322 --> 00:56:55.020
+<v Nejc Žorga Dulmin>Jaz sem mislil, da bo 9 pa 14, ali pa kar isto, ker samo evre daš namest dolarja.
+
+00:56:54.860 --> 00:56:58.080
+<v Matevž Luzar>Jaz sem tudi mislil, da bo namest dolarja, bo evri.
+
+00:56:58.200 --> 00:57:02.670
+<v Mark Bizilj>Tisto, kar je najbolj hecno, je, da v različnih državah stane različno dnarja.
+
+00:57:02.670 --> 00:57:08.400
+<v Mark Bizilj>Nekaj sem videl na sliko, upam, da mi pravo najde za zapiske, ampak zdaj ne morem najti na Twitteru.
+
+00:57:08.120 --> 00:57:10.940
+<v Nejc Žorga Dulmin>Recimo, tudi Anglija ima 10 funtov, ne?
+
+00:57:10.740 --> 00:57:14.060
+<v Matevž Luzar>Ja, pa nekaj, nekaj v Aziji ima 3.
+
+00:57:13.600 --> 00:57:22.260
+<v Mark Bizilj>Indija je 2 dolarja na mesec, Rusija je 3 dolarja na mesec, Italija je 10 evrov, Ukrajina je 5 dolarjev.
+
+00:57:22.260 --> 00:57:24.940
+<v Matevž Luzar>Dobro se držimo, glede na populacijo Slovenije.
+
+00:57:26.200 --> 00:57:36.520
+<v Mark Bizilj>Ja, res ne vem, ne vem, ki je tukaj logika, ne vem, ampak jaz sem vesel, enkrat advantage Slovenija.
+
+00:57:38.260 --> 00:57:44.320
+<v Nejc Žorga Dulmin>Jaz sam čakam tako, da je čez tri mesece, ko bo začela naročnina, tako ej, pardon, zmotili smo se v ceni.
+
+00:57:44.200 --> 00:57:53.350
+<v Matevž Luzar>Po prvih informacijah, takrat, ki sem jaz v Slack napisal, je bilo tako, da Slovenija izpade iz Apple Music-a na začetku.
+
+00:57:53.350 --> 00:57:56.980
+<v Matevž Luzar>Zanje, ko sem malo glede iTunes match-a in tega.
+
+00:57:56.980 --> 00:58:02.500
+<v Matevž Luzar>Ko sem jaz imel neke informacije, je bilo tako, da Italija, Slovenija ne.
+
+00:58:03.140 --> 00:58:07.020
+<v Nejc Žorga Dulmin>Ampak me je izbog sem videl, da je 100 držav, se mi je zdelo, da moramo biti noter.
+
+00:58:08.560 --> 00:58:10.520
+<v Matevž Luzar>A misliš, da smo med prvih 100?
+
+00:58:12.200 --> 00:58:17.480
+<v Nejc Žorga Dulmin>Ja, ja, saj so rekli, da je več kot 100 država štartal.
+
+00:58:17.480 --> 00:58:20.360
+<v Nejc Žorga Dulmin>Ja, smo, Ja, smo, ker smo, ne?
+
+00:58:28.820 --> 00:58:48.171
+<v Matevž Luzar>Ja, mislim, kar se me ne tiče, jaz sem kar, jaz nisem tako pristaš tega streaminga, tako videa kot avdija, tako da sem kar malo čakal na to, Spotify pa te drugi mi niso zanimali, sem pred čas, takrat, ko je Apple kupil, v bistvu Beats, sem...
+
+00:58:48.171 --> 00:58:54.248
+<v Matevž Luzar>En teden testiral beats, pa mi je tako jasno ratalo, da zakaj so jih kupili.
+
+00:58:54.248 --> 00:59:03.524
+<v Matevž Luzar>Ker me ta algoritem odzadi kako ti ponuja, v bistvu, kjer je muziko, se mi zdi, da ima boljš ko kjerkoli drug rešen.
+
+00:59:03.524 --> 00:59:12.320
+<v Matevž Luzar>Zelo simple, pa hkrati lahko spreminjaš, tako da mi je hitro jasno ratalo, da jih niso kupili zaradi slušalik.
+
+00:59:12.320 --> 00:59:13.041
+<v Nejc Žorga Dulmin>Ne, to ne.
+
+00:59:13.041 --> 00:59:21.121
+<v Nejc Žorga Dulmin>Ja, drugače, jaz, ko sem prvič app odprl, sem rabil kar malo, da sem se znajd, kva se zdaj tle vse dogaja, a ne.
+
+00:59:21.121 --> 00:59:21.621
+<v Nejc Žorga Dulmin>Resno?
+
+00:59:21.554 --> 00:59:22.054
+<v Nejc Žorga Dulmin>Ja.
+
+00:59:21.770 --> 00:59:26.099
+<v Nejc Žorga Dulmin>Tisti, dober, vsej vem, kaj piše spodaj, vsej to mi je bilo.
+
+00:59:26.099 --> 00:59:51.925
+<v Nejc Žorga Dulmin>To sem razumev, kaj da je tam je radio, tam je moja glasba, potem pa primir recimo, malo grem, itak pa sem šel gledat neke komade, ki sem jih rečem, zdaj poslušam na YouTube, pa nisem jih kupil, zdaj sem pa jaz to knjižnico nafilal, in iščem stvari, in tako, ok, daj to dodaj v moj muzik, daš v plus, in potem grem v moj muzik in jaz teh stvari tam ne vidim.
+
+00:59:51.925 --> 00:59:54.089
+<v Nejc Žorga Dulmin>In kaj je zato, kaj se dodaje?
+
+00:59:54.089 --> 00:59:54.666
+<v Nejc Žorga Dulmin>In je...
+
+00:59:54.666 --> 01:00:00.149
+<v Nejc Žorga Dulmin>In je po defoltu je bilo, da mi je prikazval samo glasbo, ki je na telefonu.
+
+01:00:00.149 --> 01:00:02.962
+<v Nejc Žorga Dulmin>Torej, brez tiste, ki je streamena, ne?
+
+01:00:02.962 --> 01:00:13.855
+<v Nejc Žorga Dulmin>In to moraš pa pol klikam tam na Artist ali pa Album, da se ti un meni odpre in pol imaš čisto na dnu un kakor show only offline music ali nekaj tazga.
+
+01:00:13.855 --> 01:00:20.420
+<v Nejc Žorga Dulmin>In sem mogel to izklopiti, potem sem mi pa vse pokazali in tudi tiste, ki sem jih predodal.
+
+01:00:20.880 --> 01:00:22.509
+<v Matevž Luzar>Pa imaš iTunes Match?
+
+01:00:22.509 --> 01:00:23.440
+<v Matevž Luzar>Ali ne imaš?
+
+01:00:23.700 --> 01:00:26.520
+<v Nejc Žorga Dulmin>imam, pa zdaj ga imam itak izklopu, ne.
+
+01:00:27.400 --> 01:00:28.079
+<v Matevž Luzar>Misliš?
+
+01:00:28.079 --> 01:00:29.340
+<v Matevž Luzar>Si prepričan.
+
+01:00:29.220 --> 01:00:36.298
+<v Nejc Žorga Dulmin>Ja, nimam nobenih takih čudnih stvari, kaj jih, no, pa tudi, če jih imam, so vse eni.
+
+01:00:36.298 --> 01:00:37.380
+<v Nejc Žorga Dulmin>Ja, ne rabim.
+
+01:00:37.380 --> 01:00:40.580
+<v Mark Bizilj>Tukaj en kup asteriksov, dokaj ni lahko še poglej.
+
+01:00:41.100 --> 01:00:44.720
+<v Nejc Žorga Dulmin>Ampak, basically, če imaš Apple Music, ne rabiš iTunes.
+
+01:00:45.200 --> 01:00:59.206
+<v Matevž Luzar>Se strinjam, čeprav imaš te, ki imaš neke druge stvari, ki bomo naprej še govorili verjetno o tem, v iCloud Music Library in v stvarih, ki so tam.
+
+01:00:59.206 --> 01:01:11.101
+<v Matevž Luzar>Ampak nekako meni, jaz sem v bistvu od prvega dneva iTunes match user, pa tako imam vso muziko, ki jo imam doma, sem jo dal.
+
+01:01:11.101 --> 01:01:17.241
+<v Matevž Luzar>Prvič v lajfu kompjuter, pa dal v cloud, pa zbriso z kompjutera.
+
+01:01:17.241 --> 01:01:23.380
+<v Matevž Luzar>Tako da imam za nekih 18 dni lahko non stop poslušam vso muziko.
+
+01:01:23.380 --> 01:01:25.660
+<v Nejc Žorga Dulmin>Po mojšem delu.
+
+01:01:25.660 --> 01:01:30.400
+<v Matevž Luzar>Mal me skrbi, kako se bo to nekako skupi.
+
+01:01:30.870 --> 01:01:32.532
+<v Nejc Žorga Dulmin>Aha, ker imaš vse tam, ne?
+
+01:01:32.532 --> 01:01:34.770
+<v Nejc Žorga Dulmin>Ni glih tako, da bi ti še enkrat...
+
+01:01:35.200 --> 01:01:42.937
+<v Matevž Luzar>Ja, veš, imam toliko enih stvari, mislim, res je zelo, če bi poslušal, bi 18 dni poslušal.
+
+01:01:42.937 --> 01:01:47.838
+<v Matevž Luzar>Eno za drugim, tako da mi je kar majze, ne vem kaj s tem.
+
+01:01:47.838 --> 01:01:55.145
+<v Matevž Luzar>Možda bom počakal z iTunes matchom odpovedjo, sem pa zelo navdušen na te Apple Music.
+
+01:01:55.145 --> 01:02:11.480
+<v Matevž Luzar>Mi zdi, da je rešito, da je to pač, a veš, tako, ko se mi zdi, da Apple Watch, po Apple Watchu nimaš več razloga, zakaj bi Pebble kupil, po Apple Music ni razloga, zakaj bi Spotify poslušal.
+
+01:02:11.160 --> 01:02:15.180
+<v Nejc Žorga Dulmin>Ja, pa Spotify itak ni pri nas, mislim, moraš jo spet čez uvinke, a ne?
+
+01:02:15.200 --> 01:02:16.503
+<v Matevž Luzar>Ja, itak, itak.
+
+01:02:16.503 --> 01:02:18.850
+<v Matevž Luzar>Ampak to nasplošno govorim.
+
+01:02:18.850 --> 01:02:25.280
+<v Matevž Luzar>Jaz ne razumem, zakaj bi imel Pebble, razen to, da ti baterija se ni drži.
+
+01:02:25.280 --> 01:02:32.360
+<v Nejc Žorga Dulmin>Ja, ne vem, baterija pa vid se ful boljš na soncu, ampak to niso neke glavne funkcionalnosti.
+
+01:02:32.240 --> 01:02:34.660
+<v Matevž Luzar>Ja, tudi ni tak problem.
+
+01:02:34.820 --> 01:02:36.140
+<v Nejc Žorga Dulmin>Ja, sej to.
+
+01:02:36.940 --> 01:02:42.780
+<v Matevž Luzar>Tudi na, recimo, Apple Watch se je zelo dobro vid na soncu.
+
+01:02:43.200 --> 01:02:53.493
+<v Nejc Žorga Dulmin>A sta, jaz sem imel ene, je bilo par, ne vem, bugov ali kar, ko se je dogajalo, ko sem bil na računalniku, ko sem si dodal album.
+
+01:02:53.493 --> 01:03:05.143
+<v Nejc Žorga Dulmin>Un pač un plus in grem tam pod My Music in je bil album brez naslovnice, torej prazen in vsi komadi so bili tako sivi, da jih nisem mogel klikati.
+
+01:03:05.143 --> 01:03:05.643
+<v Nejc Žorga Dulmin>A?
+
+01:03:05.302 --> 01:03:07.935
+<v Nejc Žorga Dulmin>Mislim, da si imel tega problemu.
+
+01:03:07.935 --> 01:03:11.765
+<v Nejc Žorga Dulmin>In potem, ne vem, par ur kasnej pa nič ni delal.
+
+01:03:11.765 --> 01:03:21.500
+<v Nejc Žorga Dulmin>Mislim, par ur kasnej sem pa potem šel to odbrisati, pa še enkrat tja poiskati glasbo in spet plus, potem je bilo pa okej.
+
+01:03:21.700 --> 01:03:24.680
+<v Matevž Luzar>Je bil ta prvi album od Taylor Swift?
+
+01:03:25.660 --> 01:03:30.540
+<v Nejc Žorga Dulmin>Je bil en od prvih, ampak nisem, da ta ni bil ta prvi.
+
+01:03:30.540 --> 01:03:34.560
+<v Matevž Luzar>Ja, veliki, veliki, da on odan je prvič ta album.
+
+01:03:34.240 --> 01:03:35.800
+<v Nejc Žorga Dulmin>Ja, jaz sem med njimi.
+
+01:03:35.800 --> 01:03:37.400
+<v Matevž Luzar>Super marketing, jaz tudi.
+
+01:03:39.120 --> 01:03:41.160
+<v Mark Bizilj>Ja, sej ni slab album.
+
+01:03:41.200 --> 01:03:42.725
+<v Nejc Žorga Dulmin>Gre zelo v uho.
+
+01:03:42.725 --> 01:03:43.225
+<v Nejc Žorga Dulmin>Ja.
+
+01:03:43.030 --> 01:03:51.878
+<v Nejc Žorga Dulmin>Ja, no, to je bilo par takih, ki se mi zdi, ne vem, pač porodnikarči, bi jim rekel, no.
+
+01:03:51.878 --> 01:04:00.928
+<v Nejc Žorga Dulmin>Ostalo pa je kar šiba, no, mislim, za to ceno, ki je v bistvu menj kot en album na mesec.
+
+01:04:00.928 --> 01:04:28.690
+<v Nejc Žorga Dulmin>imaš vse kar češ mora vlesen, Mark je malo bolj zbirčen pri meni ni bilo razmišljeno da sem takoj vklopil še tale family paketi in da imaš, imam jaz isto family paket je zelo dobra mislim takoj za dva usera se ti splača ja ja če si en, pol verjetno family ni za tebe Hvala.
+
+01:04:28.200 --> 01:04:31.400
+<v Matevž Luzar>Ni, razen če si zelo želiš family.
+
+01:04:31.400 --> 01:04:36.320
+<v Nejc Žorga Dulmin>Ja, pa to potem je tvoje selling feature, kaj greš na dejte.
+
+01:04:36.320 --> 01:04:40.080
+<v Matevž Luzar>Do you want family?
+
+01:04:46.140 --> 01:05:00.520
+<v Mark Bizilj>Ja, no, meni se ni hotel vklopati pač ta iTunes, iCloud Music Library, pač, ko sem ga šel vklopati, mi je v settingsih rekel, prosim, vklopi ga v settingsih in je bil ok tam, čeprav sem že bil v settingsih, ne.
+
+01:05:00.520 --> 01:05:02.345
+<v Nejc Žorga Dulmin>Ni si jedini, ne, kukor vem.
+
+01:05:02.345 --> 01:05:02.845
+<v Nejc Žorga Dulmin>Ja.
+
+01:05:02.345 --> 01:05:06.292
+<v Mark Bizilj>Ampak potem po parih urah se zrihta, neč delati.
+
+01:05:06.292 --> 01:05:15.586
+<v Mark Bizilj>To pa ne vem, ko sem dajal albume iz iTunesa gor v My Music, so se nekateri platnice od stvari pomešali malo.
+
+01:05:15.586 --> 01:05:20.957
+<v Mark Bizilj>Ampak s tem, da si mi jih odstranil in dodal nazaj, je bilo ok.
+
+01:05:20.957 --> 01:05:28.886
+<v Mark Bizilj>Če jaz iz iTunesa, nekatere stvari, ki jih imam v iTunes knjižnici, jih ni v njihovem klaudu.
+
+01:05:28.886 --> 01:05:36.645
+<v Mark Bizilj>Tako da jih lahko z Apple Musicom, z tem z nej iTunes matchem, jih lahko isto uploadaš gor.
+
+01:05:36.645 --> 01:05:57.448
+<v Mark Bizilj>Ampak zaradi nekega razloga ne morem izbrati desetih albumov in reči, pač eto iCloud Music, ampak moraš enkrat pa po enkrat klikat, počakati, da ga do konca uploada in potem naslednji izbrati, ker če izbereš dva na enkrat, samo te bolj ga nazi.
+
+01:05:57.448 --> 01:06:02.052
+<v Mark Bizilj>Upam, da je to spet nek problem začetka, pač ena nula.
+
+01:06:02.052 --> 01:06:08.020
+<v Mark Bizilj>Cel iTunes so zdaj še eno stvar not zrinil, ni bilo še dost, reka not.
+
+01:06:07.700 --> 01:06:16.352
+<v Matevž Luzar>Mislim, da je to Apple Music, ki je v bistvu zdaj, ki se je pojavil, je bil iTunes.
+
+01:06:16.352 --> 01:06:19.375
+<v Matevž Luzar>Apple Music je konc iPod ere.
+
+01:06:19.375 --> 01:06:23.440
+<v Matevž Luzar>To je zdaj tist, ki je v bistvu zadnja.
+
+01:06:23.460 --> 01:06:28.600
+<v Mark Bizilj>So stvari na iTunes storu, ki jih ni na Apple Musicu.
+
+01:06:28.600 --> 01:06:30.400
+<v Matevž Luzar>Ja, ja, ampak.
+
+01:06:30.700 --> 01:06:50.515
+<v Nejc Žorga Dulmin>Je bilo pa zdaj prvič, videl sem en dober predlog, s katerim se pa res strinjamo, ne, ker Apple muzike je zdaj res, da imaš vse, imaš tisti zdaj tvoj dom za glasbo in za iskanje in raziskovanje in odkrivanje in to bi bil pa res čas, da rata zdaj svoj App in gre ven iz iTunes.
+
+01:06:50.515 --> 01:06:51.520
+<v Nejc Žorga Dulmin>Na Macu, a ne.
+
+01:06:51.200 --> 01:06:58.232
+<v Mark Bizilj>Zdaj, na Macu je ful velik problem, zato ker ti imaš tam svojo lastno muziko, ki jo imaš na disku, ne?
+
+01:06:58.232 --> 01:07:04.574
+<v Mark Bizilj>In zdaj v istem cajtu imaš še muziko, katero si ti v bistvu ne lastiš, ampak jo samo rentaš.
+
+01:07:04.574 --> 01:07:05.074
+<v Mark Bizilj>Ja.
+
+01:07:04.781 --> 01:07:29.462
+<v Mark Bizilj>Zdaj, zdaj, zato ker zdaj z, pač Apple je imel to stvar, je, mi smo brez DRM-ja, ne, ampak zdaj, če imaš ti iTunes Music, mislim Apple Music, si prišel nazaj z DRM-jem, zato ker te muzike si ti ne lastiš, ampak jo samo rentaš, ne, in to muzika, ko ti downloadaš dol na iTunes iz tega, ne, ima tudi DRM-a notri in ne moreš pač brez, da imaš licenco predvajat.
+
+01:07:29.462 --> 01:07:31.668
+<v Mark Bizilj>In zdaj, tukaj je še en problem.
+
+01:07:31.668 --> 01:07:41.181
+<v Mark Bizilj>Če ti uploada svoje albume, ki si jih dovolj dolazili z CD-ja na Apple Music, jih zbrišeš in jih dol daš nazaj, boš dobil DRM-jane kopije.
+
+01:07:41.181 --> 01:07:46.145
+<v Mark Bizilj>Tako kot z iTunes matchom si dobil nazaj kopije, ki so bile brez DRM-ja.
+
+01:07:46.145 --> 01:07:52.763
+<v Mark Bizilj>V bistvu, če hočeš, pač moreš nujno davno celo svojo knjižnico nazaj, dol, če jo hočeš še imeti.
+
+01:07:52.763 --> 01:08:02.070
+<v Mark Bizilj>Zato, ker če v bistvu samo konverteruj v Apple Music, bo vsa muzika ratala DRM-jena in jo ne boš več mogel imeti, brez da jo predvaješ.
+
+01:08:02.070 --> 01:08:06.550
+<v Matevž Luzar>Ne, lahko jo bom imel, samo moram biti naročen na Apple Music.
+
+01:08:06.700 --> 01:08:21.940
+<v Mark Bizilj>Ja, v bistvu pač s tem, da če si ti uploadov celo knjižnico, jo zbrisu doma, pač čisto, 100%, v bistvu zgubiš dostop do svoje muzike, ne, brez da jim plačuješ, ker je, pač tukaj je tak edge case, ki je rahlo, tako je, ne.
+
+01:08:21.940 --> 01:08:25.440
+<v Matevž Luzar>Naj spolno, ampak čakaj, jaz če downloadem vse, v bistvu.
+
+01:08:25.340 --> 01:08:31.440
+<v Mark Bizilj>Če downloadiš vse, zajcem z Matchom, boš pač dobil lepo kopijo brez DRM-ja, si jo spraviš nekam.
+
+01:08:31.700 --> 01:08:40.260
+<v Matevž Luzar>Ampak pa res pa lahko v iCloud spet naložim gor in bo DRM free ali ne bo.
+
+01:08:40.200 --> 01:08:42.990
+<v Mark Bizilj>Ko imaš Apple Music, ni več DRM-o free.
+
+01:08:42.990 --> 01:08:46.496
+<v Mark Bizilj>To je razlika med iTunes Match-om pa Apple Music.
+
+01:08:46.496 --> 01:08:53.007
+<v Mark Bizilj>Apple Music ima DRM-o, zato ker ti samo rentaš muziko, iTunes Match pa ti si lastiš muziko.
+
+01:08:53.007 --> 01:09:00.520
+<v Mark Bizilj>Zato ker je vse to v istem appu, na istem kraju in se dobesedno dotikajo en album in drug album med sabo.
+
+01:09:00.520 --> 01:09:02.830
+<v Matevž Luzar>To je zelo značajno.
+
+01:09:02.830 --> 01:09:05.140
+<v Matevž Luzar>To je zelo značajno.
+
+01:09:07.700 --> 01:09:16.580
+<v Mark Bizilj>No sej na telefonu je malo bolj logično, ampak še zmeram, meni se pa, kako searchaš, kako searchaš Apple muziko ali pa svojo muziko, ko imaš tistogel na veliko pism.
+
+01:09:16.580 --> 01:09:17.495
+<v Mark Bizilj>To mi je pa cool.
+
+01:09:17.495 --> 01:09:18.840
+<v Mark Bizilj>Meni pa tistogel ni cool.
+
+01:09:18.840 --> 01:09:22.080
+<v Matevž Luzar>Meni je pa to the best, v bistvu končno, v bistvu veš, kaj searcha.
+
+01:09:22.760 --> 01:09:23.860
+<v Nejc Žorga Dulmin>Meni je super.
+
+01:09:24.200 --> 01:09:24.700
+<v Matevž Luzar>Ok.
+
+01:09:24.420 --> 01:09:38.268
+<v Matevž Luzar>Jaz recimo nisem imel nobenih problemov pri aktivaciji, ampak sem popazil, ker imam iTunes match, da v zadnjem tednu so se mi kakšni albumi razpolovili v bistvu iTunes matchu na dva kavrja.
+
+01:09:38.268 --> 01:09:53.874
+<v Matevž Luzar>A je, da pol albuma je bilo kot svoj album, pol albuma, pa svoj album, ampak ne v vrstnem redu, ampak ne vem, drugi, osmi, deseti komad so bili svoj album, ostale so bili pa svoji, tako nekaj čudno se je dogajalo.
+
+01:09:53.874 --> 01:10:02.080
+<v Matevž Luzar>To je samo zadnji teden, v bistvu s tem, ki sem pa Apple Music aktiviral, je pa vse nazaj šlo tako, kot je bilo.
+
+01:10:03.320 --> 01:10:10.985
+<v Mark Bizilj>Nekateri ljudje so tudi rekli, da so zgubili zvezdice, pa kakor so jih predvajali in tako naprej.
+
+01:10:10.985 --> 01:10:24.340
+<v Mark Bizilj>Verjetno je najbolj, če imaš backup v iTunes library, da jo povoziš in daš backup nazaj, pa bo, če še enkrat vklopiš, mogoče ne bo tega naredil, če se je komu to zgodil.
+
+01:10:26.500 --> 01:10:29.952
+<v Matevž Luzar>Se ne može med vsega ne diski.
+
+01:10:29.952 --> 01:10:33.520
+<v Matevž Luzar>tolih poantajtjens, bistvo meč.
+
+01:10:33.220 --> 01:10:55.021
+<v Mark Bizilj>Ja, ne, nekateri ljudi imajo pač zelo staro knjižnico, ki so vsako pesem jim dal taj tri zvezdice, taj štir zvezdice in tako naprej, ne, in imajo na podlagi, kolikor so kaj poslušali, narejene pač inteligentne playliste, ne, in pač tem ljudem je zelo, pač, a, nekaj, kar sem skupaj vse boje rejtinge, ki so jih leta in leta delal, ne, pač ni lih fajn.
+
+01:10:55.021 --> 01:10:55.521
+<v Mark Bizilj>Hm, jep.
+
+01:10:55.518 --> 01:11:01.605
+<v Mark Bizilj>To no, zdaj pa jaz, ki sem pa čisto bil že Beats uporabnik, sem ono, pa no, ja, to je Beats, okej.
+
+01:11:01.605 --> 01:11:07.195
+<v Mark Bizilj>In no, no, no, dejmo zdaj se tapkati in pogledamo, če mi bo priporočal kaj, kaj meni všeč.
+
+01:11:07.195 --> 01:11:09.120
+<v Mark Bizilj>A veš, kaj so oni balončki, ne?
+
+01:11:10.190 --> 01:11:16.170
+<v Nejc Žorga Dulmin>Ja, glede balončkov, jaz sem pogrešal mest instrumental ali pa movie ali kaj tazga.
+
+01:11:16.390 --> 01:11:17.755
+<v Mark Bizilj>Ja, ne, to ni žal.
+
+01:11:17.755 --> 01:11:20.181
+<v Mark Bizilj>To ni žanr, kaj ga je, prepozna.
+
+01:11:20.181 --> 01:11:37.621
+<v Mark Bizilj>In pač, ja, tam, in potem je, a ja, če držiš nekaj, saj to na balončku, ti dejansko odstrani ti žanr, kakor meni ni všeč, ne, ne samo, da lahko rečiš, kaj ti je všeč, da lahko tudi držiš nekaj, saj na balončkih in ti jih odstrani.
+
+01:11:37.621 --> 01:11:45.734
+<v Mark Bizilj>In pač, tata, no, v glavnom, tiste stvari, pač, recimo, da mi je to všeč, ampak ne, ne, pač, ne, meni všeč.
+
+01:11:45.734 --> 01:11:46.796
+<v Mark Bizilj>Muzika iz igr.
+
+01:11:46.796 --> 01:11:51.800
+<v Mark Bizilj>To je neki krpačkajstvoh, to je elektronik, mogoče, indie, mogoče.
+
+01:11:52.670 --> 01:11:54.430
+<v Nejc Žorga Dulmin>Elektronik je, doskrat je.
+
+01:11:54.200 --> 01:11:59.427
+<v Mark Bizilj>Ja, no sej, ampak pod elektronik ti da ven stvari, pač v glavnem.
+
+01:11:59.427 --> 01:12:06.021
+<v Mark Bizilj>Inak je dober to naredim in pol mi predlaga stvari, ki so stvari, ki mi niso všeč.
+
+01:12:06.021 --> 01:12:13.821
+<v Mark Bizilj>Pač velik problem tega for you teba, je, da ti tam predlaga playliste, ki so jih ljudje naredili.
+
+01:12:13.821 --> 01:12:17.600
+<v Mark Bizilj>Kar je super, če imaš okus kot normalni ljudje.
+
+01:12:17.600 --> 01:12:30.144
+<v Mark Bizilj>Če pa imaš čuden okus, ki je mogoče ne tist, kar večino ljudi, ki posluša muziko in dela v industriji muzike, potem pa ti tista stvar ne zna predlagati neč.
+
+01:12:30.144 --> 01:12:37.140
+<v Mark Bizilj>In ti v bistvu rešitve, ki so čisto robotske, ti znajo dejansko predlagati veliko bolj.
+
+01:12:37.200 --> 01:12:48.610
+<v Matevž Luzar>Ja, za v bistvu tako specifične v bistvu user je kar težko, ker jaz imam pa primer, ti recimo poslušaš glasbo, jaz pa od gama do opera v bistvu.
+
+01:12:48.610 --> 01:13:02.160
+<v Matevž Luzar>In je to v bistvu nek način lost, zato ker pa poslušam šrok spektr dobra muzika, ki mi je všeč, ni pa tako, da bi zdaj ful se palil na nekaj, da bi samo en žanar poslušal.
+
+01:13:02.160 --> 01:13:04.980
+<v Mark Bizilj>No sej, zato je v bistvu v redu, ker ti zelo različne stvari.
+
+01:13:04.700 --> 01:13:20.729
+<v Matevž Luzar>Ja, samo recimo v klasični muziki pa nima veliko, tam še se mi zdi, da imajo še veliko dela, da najdejo, ne vem, ni tako, da bi ti ful ponujal, se mi zdi, da je berlinska filharmonija.
+
+01:13:20.729 --> 01:13:28.570
+<v Matevž Luzar>V mojem Apple Musicu se zdi, da je sami berlinska filharmonija, ni še drugih, ni dunajske.
+
+01:13:28.570 --> 01:13:34.145
+<v Matevž Luzar>Razumem, da je nekaj vplival tudi moj iTunes Match akount na to.
+
+01:13:34.145 --> 01:13:42.160
+<v Matevž Luzar>Ker je vplival pa pri tem konektu, ki ga ima noter, sem ene stvari že avtomatsko downloadal.
+
+01:13:42.160 --> 01:13:45.170
+<v Mark Bizilj>Ja, tisti, kar že imaš v knjižnici, ti je avtomatsko downloadal.
+
+01:13:45.170 --> 01:13:46.550
+<v Matevž Luzar>Al sam tisti, kar imaš downloaden.
+
+01:13:47.270 --> 01:13:48.650
+<v Mark Bizilj>Ja, snabi.
+
+01:13:48.700 --> 01:13:50.372
+<v Matevž Luzar>Tista na cloudu ni.
+
+01:13:50.372 --> 01:13:52.660
+<v Matevž Luzar>Tako sem jaz imel občutek.
+
+01:13:52.740 --> 01:13:54.215
+<v Mark Bizilj>Tiska ma že ne napravi.
+
+01:13:54.215 --> 01:14:01.848
+<v Mark Bizilj>Ne vem, no, mislim, ker jaz tudi, ne vem, ker sem delal pol, a veš, kar lahko narediš radio station iz neke glasbe, ne?
+
+01:14:01.848 --> 01:14:02.348
+<v Mark Bizilj>Ja.
+
+01:14:02.040 --> 01:14:05.500
+<v Nejc Žorga Dulmin>Sej, a ni to ta način, kjer...
+
+01:14:05.200 --> 01:14:06.941
+<v Mark Bizilj>in potem te robotske deli.
+
+01:14:06.941 --> 01:14:12.967
+<v Mark Bizilj>Mislim, imaš en del, ki imaš playliste, ki so naprej narejene, ki imaš intro to something.
+
+01:14:12.967 --> 01:14:14.307
+<v Mark Bizilj>To je tisto for you.
+
+01:14:14.307 --> 01:14:17.253
+<v Mark Bizilj>Ali pa tisti njihov opisi so meni tako nori.
+
+01:14:17.253 --> 01:14:18.860
+<v Mark Bizilj>Ki jih odpreš in imaš...
+
+01:14:18.860 --> 01:14:20.044
+<v Nejc Žorga Dulmin>Ja, opisi so the best.
+
+01:14:20.044 --> 01:14:24.080
+<v Nejc Žorga Dulmin>Meni je najbolj smišno, ker si vedno mislim, da je to nekdo mogel napisati.
+
+01:14:24.980 --> 01:14:29.759
+<v Matevž Luzar>Sam radio, to so že lansko leto predstavljali, dve leti nazaj.
+
+01:14:29.759 --> 01:14:31.840
+<v Matevž Luzar>iTunes radio, obstaja že...
+
+01:14:32.200 --> 01:14:40.040
+<v Nejc Žorga Dulmin>Ja, ampak zdaj v bistvu iTunes, ja, ne, ja, ja, ja, Sejžen, taj, sem takrat je bil čisto omejen, je bil mislim, sam Amerika pa Australija.
+
+01:14:40.040 --> 01:14:43.920
+<v Mark Bizilj>Ja, zdaj pa za cel svet se mi zdi, je, ne?
+
+01:14:44.040 --> 01:14:49.220
+<v Nejc Žorga Dulmin>Ja, itak, mislim, sej imaš Apple Music, sej tisti je zdaj mehen košček v resnici.
+
+01:14:49.200 --> 01:15:10.097
+<v Mark Bizilj>To, ampak, v glavnem, pač, tudi nemojšo počakati, da bo Beats 1, ampak pač sam radio, ne, jaz sem pač dal en komad notri in ok, daj mi radio, ne, in spet pač, recimo, muzika iz iger, zelo no, ta prva stvar cool, ta druga stvar cool, ta treta stvar cool, oziroma, ta treta stvar rap.
+
+01:15:10.097 --> 01:15:13.951
+<v Mark Bizilj>Ok, kako si li kar iz osmbitne muzike prišel na rap?
+
+01:15:13.951 --> 01:15:15.136
+<v Mark Bizilj>Kaj ti ni jasen?
+
+01:15:15.136 --> 01:15:18.026
+<v Mark Bizilj>No, pa sej si tam dal, da ne maraš, ne?
+
+01:15:18.026 --> 01:15:23.510
+<v Mark Bizilj>In sem tam, da ne maram rap, ja, valjda, ampak mi je še zmerom priporočen.
+
+01:15:23.230 --> 01:15:26.950
+<v Matevž Luzar>Očitno ti hoče dopovedovati, da ne smeš osmbitne muzike poslušati.
+
+01:15:27.200 --> 01:15:45.393
+<v Mark Bizilj>Ja, mislim se, ne vem, se tista je dokaj klavirska, res pa mal trash muzika, ampak sej, vse, kar hočem reči, jaz sem prišel z Google muziko do te mere, da vse, kar mi je priporočil, mi je bilo všeč, lahko sem prižgal v njihov radio in sem dobil samo...
+
+01:15:45.393 --> 01:15:49.435
+<v Mark Bizilj>Vsaka muzika mi je bila všeč in sem bil zelo zadovoljen.
+
+01:15:49.435 --> 01:15:55.933
+<v Mark Bizilj>Jaz pa sem šel stran od originalnega Beatsa, ker meni je dejansko všeč novo muziko iskati.
+
+01:15:55.933 --> 01:16:04.235
+<v Mark Bizilj>Meni je všeč, da ti priporoča stvari, ki so podobne temu, ki so ti všeč, ampak niso točno tiste, ki že itak poznaš.
+
+01:16:04.235 --> 01:16:10.588
+<v Mark Bizilj>In od originalnega Beatsa, ki sem ga uporabljal na 3-4 mesece, sem šel lih stran, ker...
+
+01:16:10.588 --> 01:16:13.837
+<v Mark Bizilj>Mi je priporočil sam stvari, ki mi niso všeč.
+
+01:16:13.837 --> 01:16:16.724
+<v Mark Bizilj>Ej, Marka, bi poslušal Madonna iz 80-ih?
+
+01:16:16.724 --> 01:16:17.446
+<v Mark Bizilj>Ne, hvala.
+
+01:16:17.446 --> 01:16:21.056
+<v Mark Bizilj>Ej, Marka, bi poslušal elektronsko muziko iz 2001?
+
+01:16:21.056 --> 01:16:21.778
+<v Mark Bizilj>Ne, hvala.
+
+01:16:21.778 --> 01:16:22.861
+<v Mark Bizilj>In tako naprej.
+
+01:16:22.861 --> 01:16:28.853
+<v Mark Bizilj>Zdaj poklikam te njihove for you recommendatione in spet vidim, eee, stvari, ki je.
+
+01:16:28.853 --> 01:16:36.000
+<v Mark Bizilj>Ampak zdaj bom pač počakal mesec, dva, ustrajno srčkal stvari, ki so mi všeč in videl, če bo boljš.
+
+01:16:36.200 --> 01:16:41.340
+<v Matevž Luzar>Mogoče ne smeš v zanikanju živeti, mogoče se povezuje s tvojo podzavest.
+
+01:16:42.800 --> 01:16:45.700
+<v Nejc Žorga Dulmin>Mark, sprejmi Madonna v svoje življenje.
+
+01:16:45.400 --> 01:16:46.600
+<v Matevž Luzar>Like a virgin.
+
+01:16:51.360 --> 01:16:53.606
+<v Mark Bizilj>kdo je poslušal radio?
+
+01:16:53.606 --> 01:16:57.180
+<v Mark Bizilj>Revolucionarni, celosvetovni radio.
+
+01:16:57.200 --> 01:17:04.880
+<v Nejc Žorga Dulmin>sekund, ker, ker sem imel čas za glasbo, sem raj posvetil svoji glasbi, se mi ni dal z tistim radiem obada, tako da me še čaka.
+
+01:17:04.880 --> 01:17:11.480
+<v Matevž Luzar>Jaz kot, ja, mislim, sem poslušal čist malo, v bistvu, tako, ne vem, ne vem, zakaj bi zdaj niki, ne.
+
+01:17:12.700 --> 01:17:17.047
+<v Mark Bizilj>Jaz sem se bolj trudil in tisto, kar sem najbolj, ok, to je radio.
+
+01:17:17.047 --> 01:17:25.872
+<v Mark Bizilj>A veš tiste grozne radijske reklame, ki imajo vse efekte, če je zloženo na enkrat, ki je ena pesem, ki se stokrat ponovi in vse tisto.
+
+01:17:25.872 --> 01:17:28.243
+<v Mark Bizilj>Menju, ki ječu radio, je tudi tukaj.
+
+01:17:28.243 --> 01:17:45.696
+<v Mark Bizilj>In to, da pač med vsakim komadem stokrat povejo, mi smo Beats 1, zato ker pač to ni, ker je to edina stvar, ki jo lahko poslušaš na telefonu preko iTunesa, moraš stokrat povedati, kaj zdaj trenutno poslušaš in moraš stokrat povedati, da so worldwide, always on itd.
+
+01:17:45.696 --> 01:17:51.360
+<v Mark Bizilj>Čeprav dejansko je samo 12 ur contenta, ki se dvakrat ponovi, nište dve stot contenta.
+
+01:17:51.360 --> 01:17:55.770
+<v Matevž Luzar>Lej, jaz mislim, da je kdo koli bi rad radio poslušal, ne raj valj dve stot, dvakrat poslušal.
+
+01:17:56.200 --> 01:18:14.916
+<v Mark Bizilj>Ja, mislim, tisto, kar je cool, je to, da imaš dejansko v Now Playing tisto pesem, ki jo predvajajo in tudi vse, kar predvajajo, lahko vidiš kot playlisto, ni ti treba njih poslušati, ampak vse, kar je bilo v preteklosti, lahko dobiš tudi kot playlisto, pač čisto normalno, brez njihove komentarje, kar je tudi okej.
+
+01:18:14.916 --> 01:18:18.647
+<v Mark Bizilj>Tako da je en kup zanimivih stvari, ampak se še zmeram v radio.
+
+01:18:18.647 --> 01:18:22.260
+<v Mark Bizilj>In če bi hotu radio, bi delal, kaj treba skočiti, ne vem, no.
+
+01:18:22.200 --> 01:18:26.980
+<v Matevž Luzar>No, samo moraš verjeti, da pa Beats 1 bo ful popularno.
+
+01:18:26.980 --> 01:18:33.585
+<v Matevž Luzar>Za določeno to ciljno publiko, na kjer targetira, tam bo v bistvu popularno.
+
+01:18:33.585 --> 01:18:34.280
+<v Matevž Luzar>Po moje.
+
+01:18:34.420 --> 01:18:38.200
+<v Mark Bizilj>Ja, sej, je zanimiva ideja, ampak ni za mene.
+
+01:18:40.920 --> 01:18:44.237
+<v Nejc Žorga Dulmin>Veš, kjer je ideja meni zanimiva?
+
+01:18:44.237 --> 01:18:46.146
+<v Nejc Žorga Dulmin>Da je ura že daleč.
+
+01:18:46.146 --> 01:18:48.860
+<v Nejc Žorga Dulmin>Ura je že daleč, prav Nejc.
+
+01:18:49.200 --> 01:18:51.140
+<v Matevž Luzar>Ah, bih slik prav.
+
+01:18:51.280 --> 01:18:54.060
+<v Nejc Žorga Dulmin>Ja, evo, 1.26, no toliko smo ciljali.
+
+01:18:54.120 --> 01:19:01.680
+<v Mark Bizilj>Ja, sej pa poslušalci bojo videli drugo številko, bojo rekli, ha, sej so bili samo uro pa pet minut, zakaj se je bunjato v kraso.
+
+01:19:01.680 --> 01:19:11.269
+<v Nejc Žorga Dulmin>Ja, no, pa pa, draga sogovornika, ač možemo zapakirati to sto drugo epizodo?
+
+01:19:11.269 --> 01:19:11.900
+<v Nejc Žorga Dulmin>Mark?
+
+01:19:13.840 --> 01:19:16.620
+<v Mark Bizilj>Da, Nejc, dajmo zapakirati.
+
+01:19:18.020 --> 01:19:29.180
+<v Nejc Žorga Dulmin>Ok, potem pa hvala Matevž, da ste se nam pridružili, super, da smo lahko se pogovorili o Apple Watchu in povej še poslušalcem, kje te lahko najdejo.
+
+01:19:29.200 --> 01:19:30.405
+<v Matevž Luzar>Na internetih.
+
+01:19:30.405 --> 01:19:35.567
+<v Matevž Luzar>Najbolj me lahko kontaktirate prek Twittera, to je najlažji.
+
+01:19:35.567 --> 01:19:42.623
+<v Matevž Luzar>V Google, če vpišete moj ime, pa najlepši Twitter profil, tam sem najbolj aktiven.
+
+01:19:42.623 --> 01:19:49.420
+<v Matevž Luzar>Tako da, če imaš kdo, kajšno vprašanje, je Apple Watcha, komot, govori in tako.
+
+01:19:49.420 --> 01:19:50.827
+<v Nejc Žorga Dulmin>Tam se uživo, pa ne.
+
+01:19:50.827 --> 01:19:53.500
+<v Nejc Žorga Dulmin>Tam se uživo, pa ne smem nič vprašati.
+
+01:19:53.200 --> 01:19:53.984
+<v Matevž Luzar>To tako.
+
+01:19:53.984 --> 01:19:55.649
+<v Matevž Luzar>Ja, to imaš prav.
+
+01:19:55.649 --> 01:19:58.980
+<v Matevž Luzar>Isto ne, ben ne smem nič vprašati.
+
+01:19:58.980 --> 01:20:00.301
+<v Nejc Žorga Dulmin>Samo pri Twitteru.
+
+01:20:00.301 --> 01:20:02.503
+<v Nejc Žorga Dulmin>Samo Twitter, ok, ekskluzivno.
+
+01:20:02.503 --> 01:20:04.118
+<v Nejc Žorga Dulmin>Super, najlepše hvala.
+
+01:20:04.118 --> 01:20:06.760
+<v Nejc Žorga Dulmin>In Mark, pa tebe, kaj še nov naslov?
+
+01:20:07.280 --> 01:20:09.780
+<v Mark Bizilj>Ne, Twitter bo čisto fajn, afla bismo.
+
+01:20:10.200 --> 01:20:11.365
+<v Nejc Žorga Dulmin>Fantastično.
+
+01:20:11.365 --> 01:20:21.849
+<v Nejc Žorga Dulmin>Vse, kar smo danes omenili, lahko najdete na bitnipogovori.si poševnica 102, tako kot je Matevž skor uganil.
+
+01:20:21.849 --> 01:20:28.644
+<v Nejc Žorga Dulmin>Na Twitteru smo pod bitnipogovori in pošte bitnipogovori na gmail.com.
+
+01:20:28.644 --> 01:20:39.904
+<v Nejc Žorga Dulmin>Če ste slučajno v iTunes, stisnete 5 zvezdic in Apple Watcha ne boste dobili po pošti, ampak dan se vam bo polepšal.
+
+01:20:39.904 --> 01:20:45.340
+<v Nejc Žorga Dulmin>Ampak vsem se imajte lepo do naslednjič in lepo pozdrav.
+
+01:20:45.690 --> 01:20:46.374
+<v Mark Bizilj>Čau.
+
+01:20:46.374 --> 01:20:47.230
+<v Mark Bizilj>Adio.

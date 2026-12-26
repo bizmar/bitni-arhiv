@@ -1,0 +1,1155 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:07.080 --> 00:00:14.011
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v 32.
+
+00:00:14.011 --> 00:00:18.823
+<v Nejc Žorga Dulmin>epizodu Bitnih pogovorov.
+
+00:00:18.823 --> 00:00:21.134
+<v Nejc Žorga Dulmin>Danes je 18.
+
+00:00:21.134 --> 00:00:23.059
+<v Nejc Žorga Dulmin>juni 2013.
+
+00:00:23.059 --> 00:00:40.000
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa so še Alan Pepelko, Mark Bizilj in Domen Savič.
+
+00:00:40.080 --> 00:00:41.980
+<v Domen Savič>Potrjujem vse piškotke.
+
+00:00:50.700 --> 00:00:56.638
+<v Nejc Žorga Dulmin>Ok, to je bilo itak, smo implicitno že sprejeli, da sprejemaš.
+
+00:00:56.638 --> 00:01:01.235
+<v Nejc Žorga Dulmin>Ok, torej ja, nekaj moramo reči o teh piškotkih.
+
+00:01:01.235 --> 00:01:01.735
+<v Nejc Žorga Dulmin>15.
+
+00:01:01.523 --> 00:01:06.311
+<v Nejc Žorga Dulmin>junija je direktiva prišla v veljavo tudi pri nas.
+
+00:01:06.311 --> 00:01:09.951
+<v Nejc Žorga Dulmin>Domen, kaj ne bi ta direktiva rešvala?
+
+00:01:09.951 --> 00:01:12.920
+<v Nejc Žorga Dulmin>Kaj je sploh problem bil tlele?
+
+00:01:21.540 --> 00:01:31.394
+<v Domen Savič>Mogoče celo že šter leta, najprej na evropski ravni, potem v naši zakonodaji in potem v dejanski implementaciji.
+
+00:01:31.394 --> 00:01:40.456
+<v Domen Savič>In ta prva stvar, ki je najbolj zanimiva, je točno to, da do takrat oziroma da do danes ni o tem noben.
+
+00:01:40.456 --> 00:01:46.087
+<v Domen Savič>Nič vedo, oziroma, da je bilo v javnosti zelo malo znanga o tem.
+
+00:01:46.087 --> 00:02:05.002
+<v Domen Savič>Zelo malo ljudi se je ukvarjali s tem komuniciranjem, zelo malo ljudi je obveščali javnost, da prihaja direktiva in da prihaja pač ta zakonodaja, dajte paziti, oziroma, dajte biti na njo pripravljeni in tako naprej.
+
+00:02:05.002 --> 00:02:17.760
+<v Domen Savič>Zaden teden je bilo pa tako, da so neke pekarne napovedale napad na Slovenijo in da zdaj se moramo braniti, če ne nas bodo s temi piškotki ubili.
+
+00:02:17.760 --> 00:02:39.139
+<v Domen Savič>Ta prv problem oziroma začetek tega problema, direktiva o piškotkih oziroma cookie direktiv v bistvu ne dela nič drugega, kot skuša vnest malo regulacije v področje sledenja uporabnikov z cookie oziroma z temi piškotkih, zelo neposrečen izraz.
+
+00:02:39.139 --> 00:02:54.096
+<v Domen Savič>Kukij so v bistvu, če gledamo zdaj to klasično novinarsko definicijo, neke mehke tekstovne datoteke, v katere spletna mesta oziroma CMSI zapisujejo lastnosti uporabnikov.
+
+00:02:54.096 --> 00:03:14.331
+<v Domen Savič>Te lastnosti zapisujo zaradi tega, da bi uporabniku uradno oziroma po navadi izboljšal uporabniško izkušnjo, se pravi, da ti ni treba zmeri klikati, da si moški ali pa da ti ni treba zmeri klikati, da si polnoleten ali ne vem kaj.
+
+00:03:14.331 --> 00:03:28.320
+<v Domen Savič>Lahko se pa uporabljajo tudi zato, da pač oglaševalci z njimi lažje sledijo oziroma da oglaševalci lažje prodajajo tiste stvari, za katere smo jim mi povedali.
+
+00:03:31.970 --> 00:04:01.450
+<v Domen Savič>Potem bi se ti vsakeč, ko bi stopil v trgovino, bi trgovina poskenirala tvojo popust kartico in bi ti naprej zmetala vse tiste izdelke, ki si jih zadnjič kupil oziroma, ki je statistično večja vrjetnost, da jih boš kupil.
+
+00:04:08.220 --> 00:04:09.960
+<v Nejc Žorga Dulmin>Ali pa si jih mogoče nangledil.
+
+00:04:10.200 --> 00:04:26.277
+<v Domen Savič>Al pa si jih mogoče samo gledal, ali pa ja, si šel mim, pa si se ustavil na polici, ampak pač bi zadeve, bi se trgovina preuredila na podlagi tega, kar bi ti prej kupoval, oziroma, kar bi ti prej...
+
+00:04:26.277 --> 00:04:27.982
+<v Domen Savič>Počel v tej trgovini.
+
+00:04:27.982 --> 00:04:48.605
+<v Domen Savič>V ta prvi reakciji, oziroma prva reakcija, rečeš, pa to je super, končno mi ne bo treba tam hodati mimo njih ženskih žajf, pa vložkov, pa ne vem, kaj vse je tam na vhodu v trgovinu, ampak bom takoj kupil tist mlek, jajca, hrenovke in kruh in bom šel ven.
+
+00:04:48.605 --> 00:05:13.370
+<v Domen Savič>Problem je potem v tem, temu fenomenu se reče filter bubble, to je mogoče zdaj še eno priporočilo, ki bi ga dal v knjiga Filter Bubble, kjer v bistvu piše avtor, kako se zaradi optimizacije uporabniške izkušnje splet vedno bolj zapira za uporabnika, oziroma uporabnik vedno dobi točno samo tist, kar hoče.
+
+00:05:13.370 --> 00:05:16.374
+<v Domen Savič>Ne, poudark je v samo tist, kar hoče.
+
+00:05:16.374 --> 00:05:39.352
+<v Domen Savič>Kar pomeni, da basically ne znaš oziroma ne moreš najdati nobene druge vsebine, nobene nove vsebine, zato ker software reče, ne, lej, ta vsebina, to ti po moje ne bo všeč, pa ne boš zdaj ti neke nove stvari odkrivil, jaz ti bom dal to, kar si navajen kupovati oziroma navajen srfati.
+
+00:05:39.352 --> 00:05:43.330
+<v Domen Savič>Načeloma je ta Kuki direktiva korak v pravo smer.
+
+00:05:43.330 --> 00:05:49.988
+<v Domen Savič>Če ne druzga, je po moje zdaj, v letu 2013, so začeli ljudje, oziroma je ljudem...
+
+00:05:49.988 --> 00:05:53.480
+<v Domen Savič>Prišlo v fokus, kako sploh internet deluje.
+
+00:05:53.480 --> 00:06:02.330
+<v Domen Savič>Kukiji so od pamti veka, kukiji so bili ena prvih stvari, ki so jih te, recimo, moderni browseri uporabljali.
+
+00:06:02.330 --> 00:06:06.230
+<v Nejc Žorga Dulmin>Če se prav spomnim, so nekako leta 1994 na sceni.
+
+00:06:07.640 --> 00:06:18.868
+<v Domen Savič>In so jih uporabljali v bistvu na začetku, v bistvu se njihov namen ni dost spremenil, se je pa malo razširil oziroma so mu dodajali neke nove funkcije.
+
+00:06:18.868 --> 00:06:31.278
+<v Domen Savič>Ampak smislu, fokus, delovanje kukjev je pa skozi isto in zanimivo je, da se je šele zdaj, s to direktivo, s tem problemom pod narekovaji, ta zadeva spravila v javnost.
+
+00:06:31.278 --> 00:06:42.876
+<v Domen Savič>Čeprav so jih recimo, ne vem, če gledaš zgodovino oziroma če bereš te historije zapise o kukjih, so jih takoj že, ne vem, dve leti po nastanku so jih že v...
+
+00:06:42.876 --> 00:06:55.360
+<v Domen Savič>Mislim, da bi v ameriškem senatu problematizirali zaradi istih zadev, katih zdaj problematiziramo, se pravi nek invaženje v privacy, sledenje uporabnikom in tako naprej.
+
+00:06:55.200 --> 00:07:15.940
+<v Nejc Žorga Dulmin>Pa prej, ko si da analogijo s trgovino, ne, en tist, ki pa res tudi meni všeč, ta filter bubble, tako, no, mešane občutke, ampak problem je potem, da potem una druga trgovina, ki je nasprot hodnika, tudi spremla, kaj si ti delal v tisti drugi trgovini, no, to pa ni cool, ne.
+
+00:07:15.700 --> 00:07:25.195
+<v Domen Savič>To je ta dodatek oziroma to je pač srž problema, temu se reče third party cookie, kjer delajo točno to, kar si zdaj ti povedal.
+
+00:07:25.195 --> 00:07:38.429
+<v Domen Savič>Ti greš v trgovino, kupiš izdelek A, B in C in potem ti v ostalih trgovinah, ki so zraven te trgovine, ponujajo iste izdelke oziroma ti iz ene trgovine v drugo trgovino sledijo.
+
+00:07:38.429 --> 00:07:39.176
+<v Domen Savič>To je bad.
+
+00:07:39.176 --> 00:07:50.765
+<v Domen Savič>In to je bad, ker pač ti tega ne veš, ker misliš, da so zdaj vse trgovine tako pametne, da to delajo, ker te imajo tako rade, oziroma ker si jim tako všeč.
+
+00:07:50.765 --> 00:07:57.120
+<v Domen Savič>V bistvu jim pa ti provajdaš vse podatke, oziroma jim ti govoriš, kaj naj ti prodajo.
+
+00:07:57.690 --> 00:08:03.590
+<v Mark Bizilj>Ej, a bi lahko ta del razložil na spletnih stranih, ker se mi zdi malo zdaj preveč abstrakteran.
+
+00:08:04.200 --> 00:08:06.272
+<v Domen Savič>Lahko na spletnih stranih.
+
+00:08:06.272 --> 00:08:19.582
+<v Domen Savič>V spletnih stranih grejo recimo tako, ti greš v spletno trgovino in si tam ogleduješ izdelke iz sveta oziroma iz kategorije, ne vem kaj ga glih v roki držim, mikrofon.
+
+00:08:19.582 --> 00:08:30.820
+<v Domen Savič>In dobiš kuki Domen je nor na mikrofone oziroma Domen je, ne vem, včeraj preživel dve ure za računalnikom in gledal nič drugega kot mikrofon.
+
+00:08:30.700 --> 00:08:36.880
+<v Nejc Žorga Dulmin>Če samo skočim, ni nujno, da Domen, ampak nekdo na tem računalniku.
+
+00:08:36.540 --> 00:08:40.389
+<v Domen Savič>Nekdo na tem računalniku, evo recimo tako, še bolj natančno.
+
+00:08:40.389 --> 00:08:47.575
+<v Domen Savič>Na tem računalniku se potem shrani ta tekstovna datoteka, kjer piše, nekdo na tem računalniku ima rad mikrofone.
+
+00:08:47.575 --> 00:08:57.069
+<v Domen Savič>In potem, ko greš po drugih spletnih mestih, kjer imajo vklopljene oziroma kjer imajo vključene oglase, ki znajo prebirati te kukije oziroma oglase.
+
+00:08:57.069 --> 00:09:10.927
+<v Domen Savič>...katerih zakupnik je ta trgovina, kjer sem včeraj oziroma kjer je nekdo z mojega računalnika gledal mikrofone, se kar naenkrat vsi oglasi na vseh spletnih mestih, ki jih vidim, spremenijo v oglase za mikrofone v...
+
+00:09:10.927 --> 00:09:14.135
+<v Domen Savič>Točno te spletni trgovini, ki sem jo jaz obiskval.
+
+00:09:14.135 --> 00:09:38.000
+<v Domen Savič>In ker se mi pač te oglasi prikazujejo konstantno, oziroma ker je pač moč priklica toliko močnejša, zaradi tega, ker skozi videm iste oglase za isti izdelek, je večja verjetnost, da bom to kupil, oziroma da ne bom videl drugih oglasov, ki bi me mogoče pa prav tako zanimali, ampak zaradi tega, ker pač nimam tega kukija, zapisanega na svojem računalniku, jih ne bom videl.
+
+00:09:38.200 --> 00:09:43.400
+<v Mark Bizilj>Torej, oglaševalec mora biti tisti med različnimi spletnimi strani, da to funkcionira, ne?
+
+00:09:43.960 --> 00:09:45.340
+<v Domen Savič>Tako, ja.
+
+00:09:45.200 --> 00:10:11.340
+<v Nejc Žorga Dulmin>In tudi jaz se spomnim še enega primera s temi third party, imen da so neke letalske družbe oziroma ten, kjer pač kupuješ vstopnice, letalske karte na spletni strani, so isto gledale, kaj si ti gledal pri konkurenciji in si pošel k njim in so ti, neki so cene više ali točno vedel so, kjer je lete biti let in vsakič, ki si gor prišel, je bila višja cena, pa ene take fore.
+
+00:10:11.980 --> 00:10:24.281
+<v Domen Savič>Mislim, da ni bilo v bistvu pri konkurenci, ampak da je ena pač nizko cenovna letalska družba, da se debo delala tako, da je, kaj si gledal en let, dražji je bil.
+
+00:10:24.281 --> 00:10:33.620
+<v Domen Savič>Oziroma, pršel si v pondelk na letno stran in si gledal let, ne vem, Ljubljana London in je bil tam let, ne vem, 50 fundov.
+
+00:10:33.620 --> 00:10:35.139
+<v Domen Savič>Pa nisi kupil karte.
+
+00:10:35.139 --> 00:10:38.860
+<v Domen Savič>Si pa dubil ta kuki, da si gledal v pondelk tale.
+
+00:10:38.860 --> 00:10:42.049
+<v Domen Savič>Potem si pršel v tork in je bila isti let.
+
+00:10:42.049 --> 00:10:45.617
+<v Domen Savič>Isti sedež, isto vse je bila cena za 10% višja.
+
+00:10:45.617 --> 00:10:55.792
+<v Domen Savič>In potem si šel v sredo in je bila še za 10% višja, potem si pa kukije pobrisal in je bila v četrtek ista cena, kot je bila v pondelk.
+
+00:10:55.792 --> 00:10:56.292
+<v Domen Savič>Ja,
+
+00:10:57.220 --> 00:10:58.840
+<v Nejc Žorga Dulmin>no ta je uporaba Nikol.
+
+00:10:59.840 --> 00:11:04.760
+<v Domen Savič>Ja, no ampak sej, če bi bila cena nižja, bi bilo v redu.
+
+00:11:04.760 --> 00:11:08.940
+<v Nejc Žorga Dulmin>Ja, ja, sej, takrat bi vsi zahtevali kukije.
+
+00:11:24.200 --> 00:11:25.069
+<v Domen Savič>Zdaj pa...
+
+00:11:25.069 --> 00:11:40.618
+<v Domen Savič>Evropski parlament oziroma informacijski pooblaščenci po mojem mnenju niso naredili dost za jasno komuniciranje oziroma za to, da bi javnost to sprejela kot nekaj dobrega za njih.
+
+00:11:40.618 --> 00:11:52.779
+<v Domen Savič>Jaz razumem, da se oglaševalci razburjajo zaradi tega, ker jim pač to uničuje poslovni model oziroma, ker se bomo da mogli zdaj prilagoditi.
+
+00:11:52.779 --> 00:12:04.854
+<v Domen Savič>Problem, ki se mi zdi še večji, kot to, je to, da je javnost proti temu, čeprav je to za njih oziroma, čeprav je basically ta zadeva dobra.
+
+00:12:04.854 --> 00:12:16.320
+<v Domen Savič>In tle se mi zdi ključen manjko ravno ta nezadostnost komuniciranja tega, zato da bi ljudje vedeli, da je to za njih nekaj pozitiva.
+
+00:12:16.200 --> 00:12:23.879
+<v Mark Bizilj>Ja, jaz sem sam tukaj dve stvari, no, sedih to, da vse to se da izklopiti, če želiš, ne.
+
+00:12:23.879 --> 00:12:34.960
+<v Mark Bizilj>Lih tako, mislim, Safari je edini brskalnik, ki ima po defoltu izklopene piškotke iz, kako se ti mora reči, tretjih ponudnikov.
+
+00:12:34.960 --> 00:12:36.300
+<v Nejc Žorga Dulmin>Ja, tretjparti, kot bi se.
+
+00:12:36.200 --> 00:12:44.980
+<v Mark Bizilj>Ja, tretjparti, pač Safari ima po defoltu izključene vseh drugih brskalnikih, se da pa izključiti, ne.
+
+00:12:44.980 --> 00:12:46.357
+<v Mark Bizilj>To je ena stvar.
+
+00:12:46.357 --> 00:12:49.628
+<v Mark Bizilj>In potem je veliko, pač veliko teženo.
+
+00:12:49.628 --> 00:12:59.183
+<v Mark Bizilj>Piškote lahko tudi izključaš dokončno, ampak potem imaš zelo omejen dostop do interneta oziroma funkcionalnost.
+
+00:12:59.183 --> 00:13:17.259
+<v Mark Bizilj>Tako da to mogoče ni, ampak sej, po mojem mnenju je pač ta najbolj, kako bi rek, sporna uporaba teh third party cookie-ov, da jih te lahko sledijo iz strani v strani in nekako naredijo profil tvojega obnašanja.
+
+00:13:17.259 --> 00:13:17.759
+<v Mark Bizilj>Ne?
+
+00:13:17.517 --> 00:13:21.304
+<v Mark Bizilj>Tu, ja, zdaj pa druga stvar je pa še to, ne?
+
+00:13:21.304 --> 00:13:28.965
+<v Mark Bizilj>Ti normalni HTML piškotki so pač standardno orodje, ki ga poznamo od zmeram in je to, ne?
+
+00:13:28.965 --> 00:13:40.241
+<v Mark Bizilj>In če ta ne bo več na uporabo, je tako še 12 različnih drugih stvari, kako lahko shraneš podatke o uporabniku na njegov računalnik.
+
+00:13:40.241 --> 00:13:45.320
+<v Mark Bizilj>Recimo, trenutno najbolj dostopan je HTML5 session storage.
+
+00:13:45.320 --> 00:14:00.900
+<v Mark Bizilj>Tako da jaz ne vidim to kot neko rešitev, vidim samo kot, mislim, spet, to poučuje ljudi, ki niso internetno pismeni, ampak se zdi, ki pa smo internetno pismeni je pa samo nadležno.
+
+00:14:10.520 --> 00:14:18.890
+<v Nejc Žorga Dulmin>No, sej, zdaj bi šli na tole, kaj so mogli vsi oziroma naj bi vsi naredili na svoji spletnih stranih 15.
+
+00:14:18.890 --> 00:14:20.660
+<v Nejc Žorga Dulmin>junija, ne, do takrat.
+
+00:14:20.660 --> 00:14:36.676
+<v Nejc Žorga Dulmin>In štos je v tem, da zdaj, ko imaš ti spletno stran, moraš prikazati obvestilo, da imaš piškotke in samo neke piškotke, ki so nujni za uporabo, za delovanje spletne strani, tiste lahko takoj naložiš.
+
+00:14:36.676 --> 00:14:44.080
+<v Nejc Žorga Dulmin>Vse ostale za statistiko, za oglase, pa ne smeš naložiti, ne, in uporabnik more to potrditi.
+
+00:14:44.130 --> 00:14:51.345
+<v Mark Bizilj>Lahko tukaj, Google Analytics recimo ne uporablja piškotkov, tako da, tako da tukaj je že zelo mim.
+
+00:14:51.345 --> 00:14:53.750
+<v Mark Bizilj>Za statistiko ne rabiš piškotkov.
+
+00:14:54.200 --> 00:15:00.485
+<v Domen Savič>Večina ljudi uporablja Google Analytics, da dobiš vse neke piškotke strani Google.
+
+00:15:00.485 --> 00:15:10.297
+<v Domen Savič>Ampak načeloma je to, kar si Nejc rekel, pravni red oziroma je interpretacija pravnega reda, ki je od države do države različna.
+
+00:15:10.297 --> 00:15:19.342
+<v Domen Savič>Recimo Velika Britanija, ko je implementirala to zakonodajo, se je najprej odločila za, temu se reče, Explicit opt-in.
+
+00:15:19.342 --> 00:15:28.540
+<v Domen Savič>Implicit consent je nastavljen in razumljen tako, da če uporabnik nekaj uporablja, Potem je se strinja z pogoji uporabe.
+
+00:16:14.450 --> 00:16:23.124
+<v Domen Savič>To je približno tako, kot smo se prej strinjali, da snemamo podcast za čas snemanja podcasta.
+
+00:16:23.124 --> 00:16:35.623
+<v Domen Savič>Medtem, ko pri nas je pa ta zadeva drugačna, je pa ključno to, Pogovarjajo se Mark Bizilj, Nejc Žorga Dulmin, Alan Rener, Domen Savič.
+
+00:16:35.623 --> 00:16:50.547
+<v Domen Savič>Kjer je bil glih sobota in so vsi bili na Šmarni gori in je bilo treba nujno nekaj narediti, se je zaenkrat oziroma v tem prvem valu odločila samo za obvestila.
+
+00:16:50.547 --> 00:16:53.718
+<v Domen Savič>Zakaj so se odločili za obvestila?
+
+00:16:53.718 --> 00:17:01.460
+<v Domen Savič>Zato, ker je po moje to boljš, kot nič, je pa slabš, kot to, kar bi mogli narediti.
+
+00:17:01.460 --> 00:17:11.534
+<v Domen Savič>Se pravi, oni bi se mogli odločiti oziroma pravilno implementirano rešitev za cookie direktivo je naslednja.
+
+00:17:11.534 --> 00:17:27.763
+<v Domen Savič>Zadeva more uporabnika obvestiti, kaj vse bi mu delala oziroma kaj vse mu bo naložila na računalnik, potem pa počakati oziroma potem ga pa prositi za dovoljenje za posamezne.
+
+00:17:27.763 --> 00:17:38.117
+<v Domen Savič>Posamezne storitve oziroma za posamezne sklope, se pravi oglaševanje, analitika in social media in tako naprej.
+
+00:17:38.117 --> 00:17:46.418
+<v Domen Savič>In če uporabnik mora imeti na voljo, da pač selektivno izbere tisto, kar pusti, da mu ...
+
+00:17:46.418 --> 00:17:47.631
+<v Domen Savič>stran naloži.
+
+00:17:47.631 --> 00:18:04.700
+<v Domen Savič>Zapravo zbere, ne vem, analitika ja, ne vem, social media ja, ne pustim pa oglaševanja oziroma ne pustim pa kukijev, ki so povezani z oglaševanjem in spletno mesto more to spoštovati.
+
+00:18:04.700 --> 00:18:17.087
+<v Nejc Žorga Dulmin>Ja, ampak, kaj še ni bil pa zdaj efekt, ne, dejansko, na tistih, ki so imeli to urejeno tako, kot bi mogli, da imajo eksplicitno, torej, da more uporabnik potrditi.
+
+00:18:17.087 --> 00:18:26.529
+<v Nejc Žorga Dulmin>Kot je folk poročil na Twitterju, ne, itak večina uporabnikov ni vešče z računalniki, pa jih obvestila sploh ni videl, torej.
+
+00:18:26.529 --> 00:18:32.496
+<v Nejc Žorga Dulmin>In se niso o ničem odločali, ker sploh niso vedeli, da se imajo kaj za odločat.
+
+00:18:32.496 --> 00:18:48.660
+<v Nejc Žorga Dulmin>Tisti, ki so pa videli, so imeli pa samo neznanje in niso bili informirani in so samo klikali, o ne, to jaz ne poznam, če ne poznam je bad in če je bad ne bom dovolil in sem kliknul preklici oziroma se ne strinjam.
+
+00:18:49.700 --> 00:18:55.725
+<v Alan Rener>V kateri spletni strani pa so že implementirali to, da se odločiš po sklopih.
+
+00:18:55.725 --> 00:19:01.906
+<v Alan Rener>Jaz tisto nekaj malo, ko sem gledal, sem videl samo v enem kosu, ali ja ali ne.
+
+00:19:01.906 --> 00:19:04.410
+<v Alan Rener>Nisem jaz izbrat te lepi škodke.
+
+00:19:04.410 --> 00:19:05.740
+<v Alan Rener>Bi te lepa ne bi.
+
+00:19:05.700 --> 00:19:33.060
+<v Domen Savič>Na WordPressu imaš v bistvu ta plugin, ki ga uporabljamo, oziroma ki je prvi prišel ven in ga je v slovenščino oziroma za slovenske razmere predelal Andrej Arh, je v bistvu tako narejen, da ti selektivno zbereš sklope.
+
+00:19:33.060 --> 00:19:40.716
+<v Domen Savič>Dva iz Facebooka, za Twitter dva iz Twitterja in tako naprej.
+
+00:19:40.716 --> 00:20:01.926
+<v Domen Savič>Zdaj za ta večja spletna mesta, če greš recimo pogledat, ne vem zdaj, a bomo reklamo delali, ampak tle ga gledam, greš pogledat na dnevnik.si, videš, da imaš v bistvu...
+
+00:20:01.926 --> 00:20:17.489
+<v Domen Savič>Pravilno navedene pač vse piškotke in koliko časa bo en piškotek ostal na tvojem računalniku, če ga ne boš na roko pobrisal.
+
+00:20:17.489 --> 00:20:21.380
+<v Domen Savič>In by the way, tle je rekorder.
+
+00:20:21.380 --> 00:20:26.651
+<v Domen Savič>Pravilno nastavilo te piškotek nastavitve.
+
+00:20:26.651 --> 00:20:48.740
+<v Domen Savič>Je pa res, da je še zmeraj zelo veliko spletnih mest, ki pa tega nimajo nastavljeno oziroma ki imajo samo dali vam bomo piškotke, če se strinjete ok, če ne pa ne morete načrti.
+
+00:20:48.200 --> 00:20:56.498
+<v Nejc Žorga Dulmin>Ja, oziroma z uporabostjo ne se strinjate in lepo tiste, ki itak ne vejo, so na istem kot prej.
+
+00:20:56.498 --> 00:20:56.998
+<v Nejc Žorga Dulmin>Da.
+
+00:20:56.760 --> 00:21:03.224
+<v Nejc Žorga Dulmin>Ja, ker ta situacija s temi neveščimi uporabniki, s katerimi itak nimaš...
+
+00:21:03.224 --> 00:21:08.466
+<v Nejc Žorga Dulmin>Če je eksplicitno, bojo sfalil ali pa bojo rekli, da je bad.
+
+00:21:08.466 --> 00:21:11.960
+<v Nejc Žorga Dulmin>Če je implicitno, bojo isto kot je prej.
+
+00:21:11.960 --> 00:21:21.830
+<v Nejc Žorga Dulmin>Me je to spomnilo na tisto sceno, kaj je Seinfeld na stand-upu rekel, da bi ko majhen dobil supermena za kostuma.
+
+00:21:21.830 --> 00:21:25.761
+<v Nejc Žorga Dulmin>In je na škatli pisal, do not attempt to fly.
+
+00:21:25.761 --> 00:21:27.945
+<v Nejc Žorga Dulmin>Torej, ne poskušaj letat.
+
+00:21:27.945 --> 00:21:41.222
+<v Nejc Žorga Dulmin>In je rekel, da si težko predstavlja mulce, ki misli, da lahko leta, ampak hkrati je tako pameten, da pogleda na škatlo, če je ta kostum to res omogoča.
+
+00:21:41.222 --> 00:21:43.494
+<v Nejc Žorga Dulmin>In isto je tlele s kukiji.
+
+00:21:43.494 --> 00:21:48.123
+<v Nejc Žorga Dulmin>Kdor prej ni vedel, še zdaj ne ve in mu nič ni jasno.
+
+00:21:48.123 --> 00:22:01.750
+<v Nejc Žorga Dulmin>In bi mogli bolj v to smer delati, da bi folk razumel, kaj se dogaja na internetu in kako spletne strani delajo in ne, da se sam klika pa klika in je to to.
+
+00:22:02.010 --> 00:22:07.117
+<v Domen Savič>Mislim, mislim, mislim, mislim, mislim, da boš ta primer navedel.
+
+00:22:07.117 --> 00:22:30.846
+<v Domen Savič>Iz South Parka je ena super epizoda o end user agreement pa Apple, ne, kjer, kjer v bistvu Kyle eden od teh junakov ne prebere EULA in klikne I agree with everything in potem se mu začnejo dogajati čudne stvari in vsakič, če se mu nekaj čudnega zgodi, on reče, ja pa sej si rekel, da se strinjaš s tem.
+
+00:22:30.846 --> 00:22:40.275
+<v Domen Savič>Ta internetna pismenost oziroma reciva temu celo funkcionalna pismenost je na internetu katastrofalna, ker kaj je ono...
+
+00:22:40.275 --> 00:22:43.968
+<v Domen Savič>Dva knofa, ki jih vsi kliknejo, sta OK pa NEXT.
+
+00:22:43.968 --> 00:22:45.696
+<v Domen Savič>Noben ne bere ničesar.
+
+00:22:45.696 --> 00:23:06.125
+<v Domen Savič>In to je, mogoče je, se pravim, ta direktiva v piškotkih en dober znak, da se je treba s tem več ukvarjati, oziroma, da je pa res zadnji čas, da se s tem ukvarjamo na bolj sistematski ravni, da to uvedemo v kurikulume, da se v tem obveščamo, oziroma, da imamo.
+
+00:23:06.125 --> 00:23:24.590
+<v Domen Savič>Na tem področju razviti en sistem, ki ni Simbioza oziroma ki ni neka mala šola interneta, ampak da začnemo državljane oziroma obveščati oziroma izobraževati tako funkcionalno in celostno o tem fenomenu, ki se mu zaenkrat reče internet.
+
+00:23:24.700 --> 00:23:27.018
+<v Mark Bizilj>Ej, jaz sem še dva vprašanja.
+
+00:23:27.018 --> 00:23:38.287
+<v Mark Bizilj>Ena, pač ker internet ni samo v Sloveniji, recimo moja stran je v slovenščini in je namenjena za Slovence, ampak ni pa gostovana v Sloveniji.
+
+00:23:38.287 --> 00:23:45.480
+<v Mark Bizilj>Kakor vem, ne da nobenih piškotov, ampak če bi jih, kaj zdaj moja, kaj jaz moram narediti?
+
+00:23:45.200 --> 00:23:54.539
+<v Domen Savič>Jaz mislim, da je, da kje gostuješ, da to nima veze z lastništvom, oziroma z lastništvom spletnega mesta.
+
+00:23:54.539 --> 00:24:21.042
+<v Domen Savič>Ne glede na to, kje gostuješ, če si podjetje, ki je registrirano v Sloveniji, oziroma če si človek, ki živi v Sloveniji oziroma deluje v, pa to so zdaj malo pravni termini, pa jaz imam pravo, bolj iz Boston Legala, oziroma če operiraš pod tem okvirjem slovenskega prava, potem si dolžen to naresti.
+
+00:24:21.042 --> 00:24:24.778
+<v Domen Savič>Tako, kot je slovenska zakonodaja diktira.
+
+00:24:24.778 --> 00:24:39.186
+<v Domen Savič>Glede jezika, oziroma glede, ne, tvoje vprašanje se mi je zdel, če imaš pač ameriško populacijo na sajtu in boš serviraš obvestilo v angliščini ali v slovenščini.
+
+00:24:39.186 --> 00:25:00.620
+<v Domen Savič>Glede jezika, zakon kot ponavadi ni zelo jasen, piše pa, da moraš v smislu parafraza, da moraš uporabnike efektivno obvestiti o tem oziroma na jasen način obvestiti, ker načelo ima pomen, da jih moraš obvestiti tako, da bodo oni to razumeli.
+
+00:25:01.200 --> 00:25:08.777
+<v Mark Bizilj>Na uredu, potem je uredu, da imam spletno stran, ki nima nobenega loginanja ali piškot.
+
+00:25:08.777 --> 00:25:16.180
+<v Mark Bizilj>Druga stvar je pa, kaj so v bistvu sankcije za nekoga, ki ne izpolnjuje te direktive?
+
+00:25:16.200 --> 00:25:23.931
+<v Domen Savič>V Sloveniji je regulator, oziroma tisti, ki se bo s tem ukvarjal, informacijski pooblaščenec.
+
+00:25:23.931 --> 00:25:27.422
+<v Domen Savič>Informacijski pooblaščenec sam, da najdem.
+
+00:25:27.422 --> 00:25:37.730
+<v Domen Savič>Je predvidu za srečnike, ki bodo pač kršili to zakonodajo oziroma ki te rešitve ne bodo imeli implementirane, denarne kazni.
+
+00:25:37.730 --> 00:25:44.214
+<v Domen Savič>Zdaj, denarne kazni za posameznika oziroma za Kako se temu reče, organizacijo.
+
+00:25:44.214 --> 00:25:50.448
+<v Domen Savič>Zdaj le ga berem oziroma gledam ta intervju s informacijskim pooblaščencem.
+
+00:25:50.448 --> 00:25:56.018
+<v Domen Savič>Denarne kazni so pač za, kot že rečeno, posameznika in za podjetje.
+
+00:25:56.018 --> 00:25:58.428
+<v Domen Savič>Za posameznika so malo nižje.
+
+00:25:58.428 --> 00:26:02.917
+<v Domen Savič>Za podjetje so pa v razponu od 1000 do 20 tisoč evrov.
+
+00:26:02.917 --> 00:26:10.814
+<v Domen Savič>Za odgovorne osebe globe od 100 do 500 evrov, za manjša podjetja pa globe od 200 do 1000 evrov.
+
+00:26:10.814 --> 00:26:22.535
+<v Domen Savič>Meni je najbolj zanimivo, oziroma pri teh kaznovalnih politikah je bil najbolj zanimiv odziv informacijskega pooblaščenca, Nataše Pirc Musar.
+
+00:26:22.535 --> 00:26:36.168
+<v Domen Savič>Ko je nekje rekla na Twitterju, ko smo se pogovarjali, je nekje rekla v smislu, da sej teh kazni ne bo veliko oziroma da sej jih ne bomo toliko izrekli na to sceno.
+
+00:26:36.168 --> 00:26:52.045
+<v Domen Savič>In mi ni bilo potem čisto jasno, kaj je ona s tem mislil, oziroma, da zakaj bi zdaj najprej naredili celo galamo okrog te zakonodaje, oziroma prestrašali ljudi, da bodo šli to implementirati.
+
+00:26:52.045 --> 00:26:59.443
+<v Domen Savič>Potem bodo pa itak unji na boljšem, ki tega ne bodo naredili, ker itak ne bodo kaznovani.
+
+00:26:59.443 --> 00:27:08.670
+<v Domen Savič>Vsi unji, ki pa bodo imeli to implementirani, bodo pa tepeni strani upada oglaševalskega dobička oziroma pač...
+
+00:27:08.700 --> 00:27:11.460
+<v Nejc Žorga Dulmin>Pa še z vloženim delom pred tem.
+
+00:27:11.620 --> 00:27:13.810
+<v Domen Savič>Pa še stroški implementacije.
+
+00:27:13.810 --> 00:27:27.930
+<v Domen Savič>Tako da jaz upam, da se bomo o tem še veliko pogovarjali oziroma, da se bo pač tudi, kot že je rečeno, komuniciranje te direktive bolj jasno, bolj transparentno in bolj celostno dogajalo.
+
+00:27:27.930 --> 00:27:44.920
+<v Domen Savič>Tle se mi zdi, da je res največji problem, da je bila ta zadeva obupno skomunicirana in da so se pač vsi držali svojega čolna do zadnjega momenta in upali, da se bo ne vem kaj zgodil, da pač do te implementacije ne bo prišlo.
+
+00:27:46.200 --> 00:27:51.443
+<v Nejc Žorga Dulmin>Pa tudi v medijih se mi zdi, da je bilo čisto preveč napihnen.
+
+00:27:51.443 --> 00:27:58.125
+<v Nejc Žorga Dulmin>Sploh kar se tiče, kaj so piškotki, ker le je sam tale prv stavk na RTV članku.
+
+00:27:58.125 --> 00:28:06.328
+<v Nejc Žorga Dulmin>Kar osebna izkaznica pomeni v življenju državljana v spletnih prostranstvih predstavlja piškotek?
+
+00:28:06.328 --> 00:28:06.920
+<v Nejc Žorga Dulmin>Da eno.
+
+00:28:07.200 --> 00:28:29.598
+<v Domen Savič>To pa vidiš, za kolk velike budale imajo mediji uporabnike oziroma za kolk velike budale imajo mediji ljudi, ki te medije konzumirajo, ali pa kolk velike budale so mediji sami, da tega ne znajo drugače razložiti kot Mark, da je zdaj potem to z jajci in piškoti iz testa.
+
+00:28:29.598 --> 00:28:40.880
+<v Domen Savič>Pove, da pač ne znajo tega razložiti, drugače, ker da grejo na res neko tako plastično zadevo, da v bistvu je ne možno niti reciklirati.
+
+00:28:40.670 --> 00:28:58.210
+<v Mark Bizilj>Ja, in si, mislim, razumem, da je pač to abstraktno pojem in da je računalniški stvari težko ilustrirati in da pač članki na časopisih imajo radi slike, ampak, a mora biti zmeram slika piškotov oziroma nekoga, ki pripravlja piškote oziroma, mislim.
+
+00:29:10.750 --> 00:29:11.250
+<v Nejc Žorga Dulmin>Hrgne počman.
+
+00:29:11.243 --> 00:29:12.610
+<v Nejc Žorga Dulmin>Nek povečevalno steklo je za search.
+
+00:29:12.610 --> 00:29:13.110
+<v Domen Savič>Ja.
+
+00:29:12.884 --> 00:29:14.799
+<v Domen Savič>Disketa je za shranj.
+
+00:29:14.799 --> 00:29:40.435
+<v Domen Savič>Ampak lej, pazi fora, mogoče je pa ta semantika, ker cookie je bil termin, ki se je uporabljal že od začetka, oziroma na začetku se je reklo temu magic cookie, ker je bilo po moje poli zaradi trave oziroma marihuane, mouse cancelling, da so delali razliko med eno in drugo stvarjo.
+
+00:29:40.435 --> 00:29:49.740
+<v Domen Savič>Ne, ne vem, če je bilo zaradi trave, ampak magic cookie je bil termin, ki se je na začetku uporabljal.
+
+00:29:49.200 --> 00:29:53.720
+<v Nejc Žorga Dulmin>Naprej, to je tist, ki je nekako izumil, da to najprej termin temu.
+
+00:29:53.360 --> 00:30:20.327
+<v Domen Savič>Tako, ne, zato ker je bil res malo magičen, ne, ker si je pač ful zapomnil, pa niti bilo treba vsega klikati večkrat, ne, ampak če bi danes začel govoriti o magičnih piškotkih, ki jih morate sprejeti in tako, ne, to je tako že na pol religije.
+
+00:30:20.327 --> 00:30:35.308
+<v Domen Savič>Ampak mogoče je bil ta termin ravno zato izbran, ker zveni tako ljubko in tako prijazno in ker je, a veš, a boš piškoti, a zakaj pa ne.
+
+00:30:35.308 --> 00:30:43.187
+<v Domen Savič>Kaj bi bil še tak malo kripi izraz, da bi vsi rekli, ne bomo tega dela.
+
+00:30:43.187 --> 00:30:52.620
+<v Domen Savič>Tako ki je pa tako, pa zakaj pa ne, pa še en piškotek, pa v redu je, pa vse so dobri.
+
+00:30:53.700 --> 00:31:11.660
+<v Mark Bizilj>Ja, no, gledan, če kdo hoče grozno uporabo piškotov, pač fotografij piškotov, nej si pogleda smernice informacijskega pooblaščenca, kdaj lahko uporabljamo piškote PDF, ki je poln prej omenjenih fotografij priprave piškotov.
+
+00:31:12.700 --> 00:31:15.500
+<v Nejc Žorga Dulmin>Bomo dal povezavo na sprednjo stran.
+
+00:31:15.700 --> 00:31:22.644
+<v Alan Rener>Kaj preden zaključimo s piškotke, imam še eno vprašanje, nekaj mi ni jasno, mogoče to tudi za offline ima vse eno.
+
+00:31:22.644 --> 00:31:26.237
+<v Alan Rener>Kaj zdaj Google Analytics, daje piškotke, shranjuje ali ne?
+
+00:31:26.237 --> 00:31:29.100
+<v Alan Rener>Mark, ti si rekel, da ne, slišal sem, da javno.
+
+00:31:28.820 --> 00:31:38.264
+<v Nejc Žorga Dulmin>Ne, daje jih, ampak kot sem jaz razumel, lahko še vedno urediš, da jih ne da in še vedno imaš uporaben Google Analytics.
+
+00:31:38.264 --> 00:31:40.940
+<v Nejc Žorga Dulmin>Zdaj, kako to narediti, pa ne vem.
+
+00:31:40.700 --> 00:31:42.561
+<v Mark Bizilj>Pač javascripta.
+
+00:31:42.561 --> 00:31:58.960
+<v Mark Bizilj>Ja, če kakšen rahlo zloben oglašovalec posluša, jaz bi si pogledal Local Shared Objects pa HTML5 Session Storage kot alternative za piškotke.
+
+00:31:59.280 --> 00:32:08.320
+<v Nejc Žorga Dulmin>No, čez sedem let se slišimo na epizodi 13 tisoč, ko govorimo o tem, kako urediti session za HTML5.
+
+00:32:31.600 --> 00:32:32.100
+<v Mark Bizilj>Tako je.
+
+00:32:31.700 --> 00:32:39.177
+<v Domen Savič>Mislim, Google, to se pravim, problem je pač tle zakonodaja oziroma problem so tle zakonske okviri.
+
+00:32:39.177 --> 00:32:44.691
+<v Domen Savič>Google v searchu imaš implicitno obvestilo o tem, da ti servira piškotke.
+
+00:32:44.691 --> 00:32:47.863
+<v Domen Savič>Tako zelo prijazno je z modrim gumbom, ok.
+
+00:32:47.863 --> 00:32:55.416
+<v Domen Savič>Ampak ravno te pravni okviri oziroma pravo na internetu je ena od tem, ki niti približen ni dorasla.
+
+00:32:55.416 --> 00:33:10.144
+<v Domen Savič>Če rečem temu samim sebi, ne, zato ker v bistvu se vedno srečujejo s problemi, kot so veljavnost in vpliv in domet in kaj zdaj to pomeni za me, kaj zdaj to pomeni za mojega soseda in tako naprej.
+
+00:33:10.144 --> 00:33:15.658
+<v Domen Savič>Tle se bomo po mojem še veliko pogovarjali in valjda hvala Bogu projevko.
+
+00:33:15.658 --> 00:33:26.005
+<v Domen Savič>Je pa, bo pa zanimivo, no, kdaj bomo prišli na zeleno vejo v tem smislu, da ne bomo interneta zmeri primerjali z nečim, kar je bilo prej.
+
+00:33:26.005 --> 00:33:32.803
+<v Domen Savič>Ne, da, ne vem, če malo pič nam še svojo priljubljeno temo ACTA, ne, ki so jo enačali s...
+
+00:33:32.803 --> 00:33:43.603
+<v Domen Savič>Oziroma, kjer je bil sporazum napisan na podoben način, kad tovornjaki grejo čez mejo in cariniki, ki so zadolženi, da preverjajo, imajo droge.
+
+00:33:43.603 --> 00:34:01.730
+<v Domen Savič>Tako se pa mi na nek način tudi pogovarjamo še zmeraj v piškotkih, kjer v bistvu ni čist jasno, po kerem zakonu oziroma po kakšni logiki ne bi to ocenjevali in kako naj bi pol prišli do nekega rezultata, ki bi bil pozitiven za vse vpletene.
+
+00:34:01.700 --> 00:34:02.536
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:34:02.536 --> 00:34:05.640
+<v Nejc Žorga Dulmin>A smo pojedel vse piškote.
+
+00:34:05.640 --> 00:34:11.300
+<v Domen Savič>Tako, najboljšo, da vzamemo vsak še en piškot in pač se premaknemo na naslednjo.
+
+00:34:11.200 --> 00:34:14.461
+<v Nejc Žorga Dulmin>V redu pa pa skočimo zelo lekar na iOS 7.
+
+00:34:14.461 --> 00:34:29.971
+<v Nejc Žorga Dulmin>O novostih smo govorili že prejšnji teden, ampak v tem času so na spletne strani predstavljale informacije o dodatnih funkcionalnostih in skritih funkcionalnostih, ki jih nismo videli na keynotu.
+
+00:34:29.971 --> 00:34:42.300
+<v Nejc Žorga Dulmin>Tako da jaz imam tukaj par napisanih, verjetno jih imaš ti tudi Mark, ker če bi dal gor beta verzijo, bi verjetno še kakšno zanimivo funkcionalnost odkril.
+
+00:34:42.300 --> 00:34:44.650
+<v Mark Bizilj>To bi se znalo zgoditi, ja.
+
+00:34:46.240 --> 00:34:53.902
+<v Nejc Žorga Dulmin>Kljub temu še vedno očitno ni mogoče, da dobimo temperaturo na ikono od vremena.
+
+00:34:53.902 --> 00:34:58.691
+<v Nejc Žorga Dulmin>To še vedno ostajajo samo tisti oblački in sonček.
+
+00:34:58.691 --> 00:35:06.641
+<v Nejc Žorga Dulmin>Potem naprej ena zelo taka, ki je šla dost ljudem na živce, je ikonca za newsstand.
+
+00:35:06.641 --> 00:35:11.430
+<v Nejc Žorga Dulmin>App oziroma mapa, v kateri imaš lahko samo revije.
+
+00:35:11.430 --> 00:35:26.180
+<v Nejc Žorga Dulmin>No, in te mape ti takrat prej nisi mogel premakniti v drugo mapo in pospraviti tam v čist na koncu z en zadnji zaslon pod app-e, ki je itak ne uporabljaš.
+
+00:35:26.180 --> 00:35:37.864
+<v Nejc Žorga Dulmin>Ampak to se je zdaj spremnilo, newsstand lahko premakneš v mapo in tisto mapo imenuješ šara in premakneš na zadnji zaslon.
+
+00:35:37.864 --> 00:35:39.110
+<v Nejc Žorga Dulmin>Tako da, jej.
+
+00:35:39.110 --> 00:35:56.445
+<v Nejc Žorga Dulmin>Potem tale Spotlight, torej search, ni več na tistem čist levem homescreenu, ampak je dostopan iz katerega kol homescreena tako, da samo ikonce potegneš na dol in se na vrhu pokaže.
+
+00:35:56.445 --> 00:36:05.161
+<v Nejc Žorga Dulmin>Polje za iskanje in v bistvu z kateregakol home screena potem lahko iščeš po svojem iPhone.
+
+00:36:05.161 --> 00:36:14.739
+<v Nejc Žorga Dulmin>Potem je tole zdaj, ki so oni, so mečken nadgradili tale multitasking in torej aplikacije imajo več.
+
+00:36:14.739 --> 00:36:35.906
+<v Nejc Žorga Dulmin>Pravic, da se osvežujejo, ko jih ti ne uporabljaš, ampak seveda to tudi nekaj baterije požre, tako da je možnost potem v nastavitvah izklopiti tiste, katere nočeš, da se osvežujejo in tako pač malo prišparaš pri bateriji.
+
+00:36:35.906 --> 00:36:41.653
+<v Nejc Žorga Dulmin>Ena zelo dobra je tudi tale, da boš mel možnost nastavljati.
+
+00:36:41.653 --> 00:37:01.000
+<v Nejc Žorga Dulmin>V nastavitvah, kater app lahko uporablja podatke preko mobilnega interneta, kar pri tistih, ki imate samo nekaj 300 mega, 500 mega, lahko to zelo prav pride, da skensleš par tistih, ki so dost požrešne.
+
+00:37:01.460 --> 00:37:12.543
+<v Nejc Žorga Dulmin>Aha, znotraj map, če narediš mapo, prej si bil mejen na 12 ikon oziroma...
+
+00:37:12.543 --> 00:37:19.582
+<v Nejc Žorga Dulmin>Slika po panoramski fotki levo-desno, tako pač.
+
+00:37:19.582 --> 00:37:21.230
+<v Nejc Žorga Dulmin>Cool efekt.
+
+00:37:21.230 --> 00:37:34.260
+<v Nejc Žorga Dulmin>Potem, zdaj boš lahko med snemanjem videa tudi zoomiral, torej z gesto z dvemi prstama.
+
+00:37:34.260 --> 00:37:52.232
+<v Nejc Žorga Dulmin>Potem zanimivo je bilo tole, ne, folk zdaj, ki se igra z iTunes Radio na beta verzijah, oni so rekli, da je samo za ZDA.
+
+00:37:52.232 --> 00:37:58.822
+<v Nejc Žorga Dulmin>Torej, če imaš ameriški račun, ti to deluje.
+
+00:37:58.822 --> 00:38:04.663
+<v Nejc Žorga Dulmin>Ampak zanimivo je, da to deluje tudi...
+
+00:38:04.663 --> 00:38:29.375
+<v Nejc Žorga Dulmin>V Sloveniji, torej če imaš ameriški račun pa iOS beta 7, lahko poskusiš iTunes radio, ker očitno sploh ne gledajo IP-ov, tako kot vse tiste Pandore, Spotify in tako.
+
+00:38:29.375 --> 00:38:40.458
+<v Nejc Žorga Dulmin>Dosti s tem, da imaš iTunes account, tako da če imaš, lahko to izkoristeš.
+
+00:38:40.458 --> 00:39:04.870
+<v Nejc Žorga Dulmin>Zdaj to vprašanje, če bomo kdaj dobili, jaz v bistvu mislim, da je to že pol čisto preveč enih košev in se mi ne zdi potrebno, sploh če imajo zdaj mape več strani.
+
+00:39:12.420 --> 00:39:39.836
+<v Nejc Žorga Dulmin>Ena, ki je bila še cool, je bilo, da si lahko skrival Appleve appe, recimo app za delnice, ne, ki ga tako al tako noben ne uporablja in če bi ga lahko skril v nastavitvah.
+
+00:39:39.836 --> 00:39:44.646
+<v Nejc Žorga Dulmin>Varianto za delovanje sistema.
+
+00:39:44.646 --> 00:40:01.000
+<v Nejc Žorga Dulmin>In Mark, če bi ti naložil iOS 7, če bi bil razvijalce in če bi dal 99 dolarev, kaj bi lahko še najdel?
+
+00:40:01.200 --> 00:40:11.744
+<v Mark Bizilj>Ja, Nejc, prva stvar, ki bi odkril, je, da je to zelo beta zadeva in ni stabilna.
+
+00:40:11.744 --> 00:40:14.608
+<v Mark Bizilj>Kaj bi še lahko našel?
+
+00:40:14.608 --> 00:40:32.962
+<v Mark Bizilj>Mislim, načeloma si dokaj vse tudi ti našel preko spleta in če bi jaz tudi malo bolj pogledal po spletu, bi mogoče še našel dejstvo, da se...
+
+00:40:32.962 --> 00:40:45.458
+<v Mark Bizilj>V bistvu, vse to so omenili v keynotu, tudi da interfejs se prilagaja na to, kakšno ozadje imaš.
+
+00:40:45.458 --> 00:40:55.221
+<v Mark Bizilj>Recimo, če si daš ti neko svetlo ozadje, se fonti spremenijo v temno barvo.
+
+00:40:55.221 --> 00:41:02.380
+<v Mark Bizilj>Tudi da ni nekega, ker pač ikonce nimajo sence za sabo.
+
+00:41:02.700 --> 00:41:03.200
+<v Nejc Žorga Dulmin>Kul.
+
+00:41:03.038 --> 00:41:12.089
+<v Nejc Žorga Dulmin>Jaz imam še eno misel, zdaj, ko smo imeli že nekako, ki je za en teden, odkar smo iOS 7, mislim, opazovali.
+
+00:41:12.089 --> 00:41:23.171
+<v Nejc Žorga Dulmin>Homescreen so zdaj res pospravili, ker prej je bil, mislim, point homescreena je, da imaš ti strani za ikonce, za appe in to je to.
+
+00:41:23.171 --> 00:41:29.346
+<v Nejc Žorga Dulmin>Ampak potem, ne vem, ali je bilo iOS 3 ali kdaj, so oni dodali Spotlight.
+
+00:41:29.346 --> 00:41:34.844
+<v Nejc Žorga Dulmin>Če si šu tja v levo, iz prvega zaslona v levo, si dobil iskalnik.
+
+00:41:34.844 --> 00:41:40.681
+<v Nejc Žorga Dulmin>Torej, nekako dodali so še eno stran, ki ni stran z ikonam aplikacij.
+
+00:41:40.681 --> 00:41:45.249
+<v Nejc Žorga Dulmin>To je bilo že tako mečken odstop od tej prvotne ideje.
+
+00:41:45.249 --> 00:41:46.179
+<v Nejc Žorga Dulmin>Potem pa...
+
+00:41:46.179 --> 00:42:01.067
+<v Nejc Žorga Dulmin>Pri multitaskingu, multitasking prej, če si šel isto v levo, ne v smeri konca, ampak v levo, si tam dobil svetlost zaslona, glasnost, kontrole za glasbo in Airplay je bil vmes.
+
+00:42:01.067 --> 00:42:06.142
+<v Nejc Žorga Dulmin>Se ti je pač pojavo, če je zaznal Airplay napravo v bližini.
+
+00:42:06.142 --> 00:42:08.595
+<v Nejc Žorga Dulmin>Torej spet neke stvari, ki...
+
+00:42:08.595 --> 00:42:16.462
+<v Nejc Žorga Dulmin>Kaj bi mogo biti samo multitasking, so še nekaj dodatno not vrinili, ker nekak drugam ni šlo.
+
+00:42:16.462 --> 00:42:29.997
+<v Nejc Žorga Dulmin>Zdaj pa vse to, kar sem naštel, je homescreen je spucan, nima searcha, tam kot prej, torej posebej ga moraš potegniti in multitasking je zdaj čist multitasking.
+
+00:42:29.997 --> 00:42:46.492
+<v Nejc Žorga Dulmin>Tam preklapjaš med Appi in vse ostalo, Airplay, svetlost, glasnost, zaklep, zaslona, torej orientacija, pa kontrole za glasbo, pa še kaj, je pa zdaj lepo v kontrol centru, ki ga posebej prikažeš.
+
+00:42:46.492 --> 00:43:07.047
+<v Nejc Žorga Dulmin>In tukaj je bilo se mi zdi res dobro premišljeno, da ta homescreen je homescreen in multitasking in multitasking in vse ostale stvari, ki so nekak neke ekstra orodja, ekstra funkcionalnosti, grejo v en svoj koš in zdaj živijo v kontrol centru.
+
+00:43:07.047 --> 00:43:07.547
+<v Nejc Žorga Dulmin>Tako.
+
+00:43:07.200 --> 00:43:26.240
+<v Mark Bizilj>Ja, jaz bi tukaj še dodal, da pač kot se mi zdi, smo tudi rekli prejšnji teden, če bi nekdo teoretično en teden uporabljal to stvar, pa potem prišel nazaj na iOS 6, bi mu zgledal tako nemogoče nagravžen in staromoden, da verjet ne moreš.
+
+00:43:27.040 --> 00:43:31.860
+<v Nejc Žorga Dulmin>To se že men delno dogaja, ker gledam screenshot-e, pa pa prijem telefon v roke.
+
+00:43:32.700 --> 00:43:36.606
+<v Mark Bizilj>Ja, mislim, tudi kjerajkoli čudne odločitve se jih navadaš.
+
+00:43:36.606 --> 00:43:42.168
+<v Mark Bizilj>Mislim, čudne pač na prvi pogled čudne odločitve se jih navadaš in so čisto logične.
+
+00:43:42.168 --> 00:43:49.980
+<v Mark Bizilj>Mislim, pač, okej, kakšne ikonce so malo daljke, ampak jaz tako večinoma uporabljam druge alternativne brskalnike itd.
+
+00:43:50.480 --> 00:43:53.760
+<v Nejc Žorga Dulmin>Kako res bo to šele čez kakšno leto, ne?
+
+00:43:53.700 --> 00:44:05.200
+<v Mark Bizilj>Ja, pa še druga stvar je, da bo tud ful velika priložnost, mislim, ob enem nadloga, ob drugem priložnost za razvijalce, ker v bistvu morajo narediti vse aplikacije še enkrat.
+
+00:44:06.740 --> 00:44:09.020
+<v Nejc Žorga Dulmin>Moje možnosti stopati na novo.
+
+00:44:08.700 --> 00:44:12.375
+<v Mark Bizilj>Ja, v bistvu bo zajevljeno svedno, bo več imenuno.
+
+00:44:12.375 --> 00:44:30.380
+<v Mark Bizilj>Vse, kar je trenutno popularno, morajo ali pač čisto na novo narediti v uporabniški vmesnik, v uporabniško izkušnjo, oziroma pač bojo prišli druge aplikacije, ki bojo zamenjale, pač te, ki so trenutno ustaljene kot najboljše v nekih kategorijah.
+
+00:44:32.880 --> 00:44:33.380
+<v Nejc Žorga Dulmin>Ok.
+
+00:44:33.126 --> 00:44:45.097
+<v Nejc Žorga Dulmin>Zdaj pa kar najbolje da skočimo priporočila, ker čas je denar oziroma pri men, to pomeni, čas je čas, kaj ga bom porabil za rezanje tega podkasta.
+
+00:44:45.097 --> 00:44:49.688
+<v Nejc Žorga Dulmin>In Mark, ali pa ne, dajmo Domen v prednost, ker je gost.
+
+00:44:49.688 --> 00:44:51.820
+<v Nejc Žorga Dulmin>Domen, kaj nam priporočaš?
+
+00:44:51.700 --> 00:45:05.782
+<v Domen Savič>Tako malo ste me presenetili, da ste mi priporočili, jaz se v tem digitalnem svetu, kar se tega tiče, ful ne znajdem, zato, ker sem tak oldtimer, pa berem še knjige na papirje v polno pa tretje.
+
+00:45:05.782 --> 00:45:14.638
+<v Domen Savič>In itak imam tako aplikacije, najdel, kar imam aplikacijo, je, ne vem, Facebook pa Twitter oziroma imam telefon bolj za...
+
+00:45:14.638 --> 00:45:17.106
+<v Domen Savič>Kaj se mi pove na svojem Twitteru?
+
+00:45:17.106 --> 00:45:30.100
+<v Domen Savič>Kjer se pasejo unicorni, ampak je v bistvu en tak dost zatežen plac, kjer države in posamezniki in podjetja vohunijo druga za drugim oziroma si skušajo pač nabrati čim več vpliva.
+
+00:46:09.600 --> 00:46:23.841
+<v Domen Savič>In je taka zelo fajn knjiga, sploh če jo primerjaš s temi hipiji tipa Clay Shirky in ostali, ki pa dejansko vidijo v internetu zelene planjave in metulčke in tako naprej.
+
+00:46:23.841 --> 00:46:24.341
+<v Domen Savič>Tako.
+
+00:46:24.040 --> 00:46:25.933
+<v Nejc Žorga Dulmin>Ok, hvala.
+
+00:46:25.933 --> 00:46:26.880
+<v Nejc Žorga Dulmin>Alan.
+
+00:46:27.700 --> 00:46:34.417
+<v Alan Rener>No, jaz imam pa tokrat film, že ki se mi je pobral priporočilo.
+
+00:46:34.417 --> 00:46:35.377
+<v Alan Rener>Ž drugič.
+
+00:46:35.377 --> 00:46:41.774
+<v Alan Rener>Gre pa za film, je sicer zdaj že malo star, šest let skoraj.
+
+00:46:41.774 --> 00:46:43.800
+<v Alan Rener>The Man from Earth.
+
+00:46:43.800 --> 00:46:48.705
+<v Alan Rener>Scenarij je napisal, kdo bo zdaj to izgovoril?
+
+00:46:48.705 --> 00:46:50.091
+<v Alan Rener>Jerome Bixby.
+
+00:46:50.091 --> 00:46:54.570
+<v Alan Rener>To je pač pisat se tudi nekaj klasičnih...
+
+00:46:54.570 --> 00:46:59.368
+<v Alan Rener>Epizod Zvezdnih stez in Zona somraka napisal.
+
+00:46:59.368 --> 00:47:04.272
+<v Alan Rener>Gre za njegov zadnje delo, če se prav spomnim.
+
+00:47:04.272 --> 00:47:12.376
+<v Alan Rener>Film je znanstvena fantastika, s tem, da nima niti enega specialnega efekta.
+
+00:47:12.376 --> 00:47:18.880
+<v Alan Rener>Zadeva se dogaja vse v dnevni sobi profesorja, ki je zapušča.
+
+00:47:34.750 --> 00:47:36.783
+<v Alan Rener>Pogovor je cel film.
+
+00:47:36.783 --> 00:47:49.490
+<v Alan Rener>Bolj zgleda kot ena gledališka predstava, ampak sem prav užival v načinu, kako se pogovarjajo, kako argumentirajo ene zadeve.
+
+00:47:49.490 --> 00:47:58.842
+<v Alan Rener>Dvomi, tak prav skeptični pristop, pa kako brez dokazov ne morejo biti sigurni skoraj v nič.
+
+00:47:58.842 --> 00:47:59.960
+<v Alan Rener>Zelo dobro.
+
+00:47:59.960 --> 00:48:12.159
+<v Alan Rener>Eno zanimivo stvar od tega filma je, da so producenti javno se zahvalili vsem ljudem, ki so ta film delili po internetu.
+
+00:48:12.159 --> 00:48:17.140
+<v Alan Rener>So se zahvalili, rekli hvala, to zdaj nas bo več.
+
+00:48:17.140 --> 00:48:23.544
+<v Alan Rener>Zdaj bo več ljudi lahko videli ta film in so podprli to zadevo.
+
+00:48:23.544 --> 00:48:25.679
+<v Alan Rener>So bo vsi se pozvali.
+
+00:48:25.679 --> 00:48:31.270
+<v Alan Rener>No, zdaj pa, pa če lahko ga kupite ali kaj tako, ampak.
+
+00:48:31.270 --> 00:48:33.870
+<v Nejc Žorga Dulmin>Če vam bi bilo všeč, ne, ga pa kupite.
+
+00:48:33.870 --> 00:48:39.450
+<v Alan Rener>Ja, tako, priporočena, cool, intelektualna, znanstvena fantastika.
+
+00:48:40.410 --> 00:48:41.198
+<v Nejc Žorga Dulmin>Cool.
+
+00:48:41.198 --> 00:48:43.090
+<v Nejc Žorga Dulmin>Gospod Mark.
+
+00:48:43.700 --> 00:48:54.953
+<v Mark Bizilj>Ja, jaz sem pa eno aplikacijo za iPhone in sicer fotoaparat, mislim foto aplikacijo, kaj pa vem, ki se imenuje Camera Noir.
+
+00:48:54.953 --> 00:49:01.174
+<v Mark Bizilj>In sicer vse, kar dela, je, da dela, da slika črno-bele fotografije.
+
+00:49:01.174 --> 00:49:01.674
+<v Mark Bizilj>Jep.
+
+00:49:01.540 --> 00:49:04.468
+<v Mark Bizilj>In to je celotna funkcionalnost.
+
+00:49:04.468 --> 00:49:08.860
+<v Mark Bizilj>Ampak slika je zelo dobra črno-bele fotografije.
+
+00:49:08.860 --> 00:49:11.421
+<v Mark Bizilj>Ima tak, pač, svoj lasten...
+
+00:49:11.421 --> 00:49:22.400
+<v Mark Bizilj>Črno-bel, tako manje low-key, torej, ki so črne, zelo kontrastne, pa črne barve so bolj, temne barve so bolj poudarjene.
+
+00:49:22.400 --> 00:49:32.372
+<v Mark Bizilj>Filter in potem imaš tri nastavitve, svetlejše, srednjo in temnejše in narediš fotko in jo deliš in to je to.
+
+00:49:32.372 --> 00:49:38.594
+<v Mark Bizilj>Zelo preprosta aplikacija, zelo taka, paše lepo na iOS 7 homescreen.
+
+00:49:38.594 --> 00:49:39.600
+<v Mark Bizilj>In je fajn.
+
+00:50:04.200 --> 00:50:06.112
+<v Mark Bizilj>Pač super preprosto zadeva.
+
+00:50:06.112 --> 00:50:11.425
+<v Mark Bizilj>Tisto, kar je v bistvu skrivnost tega, je, da v bistvu fotke niso črnobele.
+
+00:50:11.425 --> 00:50:21.837
+<v Mark Bizilj>Ampak, da so svetli deli, grejo malo na rmeno in temni in malo na violčno, se mi zdi modro violčno in stopal bi še tako, rahko v drugačem prigledu.
+
+00:50:21.837 --> 00:50:30.620
+<v Mark Bizilj>V glavnem, zelo fajn, stane dva evra, od iz malo ljubše, ne vem, design firme Pacific Helm, bla bla bla, super, camera noir.
+
+00:50:30.700 --> 00:50:31.200
+<v Nejc Žorga Dulmin>Ok.
+
+00:50:30.954 --> 00:50:31.630
+<v Nejc Žorga Dulmin>In Nejc.
+
+00:50:31.630 --> 00:50:32.899
+<v Nejc Žorga Dulmin>Ja, hvala Mark.
+
+00:50:32.899 --> 00:50:45.165
+<v Nejc Žorga Dulmin>Jaz imam pa en app, en tak orodje za Windows, ampak štos je v tem, da jaz na Macu in na iPhone uporabljam TextExpander, ki je en tak orodje za...
+
+00:50:45.165 --> 00:51:04.958
+<v Nejc Žorga Dulmin>Torej, za vse tiste stvari, ki jih moraš večkrat napisati, pa ki so že nadležne zapisati, da jih ti spraveš tam v neko kodo, recimo jaz imam napisan HLP in kaj jaz v mailu napišem HLP, se to meni spremeni v hvala in lep pozdrav, Nejc.
+
+00:51:04.958 --> 00:51:15.532
+<v Nejc Žorga Dulmin>Torej ni mi treba pisati tega in pa recimo za maile, za podpise, za davčno številko od firme, par takej stvari sem notro dal.
+
+00:51:15.532 --> 00:51:27.459
+<v Nejc Žorga Dulmin>No in imam tudi na iPhoneu in zadeva je sinhronizirana prek Dropboxa, samo tam ena datoteka je treba tja shraniti in se aplikaciji posinkata.
+
+00:51:27.459 --> 00:51:29.150
+<v Nejc Žorga Dulmin>Zdaj pa problem, ne?
+
+00:51:29.150 --> 00:51:35.072
+<v Nejc Žorga Dulmin>Zdaj, na šihtu sem pa jaz na Windowsih in tam ni TextExpander, ja, ne?
+
+00:51:35.072 --> 00:51:38.540
+<v Nejc Žorga Dulmin>In sem gledal, obstaja kašna alternativa.
+
+00:51:38.540 --> 00:51:47.252
+<v Nejc Žorga Dulmin>Tudi, če bo mogel na roke paštori skopirati, sam, da bi imel nekaj podobnega, tudi, če bo bolj omejeno.
+
+00:51:47.252 --> 00:51:56.134
+<v Nejc Žorga Dulmin>No in sem najdel PhraseExpress in je brezplačen app, ki zna tudi brati TextExpander fail ven iz Dropboxa.
+
+00:51:56.134 --> 00:52:05.523
+<v Nejc Žorga Dulmin>Kar je največji plus, ker ni treba še enkrat pisati tekst za del in še enkrat skodirati tistih znakcev in tako.
+
+00:52:05.523 --> 00:52:12.713
+<v Nejc Žorga Dulmin>Torej, dobiš vse tiste snippete, ne vem, kaj je to po slovensku, vse te doma pravote.
+
+00:52:12.713 --> 00:52:13.390
+<v Nejc Žorga Dulmin>Snippet.
+
+00:52:14.000 --> 00:52:14.880
+<v Mark Bizilj>Izresek.
+
+00:52:15.360 --> 00:52:16.480
+<v Domen Savič>Izresek, evo.
+
+00:52:16.200 --> 00:52:19.966
+<v Nejc Žorga Dulmin>Izrezke, vse tiste izrezke dobiš na Windows.
+
+00:52:19.966 --> 00:52:37.942
+<v Nejc Žorga Dulmin>Je pa seveda en minus, ker očitno te izrezke od TextExpanderja on malo drugače tretira kot svoje, kar pomeni, da kaj ti natipkaš tisto svojo kombinacijo znakov, kaj ne bi nekaj naredila, se takrat nič ne zgodi.
+
+00:52:37.942 --> 00:52:41.023
+<v Nejc Žorga Dulmin>In se zgodi šele, kaj daš presledek.
+
+00:52:41.023 --> 00:52:48.213
+<v Nejc Žorga Dulmin>Torej moram na šihtu pisati HLP presledek in pol na enkrat se vse skupaj spremeni v.
+
+00:52:48.213 --> 00:52:50.524
+<v Nejc Žorga Dulmin>Hvala in lep pozdrav, Nejc.
+
+00:52:50.524 --> 00:53:00.111
+<v Nejc Žorga Dulmin>Torej to je minus, ampak sinhronizacija je pa tist plus, ki je vse en me pustil tle zraven in da app uporabljam.
+
+00:53:00.111 --> 00:53:02.080
+<v Nejc Žorga Dulmin>In kaj si mislil, Alan?
+
+00:53:02.200 --> 00:53:16.729
+<v Alan Rener>Če se prav spomnim, imaš za vsako to frazo, za vsako kombinacijo tipk v PhraseExpressu za naštimat ali jo izvrši takoj ali šele ko ti pritisneš Space ali Enter.
+
+00:53:16.729 --> 00:53:20.180
+<v Alan Rener>Tako da mogoče preglej, bi znal imeti.
+
+00:53:21.060 --> 00:53:25.022
+<v Nejc Žorga Dulmin>Se strinjam s tem, kar si povedal, ampak to men ne deluje.
+
+00:53:25.022 --> 00:53:27.003
+<v Nejc Žorga Dulmin>Men deluje samo na presledek.
+
+00:53:27.003 --> 00:53:29.940
+<v Nejc Žorga Dulmin>Zdaj pa če te deluje, pol moram pa še malo.
+
+00:53:29.700 --> 00:53:37.320
+<v Alan Rener>Ne vem, ker nimam TextExpanderja še, imam pač samo PhraseExpress in tam dela.
+
+00:53:37.320 --> 00:53:39.700
+<v Nejc Žorga Dulmin>Ja, ja, ja, to sem videl.
+
+00:53:39.700 --> 00:53:48.744
+<v Nejc Žorga Dulmin>Če daš ti v PhraseExpress file te izrezke, potem dela, ampak pa bere ven iz Dropboxa, pa pa ne.
+
+00:53:48.744 --> 00:53:59.502
+<v Nejc Žorga Dulmin>Jel TextExpanderja, tam je pa presledek, ampak ok, ni tak minus, da ne bi uporablil, ker vseeno je taka prednost.
+
+00:53:59.502 --> 00:54:01.977
+<v Nejc Žorga Dulmin>Risk benefit je ful dober.
+
+00:54:01.977 --> 00:54:04.262
+<v Nejc Žorga Dulmin>Ok, dajmo zapakirati 32.
+
+00:54:04.262 --> 00:54:06.547
+<v Nejc Žorga Dulmin>epizodo, lepo smo na 59.
+
+00:54:06.547 --> 00:54:09.974
+<v Nejc Žorga Dulmin>minuti, čeprav bomo malo še zrezali.
+
+00:54:09.974 --> 00:54:12.450
+<v Nejc Žorga Dulmin>Hvala Alan, Domen in Mark.
+
+00:54:12.450 --> 00:54:15.020
+<v Nejc Žorga Dulmin>Alan, kje te lahko najdemo?
+
+00:54:15.430 --> 00:54:19.790
+<v Alan Rener>Pepelko.co in pa na Twitterju, afnaalanpepelko.
+
+00:54:21.270 --> 00:54:23.250
+<v Nejc Žorga Dulmin>Hvala, gospod Domen.
+
+00:54:23.700 --> 00:54:28.320
+<v Domen Savič>Mene nočete najdati, če bom imel problem z vami, vas bom najdel sam.
+
+00:54:28.260 --> 00:54:34.996
+<v Nejc Žorga Dulmin>Sicer boste pa dobili Twitter link na spletni strani od bitnih.
+
+00:54:34.996 --> 00:54:36.600
+<v Nejc Žorga Dulmin>In gospod Mark?
+
+00:54:37.220 --> 00:54:38.500
+<v Domen Savič>Ten kot...
+
+00:54:37.900 --> 00:54:45.708
+<v Mark Bizilj>kot vedno, Bizmar, bizmar.si, v svojo najljubšo iskalno škatlo napišete Bizmar ali Mark Bizilj.
+
+00:54:45.708 --> 00:54:49.160
+<v Mark Bizilj>Piškotki so dobra stvar, njam, njam, njam.
+
+00:54:49.700 --> 00:54:50.484
+<v Nejc Žorga Dulmin>Ok, hvala.
+
+00:54:50.484 --> 00:55:03.179
+<v Nejc Žorga Dulmin>No, moj ime je pa Nejc, na Twitteru me najdete pod vzdevkom NejcD, sicer se profesionalno ukvarjam z izobraževanjem, gradim e-tečaje in pišem tudi za jabolko.org.
+
+00:55:03.179 --> 00:55:13.523
+<v Nejc Žorga Dulmin>Kar smo danes omenili, boste najdeli na bitni.dulmin.si, na Twitterju smo Bitni Pogovori, e-mail je pa bitnipogovori.afna.gmail.com.
+
+00:55:13.523 --> 00:55:18.695
+<v Nejc Žorga Dulmin>Lepo se imejte do naslednjič, poskuste se ohladiti in lep pozdrav.
+
+00:55:18.695 --> 00:55:19.400
+<v Nejc Žorga Dulmin>Čau, čau.
+
+00:55:19.210 --> 00:55:20.581
+<v Mark Bizilj>Čau.
+
+00:55:20.581 --> 00:55:22.638
+<v Mark Bizilj>Adijo.
+
+00:55:22.638 --> 00:55:24.009
+<v Mark Bizilj>Čau.
+
+00:55:24.009 --> 00:55:33.950
+<v Mark Bizilj>Ej, jaz sem še dva vprašanja.
+
+00:55:34.640 --> 00:55:35.820
+<v Nejc Žorga Dulmin>Dve vprašanji?
+
+00:55:36.240 --> 00:55:37.354
+<v Mark Bizilj>Ja, Nejc.
+
+00:55:37.354 --> 00:55:38.220
+<v Mark Bizilj>Vroške.

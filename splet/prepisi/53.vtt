@@ -1,0 +1,2046 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.300 --> 00:00:06.025
+<v Nejc Žorga Dulmin>Dobr dan in lepo pozdravljeni v 53.
+
+00:00:06.025 --> 00:00:07.971
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:07.971 --> 00:00:08.905
+<v Nejc Žorga Dulmin>Danes je 23.
+
+00:00:08.905 --> 00:00:09.918
+<v Nejc Žorga Dulmin>februar 2014.
+
+00:00:09.918 --> 00:00:14.511
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa sta še Alan Rener.
+
+00:00:14.511 --> 00:00:15.912
+<v Nejc Žorga Dulmin>Lepo pozdravljeni.
+
+00:00:15.912 --> 00:00:17.080
+<v Nejc Žorga Dulmin>In Mark Bizilj.
+
+00:00:17.860 --> 00:00:18.379
+<v Mark Bizilj>Ahoj.
+
+00:00:18.379 --> 00:00:26.481
+<v Mark Bizilj>In živjo tudi našemu potencialnemu poslušalcu, teoretičnemu poslušalcu Lukatu.
+
+00:00:26.481 --> 00:00:27.001
+<v Mark Bizilj>Luku?
+
+00:00:27.001 --> 00:00:27.520
+<v Mark Bizilj>Luku.
+
+00:00:27.200 --> 00:00:27.700
+<v Nejc Žorga Dulmin>ob.
+
+00:00:27.478 --> 00:00:30.077
+<v Nejc Žorga Dulmin>Ja, odvisno skrivi konca si.
+
+00:00:30.077 --> 00:00:33.326
+<v Nejc Žorga Dulmin>Z nami pa je danes tudi Miha Rekar.
+
+00:00:33.326 --> 00:00:34.440
+<v Nejc Žorga Dulmin>Živjo, Miha.
+
+00:00:34.680 --> 00:00:35.480
+<v Miha Rekar>Živjo.
+
+00:00:35.960 --> 00:00:39.240
+<v Nejc Žorga Dulmin>Se si se vrnul po, ne vem, v kakšnem letu.
+
+00:00:39.440 --> 00:00:41.240
+<v Miha Rekar>Ja, ne vem, kdaj je bilo nazad, ne.
+
+00:00:41.240 --> 00:00:43.400
+<v Nejc Žorga Dulmin>Takrat, ko si kupil Paperwhite.
+
+00:00:43.400 --> 00:00:44.233
+<v Miha Rekar>Kindla, ja.
+
+00:00:44.233 --> 00:00:44.733
+<v Miha Rekar>Ja.
+
+00:00:45.020 --> 00:00:46.760
+<v Nejc Žorga Dulmin>Mislim, da je bil to konc leta.
+
+00:00:47.100 --> 00:00:48.900
+<v Miha Rekar>Ja, pa še več kaj let.
+
+00:00:48.700 --> 00:00:49.564
+<v Nejc Žorga Dulmin>Dvanajst.
+
+00:00:49.564 --> 00:00:50.428
+<v Nejc Žorga Dulmin>Jep, jep.
+
+00:00:50.428 --> 00:00:53.691
+<v Nejc Žorga Dulmin>Time flies when you make podcasts.
+
+00:00:53.691 --> 00:01:05.593
+<v Nejc Žorga Dulmin>Evo, danes imamo na vrsti gesla tematska tema, tematska tema, tematska epizoda, ampak najprej, najprej nekaj ful pomembnega.
+
+00:01:05.593 --> 00:01:07.704
+<v Nejc Žorga Dulmin>Updatejte iOS napravo.
+
+00:01:07.704 --> 00:01:08.280
+<v Nejc Žorga Dulmin>Zakaj?
+
+00:01:08.200 --> 00:01:28.925
+<v Mark Bizilj>Zato, ker je Apple eno vrstico kode ponesreč dvakrat napisal, ne preverjajo, če so SSL povezave, oziroma TLS povezave, dejansko...
+
+00:01:28.925 --> 00:01:34.824
+<v Mark Bizilj>Od tiste osebe, katere bi mogli biti.
+
+00:01:34.824 --> 00:01:37.693
+<v Mark Bizilj>Ker je zelo slabo.
+
+00:01:37.693 --> 00:01:41.360
+<v Mark Bizilj>Plus, to že od iOS 6.0.
+
+00:01:43.150 --> 00:01:45.630
+<v Nejc Žorga Dulmin>Od iOS 6.0 se to gre čakva.
+
+00:01:45.330 --> 00:01:48.826
+<v Mark Bizilj>Aha, sam noben ni opazil, pa to je open source koda.
+
+00:01:48.826 --> 00:01:52.390
+<v Mark Bizilj>Tako da, pač te open source koda je nikdo jih opazil.
+
+00:01:52.700 --> 00:01:59.340
+<v Nejc Žorga Dulmin>In potem totalen žegen, da mislim, dobro, da ni noben preveril, ker bi imel prej težave.
+
+00:01:59.180 --> 00:02:10.291
+<v Mark Bizilj>Ja, mislim, to je tako dost scary, zato ker pač s tem se lahko, kot bi rekel, pač nekdo se lahko dela, da je recimo tvoja banka.
+
+00:02:10.291 --> 00:02:32.772
+<v Mark Bizilj>brez, da ima dejanske certifikate od banke in bo stvar še zmeraj, bo zgledala tebi, kot da si pri banki, čeprav nisi, ne, in bo SSL in bo pač zeleno ono in se lepo, ne, oziroma neč v zeleno, ki tist ma, sem zelo ima extended verification malo več, pa goglano.
+
+00:02:32.772 --> 00:02:41.019
+<v Mark Bizilj>To, no, slabo, zelo, zelo, zelo slabo, tako da, a ja, plus to je za iOS 6, 7 in OS X Mavericks.
+
+00:02:41.019 --> 00:02:43.623
+<v Mark Bizilj>9.01 In In za vse še ni fiksa.
+
+00:02:43.623 --> 00:02:46.921
+<v Mark Bizilj>Ja, mislim, to na vseh teh je problem.
+
+00:02:46.921 --> 00:03:09.576
+<v Mark Bizilj>Za OS pravilno rečeno 10, Mavericks še ni popravka, čeprav upam, da bo do takrat, ko bo ta epizoda zunit, tako da pogledajte software update in tudi telefone vse ne odlašajte, ampak updatejte, ker je pomembno in mogoče v vmesnem času, spak za recimo računalnik.
+
+00:03:09.576 --> 00:03:23.812
+<v Mark Bizilj>In pač bodte bolj pozorni na kakšne sumljive pošte ali pa take stvari, pa mogoče se izogibati spletno bančništvo, če ni res nujno, ali pa pač kakšni takšni zadevam.
+
+00:03:23.812 --> 00:03:29.020
+<v Mark Bizilj>Pač to vse iz veliko preveč paranoičnega pogleda, ampak pač.
+
+00:03:29.020 --> 00:03:30.830
+<v Miha Rekar>Ali pa pač uporabljate Chrome.
+
+00:03:30.700 --> 00:03:36.407
+<v Mark Bizilj>Ali pa uporabiti Chrome, ja, v Chromu dela, tudi na iOS-u.
+
+00:03:36.407 --> 00:03:48.609
+<v Mark Bizilj>V zapiskih je link, ki se imenuje goto fail, kjer je to koda, ki je bila narobe narejena, zelo lepa, nejmiro nična, karkoli.
+
+00:03:48.609 --> 00:03:55.300
+<v Mark Bizilj>Če greš tja z napravo, ti reče, če je vse vredo oziroma če ni vredo.
+
+00:03:56.200 --> 00:03:59.333
+<v Nejc Žorga Dulmin>Jaz sem še vedno v Safari-u na Mac-u.
+
+00:03:59.333 --> 00:04:01.620
+<v Nejc Žorga Dulmin>I like to live dangerously.
+
+00:04:01.620 --> 00:04:03.906
+<v Nejc Žorga Dulmin>Your browser is vulnerable.
+
+00:04:03.906 --> 00:04:05.431
+<v Nejc Žorga Dulmin>Patch immediately.
+
+00:04:05.431 --> 00:04:08.564
+<v Nejc Žorga Dulmin>Ja, bom pečel, ker mi bojo dal patch.
+
+00:04:08.564 --> 00:04:15.508
+<v Nejc Žorga Dulmin>Ok, torej, updatejte iOS, pa na Mac-u uporabljajte Chrome, dokler ne pride update.
+
+00:04:15.508 --> 00:04:16.440
+<v Nejc Žorga Dulmin>Tako, a ne?
+
+00:04:16.200 --> 00:04:31.392
+<v Mark Bizilj>Ja, pa mislim, tu je res velika, tu je res ogromno velika stvar in da niso tega pač, ne, ampak tako ista stvar se je recimo zgodila Debianu leta 2006.
+
+00:04:31.392 --> 00:04:47.900
+<v Mark Bizilj>Da, pač Debian ni tega preveril za ne vem koliko časa in je tudi pač nekdo slučajno opazil, ker je spet tako zelo scary, ampak očitno najverjetneje noben ni vedel.
+
+00:04:47.900 --> 00:04:59.107
+<v Nejc Žorga Dulmin>Je očitno, ne?
+
+00:04:59.107 --> 00:05:18.319
+<v Nejc Žorga Dulmin>Aha, to je programerska.
+
+00:05:18.319 --> 00:05:20.720
+<v Nejc Žorga Dulmin>Ja.
+
+00:05:21.520 --> 00:05:34.732
+<v Miha Rekar>Nekaj problem je bil coding style, če bi se uporabljali v oklepaji, bi se videli, tako se je pa delali samo z zamikom in je bila pa čista vrstica dvakrat in v drugič zamik nač ne pomaga, ampak se pač vedno izvede, a ne.
+
+00:05:34.732 --> 00:05:39.800
+<v Miha Rekar>Se je razložen to, ker bo všel na tih tam tak lepo razložen, kaj se je sploh zgodil.
+
+00:05:41.200 --> 00:05:46.500
+<v Nejc Žorga Dulmin>Ok, smo končali uvod, da gremo hitro zdaj na temo, da namo predolg tled.
+
+00:05:46.740 --> 00:05:49.880
+<v Mark Bizilj>Bomo predolg tled, v vsakem primeru.
+
+00:05:50.660 --> 00:05:56.152
+<v Nejc Žorga Dulmin>Ja, ok, skočimo na gesle, da vidimo tole temo za naslednje tri ure.
+
+00:05:56.152 --> 00:06:02.137
+<v Nejc Žorga Dulmin>In prva podkategorija tled v naših zapiskih je, zakaj rabimo močna gesle.
+
+00:06:02.137 --> 00:06:04.760
+<v Nejc Žorga Dulmin>In od česa je moč gesel odvisna.
+
+00:06:06.280 --> 00:06:16.619
+<v Mark Bizilj>Ja, to sem, jaz sem to dodal, ker pač, kako bi rekel, bi rad, ne samo, da pač povemo, pač deli to, kar je tako boljš, ne, ampak...
+
+00:06:16.619 --> 00:06:23.220
+<v Mark Bizilj>Vsaj jaz vem, da doskrat bolj upoštevam stvari, če vem, zakaj jih moram upoštevati.
+
+00:06:23.220 --> 00:06:25.200
+<v Nejc Žorga Dulmin>Ja, če jih bolj razumeš, ja.
+
+00:06:25.100 --> 00:06:39.004
+<v Mark Bizilj>Če mi nekdo samo reče, nared to, imam veliko manj motivacije, kot če mi reče, nared to, zato ker če ne bo se to zgodilo, oziroma pač zato to delaš.
+
+00:06:39.004 --> 00:06:41.842
+<v Mark Bizilj>To se mi zdi nekaj tako stvar.
+
+00:06:41.842 --> 00:06:43.733
+<v Mark Bizilj>Ok, čeprav pač to...
+
+00:06:43.733 --> 00:06:57.732
+<v Mark Bizilj>V celo stvar bomo dokaj poenostavili, zato ker kriptografija je zelo kompleksna zadeva, ki je zelo komplicirana in je težko razumeti, ampak nek tak.
+
+00:06:57.732 --> 00:07:04.542
+<v Mark Bizilj>Osnovno pregled, kako stvari funkcionirajo, tukaj bo Miha lahko pomagal.
+
+00:07:04.542 --> 00:07:21.851
+<v Mark Bizilj>Ok, v glavnem, če pač strani, spletne strani karkoli aplikacije, ne vem, kaj bom rekel, pač zato, da ti njim dokažeš, kdo si, imamo ta sistem, ki uporablja uporabniška imena in gesla.
+
+00:07:21.851 --> 00:07:22.797
+<v Mark Bizilj>In zdaj...
+
+00:07:22.797 --> 00:07:36.323
+<v Mark Bizilj>Pač ti to, kar našiš na račun, lepo pišeš noter, karkoli že imaš kot geslo, recimo, da imaš geslo v bitnih pogovori, oni to spravijo nekam, ne?
+
+00:07:36.323 --> 00:07:47.011
+<v Mark Bizilj>Zdaj, lahko spravijo na, pač, če bi to spravili na zelo dober način, potem bi lahko imel geslo, ki je zelo slabo.
+
+00:07:47.011 --> 00:07:52.686
+<v Mark Bizilj>pa bi ga bilo še zmeram lahko, mislim, zelo težko ugotoviti.
+
+00:07:52.686 --> 00:08:00.442
+<v Mark Bizilj>Ker pa večinoma, dostkrat, spravijo na to zelo slab način, je boljš predvidevat...
+
+00:08:00.442 --> 00:08:03.185
+<v Mark Bizilj>Da ga ne bojo shranili dobro.
+
+00:08:03.185 --> 00:08:08.387
+<v Mark Bizilj>Tako da, pač gremo najprej na ta najslabšo možno stvar.
+
+00:08:08.387 --> 00:08:17.657
+<v Mark Bizilj>Ti upišeš bitni pogovori, vna stvar in boš le gesel v bitni pogovori in oni ga dajo v neko tabelo.
+
+00:08:17.657 --> 00:08:21.724
+<v Mark Bizilj>In pač imajo tabelo, ki piše uporabnik 3.7.
+
+00:08:21.724 --> 00:08:26.831
+<v Mark Bizilj>Jože Štefan, afna uporabnik.si, geslo, bitni pogovori.
+
+00:08:26.831 --> 00:08:31.277
+<v Mark Bizilj>In pa če nekdo pride do te baze, ima vsa gesla.
+
+00:08:31.277 --> 00:08:40.830
+<v Mark Bizilj>In je stvar lepo zaključena, ker pač to je ta naroben, ta slab način, ki ga noben ne sme uporabljati.
+
+00:08:40.830 --> 00:08:45.037
+<v Mark Bizilj>In pa imaš ta boljši način, pravilen način recimo.
+
+00:08:45.037 --> 00:08:51.347
+<v Mark Bizilj>In sicer da ti ne shranuješ dejanskih gesel, ampak ti shranuješ hash gesel.
+
+00:08:51.347 --> 00:08:55.217
+<v Mark Bizilj>Torej, z lepo slovensko besedo zgoščena gesla.
+
+00:08:55.217 --> 00:08:56.226
+<v Mark Bizilj>Torej, em...
+
+00:08:56.226 --> 00:09:02.284
+<v Mark Bizilj>Tukaj gremo zdaj v to zgoščevalno funkcijo, oziroma hashing po angliško.
+
+00:09:02.284 --> 00:09:08.257
+<v Mark Bizilj>O tem sem že dosti krat govoril in zdaj bom še enkrat probal razložiti.
+
+00:09:08.257 --> 00:09:10.445
+<v Mark Bizilj>Ne, hitrce povedano je to.
+
+00:09:10.445 --> 00:09:13.474
+<v Mark Bizilj>Pač ti imaš neko enostransko enačbo.
+
+00:09:13.474 --> 00:09:18.690
+<v Mark Bizilj>Torej ti daš noter bitni pogovori, una stvar ti da ven neki...
+
+00:09:19.330 --> 00:09:20.970
+<v Nejc Žorga Dulmin>Niz znakov.
+
+00:09:20.700 --> 00:09:31.182
+<v Mark Bizilj>Ki je rezultat, da te informacije vržeš čez eno enačbo, ampak ki se rezultata ne moreš prideti nazaj v bitni pogovori.
+
+00:09:31.182 --> 00:09:32.959
+<v Mark Bizilj>To je te glavne del.
+
+00:09:32.959 --> 00:09:48.060
+<v Mark Bizilj>In druga glavna stvar je to, da če daš ti bitni pogovori, dobiš eno številko ali pa eno serijo podatkov ven in če daš ti bitni pogovori ena, dobiš nekaj čist drugega ven.
+
+00:09:48.060 --> 00:09:54.900
+<v Mark Bizilj>In tudi če daš en število podatkov noter, zmeram, dobiš različne podatke ven.
+
+00:09:54.900 --> 00:10:00.790
+<v Nejc Žorga Dulmin>Pa tudi mogoče, če bi dva uporabnika dala isto geslo, bi bil hash drugačen.
+
+00:10:00.700 --> 00:10:10.752
+<v Mark Bizilj>In če to, ja, mogo bi biti drugačen, pa čeprav načeloma je to že en korak boljši od so...
+
+00:10:10.752 --> 00:10:23.176
+<v Mark Bizilj>Hashing je to, da daš nekaj noter, dobiš nekaj drugega ven, ki se ne da dobiti nazaj, plus vsakič je drugačno.
+
+00:10:23.176 --> 00:10:38.085
+<v Mark Bizilj>Kaj daš ti isto stvar noter, zmeram dobiš isti rezultat ven, ampak če daš pa sto tisoč stvari noter, pa zmeram dobiš drugi rezultat.
+
+00:10:38.085 --> 00:10:39.327
+<v Mark Bizilj>Ok, malo...
+
+00:10:39.327 --> 00:10:41.360
+<v Mark Bizilj>Ali bo razumljivo?
+
+00:10:42.200 --> 00:10:45.620
+<v Nejc Žorga Dulmin>Ja, daš nekaj drugo.
+
+00:10:58.950 --> 00:11:15.767
+<v Mark Bizilj>A plus, tisto, kar je še boljš, je to, da taži rezultat, temu rezultatu dodajaš, pač ko greš čez hash dodajaš eno vrednost, ki se reče salt nekega razloga, tako da je dejansko unikatno vsakič.
+
+00:11:15.767 --> 00:11:21.110
+<v Mark Bizilj>Torej, tudi če so dve osebi isto geslo, so potem različna ta.
+
+00:11:21.200 --> 00:11:27.080
+<v Miha Rekar>Ne, pri istem saltu mora biti isto, fora je pri drugem saltu je drugačno.
+
+00:11:27.080 --> 00:11:31.800
+<v Mark Bizilj>Ja, ampak torej sol je v solti vsakič unikaten za vsako osebo.
+
+00:11:32.560 --> 00:11:33.640
+<v Miha Rekar>Preferably, ja.
+
+00:11:34.380 --> 00:11:40.019
+<v Mark Bizilj>In potem je ta sol spravljena v eni drugi bazi, ki je ločena od gesel.
+
+00:11:40.019 --> 00:11:48.880
+<v Mark Bizilj>Tako da teoretično, ko ukradejo gesla, če ukradejo gesla, je sol nekaj, kjer je, da jo upajmo ne bojo ukradli.
+
+00:11:49.200 --> 00:11:52.560
+<v Nejc Žorga Dulmin>Torej sol je sam neki, ki oni dodajo zraven, da je še bolj varn.
+
+00:11:52.280 --> 00:11:52.780
+<v Mark Bizilj>Ja.
+
+00:11:52.541 --> 00:11:53.041
+<v Mark Bizilj>Ok.
+
+00:11:52.801 --> 00:11:56.882
+<v Mark Bizilj>Torej, imaš več različnih zgoščevalnih funkcij.
+
+00:11:56.882 --> 00:12:04.698
+<v Mark Bizilj>Od pač najbolj osnovnih in starih, kot je recimo MD5, pa potem malo boljša SHA-1, pa SH...
+
+00:12:04.698 --> 00:12:20.763
+<v Mark Bizilj>512, kar pomeni, da jo ponoviš 512krat, ki so pač narejene za to in vsaka je bolj kompleksna, bolj sigurna, da ne bo pač teh konfliktov med sabo, pa da jo je težji recimo pač zlorabiti.
+
+00:12:20.763 --> 00:12:25.626
+<v Mark Bizilj>Edin problem pri vseh teh je to, da vse se da zelo lepo.
+
+00:12:25.626 --> 00:12:30.142
+<v Mark Bizilj>reševati paralelno z grafičnim karticam in zadevami.
+
+00:12:30.142 --> 00:12:31.878
+<v Mark Bizilj>In vsega zelo hitro.
+
+00:12:31.878 --> 00:12:40.649
+<v Mark Bizilj>Potem so pa drugi hash zadeve, ki so zdaj bolj novejše, ki jih je pa teži in so ful počas kot scrypt.
+
+00:12:40.649 --> 00:12:43.775
+<v Mark Bizilj>bcrypt pa B k blb neki, bo zapiskih.
+
+00:12:43.775 --> 00:12:47.944
+<v Mark Bizilj>Kaj že password based key derivation function 2.
+
+00:12:47.944 --> 00:12:48.551
+<v Mark Bizilj>Ha, ok.
+
+00:12:48.551 --> 00:12:50.288
+<v Mark Bizilj>P B K D F 2, ok, ja.
+
+00:12:50.288 --> 00:12:57.756
+<v Mark Bizilj>Vse te stvari je zelo težko razložiti po vrsti, zato ker so vse povezane eno od drugo.
+
+00:12:57.756 --> 00:13:00.448
+<v Mark Bizilj>In jaz zdaj hočem iti po vrsti.
+
+00:13:00.448 --> 00:13:11.390
+<v Mark Bizilj>Po nekih logičnih sklopih, čeprav jih je težko razložiti, ker zdaj mogo en del pustiti tukaj, pa ga pa malo kasneje razložiti.
+
+00:13:11.420 --> 00:13:20.474
+<v Miha Rekar>Kaj če bi sam povedal, da se pač pasvrdi kriptirajo v nek niz znakov, ki je pač zmeraj enak pri določenem hashu.
+
+00:13:20.474 --> 00:13:24.920
+<v Miha Rekar>Recimo, zato da se lahko pa ta pasvrt kasneje preverja.
+
+00:13:24.700 --> 00:13:25.783
+<v Mark Bizilj>Ja, to je itak.
+
+00:13:25.783 --> 00:13:31.345
+<v Mark Bizilj>Ampak pač, samo hotel sem reči, da se da gesla shraniti boljši ali pa slabši.
+
+00:13:31.345 --> 00:13:35.173
+<v Mark Bizilj>Da se tudi hashenje da narediti boljši ali pa slabši.
+
+00:13:35.173 --> 00:13:38.423
+<v Mark Bizilj>Tako da je za napadalcev lažje ali težje, no.
+
+00:13:38.423 --> 00:13:49.690
+<v Mark Bizilj>In pač starejše strani oziroma kukoli imajo pač bolj te standardne metode in novejše, imajo mogoče novejše metode, ki so veliko, veliko težje za napadalcev.
+
+00:13:49.690 --> 00:14:01.102
+<v Mark Bizilj>In zdaj pa druga stvar je, za napadalca pač ti imaš lahko splet online oziroma pač torej napadeš strežnik iz daljave, torej več al menj pač probaš se upisati.
+
+00:14:01.102 --> 00:14:13.453
+<v Mark Bizilj>In večino strežnikov, zelo ima, če je to pravilno narejeno, imaš tako eno, da če se nekdo hoče štirkrat zaporedoma narobe upisati, se ne more upisati za pet minut itd, ne?
+
+00:14:13.453 --> 00:14:16.342
+<v Mark Bizilj>Pač neko omejevanje možnosti vpisovanja.
+
+00:14:16.342 --> 00:14:18.436
+<v Mark Bizilj>Kakšni strežniki nimajo tega?
+
+00:14:18.436 --> 00:14:22.264
+<v Mark Bizilj>Recimo, kaj bi bil primer tega pred kratkim Snapchat?
+
+00:14:22.264 --> 00:14:34.110
+<v Mark Bizilj>Kjer pač njihov ta back-end sistem ne ima nobenega omejevanja in so pač preprosto vse možnosti, ne vem točno česa, probali in so pač tako dobili en kup uporabnikov.
+
+00:14:34.110 --> 00:14:42.271
+<v Mark Bizilj>Tako da, ampak na ta način v najslabšem primeru, če imaš veliko botnet, ne vem česa, lahko probaš recimo tisoč...
+
+00:14:42.271 --> 00:14:45.883
+<v Mark Bizilj>poskusov na sekundo tisoč pač različnih gesel, ne?
+
+00:14:45.883 --> 00:14:48.049
+<v Mark Bizilj>Pol maš pa drug, slabši napad?
+
+00:14:48.049 --> 00:14:51.083
+<v Mark Bizilj>Torej, nekdo je ukradl bazo teh gesel, ne?
+
+00:14:51.083 --> 00:15:04.300
+<v Mark Bizilj>Ke smo pregovorili, ampak gesla so zaščitena, tako da še zmeram nima, lih vseh pač nima tvojih gesel, ampak ima te kode, ta zgoščena gesla, ki jih zdaj more pač fizično ugotoviti, ne?
+
+00:15:04.300 --> 00:15:24.018
+<v Mark Bizilj>In zdaj, če so pač s te najslabšo zgoščevalno funkcijo narejene, se da to lepo z grafičnimi karticami ali pa še bolj specializirano opremo rešvati, ker so pač vsi te problemi se da zelo lepo paralelizirati na več jedr in ker moderne grafične kartice imajo zelo veliki jedr.
+
+00:15:24.018 --> 00:15:38.030
+<v Mark Bizilj>Gre to pač iz tistega, ki sem v tisoč napadal do enega sistema izpred, ne vem, pol leta nazaj, ki ga je nekdo sestavil s 25 grafičnimi karticami, si lahko dobil 350 milijard poskusov na sekundo.
+
+00:15:37.740 --> 00:15:38.600
+<v Mark Bizilj>No, no.
+
+00:15:39.280 --> 00:15:41.360
+<v Miha Rekar>Zdaj pa majna Bitcoine ne, baje.
+
+00:15:41.700 --> 00:15:42.939
+<v Mark Bizilj>Ja, čisto možno.
+
+00:15:42.939 --> 00:15:45.263
+<v Mark Bizilj>Ne, Bitcoin, ne, ne, Litecoin.
+
+00:15:45.263 --> 00:15:49.058
+<v Mark Bizilj>Ampak ja, to bo enkrat, dvojenkrat zanimiva tema.
+
+00:15:49.058 --> 00:15:50.917
+<v Mark Bizilj>V glavnem, ki se obujim.
+
+00:15:50.917 --> 00:15:57.424
+<v Mark Bizilj>Torej, 350 milijard poskusov na sekundo je pa že nekaj, kar lahko dejansko ugotoviš.
+
+00:15:57.424 --> 00:16:04.550
+<v Mark Bizilj>ne vem, šest znakov dolgo geslo v nekem praktičnem času, ne, pa tudi, če je čisto naključno.
+
+00:16:04.550 --> 00:16:15.626
+<v Mark Bizilj>In to je, pač to linearno napada, kolk procesorjev daš, torej, če imel 50 procesor, 50 grafičnih kartic, bi šlo, pač, dvakrat hitreje, ne, itd.
+
+00:16:15.626 --> 00:16:32.511
+<v Mark Bizilj>Ampak, pač, zato imaš, pa, različne, em, Če je ta stvar pač z MD5 koderana, potem gre to hitro, če je recimo shajena, potem gre pol bolj počasno in če je z kakšnim boljšim bi bilo, ne vem, 20 tisoč peskusov na sekundo.
+
+00:16:32.511 --> 00:16:33.441
+<v Mark Bizilj>Torej, spet.
+
+00:16:33.441 --> 00:16:45.137
+<v Mark Bizilj>In vse to je relativno od tega, kakšno tehnologijo porabljamo, ampak predvidevamo, da najboljše predvideva, da uporabljate najslabšo možno tehnologijo.
+
+00:16:45.137 --> 00:16:54.896
+<v Mark Bizilj>Tako da pač dost gesel bi bilo bilo enostavnih, vsem tem, kar bomo govorili, pač res varna gesla za worst case scenario posle.
+
+00:16:54.896 --> 00:16:59.466
+<v Mark Bizilj>Ok, in to je več ali manj razlog, zakaj rabimo močna gesla.
+
+00:16:59.466 --> 00:17:03.881
+<v Mark Bizilj>In se krivo naprej na neke dejanske uporabne podatke o...
+
+00:17:03.881 --> 00:17:06.050
+<v Mark Bizilj>A ja, ne niri, še ena stvar.
+
+00:17:05.740 --> 00:17:07.474
+<v Nejc Žorga Dulmin>Še načini napada?
+
+00:17:07.474 --> 00:17:07.974
+<v Nejc Žorga Dulmin>Ja.
+
+00:17:08.920 --> 00:17:10.180
+<v Alan Rener>Ni še konc.
+
+00:17:10.180 --> 00:17:12.269
+<v Mark Bizilj>Ni še konc, še ena stvar.
+
+00:17:12.269 --> 00:17:20.626
+<v Mark Bizilj>Ok, torej, lahko imaš, pač v napade na silo, Brute Force to pomeni, da se začne z A-jem, končaš z...
+
+00:17:20.626 --> 00:17:23.049
+<v Mark Bizilj>Pač, da se ješ a, a, a, zrma.
+
+00:17:23.049 --> 00:17:24.470
+<v Mark Bizilj>A, B, C, D, C, D.
+
+00:17:24.470 --> 00:17:27.228
+<v Mark Bizilj>Bude to napad, ki samo proba vse.
+
+00:17:27.228 --> 00:17:42.938
+<v Mark Bizilj>To je najslabši možen primer, zato porabiš največ časa, s tem, da če lahko daš 350 milijardov poskusov na sekundo, greš še zmeraj kar hitro, če so vse možne besede, seveda vse možne znake.
+
+00:17:42.938 --> 00:17:45.362
+<v Mark Bizilj>Potem imaš napade s slovarji.
+
+00:17:45.362 --> 00:17:55.056
+<v Mark Bizilj>Torej pač imaš, vsi se razume, slovar, ne, tudi slovenski slovari so, pač nekih splošnih besed, no slovar si razume.
+
+00:17:55.056 --> 00:17:56.560
+<v Mark Bizilj>To in pa moraš še.
+
+00:17:56.560 --> 00:17:57.800
+<v Nejc Žorga Dulmin>Ja, misliš slovar, Mark.
+
+00:17:59.900 --> 00:18:14.623
+<v Mark Bizilj>Považ še, če moram jaz reko slovar plus, torej pač slovar plus z variantami, ki so recimo besede črkovane z enkami pa zadevami, da pač nimaš bitni pogovor, ampak B ena, TN ena pogovori, ne?
+
+00:18:14.623 --> 00:18:15.480
+<v Mark Bizilj>Leet speak.
+
+00:18:15.480 --> 00:18:16.648
+<v Mark Bizilj>Ja, leet speak.
+
+00:18:16.648 --> 00:18:24.828
+<v Mark Bizilj>To ali pa še bolj komplicirano recimo, da si reče, haj, js bom ful pameten, pa namest bitni pogovori bom.
+
+00:18:24.828 --> 00:18:30.515
+<v Mark Bizilj>Vse napisujo isto, ampak vsako črko bom premaknul prst eno črko bolj dol.
+
+00:18:30.515 --> 00:18:32.306
+<v Mark Bizilj>Če si presašel v konci.
+
+00:18:32.306 --> 00:18:35.111
+<v Mark Bizilj>Ja, recimo namest D bom pritisnil C.
+
+00:18:35.111 --> 00:18:42.979
+<v Mark Bizilj>To, pač nekaj tih variant je, da znižaš nabor stvari od to, kar je čist na silo, ki je pač neskončno.
+
+00:18:42.979 --> 00:18:43.758
+<v Mark Bizilj>V glavnem.
+
+00:18:43.758 --> 00:18:46.328
+<v Mark Bizilj>In potem imaš še s gestem ili sl.
+
+00:18:46.328 --> 00:19:02.220
+<v Mark Bizilj>list, zato ker pač, ko enkrat dobiš eno gesto list iz neke spletne strani, potem lahko to gesto list uporabaš, ker so to dejanska gesla, ki jih ljudje uporabljajo in več dost ljudi nimajo unikatnih gesel.
+
+00:19:03.140 --> 00:19:04.940
+<v Miha Rekar>Misliš listo gest?
+
+00:19:04.940 --> 00:19:05.540
+<v Miha Rekar>Gesel?
+
+00:19:05.640 --> 00:19:06.685
+<v Mark Bizilj>Ja, kaj se zdi?
+
+00:19:06.685 --> 00:19:07.660
+<v Mark Bizilj>Ne gesto list.
+
+00:19:07.660 --> 00:19:12.700
+<v Nejc Žorga Dulmin>Jaz ne mislim, da govoriš o neki gest listi.
+
+00:19:12.700 --> 00:19:14.312
+<v Mark Bizilj>Hahahaha, niste vgesli, ja.
+
+00:19:14.312 --> 00:19:15.746
+<v Mark Bizilj>Ok, se vidi, da, ja, ok.
+
+00:19:15.746 --> 00:19:29.779
+<v Mark Bizilj>Torej pač moj primer tega, čisto izmišljam, ki, sem se mislil, da se enkrat nekaj v tem stilu slišu, da se je zgodilo, ampak nisem čisto zihar, ne, recimo, spletni časopis delo, ima komentarje in za te komentarje se treba registrirati.
+
+00:19:29.779 --> 00:19:37.960
+<v Mark Bizilj>Ne vem, če je karkoli v tega res, ne, če je časopis delo dejansko komentarje, ne vem, verjetno jih ima, v glavnem, pa ne vem, če se delo.
+
+00:19:37.960 --> 00:19:39.540
+<v Nejc Žorga Dulmin>Mislim, da se je to zadevo, ja.
+
+00:19:39.700 --> 00:20:06.254
+<v Mark Bizilj>Sej, jaz sem tudi nekaj spominu, da se mogoče je, vglavnem, recimo, da imaš pač časopis X, komentarje, za katere se treba registrirati in to je pač nekaj tega, kar ni ful pomembno, ne, in zato nimajo lihte najboljše pač varnosti zato in pač ti nekak na nek način vzameš pač to njihovo gesto list.
+
+00:20:06.254 --> 00:20:07.331
+<v Mark Bizilj>God damn it.
+
+00:20:07.331 --> 00:20:08.676
+<v Mark Bizilj>Ok, listo gest.
+
+00:20:08.676 --> 00:20:10.471
+<v Mark Bizilj>In s tem imaš pač...
+
+00:20:10.471 --> 00:20:15.764
+<v Mark Bizilj>Ne vem, deset tisoč najpopularnejših gesel v Sloveniji, ne?
+
+00:20:15.764 --> 00:20:30.297
+<v Mark Bizilj>In večina, pač, ugibanja gesel se dela, pač, na začetku najprej probaš, pač, popularna gesla, potem greš na slovar in če še to ne gre, greš, pač, cele stvari, ne?
+
+00:20:30.297 --> 00:20:31.822
+<v Mark Bizilj>Ja, Brute-forcat.
+
+00:20:31.822 --> 00:20:32.322
+<v Mark Bizilj>Ok.
+
+00:20:32.091 --> 00:20:32.591
+<v Mark Bizilj>No?
+
+00:20:32.630 --> 00:20:35.070
+<v Nejc Žorga Dulmin>Zdaj, ta hud del je mima, ne?
+
+00:20:34.700 --> 00:20:36.220
+<v Mark Bizilj>Tako delujem imenja.
+
+00:20:36.220 --> 00:20:37.720
+<v Nejc Žorga Dulmin>Zdaj, Mark, zdaj si lahko dalješ.
+
+00:20:37.720 --> 00:20:48.920
+<v Mark Bizilj>Če zdaj, če upam, da je bilo to razumljivo, ampak če ni bilo v bistvu ni tako grozno pomembno, ampak vsaj nek tak pregled za stvari.
+
+00:20:49.680 --> 00:21:02.665
+<v Nejc Žorga Dulmin>No, jaz sem zdaj tukaj, sem, ko smo začeli zapiske pisati, sem des tukaj dal nekaj v stilu kakšnega gesla in za kjer je potrebno, ker jaz osebno se mi zdi pomemben, da imam...
+
+00:21:02.665 --> 00:21:29.154
+<v Nejc Žorga Dulmin>Čeprav imam dost nekih unikatnih, pa tako neki random generated iz 1Password-a, da imam nekako pazem, da za mail, ki je pomemben, pa PayPal, ki je pomemben, da imam tam res dve gesli, ki nista čist nikjer drugi, ker ki imam tudi ista, ki sem pa člena ali pa so strani toliko brezvezne, da sem takrat, ki sem se registriral, sem dal neko klasiko, ki jo imam.
+
+00:21:29.154 --> 00:21:41.620
+<v Nejc Žorga Dulmin>Bi pač povdaril, da za te dve, mail, PayPal in mogoče še banka, če pač rabiš geslo pre banki, da imaš res neki ultra unikatnega in najbolj kompliciranega, kaj je možno.
+
+00:21:41.320 --> 00:21:49.090
+<v Miha Rekar>Ja, mail je res tist, kar moraš imeti zaradi tega, ker večina stranik, ki jih uporabljaš, imaš narejen za reset pasvorda mail.
+
+00:21:49.090 --> 00:21:49.590
+<v Miha Rekar>Ja.
+
+00:21:49.275 --> 00:21:53.160
+<v Miha Rekar>In če ti nekdo dobi dostop do maila, ima s tem dostop do vsega.
+
+00:21:53.160 --> 00:21:55.120
+<v Nejc Žorga Dulmin>Ja, exactly.
+
+00:21:55.200 --> 00:21:58.620
+<v Alan Rener>Če pač nič drugo ni unikatno, vsaj to naj bo.
+
+00:21:58.460 --> 00:22:02.913
+<v Nejc Žorga Dulmin>Ja, tako je, minimum se mi direj stoja.
+
+00:22:02.913 --> 00:22:06.680
+<v Nejc Žorga Dulmin>Moč gesel, to ste zdaj, Mark, eh?
+
+00:22:06.700 --> 00:22:11.928
+<v Mark Bizilj>Ja, pač mislim, kako narediti močno geslo bi bilo boljša stvar.
+
+00:22:11.928 --> 00:22:24.377
+<v Mark Bizilj>Torej, tist, kar hočeš narediti, je, da če geslo ujdejo, je, da pač napadalec more pač iskati geslo na silo, torej jih more pač začeti ugibati z nula.
+
+00:22:24.377 --> 00:22:30.270
+<v Mark Bizilj>Zdaj, torej, nočeš imeti geslo, ki ga bi kdorkoli drug že uporabil, ne?
+
+00:22:30.270 --> 00:22:33.257
+<v Mark Bizilj>Pač, ne vem, ljubezen ali nekaj, ne?
+
+00:22:33.257 --> 00:22:42.718
+<v Mark Bizilj>Sej enkrat smo šli čez najpopularna gesla, ki je iz Adobe, čeprav to so engleška, ampak verjetno je slovensko, ne?
+
+00:22:42.718 --> 00:22:47.698
+<v Mark Bizilj>Ne vem, pač, ne vem kakšna bi bila slovenska lista, ampak...
+
+00:22:47.698 --> 00:22:48.528
+<v Mark Bizilj>Asdf 1234.
+
+00:22:48.528 --> 00:22:52.013
+<v Mark Bizilj>Ja, to itak, dobro, te so univerzalne, ne?
+
+00:22:52.013 --> 00:22:54.420
+<v Mark Bizilj>Pač, nočeš imeti neč tasga...
+
+00:22:54.700 --> 00:22:56.120
+<v Nejc Žorga Dulmin>Pa nočeš iz slovarja?
+
+00:22:56.220 --> 00:23:00.160
+<v Mark Bizilj>No, ja, načeloma nočeš iz slovarja, mislim, to je zdaj...
+
+00:23:00.160 --> 00:23:03.280
+<v Nejc Žorga Dulmin>Če samo ena beseda nočeš iz slovarja.
+
+00:23:02.460 --> 00:23:07.144
+<v Mark Bizilj>Ja, to, ali pa recimo jaz ne bi, ne vem, citiral Prešerna.
+
+00:23:07.144 --> 00:23:16.431
+<v Mark Bizilj>Ali pa kej tazga, ne, pač kakšen, a, vse to je stavk, ne, to je neki dolga, recimo, pač neka kitica iz kerkoli, ne.
+
+00:23:16.431 --> 00:23:19.580
+<v Mark Bizilj>Pač to je tudi, to je že malo tako, ne.
+
+00:23:19.700 --> 00:23:26.220
+<v Miha Rekar>mislim, da s Prešernom je še zmero dost safe bet, da se v Sloveniji ne bo noben šel spraviti s Prešernom brute force-a delati.
+
+00:23:26.000 --> 00:23:32.880
+<v Mark Bizilj>Ja, no sej, pa če enkrat, to je, zdaj gremo v, ono, najbolj možno paranojično varianta možno, ne?
+
+00:23:33.060 --> 00:23:42.160
+<v Nejc Žorga Dulmin>Že pravi, jaz imam nekje, jaz v bistvu imam nekje en stav, ki ne bom povedal, kje, da napravič jaz dam, ampak je pa ful dolgo, pa številke so vmes, pa res.
+
+00:23:42.200 --> 00:23:44.106
+<v Mark Bizilj>Sej, sej, sej, ok.
+
+00:23:44.106 --> 00:23:48.765
+<v Mark Bizilj>Ti nočeš pač samo tega, nočeš samo Prešerna.
+
+00:23:48.765 --> 00:23:59.882
+<v Mark Bizilj>Ok, ta druga stvar, ki je zelo pomembna, pač tiskaj ena ali pomembno pri geslih v bistvu, no, dve stvari.
+
+00:23:59.882 --> 00:24:02.000
+<v Mark Bizilj>Ful stvari v bistvu.
+
+00:24:02.000 --> 00:24:02.660
+<v Nejc Žorga Dulmin>Marko, sej, sej.
+
+00:24:05.060 --> 00:24:18.760
+<v Mark Bizilj>toliko je velika tema čeprav imam po točkah razdeljeno meni je zelo težko vse je povezano med sabo in je zelo težko razlagati po vrsti kar hočeš ste dve spori
+
+00:24:35.360 --> 00:24:48.600
+<v Alan Rener>Hvala za pozornost.
+
+00:24:48.200 --> 00:24:51.788
+<v Mark Bizilj>Hvala za pozornost.
+
+00:24:51.788 --> 00:25:24.460
+<v Mark Bizilj>Aha, maš samo 25 možnosti in če daš potem še velike zraven, imaš to krat dva, če daš še številke zraven, imaš pač plus devet in daš še znake zraven in imaš plus ne vem kako.
+
+00:25:30.360 --> 00:25:31.600
+<v Miha Rekar>Številke deset.
+
+00:25:34.500 --> 00:25:35.942
+<v Mark Bizilj>To je res.
+
+00:25:35.942 --> 00:25:38.827
+<v Mark Bizilj>Lahko imaš samo eno.
+
+00:25:38.827 --> 00:25:49.644
+<v Mark Bizilj>Ti samo hočeš napadalca prisilti, da išče v največjem možnem naboru znakov.
+
+00:25:49.644 --> 00:26:03.923
+<v Mark Bizilj>In zato, ker on ne ve, kaj išče in ker ni nekaj, kar lahko išče slovarja, ga prisileš, da išče vse.
+
+00:26:03.923 --> 00:26:14.740
+<v Mark Bizilj>In potem, ko mora iskat vse, je druga stvar, ki je najpomembna, je dolžina.
+
+00:26:19.200 --> 00:26:23.644
+<v Nejc Žorga Dulmin>Koliko je minimum, Mark, to hočemo vedeti?
+
+00:26:23.644 --> 00:26:25.020
+<v Nejc Žorga Dulmin>Sto dvekstih.
+
+00:26:25.520 --> 00:26:27.740
+<v Miha Rekar>Boljš kakšno punco vprašati najbolj.
+
+00:26:28.200 --> 00:26:34.379
+<v Mark Bizilj>Hvala, hvala.
+
+00:26:34.379 --> 00:27:00.520
+<v Mark Bizilj>Pač tebe cilja in bo vložil velik truda v to, je varno.
+
+00:27:00.420 --> 00:27:05.690
+<v Nejc Žorga Dulmin>Rekl si za komentarje, misliš torej, ala delo.
+
+00:27:05.700 --> 00:27:15.107
+<v Mark Bizilj>Ja, vsem to je za me, ne, pač jaz sem paranojičen brez resničnega posebnega razloga, ampak sam za to, kar pač, ne vem.
+
+00:27:15.107 --> 00:27:24.754
+<v Mark Bizilj>To, ampak načeloma za normalne stvari sem zdaj osam znakov še enkrat, pač če ni nekdo, ki je pripravljen vložiti velik...
+
+00:27:24.754 --> 00:27:26.189
+<v Mark Bizilj>Ob trenutnem času.
+
+00:27:26.189 --> 00:27:33.045
+<v Mark Bizilj>Pa še drugi problem je, da pač čez tri leta bo to geslo veliko manj varno kot je zdaj.
+
+00:27:33.045 --> 00:27:35.995
+<v Mark Bizilj>In čez deset let ne bo več nač varno.
+
+00:27:35.995 --> 00:27:44.605
+<v Mark Bizilj>Pač ta problem je tudi, da gre pač naš tehnološki napredek, gre napred in pač vsa gesla je skozi manj varno.
+
+00:27:44.605 --> 00:27:47.874
+<v Mark Bizilj>Ker imamo skozi več moči, da jih lahko...
+
+00:27:47.874 --> 00:27:48.671
+<v Mark Bizilj>ugotovimo.
+
+00:27:48.671 --> 00:27:52.259
+<v Mark Bizilj>Zato je mogoče boljš imeti malo boljše geslo.
+
+00:27:52.259 --> 00:28:01.427
+<v Mark Bizilj>Ampak zdaj tisto, kar je zelo pomembno, pač z vsakim znakom, ki ga dodaš, narediš geslo ga je dvakrat težje odkrit.
+
+00:28:01.427 --> 00:28:08.204
+<v Mark Bizilj>Torej, če je geslo pač dolgo 16 znakov, namest 8 ga ni, dvakrat težje odkrit ga je...
+
+00:28:08.204 --> 00:28:08.921
+<v Mark Bizilj>Osemkrat.
+
+00:28:08.921 --> 00:28:09.719
+<v Mark Bizilj>Kaj je to?
+
+00:28:09.719 --> 00:28:10.755
+<v Mark Bizilj>Osemkrat, ja.
+
+00:28:10.755 --> 00:28:12.190
+<v Mark Bizilj>Ali samo osemkrat?
+
+00:28:12.190 --> 00:28:12.910
+<v Miha Rekar>Ne, večje.
+
+00:28:12.910 --> 00:28:13.774
+<v Miha Rekar>Dva na osem.
+
+00:28:13.774 --> 00:28:14.274
+<v Miha Rekar>Ja.
+
+00:28:14.500 --> 00:28:15.822
+<v Mark Bizilj>Ja, nekaj tako.
+
+00:28:15.822 --> 00:28:18.906
+<v Mark Bizilj>Torej, velik krat težje je odkriti.
+
+00:28:18.906 --> 00:28:28.862
+<v Mark Bizilj>Torej, samo ta neka tabela, kako gre lahkost odkrivanja znakov, pač, kukaj je več kot 8, gre samo na ravnost gor.
+
+00:28:28.862 --> 00:28:35.030
+<v Mark Bizilj>In zato, načeloma 9, 10, ker je samo z dva znaka več, je že ful varno.
+
+00:28:35.030 --> 00:28:41.903
+<v Mark Bizilj>Jaz, moje gesla so bila do pred kratkim 12 znakov in zdaj so 16 znakov recimo.
+
+00:28:41.903 --> 00:28:51.947
+<v Mark Bizilj>Ampak 12 znakov je čisto v redu in tukaj daš lahko dve besede notri, ali lahko daš tudi eno besedo notri načeloma.
+
+00:28:51.947 --> 00:29:01.904
+<v Mark Bizilj>Torej, jaz sem dolg časa sem imel vsa gesla, ki sem jih rabu sam vedeti, sem imel pa čisto neke naključne stvari.
+
+00:29:01.904 --> 00:29:37.853
+<v Mark Bizilj>in čeprav se jih na začetku težko zapomeni, potem, ko enkrat ti pridejo v roke, recimo pač tisto geslo, ko ga največkrat uporabim za računalnih klientov, pa to je neko tako naključno geslo in če pomislim, niti ne vem točno kaj je ampak vlada lahko ga notopišem in je to to ker že v prstih že vem, kaj moram narediti sicer pa, ko priješ na ameriški tipkovnico, je pa problem ampak To načeloma ni potrebno, ne?
+
+00:29:37.853 --> 00:29:43.404
+<v Mark Bizilj>Pač siliti neko, pač geslo, ki je generirano naključnih znakov.
+
+00:29:43.404 --> 00:29:50.982
+<v Mark Bizilj>To geslo je čisto isto težko, kot geslo, ki ima besedo noter, plus šose, pač plus, ok.
+
+00:29:50.982 --> 00:29:53.625
+<v Mark Bizilj>Gremo zdaj na naslednji korak.
+
+00:29:53.625 --> 00:29:58.119
+<v Mark Bizilj>Torej, čimer bom jaz rekel podaljševanje gesel, ne.
+
+00:29:58.119 --> 00:30:16.093
+<v Mark Bizilj>Ti lahko daš, pač primer, ki sem ga jaz dal tukaj, ne, gesel bitni, pa bitni, pač ti samo rabeš, jaz sem dal tako, da sem dal dvopičje črtica zaklepaj, B, veliki B, ena, TN, ena, dvopičje črtica zaklepaj.
+
+00:30:16.093 --> 00:30:19.353
+<v Mark Bizilj>In to je, kaj, 13 znakov nekaj tazga.
+
+00:30:19.353 --> 00:30:43.760
+<v Mark Bizilj>in je super dolgo in vse kar si moraš zapamiti, da je bitni pa da je pred začetkom bitnija en smiley, pa za začetkom bitnija en smiley pomisli enka pa enke so ene in to imaš v bistvu geslo, ki je dolgo štir znake plus zapomniš si, da so smiley pred, pod, zad, pa da so enke Ne?
+
+00:30:44.160 --> 00:30:54.389
+<v Mark Bizilj>In s tem nekim podaljševanjem, da jaz se na ta način lahko daš vse vne druge čudne znake noter na nek način.
+
+00:30:54.389 --> 00:31:00.167
+<v Mark Bizilj>Torej, zmišljaj si neko svojo unikatno stvar, recimo, ne vem.
+
+00:31:00.167 --> 00:31:12.006
+<v Mark Bizilj>Pred besedo bom jaz dal tri uje pa afno, pa potem da svojo besedo, pa za besedo bom dal pač afno pa tri uje ali pa nekaj, ne?
+
+00:31:12.006 --> 00:31:15.700
+<v Mark Bizilj>Pač nekaj tazga, ki je nek pač pattern.
+
+00:31:16.700 --> 00:31:18.605
+<v Nejc Žorga Dulmin>Vse to sem hotel skočiti.
+
+00:31:18.605 --> 00:31:38.268
+<v Nejc Žorga Dulmin>Jaz sem en cajt imel tako, da v bistvu isto, ena beseda, nek ključ recimo, in potem sem zraven dodajal neko cifro, ki sem jo pač tudi z enega ključa ven potegnul, pa recimo zadnje tri črke ali pa mogoče prve tri črke so bile pa imena storitve, na kateri sem.
+
+00:31:38.268 --> 00:31:42.765
+<v Nejc Žorga Dulmin>A veš, s tem, da mi ni bilo treba na pamet vedeti storitve.
+
+00:31:42.765 --> 00:31:58.160
+<v Nejc Žorga Dulmin>Zdaj, mogoče, da se mi ta trenutek to ne zdi več to varno, ampak mislim, če bi kdo pač pogruntal ta ključ, ne, pokako sem jaz to skup dal, ampak vse ene se mi zdi boljš, kot povsod tisto geslo meta, ne.
+
+00:31:59.200 --> 00:32:03.867
+<v Alan Rener>Ja, tako sem imel tudi jaz, kot si rekel, Nejc.
+
+00:32:03.867 --> 00:32:07.542
+<v Alan Rener>Pač neko matrico za gesla si narediš.
+
+00:32:07.542 --> 00:32:13.500
+<v Alan Rener>Pa potem lahko imaš čisto navidez naključno za razne strani.
+
+00:32:14.100 --> 00:32:27.187
+<v Nejc Žorga Dulmin>Mislim, vedno se mi je pol feeling pismo, če je to tamle v plain tekstu, pa bo kdo videl to, pa bo videl, da so une tri črke od njihove storitve, pa menjuvaš to, ko šeče.
+
+00:32:27.187 --> 00:32:29.266
+<v Nejc Žorga Dulmin>Zdaj imam kar nekaj random.
+
+00:32:29.266 --> 00:32:31.960
+<v Nejc Žorga Dulmin>To je čas ena opcija boljš kot nič.
+
+00:32:32.080 --> 00:32:39.360
+<v Miha Rekar>Jaz si se itak čakam, da pridemo do poglavja o aplikacijah, ker jaz ne vem ga, pasvrda ne vem več na pamet praktično.
+
+00:32:39.640 --> 00:32:42.040
+<v Nejc Žorga Dulmin>Ja, ja, saj, tam bo še več.
+
+00:32:41.700 --> 00:32:42.331
+<v Mark Bizilj>No sejt.
+
+00:32:42.331 --> 00:32:43.041
+<v Mark Bizilj>Smositam.
+
+00:32:43.041 --> 00:32:44.067
+<v Mark Bizilj>Smositam, ja.
+
+00:32:44.067 --> 00:32:49.827
+<v Mark Bizilj>Ampak za glavno geslo, pač tukaj zdaj ta, torej geslo za mail recimo, ne?
+
+00:32:49.827 --> 00:32:50.327
+<v Mark Bizilj>Ja.
+
+00:32:50.063 --> 00:32:53.614
+<v Mark Bizilj>Si lahko na ta način naredi zelo močno geslo.
+
+00:32:53.614 --> 00:32:57.559
+<v Mark Bizilj>Pač moje geslo je, ne vem, 40 znakov, nekaj tazga.
+
+00:32:57.559 --> 00:33:01.977
+<v Mark Bizilj>Ampak ga vem na pamet in je v bistvu narejeni s, ne vem.
+
+00:33:01.977 --> 00:33:05.607
+<v Mark Bizilj>štirih besed in vse drugo so te vmesne zadeve.
+
+00:33:05.607 --> 00:33:14.286
+<v Mark Bizilj>In ga lahko napišem in ga vem in kakorkoli, plus razmišljal sem tako, da ga je lahko en tip tukaj sicer to ...
+
+00:33:14.286 --> 00:33:39.060
+<v Mark Bizilj>Pač razmišljal sem, da je tak, s tem v bistvu mogoče zmanjšaš, reko, dobrost gesla, ker bi mogoče tisti, ki napada tudi na to pomislil, ampak razmišljal sem, da je tak, da se ga da upisati na normalni tipkovnci, na ameriški tipkovnci, na mobilni tipkovnci, dokaj enostavno brez, da greš v, ne vem, ta tretjo stran.
+
+00:33:39.680 --> 00:33:40.866
+<v Nejc Žorga Dulmin>Tipkovnca, ja.
+
+00:33:40.866 --> 00:33:41.366
+<v Nejc Žorga Dulmin>Ja.
+
+00:33:42.460 --> 00:33:45.140
+<v Miha Rekar>Da imaš emojija notra, mislim, da je srčka.
+
+00:33:45.820 --> 00:33:56.400
+<v Mark Bizilj>Ja, to je tudi še ena stvar, če je vse prav narejeno, pa bo v redu, ampak dosti krat ne dela.
+
+00:33:56.400 --> 00:33:59.320
+<v Nejc Žorga Dulmin>Ne, ne, ne, sploh ne na tvojih pejžih, ni šance.
+
+00:33:59.860 --> 00:34:05.608
+<v Mark Bizilj>Ja, mislim, spet, če je vse prav narejeno, pa bi mogel, sam pač kdaj ne.
+
+00:34:05.608 --> 00:34:11.276
+<v Mark Bizilj>Ampak, če daš č notr v geslo, se mi zdi, da ti zelo, zelo poveča tvoji.
+
+00:34:11.276 --> 00:34:14.629
+<v Mark Bizilj>Nabor znakov možnih, ki jih moraš ugibati.
+
+00:34:14.629 --> 00:34:22.612
+<v Mark Bizilj>V glavnem, torej, pač koliko veliko geslo je najboljše geslo, ne vem, to, kako si ga lahko zapomniš.
+
+00:34:22.612 --> 00:34:29.317
+<v Mark Bizilj>Vse, kar je nad 12 znakov, bi jaz rekel, da je varno za nadaljnih deset let, ne vem.
+
+00:34:29.317 --> 00:34:56.300
+<v Mark Bizilj>razen seveda, če, ne vem, te ne lovi NSA ali pa nekaj, ne, ampak, pač tudi, una stvar, ja, sej, una stvar, ki je zmeram, pač treba jo povdarit, ki je tudi en priročen xkcd za to, ne, pač ti si zmišljaš, ne vem, kako grozno geslo, ne vem kaj, ne, in pač proti nekomu z eno cevjo, ki te je pretepal, če mu ga ne poveš, ti to neč pomaga, ne.
+
+00:34:58.700 --> 00:35:01.660
+<v Miha Rekar>Ti pomaga 150, da dejansko ne veš.
+
+00:35:01.940 --> 00:35:06.561
+<v Nejc Žorga Dulmin>Ja, ampak potem bova pretepila, da bo 150 geslo poveš.
+
+00:35:06.561 --> 00:35:07.331
+<v Nejc Žorga Dulmin>To je to.
+
+00:35:07.331 --> 00:35:08.444
+<v Nejc Žorga Dulmin>To sem zajet.
+
+00:35:08.444 --> 00:35:10.840
+<v Nejc Žorga Dulmin>Jaz se tudi to mislim, Miha.
+
+00:35:10.840 --> 00:35:16.600
+<v Miha Rekar>Jaz čakam, da bova naredila varijanto, da bi imela še en geslo in en geslo bi ti zjebalo totalno.
+
+00:35:16.200 --> 00:35:21.422
+<v Mark Bizilj>Da bi imel tako kak TrueCrypt, da bi imel plausible deniability.
+
+00:35:21.422 --> 00:35:25.665
+<v Mark Bizilj>To bi bilo cool, to sem zelo nobena storitev zanima.
+
+00:35:25.665 --> 00:35:28.683
+<v Mark Bizilj>Pač tak James Bond nivo varnosti, ne?
+
+00:35:28.683 --> 00:35:32.192
+<v Mark Bizilj>Ker res nisem čist za svojo, kako to delam.
+
+00:35:32.192 --> 00:35:50.550
+<v Mark Bizilj>Torej, da bi imel lažne račune, ki so v narekovajih čisti, oziroma ni neč pomembenega gor, ki jih bi dal v nek lažen račun in potem, če bi dal drugo geslo noter, bi ti odprl un račun, bi si to v bistvu zdaj narediš nekak, ne?
+
+00:35:50.550 --> 00:35:52.100
+<v Mark Bizilj>Narediš dva računa.
+
+00:35:52.700 --> 00:36:03.080
+<v Miha Rekar>Ali pa sam narediš neko geslo, ki bi aktiviral delete oziroma zbrisanje kompletne baze pasfordov ali pa neki, recimo.
+
+00:36:03.080 --> 00:36:16.660
+<v Mark Bizilj>Ja, sem, pač, ta je bolj, ja, sem, jaz bi se bolj varno počutil, če bi pač lahko dal, da bi imel tako, da bi neki še zmeram osebe od mene dobile, kakor če bi rekel, aha, zdaj pa zbriseno, ha, ha, ha.
+
+00:36:16.660 --> 00:36:20.520
+<v Miha Rekar>Ja, prej vse le bi ponudil, da ni prav pasford.
+
+00:36:20.700 --> 00:36:32.095
+<v Mark Bizilj>Ja, oziroma pač bi bili toliko bolj pripravljeni zares dobiti ta pravo geslo, preden bi probali karkoli upisati noter.
+
+00:36:32.095 --> 00:36:43.587
+<v Mark Bizilj>Ok, ampak tukaj gremo, se mi zdi, izven, kaj bi rekel, izkušenj, ki jih bomo mi kajkoli v življenju dobili najverjetne.
+
+00:36:43.587 --> 00:36:47.160
+<v Mark Bizilj>In gremo kaj, na večkrat tisto geslo?
+
+00:36:47.160 --> 00:36:48.600
+<v Nejc Žorga Dulmin>Ja, kaj zdaj?
+
+00:36:48.700 --> 00:36:49.720
+<v Mark Bizilj>Govori ne.
+
+00:36:49.960 --> 00:36:50.775
+<v Nejc Žorga Dulmin>Don't.
+
+00:36:50.775 --> 00:36:55.260
+<v Nejc Žorga Dulmin>Tudi za najbolj brezvezne strani.
+
+00:36:55.000 --> 00:37:08.754
+<v Miha Rekar>Sploh ne na brezveznih pejžih, ki jih uporabljajo, mislim, glih take so največkrat tarča napadov, ker imajo slabo varnost ponavad in jih potem naprej uporabljajo za napade na druge strani.
+
+00:37:08.754 --> 00:37:12.119
+<v Miha Rekar>Tako da tam sploh ne uporabljajo slabih gesel.
+
+00:37:12.119 --> 00:37:14.680
+<v Miha Rekar>Nikjer ne uporabljajo slabih gesel.
+
+00:37:15.640 --> 00:37:22.300
+<v Mark Bizilj>A pa knjiha, jaz sem prijavljen na, ne vem, 85 strani, kako si vmes vse to zapomnil?
+
+00:37:22.300 --> 00:37:28.880
+<v Miha Rekar>Aha, aha, uporabaš aplikacijo, ki ti shranjuje pasvorde.
+
+00:37:29.620 --> 00:37:32.080
+<v Nejc Žorga Dulmin>Do tega še pridemo, ne, ker jaz tega vidim.
+
+00:37:32.080 --> 00:37:32.980
+<v Mark Bizilj>Ja, več tem kasneje.
+
+00:37:32.980 --> 00:37:34.313
+<v Nejc Žorga Dulmin>Ja, ampak najprej.
+
+00:37:34.313 --> 00:37:41.720
+<v Nejc Žorga Dulmin>Ja, ok, jaz, ko sem na Twitteru, smo vprašali, če ima kdo kakšno željo in en je rekel, PIN številke.
+
+00:37:43.200 --> 00:37:45.000
+<v Miha Rekar>V kakšnem smislu?
+
+00:37:46.520 --> 00:37:51.207
+<v Nejc Žorga Dulmin>Imaš pin na telefonu, na banki, na banknih karticah.
+
+00:37:51.207 --> 00:37:53.280
+<v Nejc Žorga Dulmin>A da je to vse na isto?
+
+00:37:56.620 --> 00:37:58.300
+<v Miha Rekar>Ne, boh na te.
+
+00:37:57.980 --> 00:38:00.280
+<v Nejc Žorga Dulmin>Tako mislim, če ima kdo kajšne misli tle.
+
+00:38:01.940 --> 00:38:11.152
+<v Mark Bizilj>Mislim, jaz bi rekel, pač številčni PIN-i so, niso varnost, no, so samo zato, da pač zakriješ nek podatek, mislim.
+
+00:38:11.152 --> 00:38:18.182
+<v Mark Bizilj>Jaz jih nikoli ne bi imel kot varnost, to, da so na bančnih karticah mi je malo smešno.
+
+00:38:18.182 --> 00:38:27.233
+<v Mark Bizilj>Če je stvar, ti, ko greš na banko in hočeš pin trikrat narobe upisati, ti požre kartico in ne moreš več probati.
+
+00:38:27.233 --> 00:38:33.536
+<v Mark Bizilj>In zato, ker je stvar tako omejena, je zato tudi kratko geslo bolj učinkovito.
+
+00:38:33.536 --> 00:38:34.101
+<v Mark Bizilj>Ja, ja.
+
+00:38:34.101 --> 00:38:37.091
+<v Mark Bizilj>Če pa prideš pač do nečesa, ki pač...
+
+00:38:37.091 --> 00:38:40.808
+<v Mark Bizilj>Lahko ta pin stokrat upišeš brez problema, ne?
+
+00:38:40.808 --> 00:38:42.829
+<v Mark Bizilj>Pol pa je to problem, ne?
+
+00:38:42.829 --> 00:38:45.010
+<v Mark Bizilj>Zelo matiš kratkorkoli, ne?
+
+00:38:45.010 --> 00:38:51.233
+<v Mark Bizilj>Pol se pa da zelo na hitrce ugotoviti, mislim, relativno hitro ugotoviti, ne?
+
+00:38:51.233 --> 00:39:02.950
+<v Mark Bizilj>Tako da jaz bi rekel pač, ne vem, recimo na telefonu, zato da zavaruješ, ne vem, svoje skrivne slike ali pa pač razne pač aplikacije na telefonu.
+
+00:39:02.950 --> 00:39:14.505
+<v Mark Bizilj>Stvari, ki imaš PIN bol za to, da tvoji prijatelji, ki so ti vzel telefon, ki si ga pustil na mizi, ki si šel na WC, ne morejo ti delati nekje.
+
+00:39:14.505 --> 00:39:16.687
+<v Mark Bizilj>Zato je ok, ne bi pa jaz...
+
+00:39:16.687 --> 00:39:18.626
+<v Mark Bizilj>Nečesa, ful zaupal temu.
+
+00:39:18.626 --> 00:39:24.768
+<v Mark Bizilj>Plus, v redu so tudi kot drugi faktor autentikacije, o čem bomo še govorili.
+
+00:39:24.768 --> 00:39:29.374
+<v Mark Bizilj>To, ker pač, lih tko, na iPhone v bistvu nisem več zihar.
+
+00:39:29.374 --> 00:39:51.030
+<v Mark Bizilj>Kaj se mi zdi, da so to mogoče malo popravili, ampak na Androidu definitivno, če pač, tako bi rekel, jaz dobim, ali pa če nekdo, da ne moreš tako reči, dobi pač telefon od nekoga v roke, ga všteka v računalnik s pravim programom, lahko odstrani pin v roku parih minut.
+
+00:39:51.110 --> 00:39:57.718
+<v Miha Rekar>Tudi to je, da se na Androidu ponavad na screenu vidi, kaj je pattern umazan in se vidi, kako se vleči.
+
+00:39:57.718 --> 00:39:58.218
+<v Miha Rekar>Ja.
+
+00:39:57.718 --> 00:40:03.099
+<v Mark Bizilj>To pa še druga stvar, vzamaš telefon, pa ga pod kotom pogledaš, ja.
+
+00:40:03.099 --> 00:40:24.052
+<v Mark Bizilj>Ampak spet, to so vse tiste stvari, ki niso dejanska varnost, niso neka varnost proti nekomu, ki pač hoče, torej, nekdo, ki, ne vem, tvoj telefon, ti si nekdo na neki firmi in tvoj telefon ima kontakte od nekih ljudi, ki jih nekdo hoče dobiti, ali pa recimo...
+
+00:40:24.052 --> 00:40:31.466
+<v Mark Bizilj>Pač zelo, en iz najlažjih načinov priti do e-maila od nekoga je tako, da mu ukradeš telefon.
+
+00:40:31.466 --> 00:40:39.445
+<v Mark Bizilj>In pač proti temu so pač pini tukaj neučinkoviti, proti svojim prijateljam, ki so ti vzeli telefon.
+
+00:40:39.445 --> 00:40:53.386
+<v Mark Bizilj>Ta čas, ki si ga pustil na mizi, zato, ker si šel na WC in zdaj tweetajo stvari ven iz, pač, če je s tvoj račun, proti temu se pa lahko uspešno zavaruješ, ne, vsaj večinoma.
+
+00:40:53.386 --> 00:40:55.240
+<v Mark Bizilj>Tako da to so pini, ja.
+
+00:40:56.560 --> 00:41:04.280
+<v Nejc Žorga Dulmin>Evo, zdaj pa še ta zadnja tema tega teoretskega dela, rečemo temu, two-step verification.
+
+00:41:05.460 --> 00:41:17.384
+<v Miha Rekar>Pojnt tega je, da recimo, gesla so nekaj, kar veš, med tem, da two-step oziroma two-factor, multifaktor, kakorkoli, verifikacija, pa da še nekaj, kar imaš.
+
+00:41:17.384 --> 00:41:31.001
+<v Miha Rekar>Ali je to tist, kar dobiš pri nekaterih bankah, un ključek, ko ti tipkaš PIN notri, pa dobiš neko cifro, ali je to, ali je to, mislim, UniCredit ima to, se mi zdi, pa še kaj še.
+
+00:41:31.001 --> 00:41:31.540
+<v Miha Rekar>Pa SKB.
+
+00:41:31.680 --> 00:41:32.440
+<v Nejc Žorga Dulmin>No.
+
+00:41:33.020 --> 00:41:36.020
+<v Mark Bizilj>Vesel večina bank, samo NLB ma certifikate.
+
+00:41:36.820 --> 00:41:40.260
+<v Miha Rekar>Probanka mi je tudi certifikat, dokler je še bla.
+
+00:41:41.040 --> 00:41:43.500
+<v Alan Rener>Je še nekaj z certificatijo.
+
+00:41:43.200 --> 00:41:49.757
+<v Miha Rekar>No, vse tudi certifikate so neka zadeva, ki jo imaš, tako da je nekako recimo podoben.
+
+00:41:49.757 --> 00:42:06.530
+<v Miha Rekar>Je pa zdaj tudi dost servisov spletnih začel to nekako implementirati, se pravi, da, ko se ti upišeš na novem računalniku, se pravi, na novej mašini noter, dobiš na svoj telefon SMS s šestmestno številko, ki je veljavna.
+
+00:42:06.530 --> 00:42:11.790
+<v Miha Rekar>Cirka 20 sekund in tisto prepišeš noter in te pol verificira dodatno.
+
+00:42:11.790 --> 00:42:20.634
+<v Miha Rekar>In je to nekaj dodatno varnost, ker če ti ukradejo pasvort, imaš še zmer nekdo brez telefona, ne more prideti noter.
+
+00:42:20.634 --> 00:42:32.375
+<v Miha Rekar>Maš tudi aplikacije, ki ti generirajo te pasvorde, se pravi, da ne dobivaš SMS-ov, ampak imaš neko aplikacijo, ki jo imaš lahko še dodatno pod enim pinom.
+
+00:42:32.375 --> 00:42:46.480
+<v Miha Rekar>Ampak pojnt tega je, da ni samo nekaj, kar veš, ni samo nek pasvord dolg, se pravi, tudi če ste le nekdo v Brute Force Attack, iz nekje daleč brez svojega telefona ne bo prišel nikamor.
+
+00:42:46.840 --> 00:42:51.360
+<v Nejc Žorga Dulmin>Pa te spremljevalne aplikacije, to misliš nekaj, ko daš na telefon, recimo?
+
+00:42:51.200 --> 00:43:11.483
+<v Miha Rekar>Ja, aplikacija na telefonu, Google ima eno, ne vem, Authenticator ali nekaj tako se reče, pa jaz uporabljam Authy, ki poleg tega, da dela aplikacijo za telefon, dela tudi backend, se pravi lahko implementiraš Authy v svojo spletno aplikacijo relativno enostavno.
+
+00:43:11.483 --> 00:43:20.540
+<v Miha Rekar>In tako na zelo, ne vem, recimo v pol ure do eni uri dodaš two-step verification v svojo aplikacijo, kar je ful fajn.
+
+00:43:20.930 --> 00:43:21.430
+<v Mark Bizilj>Ja, si.
+
+00:43:21.372 --> 00:43:30.790
+<v Mark Bizilj>Pa če to je v bistvu nekaj univerzalnih standardov, ki so imeli OATH, OATH, ful je problem, ker je en kup standardov, ki se približno iste imenujejo.
+
+00:43:30.670 --> 00:43:32.650
+<v Miha Rekar>Ja, ni OAT.
+
+00:43:32.650 --> 00:43:34.090
+<v Miha Rekar>Ok, OAT.
+
+00:43:35.700 --> 00:43:45.780
+<v Mark Bizilj>Ja, kaj že še en je, kaj OAuth, ki je še nekaj drugega, pa imaš pa še en, ki je tisto, ko pišeš geslo, pa se recimo prek Facebooka avtenticiraš.
+
+00:43:45.780 --> 00:43:47.920
+<v Miha Rekar>Ja, to je OAuth, O-A-U-TH.
+
+00:43:47.920 --> 00:43:49.960
+<v Mark Bizilj>Ja, v glavnem.
+
+00:43:49.960 --> 00:43:55.920
+<v Miha Rekar>Pa tudi OAuth 2 je, če smo že pri tem, kaj je še draft 35 zdaj, kje smo.
+
+00:43:56.700 --> 00:43:57.718
+<v Mark Bizilj>Ja, v glavnem.
+
+00:43:57.718 --> 00:44:11.466
+<v Mark Bizilj>Ok, ta je standarden, večino ljudi mu reče Google Authenticator, ki je samo najpopularna aplikacija, tisto, ker je fajn, da je vse dokaj open source in lahko implementiraš tako, kako hočeš.
+
+00:44:11.466 --> 00:44:18.885
+<v Mark Bizilj>Mislim, tam, kako hočeš in ni nekaj, pač aplikacija narejena po nekem standardu in potem nimaš neke...
+
+00:44:18.885 --> 00:44:26.741
+<v Mark Bizilj>nekaj, kaj bi rekel, tretje, saj ni treba, da imaš neko tretje osebo, s katero moraš verificirati to zadevo.
+
+00:44:26.741 --> 00:44:31.905
+<v Mark Bizilj>Torej, samo verifikacija med tvojim telefonom in tvojo spletno stranjo.
+
+00:44:31.905 --> 00:44:36.269
+<v Mark Bizilj>Ne gre še preko tretje osebe, ki v bistvu verificira, pač...
+
+00:44:36.269 --> 00:44:38.888
+<v Mark Bizilj>da je ta številka dejansko ta prava.
+
+00:44:38.888 --> 00:44:59.691
+<v Mark Bizilj>Tako kot je recimo YubiKey, ki je še ena stvar, ki je tako kot tista zadevca, ki ti jo dajo banke, sam da je v bistvu USB ključek, ki se dela, da je tipkovenca in ko pritisneš gumb, pač ti označiš polje, pritisneš gumb in ti sam izpolne zadevo, namest, da moraš prepisavati z zaslončka.
+
+00:44:59.691 --> 00:45:01.000
+<v Mark Bizilj>Kar je zelo dober.
+
+00:45:01.200 --> 00:45:22.922
+<v Miha Rekar>To ima tudi Authy, če imaš Maca z bluetoothom 4, ki so vsi novejši od 10 ali 12 in če imaš telefon v bližini, se pravi v bluetooth range-ju, imaš gor aplikacijo, ki ti skopira iz Authy aplikacije, se pravi, da ti ni treba prepisovat z telefona, ampak lahko pač pritisneš in ti skopira noter, kar je tudi cool.
+
+00:45:22.922 --> 00:45:29.600
+<v Miha Rekar>Ampak še zmeraj rabiš imeti telefon v bližini, ki se poveže na njega, tako da varnost je enaka.
+
+00:45:30.200 --> 00:45:32.092
+<v Mark Bizilj>Ja, Authy je super, ja.
+
+00:45:32.092 --> 00:45:48.378
+<v Mark Bizilj>To, ja, in tisto, kar je že treba pač ta Google Authenticator oziroma OATH je to najbolj trenutno široko uporabljen sistem, ki ga večino stvari, ki ima dvojfaktorsko avtentikacijo, tega uporabljajo.
+
+00:45:48.378 --> 00:45:58.084
+<v Mark Bizilj>Mislim, vsaj novejših spletnih stvari, tistih, ki ne uporabljajo, še zmeram nekih zadevčkih tih da in tako naprej, ne.
+
+00:45:58.084 --> 00:45:58.660
+<v Mark Bizilj>To, ok.
+
+00:45:58.660 --> 00:46:04.360
+<v Nejc Žorga Dulmin>In sedaj po skoraj 50-ih minutah pridemo končno do aplikacij.
+
+00:46:04.360 --> 00:46:08.540
+<v Miha Rekar>S tem bi mogel začeti, to moje.
+
+00:46:08.640 --> 00:46:13.136
+<v Nejc Žorga Dulmin>Za tiste tri poslušalce, ki so zdržali zdaj.
+
+00:46:13.136 --> 00:46:14.260
+<v Nejc Žorga Dulmin>Jej, bravo.
+
+00:46:14.260 --> 00:46:15.180
+<v Nejc Žorga Dulmin>Ej, Miha.
+
+00:46:14.880 --> 00:46:16.180
+<v Mark Bizilj>Samo res lahko bi obrnal.
+
+00:46:16.440 --> 00:46:19.300
+<v Miha Rekar>Kaj bi bil že Luka ali kaj je poslušalc ena?
+
+00:46:20.840 --> 00:46:23.260
+<v Mark Bizilj>Ja, to je res že poslušalc Luka.
+
+00:46:23.200 --> 00:46:25.800
+<v Nejc Žorga Dulmin>Miha, mi damo 1Password, ne?
+
+00:46:25.980 --> 00:46:28.000
+<v Miha Rekar>Ja, z veseljem.
+
+00:46:28.000 --> 00:46:30.200
+<v Nejc Žorga Dulmin>Mislim, midva ga uporabljava, ne?
+
+00:46:30.000 --> 00:46:32.520
+<v Miha Rekar>Ja, z veseljem.
+
+00:46:33.200 --> 00:46:34.196
+<v Nejc Žorga Dulmin>Je tudi jaz.
+
+00:46:34.196 --> 00:46:36.604
+<v Nejc Žorga Dulmin>Ok, bi jaz lahko hit pregled.
+
+00:46:36.604 --> 00:46:45.238
+<v Nejc Žorga Dulmin>1Password, torej app, v kateri imaš hranjena gesla in druge zasebne podatke, ki jih nočeš deliti svetom.
+
+00:46:45.238 --> 00:46:49.140
+<v Nejc Žorga Dulmin>App obstaja za Maca, za iOS in tudi za Windows.
+
+00:46:49.140 --> 00:46:53.540
+<v Nejc Žorga Dulmin>Windows je nekje v zadnjih letu dve je zdaj na voljo.
+
+00:46:55.700 --> 00:46:57.400
+<v Miha Rekar>Pred kratkim mi je bil prenovljen.
+
+00:46:57.700 --> 00:47:04.100
+<v Nejc Žorga Dulmin>Ja, nisem ga kupil še za Maca, ker ne vem, za kva bi ga?
+
+00:47:06.760 --> 00:47:11.920
+<v Miha Rekar>Tega ta malga imaš, ki je ful uporabljen, 1Password mini, ki je lahko skozi v menu baru.
+
+00:47:11.920 --> 00:47:13.600
+<v Nejc Žorga Dulmin>A, to je dober, ja.
+
+00:47:13.600 --> 00:47:24.200
+<v Miha Rekar>In je ful priročen, pa tudi, če imaš prejšnji 1Password, imaš mislim, da 50% popusta, pa nadgradni, samo un page moraš najdati, kjer imaš upgrade, ki so ga fajn skril, barabe.
+
+00:47:26.000 --> 00:47:40.380
+<v Nejc Žorga Dulmin>Mislim, da ne vem, če jaz sem ga vzel, meni se da ne pašam, nekaj so omejitve, ali je, če si kupil v App Store-u, ali je nekaj z letnico, ali ne.
+
+00:47:40.380 --> 00:47:44.300
+<v Miha Rekar>Ne, nekaj forem, ampak jaz sem dobil tako 50% snaje, pa sem rekel, ajde.
+
+00:47:44.340 --> 00:47:45.440
+<v Nejc Žorga Dulmin>Namest.
+
+00:47:46.940 --> 00:48:03.141
+<v Miha Rekar>Fajn stvar per 1Password je, da se sinka na Dropbox, se pravi, tudi če si recimo na deviceju, kjer, oziroma, da si nekje v tujini, da te ukradejo telefon, si na nekem tujem kompu karkol, še zmer greš lahko na Dropbox, če veš o Dropboxa Password.
+
+00:48:03.141 --> 00:48:22.120
+<v Miha Rekar>hopefully, greš gor in odpreš 1Password v Dropboxu in je tam neka HTML-a varianta, ki ti še zmer lahko pokaže passworda, se pravi, teoretično imaš kjerkoli na svetu dostop do teh svojih passwordov in so zaščiteni z Dropbox passwordom, pa z master passwordom, ki ga nastavaš v 1Passwordu.
+
+00:48:22.510 --> 00:48:26.470
+<v Nejc Žorga Dulmin>Aha, torej, ko odpreš en HTML-a, ti spet reče za glavno geslo.
+
+00:48:26.170 --> 00:48:29.190
+<v Miha Rekar>Za master password, ja, od 1Passworda.
+
+00:48:31.180 --> 00:48:41.264
+<v Nejc Žorga Dulmin>Potem nujen dodatek je dodatek za, torej za browserje, brez tega po mojem komplet uporabnost ful odpade, a ne?
+
+00:48:41.264 --> 00:48:48.140
+<v Nejc Žorga Dulmin>Torej imaš dodatek za browserje, za Safari, za Chrome, pa pa mogoče še kaj.
+
+00:48:48.700 --> 00:48:49.980
+<v Miha Rekar>Firefox, zihar.
+
+00:48:50.160 --> 00:48:53.220
+<v Nejc Žorga Dulmin>Aha, Firefox, jaja, tega sem jaz.
+
+00:48:52.280 --> 00:48:56.560
+<v Miha Rekar>Vse mislim, da imajo vse browserje pokriti, da glavne, da se ni za bat.
+
+00:48:56.700 --> 00:49:03.048
+<v Nejc Žorga Dulmin>V glavnem, ko se upišeš na stran, ti on ponudi, da ti shran ti to geslo.
+
+00:49:03.048 --> 00:49:13.540
+<v Nejc Žorga Dulmin>Potem tam imaš un generator, generator gesel imaš takoj pri roki, kar je super duper, če se prijavljaš prvič na strani.
+
+00:49:13.380 --> 00:49:19.480
+<v Miha Rekar>Za razliko od Google Chroma so pasvrdi shranjeni varno, ne v clear text.
+
+00:49:46.700 --> 00:49:51.560
+<v Nejc Žorga Dulmin>A še vam to, ti bo gledal tam neki blablabla.com slash signup, pa ne?
+
+00:49:51.560 --> 00:49:52.576
+<v Miha Rekar>Ja, signup, ja.
+
+00:49:52.576 --> 00:50:07.200
+<v Miha Rekar>Se to lahko kasneje poeditiraš, ampak mislim, da je tako match na domeno, tako da če prideš na isto domeno, ti bo ponudil vse gesla, kaj imaš tiste domene, ne glede na URL-ja, na kerem si se signupal oziroma loginal.
+
+00:50:07.200 --> 00:50:21.470
+<v Nejc Žorga Dulmin>No, če gleda to cool, ker se mogoče, ampak mogoče enkrat ni ali kaj in potem sem jaz tako naredil, da sem pač skopiral tisto generirano geslo, potem sem se pa v bistvu šel hit izpisati, pa še enkrat upisati, da je sploh ta prava strana.
+
+00:50:21.470 --> 00:50:25.400
+<v Nejc Žorga Dulmin>Ampak mogoče se mi zdi, da zdaj imaš prav, da zdaj ni treba tega.
+
+00:50:25.200 --> 00:50:32.422
+<v Miha Rekar>Je pa tudi, ne vem, ali od štirke naprej, ali je bilo to že v trojki, vsa gesla, ki jih je katerkol generiral, so shranjena.
+
+00:50:32.422 --> 00:50:39.702
+<v Miha Rekar>Tako da tudi, če recimo sfališ, greš še zmer lahko v zgodovino generiranih gesel gledat in ga pa lahko skopiraš za naslednji.
+
+00:50:39.702 --> 00:50:43.022
+<v Miha Rekar>Če recimo, če si slučajno pozabil si shranjeno oziroma...
+
+00:50:43.022 --> 00:51:04.280
+<v Miha Rekar>Sploh so kašne strani, ki imajo veliko ajaxa, se pravi teh interaktivnih elementov, ki se pač odpirajo v nekih mini pop-upih, ki niso ta pravi pop-upi in potem ne registrirajo 1Password, da si v bistvu se ti prijavil in gre vno mimo njega, ker ne ve, da se je zgodil refresh vzadi in pač imaš neki listo vseh gesel, ki jih je generiral in lahko pa shraniš naknadno.
+
+00:51:04.750 --> 00:51:07.930
+<v Nejc Žorga Dulmin>Ups, nisem vedel za tole zgodovino, sploh nikoli.
+
+00:51:07.700 --> 00:51:11.320
+<v Miha Rekar>Se pravi, najmaj to v trojki, že je v štirke sigurno.
+
+00:51:11.280 --> 00:51:14.760
+<v Nejc Žorga Dulmin>Ja, ja, za trojko jaz tudi ne vem, ampak lepa je.
+
+00:51:14.700 --> 00:51:23.995
+<v Miha Rekar>Ker je pač fajn, če uporabljaš neko tako aplikacijo, se bomo tudi do drugih prišli, ki so grše, ampak isto uporabne.
+
+00:51:23.995 --> 00:51:35.854
+<v Miha Rekar>Je to, da imaš zelo bliz pr roki pač generator gesel, se pravi ti z dvemi kliki na ikonco od 1Passworda in tam generate in imaš 30 mest dolgo geslo.
+
+00:51:35.854 --> 00:51:39.620
+<v Miha Rekar>Kar je glavna stvar, zakaj jaz rabim 1Password.
+
+00:51:39.700 --> 00:51:49.500
+<v Nejc Žorga Dulmin>Ja, mislim, pol je čisto vse en, itak ne veš, itak skopiraš, mislim, čisto vse ene je 20 ali 30 tistih znakov, čim več, to, ko jih stran dopušča.
+
+00:51:49.500 --> 00:51:56.330
+<v Mark Bizilj>Ker ni vse ene edino, če si na nekem tujem računalniku pa recimo hočeš iz telefona dalje skopirati, popisati.
+
+00:51:56.330 --> 00:51:57.520
+<v Mark Bizilj>Ja, to res, to res.
+
+00:51:57.200 --> 00:52:03.720
+<v Miha Rekar>No, sedaj pa ta varijanta z Dropboxom prav pride, ker pa če sprešiš od Dropboxa pa skopiraš.
+
+00:52:04.700 --> 00:52:10.945
+<v Mark Bizilj>Meni se večinoma ne da potem inštalerati stvari na druge računalnike in delati tako naprej.
+
+00:52:10.945 --> 00:52:12.180
+<v Mark Bizilj>Sej, to ti pravim.
+
+00:52:12.120 --> 00:52:16.920
+<v Miha Rekar>Kaj ne rabiš, greš samo na dropbox.com in se upišeš noter.
+
+00:52:16.920 --> 00:52:18.680
+<v Mark Bizilj>Ja, samo pa rabiš vedeti geslo za dropbox.
+
+00:52:18.680 --> 00:52:19.339
+<v Miha Rekar>E, to pa.
+
+00:52:19.339 --> 00:52:23.732
+<v Miha Rekar>Pač dva pasvorda, ki jih jaz vem na pamet, sta edine dva še.
+
+00:52:23.732 --> 00:52:27.540
+<v Miha Rekar>Za dropbox pa pač ta, master password od 1Passworda.
+
+00:52:27.240 --> 00:52:28.860
+<v Nejc Žorga Dulmin>Za mail, kaj ne greš?
+
+00:52:28.700 --> 00:52:34.103
+<v Miha Rekar>Ne, za mail imam 45 ali 46 znakov dolg, god knows kaj je.
+
+00:52:34.103 --> 00:52:39.600
+<v Miha Rekar>Vem, da je ful enih cifr, pa velikih, pa malih, to je vse.
+
+00:52:40.860 --> 00:52:42.056
+<v Nejc Žorga Dulmin>Mega sret.
+
+00:52:42.056 --> 00:52:46.240
+<v Nejc Žorga Dulmin>Ej, kaj pa na iPhoneu, ki imaš app?
+
+00:52:46.240 --> 00:52:49.588
+<v Nejc Žorga Dulmin>Imaš master password ali no?
+
+00:52:49.588 --> 00:52:51.740
+<v Nejc Žorga Dulmin>To je tako kratko.
+
+00:52:51.700 --> 00:53:13.440
+<v Miha Rekar>Ampak imam kar master password, ker na iPhone ga dosti redko uporabljam, takrat recimo, ko je kakšna nova aplikacija, dole potegnem, ko je v bistvu že uporabljam web, pa potem potegnem aplikacijo dole in enkrat moram skopirati pasvort in recimo, da ga uporabljam enkrat na mesec ali pa še to ne in takrat se potrudim master password.
+
+00:53:14.200 --> 00:53:29.832
+<v Nejc Žorga Dulmin>Za iOS bi še dodal, da je tudi uporaben app, ker ne gre samo za to, da ga greš tja pogledat, da ga pol kopiraš, ti lahko uporabeš njihov browser, ki je vgrajen v app in tam brskaš in tapkneš in te upiše tako inotro.
+
+00:53:29.832 --> 00:53:35.140
+<v Nejc Žorga Dulmin>Ni treba nače nekaj kopirati, pa skakati v Safari, vse lahko tam narediš.
+
+00:53:35.860 --> 00:53:42.276
+<v Miha Rekar>Kaj je v bistvu zato, kaj je iOS tako limitiran, kaj ne more narediti ekstenžna z Safari?
+
+00:53:42.276 --> 00:53:45.160
+<v Miha Rekar>In mora pač implementirati svoj browser.
+
+00:53:45.200 --> 00:54:00.794
+<v Nejc Žorga Dulmin>In tudi obstaja, lahko si kot bookmark skrbaš en ta bookmarklet v Safarju, da potem, če prejš na eno spletno stran, tam samo rečeš ta bookmark in te vrže v 1Password in ti odprejo v eno stran in te upiše.
+
+00:54:00.794 --> 00:54:06.680
+<v Nejc Žorga Dulmin>Ja, te odpreješ v ti page in te upiše, če si pač, če imaš shranjeno to geslo.
+
+00:54:07.060 --> 00:54:08.900
+<v Miha Rekar>Ok, naprej, te grdi.
+
+00:54:11.200 --> 00:54:13.280
+<v Alan Rener>Ni več grd sem slišal.
+
+00:54:13.580 --> 00:54:15.388
+<v Nejc Žorga Dulmin>Kva imamo zdaj, LastPass?
+
+00:54:15.388 --> 00:54:16.400
+<v Nejc Žorga Dulmin>Zdaj manj grd.
+
+00:54:16.400 --> 00:54:17.109
+<v Mark Bizilj>LastPass.
+
+00:54:17.109 --> 00:54:19.080
+<v Mark Bizilj>Čeprav še zmeram kar grd.
+
+00:54:19.700 --> 00:54:22.280
+<v Alan Rener>A, ne vem, jaz niti ne opazim.
+
+00:54:22.320 --> 00:54:25.294
+<v Mark Bizilj>Proti 1Passwordu, pač.
+
+00:54:25.294 --> 00:54:25.794
+<v Mark Bizilj>Ja.
+
+00:54:25.520 --> 00:54:26.020
+<v Nejc Žorga Dulmin>Ja.
+
+00:54:25.946 --> 00:54:26.446
+<v Nejc Žorga Dulmin>Ja?
+
+00:54:26.372 --> 00:54:29.354
+<v Nejc Žorga Dulmin>Kar na danes bi si...
+
+00:54:29.354 --> 00:54:29.854
+<v Nejc Žorga Dulmin>Ja!
+
+00:54:29.700 --> 00:54:37.307
+<v Alan Rener>Dobro, LastPass v osnovi enako ponuja generiranje, shranjevanje gesel, dobrih gesel.
+
+00:54:37.307 --> 00:54:50.528
+<v Alan Rener>Razlika, ker sem en čas uporabljal tudi 1Password, meni je bil LastPass in mi je še vedno bolj praktičen, zato ker dejansko dela vse v brskalniku.
+
+00:54:50.528 --> 00:55:10.269
+<v Alan Rener>in ne rabiš nobenih dodatnih aplikacij inštalirati na računalnik, razen seveda na telefon, ko je pač vizita fora, kot malo prej, ko ste pravili, da ima svoj browser in pač znotraj lahko, znotraj browserja delaš stvari.
+
+00:55:10.269 --> 00:55:31.640
+<v Alan Rener>No, meni so zdaj tudi bolj, mislim, no, zdaj nočem delati primerjave, ampak so pač kaj razlika, recimo ta premium varijanta se mi zdi tako bolj dostopna, en evro na mesec, dvanajst na leto, ne en evro, en dolar, tako da je še manj evro.
+
+00:55:32.980 --> 00:55:35.560
+<v Nejc Žorga Dulmin>Pa to je samo za mobilne appe, če prav vidim.
+
+00:55:35.860 --> 00:55:42.299
+<v Mark Bizilj>Freemium je, torej, če nimaš mobilnih aplikacij, potem je zastonj.
+
+00:55:42.299 --> 00:55:46.689
+<v Mark Bizilj>Torej, plug-ini za vse brskalnike so zastonj.
+
+00:55:46.689 --> 00:55:55.664
+<v Mark Bizilj>Če hočeš imeti mobilno varijanto, pa še na par drugih stvari, je pa potem en dolar na mesec.
+
+00:55:55.664 --> 00:55:58.200
+<v Mark Bizilj>Proti 1Passwordu, ki je...
+
+00:55:59.200 --> 00:56:04.060
+<v Nejc Žorga Dulmin>Svn 60, Svn 55, pa še najo Svn 8.
+
+00:56:05.120 --> 00:56:19.550
+<v Miha Rekar>Majo pa dost krat kakšne akcije na 1Passwordu, ampak je pa slabost to, da, kaj mislim slabost, na let ali let pa pa pride nova verzija, pa ni, pa je, moram kupati novo verzijo, tako da je kar draži, ker pride neki.
+
+00:56:19.550 --> 00:56:27.440
+<v Miha Rekar>Majo pa vsake toliko kakšno akcijo, res na Twitterju vidim dost krat objavlja kakšne kode za popust ali pa kaj tazga.
+
+00:56:27.340 --> 00:56:31.280
+<v Nejc Žorga Dulmin>A tudi v paketih, v bandlih je tudi dost krat.
+
+00:56:31.400 --> 00:56:32.440
+<v Miha Rekar>Tudi, ja.
+
+00:56:32.700 --> 00:56:34.880
+<v Nejc Žorga Dulmin>Ja, ok, LastPass?
+
+00:56:35.220 --> 00:56:36.173
+<v Alan Rener>Ja, dalje.
+
+00:56:36.173 --> 00:56:41.321
+<v Alan Rener>Podpira večstopensko autentikacijo, vse možne servise.
+
+00:56:41.321 --> 00:56:45.325
+<v Alan Rener>Jaz sicer to še ne uporabljam, mogoče bom.
+
+00:56:45.325 --> 00:57:09.254
+<v Alan Rener>Ena uredov funkcija LastPassa je, ki ima, ima security check, se pravi, preveri Tvoje pasvorde, njihovo moč, pa ti naredi eno statistiko, koliko je poprečna dužina, koliko so močni, pa če v procentih pove, pregleda, če imaš slučajno, kje isti pasvord.
+
+00:57:09.254 --> 00:57:28.035
+<v Alan Rener>Ker recimo jaz, ko sem si to inštaliral, sem uvozil iz brskalnika vse moje stare pasvorde notri in tam sem takoj videl en pregled, kateri so bili isti in sem sistematično šel tja in jih spreminjal.
+
+00:57:28.035 --> 00:57:35.280
+<v Alan Rener>In potem se lahko pohvališ s tem na socialnih omrežjih, deliš svoj rezultat.
+
+00:57:37.200 --> 00:57:52.240
+<v Mark Bizilj>Kaj kakšna velika lista gesel ujde, kot je recimo bilo Adobe, primerjajo tvojo gesel z njihovimi, mislim s tistimi, ki so ušla oziroma z e-maili pred dejam in te upozorijo, če je ušlo.
+
+00:57:53.440 --> 00:58:02.000
+<v Alan Rener>Dejansko preveri, če so tvoji e-maili, ki je v kakšnih v njih, povezani s kakšnimi krajami gesel.
+
+00:58:02.200 --> 00:58:14.194
+<v Miha Rekar>1Password ima tudi nek tak security audit, ali kako rečejo temu, ki je isto, pač weak password, ki ti highlighta, pa duplicated, ki je pač v bistvu tisto, kar je najbolj pomembno.
+
+00:58:14.194 --> 00:58:18.080
+<v Miha Rekar>To je pa cool, da v bistvu pogleda, če so tvoji maili kje.
+
+00:58:18.700 --> 00:58:39.000
+<v Alan Rener>Še ena razlika, se pravi, ker to itak dela v brskalniku, lahko se tudi, mislim, lahko dostopaš do vseh svojih gesel in svoje baze, v tko, drkoli, na kateremkoli računalniku, samo greš na stranu od LastPassa, se logiraš not in imaš pač svoje gesle tam.
+
+00:58:39.000 --> 00:58:42.520
+<v Miha Rekar>Se pravi, so v bistvu gesle shranjene pri njih na serverju.
+
+00:58:42.200 --> 00:58:53.430
+<v Mark Bizilj>Oni imajo pač gmoto gesel, ampak vse kriptiranje in dekriptiranje delajo v JavaScriptu v brzkalniku, tudi, ko greš na njihovo spletno stran.
+
+00:58:53.430 --> 00:58:53.930
+<v Mark Bizilj>Cool.
+
+00:58:53.831 --> 00:58:59.125
+<v Mark Bizilj>Pa zmeram, oni, vse kar oni imajo, oni so samo sinkronizacija, no.
+
+00:58:59.125 --> 00:59:04.900
+<v Mark Bizilj>To plus lahko si lokalno tudi dol zasejvaš, ampak to, Alan, imaš že kaj?
+
+00:59:04.700 --> 00:59:09.812
+<v Alan Rener>Ne, samo sem hotel dodati, tako da res samo en pasvort vem na pamet.
+
+00:59:09.812 --> 00:59:11.240
+<v Alan Rener>In niš drugega več.
+
+00:59:11.580 --> 00:59:20.779
+<v Mark Bizilj>Ja, sej, tukaj, mislim, jaz sem tukaj še nekaj stvari izpisal, zakaj je ridiculous, kakšne stvari imajo, ne.
+
+00:59:20.779 --> 00:59:25.463
+<v Mark Bizilj>Pač eno je to, da so pač za vse brskalnike in za Opero.
+
+00:59:25.463 --> 00:59:52.803
+<v Mark Bizilj>pa je to operat ja in potem ti dajo celo internet explorer za na USB ključek kaj še tazga, na Windowsu imaš tudi standalone varijanto tako kot 1Password, da imaš lahko ne vem Skype geslo noter ali kaj tazga to potem če si premium imaš pa za vse mobilne zadeve tudi Symbian pa WebOS, pa Blackberry pa Windows Mobile Možno.
+
+00:59:52.803 --> 00:59:57.317
+<v Mark Bizilj>Ja, pa na svojem sedem let starem Nokia telefonu, ne.
+
+00:59:57.317 --> 01:00:01.150
+<v Mark Bizilj>Gledam, to pa multifaktor spet ponujejo tako.
+
+01:00:01.150 --> 01:00:08.986
+<v Mark Bizilj>Veliko stvari, za katere še nikoli nisem slišal, pa dosto teh podpira, tudi če nisi premium.
+
+01:00:08.986 --> 01:00:20.229
+<v Mark Bizilj>Potem lahko si tudi sprintaš tako mrežo stvari, mrežo pač črk in te pač vprašajo po enom četrto geslo, četrti znak na šesti vrstici.
+
+01:00:20.229 --> 01:00:46.377
+<v Mark Bizilj>In pač to mrežo si daš od narenco, ne, in imaš lahko čisto nek tak, pač najbolj tak možen način za dvojfaktorsko identifikacijo, ne, pa imaš nekaj, ki daš, imaš nekaj, ki daš en programček, ki ga daš na USB ključek in potem tist ključek postane večfaktorska identifikacija, pa če imaš Windows-e, lahko iz...
+
+01:00:46.377 --> 01:00:58.556
+<v Mark Bizilj>Mislim, s prstnim bralcem prstnih odtisov, a če ti ceraš, pa tako naprej, v glavnem, pač dokaj nori in overkill možnosti imajo, ne, pač niso...
+
+01:00:58.556 --> 01:01:08.266
+<v Mark Bizilj>Najlepši zdaj so malo lepši, zdaj malo tako Google estetika, da je vse belo, ampak pač proti 1Passwordu niso lepi.
+
+01:01:08.266 --> 01:01:15.250
+<v Mark Bizilj>So poceni in so dokaj majo dober track record, tako da ja, jaz to uporabljam tudi.
+
+01:01:16.200 --> 01:01:22.798
+<v Miha Rekar>In potem tukaj še je KeePassX, ker ne vem, če se ga sploh splača omenjati.
+
+01:01:22.798 --> 01:01:26.543
+<v Miha Rekar>Mislim, da je bilo to še pred 1Passwordom.
+
+01:01:26.543 --> 01:01:39.471
+<v Miha Rekar>Vsaj, jaz sem najprej to uporabljal pred 1Passwordom neki časa, ampak to je pa še ekstra grd, pa verzijo dve delajo že, ne vem, tri leta ali kak.
+
+01:01:39.471 --> 01:01:47.318
+<v Miha Rekar>In je open source in se in dobiš lahko si ga zbildaš se pravi na Linuxih in you name it.
+
+01:01:47.318 --> 01:01:52.400
+<v Miha Rekar>Ampak mislim, da ob teh dveh gigantih je zdaj malo zgubu.
+
+01:01:52.700 --> 01:02:02.285
+<v Nejc Žorga Dulmin>In pa za tele appe bi jaz sam dodal, da jaz po moj, da sem 1Password kupil in pol sem ga imel, pa nisem ful nekje uporabljal.
+
+01:02:02.285 --> 01:02:07.345
+<v Nejc Žorga Dulmin>In vsekakor je nek ritem ali pa neka navada, ki jo moraš usvojiti.
+
+01:02:07.345 --> 01:02:14.936
+<v Nejc Žorga Dulmin>da uporabljaš te appe in da jih generiraš ta gesla in da shraniš, ki se upišeš na nov page in tako.
+
+01:02:14.936 --> 01:02:24.214
+<v Nejc Žorga Dulmin>Ampak, kaj enkrat noter padeš in posle ti zdi, kaj nisem to že skozi uporabljal, kaj sem se hecal s tem, s tistimi gesli.
+
+01:02:24.214 --> 01:02:28.585
+<v Nejc Žorga Dulmin>Tako da, res, dajte se potruditi in časovite to navaditi.
+
+01:02:28.585 --> 01:02:31.729
+<v Nejc Žorga Dulmin>Trikrat, štirikrat, petkrat narediš in...
+
+01:02:31.729 --> 01:02:35.716
+<v Nejc Žorga Dulmin>Sposobno, če ne veš gesla, pa mogoče to še najboljš.
+
+01:02:35.716 --> 01:02:41.620
+<v Nejc Žorga Dulmin>Izgeneriraj geslo in ga ne boš vedel, seš pred silo, da uporabljaš 1Password.
+
+01:02:41.620 --> 01:02:50.020
+<v Miha Rekar>Mislim, da je bistveno, da začneš uporabljati neko tako stvar, je to, da se zavedaš, koliko je pomemben imeti strong password.
+
+01:02:49.720 --> 01:02:50.720
+<v Mark Bizilj>Ja, pa se mi...
+
+01:02:50.720 --> 01:02:51.627
+<v Nejc Žorga Dulmin>To je unikatno.
+
+01:02:51.627 --> 01:02:58.100
+<v Nejc Žorga Dulmin>Po senji, po moj, še malo ti izglaš, koliko se mi ne da zdaj, a veš, bom to naslednjičal, ne, pa pa nikoli.
+
+01:02:58.660 --> 01:03:00.335
+<v Miha Rekar>Ampak glih to, kaj laži.
+
+01:03:00.335 --> 01:03:04.800
+<v Miha Rekar>Laži je sam tam generate pa shran, kakor pa si zmislit no geslo.
+
+01:03:04.540 --> 01:03:05.144
+<v Mark Bizilj>Ja, sej.
+
+01:03:05.144 --> 01:03:08.540
+<v Mark Bizilj>Potem imaš eno geslo za vse, ker je to boljš.
+
+01:03:08.560 --> 01:03:14.195
+<v Miha Rekar>Sej to, sej pravim, pač bistveno se je zavedati, da ne smeš istega pasvrta uporabljati nikjer druge.
+
+01:03:14.195 --> 01:03:15.603
+<v Miha Rekar>Pač en pasvrt za en page.
+
+01:03:15.603 --> 01:03:20.900
+<v Miha Rekar>In ko se tega zavedeš, potem dokaj hitro rečeš, ok, drugače, ker z zepom mi to ne bo šlo skoz.
+
+01:03:23.000 --> 01:03:26.414
+<v Mark Bizilj>Moj pristop do tega, ki sem začel, je bil tako.
+
+01:03:26.414 --> 01:03:29.610
+<v Mark Bizilj>Jaz sem se not upisal v mojo aplikacijo, tj.
+
+01:03:29.610 --> 01:03:37.528
+<v Mark Bizilj>LastPass v tem primeru in potem si nisem rekel, da zdaj imam še na vse strani prijaviti in vse not pridodati.
+
+01:03:37.528 --> 01:03:39.853
+<v Mark Bizilj>Ker tukaj hitro nehaš in obupaš.
+
+01:03:39.853 --> 01:03:47.843
+<v Mark Bizilj>Preprosto si opisan, se upišeš v spletno stran in ti reče, da vidim, da imaš novo spletno stran in jo shraneš.
+
+01:03:47.843 --> 01:04:05.204
+<v Mark Bizilj>In potem po možnosti s časom, ko vidiš, da imaš 30 stranik, ki ima ista gesla, si greš na stran, rečeš, ok, hočem spremeniti geslo, ti potem on zgenerira svojo dolgo močno geslo, pač reče, shrani, ti reče, u, vidimo, da si spremenil geslo.
+
+01:04:05.204 --> 01:04:09.272
+<v Mark Bizilj>A hočeš zdaj to ta novga shraniti, rečeš ja in to je to.
+
+01:04:09.272 --> 01:04:16.754
+<v Mark Bizilj>In od takrat naprej ti ga on lepo upisuje noter in ti ne veš več, kaj je tvoje geslo in zaupaš sistemu.
+
+01:04:16.754 --> 01:04:25.180
+<v Mark Bizilj>Tukaj je zelo pomembno, da pač zaupaš sistemu, ker pač to je edina stvar, da pač sistemu moraš stoprocentno zaupati.
+
+01:04:27.900 --> 01:04:28.700
+<v Nejc Žorga Dulmin>Da.
+
+01:04:30.880 --> 01:04:32.660
+<v Alan Rener>Če ne se ga naprintaš, a?
+
+01:04:34.340 --> 01:04:37.120
+<v Nejc Žorga Dulmin>Zdaj tukaj je vidno multifaktor smo že imeli, ne?
+
+01:04:37.680 --> 01:04:40.001
+<v Mark Bizilj>Ja, ne se tukaj samo appi pač, ja.
+
+01:04:40.001 --> 01:04:43.620
+<v Mark Bizilj>Google authenticator pa OATH, ne, se to smo že imeli.
+
+01:04:43.620 --> 01:04:46.220
+<v Nejc Žorga Dulmin>Ja, ja, ja, ampak potem pa še off the grid, a ne.
+
+01:04:46.560 --> 01:04:48.860
+<v Mark Bizilj>To sem jaz dal notri kot zanimivost.
+
+01:04:49.240 --> 01:04:52.300
+<v Alan Rener>Jaz se za to sem rekel, če ne se ga pa naprintaš sistem.
+
+01:04:52.840 --> 01:04:53.340
+<v Mark Bizilj>Ja.
+
+01:04:53.313 --> 01:04:54.260
+<v Mark Bizilj>Dobro.
+
+01:04:54.200 --> 01:04:57.684
+<v Alan Rener>To skozi se je govoril.
+
+01:04:57.684 --> 01:05:00.260
+<v Alan Rener>ki je spod letev.
+
+01:05:00.200 --> 01:05:04.918
+<v Mark Bizilj>Ja, vse gve so najboljše, če jih omeniš in pokažeš.
+
+01:05:04.918 --> 01:05:42.010
+<v Mark Bizilj>Pač Off the grid je tako hec za stvar, ki je v bistvu uporablja matematiko, ki je za sudoku puzlami, zato da zgenerira mrežo številk, s katerimi potem lahko, mislim, mrežo znakov, s katerimi potem lahko na nek način In pač za vsako spletno stran narediš geslo, ki ga potem pač ti si reče, ha, prišel sem na Amazon.com, pogledaš mrežo in in ta ta ta ta ta, pač greš po nekim zaporedju čez tiste stvari.
+
+01:05:42.010 --> 01:05:44.878
+<v Mark Bizilj>In imaš to varno geslo iz tega.
+
+01:05:44.878 --> 01:05:47.652
+<v Mark Bizilj>Ej, nikoli ni imel časa za to.
+
+01:05:47.652 --> 01:05:48.485
+<v Mark Bizilj>Ja, itak.
+
+01:05:48.485 --> 01:05:54.220
+<v Mark Bizilj>To je, ne vem, spet total overkill zanimivost za tajne agente.
+
+01:05:54.220 --> 01:05:55.700
+<v Mark Bizilj>Sam fascinantno.
+
+01:05:55.700 --> 01:06:01.337
+<v Nejc Žorga Dulmin>Na tajne agente, ki poslušate, zdaj veste.
+
+01:06:01.337 --> 01:06:04.960
+<v Nejc Žorga Dulmin>In kaj bo tole še na koncu?
+
+01:06:07.620 --> 01:06:08.274
+<v Mark Bizilj>Aha, to.
+
+01:06:08.274 --> 01:06:12.276
+<v Mark Bizilj>Ne, tukaj sem samo pač dal prihodnost aplikacije.
+
+01:06:12.276 --> 01:06:16.197
+<v Mark Bizilj>Gesla so po pravic povedan eno zelo slaba stvar.
+
+01:06:16.197 --> 01:06:22.161
+<v Mark Bizilj>Mi zdaj gremo okol tega, da imamo eno aplikacijo, ki skrbi za našo gesla.
+
+01:06:22.161 --> 01:06:31.555
+<v Mark Bizilj>In kar bi v bistvu hotli, da imaš neko identiteto, s katero avtenticiraš vse stvari okolj sebe, brez da v bistvu...
+
+01:06:31.555 --> 01:06:35.394
+<v Mark Bizilj>Brez tega koncepta uporabniškega mena pa gesla.
+
+01:06:35.394 --> 01:06:41.031
+<v Mark Bizilj>In v to smer grejo stvari, ker zdaj imamo simetrične ključe, korkoli.
+
+01:06:41.031 --> 01:06:49.608
+<v Mark Bizilj>In zdaj bi šli v to, da imaš kriptografijo z javnimi ključi, kar pomen, da imaš neko identiteto, ki jo...
+
+01:06:49.608 --> 01:06:58.431
+<v Mark Bizilj>pač autenticiraš na nek način, tako da v bistvu stran nikoli nima tvojega gesla, ampak ve, da si ti ta prav.
+
+01:06:58.431 --> 01:07:19.098
+<v Mark Bizilj>Kar je super in fajn in pač to je nekaj, če moraš reči, je FIDO Alliance, ki je nekaj, ki je Google pa še en kup velikih firm, pač delajo ta standard, da boš preko biometričnih stvari na svojih tablicah in mobilnih telefonih spletne strani autenticiral.
+
+01:07:19.098 --> 01:07:30.698
+<v Mark Bizilj>In tako naprej in zgleda kar fajn, pa druga stvar, ki smo že imeli skoraj, ki je tudi fajn in deluje na podoben način in pač to je prihodnost.
+
+01:07:30.698 --> 01:07:37.396
+<v Mark Bizilj>Edino problem je pač tega, da se bo mogel vse spremeniti, ne, kar se nikoli ne bo.
+
+01:07:37.396 --> 01:07:38.213
+<v Mark Bizilj>Ja, počas.
+
+01:07:38.213 --> 01:07:39.030
+<v Mark Bizilj>Počas, ja.
+
+01:07:39.870 --> 01:07:44.490
+<v Nejc Žorga Dulmin>Ok, mislim, da moramo tudi počas mi zaključiti tole dolgo epizodo.
+
+01:07:45.200 --> 01:07:48.000
+<v Mark Bizilj>Vsi še niti ni tok dolga, kot se mislim, da bo.
+
+01:07:48.000 --> 01:07:48.933
+<v Nejc Žorga Dulmin>Ja, kar v redu.
+
+01:07:48.933 --> 01:07:50.860
+<v Nejc Žorga Dulmin>Dobro, malo bo treba še zrezat.
+
+01:07:51.340 --> 01:07:53.280
+<v Alan Rener>Imamo še čas za priporočilo.
+
+01:07:53.280 --> 01:07:54.329
+<v Mark Bizilj>Ja, sure.
+
+01:07:54.329 --> 01:07:58.760
+<v Mark Bizilj>Vsi pejte gledat Lego Movie, zakon je.
+
+01:07:58.760 --> 01:08:00.474
+<v Miha Rekar>Ja, se to že podpišem.
+
+01:08:00.474 --> 01:08:01.486
+<v Miha Rekar>Ja, no in no.
+
+01:08:01.486 --> 01:08:02.343
+<v Miha Rekar>Awesome je.
+
+01:08:02.343 --> 01:08:02.966
+<v Miha Rekar>Awesome.
+
+01:08:02.966 --> 01:08:04.680
+<v Miha Rekar>Everything is awesome.
+
+01:08:05.260 --> 01:08:06.175
+<v Nejc Žorga Dulmin>O, dobro.
+
+01:08:06.175 --> 01:08:08.514
+<v Nejc Žorga Dulmin>Hvala Alan, Mark, Miha.
+
+01:08:08.514 --> 01:08:11.260
+<v Nejc Žorga Dulmin>Alan, kje te lahko najdemo?
+
+01:08:11.200 --> 01:08:18.700
+<v Alan Rener>Na Twitterju pod vzdevkom Areneran, Areneran in to je to.
+
+01:08:18.980 --> 01:08:20.600
+<v Nejc Žorga Dulmin>Hvala, Mark.
+
+01:08:21.920 --> 01:08:23.560
+<v Mark Bizilj>Bizmar si že veste.
+
+01:08:25.420 --> 01:08:27.520
+<v Nejc Žorga Dulmin>Alright, in Miha.
+
+01:08:28.120 --> 01:08:34.340
+<v Miha Rekar>Na Twitterju mr podčrtaj foto, ampak s F-jem, ne ph, ker sem ta prav Slovenc.
+
+01:08:36.940 --> 01:08:39.221
+<v Nejc Žorga Dulmin>Hvala, Miha, da si se nam pridružil.
+
+01:08:39.221 --> 01:08:39.855
+<v Nejc Žorga Dulmin>Hvala vam.
+
+01:08:39.855 --> 01:08:40.355
+<v Nejc Žorga Dulmin>Sure.
+
+01:08:40.172 --> 01:08:48.093
+<v Nejc Žorga Dulmin>Moje ime je pa Nejc, na Twitteru me najdete pod vzdevkom NejcD, sicer se ukvarjam z izobraževanjem, sem e-learning developer.
+
+01:08:48.093 --> 01:08:49.931
+<v Nejc Žorga Dulmin>Vse, kar smo danes omenili...
+
+01:08:49.931 --> 01:08:57.218
+<v Nejc Žorga Dulmin>So jih tisoč stvari, najdete povezave na bitnipogovori.si ali na vaši priljubljeni napravi za poslušanje podcastov.
+
+01:08:57.218 --> 01:09:01.781
+<v Nejc Žorga Dulmin>Na Twitterju smo pod Bitni Pogovori in pošta je bitnipogovori@gmail.com.
+
+01:09:01.781 --> 01:09:08.245
+<v Nejc Žorga Dulmin>Če ste slučajno na iTunes, jim stisnite tam eno, ne eno zvezdico, ene pet zvezdic, pa bomo pol veseli.
+
+01:09:08.245 --> 01:09:11.540
+<v Nejc Žorga Dulmin>Tako da lepo se imejte do naslednjič in lep pozdrav.
+
+01:09:11.810 --> 01:09:13.670
+<v Alan Rener>Na svidenje.
+
+01:09:13.670 --> 01:09:14.290
+<v Alan Rener>Čau.
+
+01:09:14.610 --> 01:09:15.710
+<v Mark Bizilj>Adio.
+
+01:09:29.200 --> 01:09:32.640
+<v Nejc Žorga Dulmin>Spelo nam je, kjer sem vzdih.
+
+01:09:34.320 --> 01:09:37.980
+<v Mark Bizilj>Še nikoli življenju se nisem toliko zaštriko v stavki.
+
+01:09:37.980 --> 01:09:40.040
+<v Nejc Žorga Dulmin>Saj, magic of editing.
+
+01:09:40.040 --> 01:09:42.740
+<v Mark Bizilj>Vem, samo to je unrecoverable.
+
+01:09:43.940 --> 01:09:46.088
+<v Nejc Žorga Dulmin>Oziroma, veš kako je magic of editing?
+
+01:09:46.088 --> 01:09:47.840
+<v Nejc Žorga Dulmin>Oziroma, an editor's nightmare.
+
+01:09:48.460 --> 01:09:55.020
+<v Mark Bizilj>Ja, pa toliko sem se pripravljal, pa prav vado več ali manj.
+
+01:09:55.020 --> 01:09:56.660
+<v Mark Bizilj>Ja, nope, nope.
+
+01:09:56.700 --> 01:10:26.180
+<v Alan Rener>Hvala, da ste pripravljeni na naši kanal.

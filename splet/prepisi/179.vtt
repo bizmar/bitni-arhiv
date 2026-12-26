@@ -1,0 +1,2979 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:00.200 --> 00:00:03.700
+<v Nejc Žorga Dulmin>Hey, Mark, why are we speaking in English today?
+
+00:00:04.320 --> 00:00:05.880
+<v Mark Bizilj>I don't know.
+
+00:00:06.480 --> 00:00:09.359
+<v Lex Friedman>It's really, really helpful for me.
+
+00:00:09.359 --> 00:00:11.415
+<v Lex Friedman>My Slovenian is terrible.
+
+00:00:11.415 --> 00:00:12.073
+<v Lex Friedman>Oh, hey.
+
+00:00:12.073 --> 00:00:12.573
+<v Lex Friedman>Hi.
+
+00:00:12.073 --> 00:00:15.860
+<v Nejc Žorga Dulmin>Hey, it's Lex Friedman from the Rebound podcast.
+
+00:00:15.860 --> 00:00:16.360
+<v Nejc Žorga Dulmin>Hi.
+
+00:00:16.100 --> 00:00:18.500
+<v Nejc Žorga Dulmin>Hey, thank you for joining us.
+
+00:00:18.160 --> 00:00:21.966
+<v Lex Friedman>If we ever have you on the Rebound, you can speak in your native tongue.
+
+00:00:21.966 --> 00:00:22.917
+<v Lex Friedman>That's fine by me.
+
+00:00:22.917 --> 00:00:24.080
+<v Lex Friedman>So we'll make it fair.
+
+00:00:24.080 --> 00:00:26.265
+<v Nejc Žorga Dulmin>I don't think you ever had a guest.
+
+00:00:26.265 --> 00:00:26.765
+<v Nejc Žorga Dulmin>Right.
+
+00:00:26.700 --> 00:00:31.899
+<v Lex Friedman>Yeah, it's because with three hosts, it's hard to add another person in because then there's a lot of talking at once.
+
+00:00:31.899 --> 00:00:32.399
+<v Lex Friedman>It's hard.
+
+00:00:32.340 --> 00:00:32.840
+<v Lex Friedman>Yeah.
+
+00:00:32.340 --> 00:00:32.840
+<v Nejc Žorga Dulmin>Yeah.
+
+00:00:32.607 --> 00:00:36.212
+<v Nejc Žorga Dulmin>We had in this show, we had three hosts for a while.
+
+00:00:36.212 --> 00:00:39.679
+<v Nejc Žorga Dulmin>And I know, yeah, with four, it becomes difficult.
+
+00:00:39.679 --> 00:00:42.730
+<v Nejc Žorga Dulmin>And also for the edits, it's more difficult.
+
+00:00:42.730 --> 00:00:43.839
+<v Nejc Žorga Dulmin>So that's right.
+
+00:00:43.839 --> 00:00:46.752
+<v Nejc Žorga Dulmin>So two to three, it's quite a nice number.
+
+00:00:46.752 --> 00:00:47.722
+<v Nejc Žorga Dulmin>Yeah, I agree.
+
+00:00:47.722 --> 00:00:51.397
+<v Nejc Žorga Dulmin>And there's a super strict rule about the show today.
+
+00:00:51.397 --> 00:00:52.853
+<v Nejc Žorga Dulmin>Puns are not welcome.
+
+00:00:52.853 --> 00:00:54.240
+<v Nejc Žorga Dulmin>They are encouraged.
+
+00:00:54.700 --> 00:00:56.490
+<v Lex Friedman>Okay, I'll keep that in mind.
+
+00:00:56.490 --> 00:01:01.427
+<v Lex Friedman>I think it takes an impressive command of English to be able to appreciate puns.
+
+00:01:01.427 --> 00:01:03.710
+<v Lex Friedman>I don't think that people in the U.S.
+
+00:01:03.710 --> 00:01:08.400
+<v Lex Friedman>learn foreign languages well enough to appreciate puns in foreign languages.
+
+00:01:08.320 --> 00:01:16.155
+<v Nejc Žorga Dulmin>Well, I think I can confess that maybe some of them fly over my head, but most I have a good laugh.
+
+00:01:16.155 --> 00:01:21.300
+<v Nejc Žorga Dulmin>And then I post it on Twitter, so you guys know they are awesome.
+
+00:01:22.380 --> 00:01:23.730
+<v Lex Friedman>Well, thank you for that.
+
+00:01:23.730 --> 00:01:24.540
+<v Lex Friedman>You're the one.
+
+00:01:25.440 --> 00:01:26.606
+<v Nejc Žorga Dulmin>The only one.
+
+00:01:26.606 --> 00:01:27.772
+<v Nejc Žorga Dulmin>That's right.
+
+00:01:27.772 --> 00:01:29.835
+<v Nejc Žorga Dulmin>Yeah, I have your back.
+
+00:01:29.835 --> 00:01:31.808
+<v Nejc Žorga Dulmin>I have your back, Lex.
+
+00:01:31.808 --> 00:01:34.947
+<v Nejc Žorga Dulmin>So how about that new Kindle Oasis?
+
+00:01:34.947 --> 00:01:39.700
+<v Nejc Žorga Dulmin>Are you guys happy to be reading books in the shower?
+
+00:01:40.780 --> 00:01:43.420
+<v Lex Friedman>Well, what Kindles do you own now, if any?
+
+00:01:43.540 --> 00:01:48.480
+<v Nejc Žorga Dulmin>I own the Paperwhite, maybe the last generation or before last.
+
+00:01:48.200 --> 00:01:49.893
+<v Lex Friedman>That's the same thing I own.
+
+00:01:49.893 --> 00:01:52.735
+<v Lex Friedman>I look at the Oasis and I think it looks great.
+
+00:01:52.735 --> 00:01:57.391
+<v Lex Friedman>I think it looks like a terrific device, but all I'm doing is reading, right?
+
+00:01:57.391 --> 00:02:01.019
+<v Lex Friedman>I struggle to think that I'd be okay paying quite that much.
+
+00:02:01.019 --> 00:02:02.470
+<v Lex Friedman>for something like this.
+
+00:02:02.470 --> 00:02:06.521
+<v Lex Friedman>Because as much as I, I mean, I use the Kindle literally every day.
+
+00:02:06.521 --> 00:02:08.094
+<v Lex Friedman>I read in bed every night.
+
+00:02:08.094 --> 00:02:11.480
+<v Lex Friedman>The Paperwhite screen makes that very convenient for me.
+
+00:02:11.480 --> 00:02:16.075
+<v Lex Friedman>And the Oasis, like I said, it looks great, but I can't see the added value.
+
+00:02:16.075 --> 00:02:18.796
+<v Lex Friedman>Even waterproof, I can't see the added value.
+
+00:02:18.796 --> 00:02:19.296
+<v Lex Friedman>I agree.
+
+00:02:19.200 --> 00:02:20.715
+<v Nejc Žorga Dulmin>I get that it's better.
+
+00:02:20.715 --> 00:02:39.286
+<v Nejc Žorga Dulmin>And also, I feel like, you know, you look at the whole line of Kindles, and it's Kindle, Kindle Paperwhite, Kindle Voyage, which is like, now with the Kindle Oasis, it's like, why would you get the Kindle Voyage and not spend $50 more for this fancy Oasis you can read in the ocean?
+
+00:02:39.286 --> 00:02:49.099
+<v Nejc Žorga Dulmin>Yeah, I feel just the whole line feels like it's, I don't know, I feel like Kindle Voyage should just go away and Kindle Oasis should become cheaper.
+
+00:02:49.099 --> 00:02:52.260
+<v Nejc Žorga Dulmin>And that's it like Kindle, Paperwhite and Oasis.
+
+00:02:52.200 --> 00:03:06.060
+<v Lex Friedman>I mean, I consider my Paperwhite fairly waterproof already because if I want to read with it in like, I mean, very rarely, I don't read in the tub or in the shower, but I have taken it into the occasional hot tub while on vacation.
+
+00:03:06.060 --> 00:03:11.220
+<v Lex Friedman>And if I take it into a hot tub, I just hold it outside of the tub and I'm good to go.
+
+00:03:11.520 --> 00:03:12.212
+<v Nejc Žorga Dulmin>Doesn't it?
+
+00:03:12.212 --> 00:03:13.156
+<v Nejc Žorga Dulmin>It's been fine.
+
+00:03:13.156 --> 00:03:16.931
+<v Nejc Žorga Dulmin>Is this a hot tub without the bubbles and all the, you know?
+
+00:03:16.931 --> 00:03:17.431
+<v Nejc Žorga Dulmin>No.
+
+00:03:17.200 --> 00:03:19.902
+<v Lex Friedman>Even with the bubbles, I just hold it up and it's okay.
+
+00:03:19.902 --> 00:03:22.554
+<v Lex Friedman>I mean, I have a friend who does it in the Ziploc bag.
+
+00:03:22.554 --> 00:03:23.054
+<v Lex Friedman>Yeah.
+
+00:03:22.800 --> 00:03:24.667
+<v Lex Friedman>But I just hold it and it's been fine.
+
+00:03:24.667 --> 00:03:25.600
+<v Lex Friedman>It's still working.
+
+00:03:25.640 --> 00:03:27.320
+<v Nejc Žorga Dulmin>Mark, how about your Kindles?
+
+00:03:27.920 --> 00:03:29.809
+<v Mark Bizilj>I don't have any Kindles.
+
+00:03:29.809 --> 00:03:32.302
+<v Mark Bizilj>So, yeah, I just read audiobooks.
+
+00:03:32.302 --> 00:03:34.720
+<v Mark Bizilj>That's how I do it with my ears.
+
+00:03:34.380 --> 00:03:36.580
+<v Nejc Žorga Dulmin>Oh, yeah, you read audiobooks.
+
+00:03:36.580 --> 00:03:37.387
+<v Nejc Žorga Dulmin>Yeah, yeah.
+
+00:03:37.387 --> 00:03:39.660
+<v Nejc Žorga Dulmin>He's an avid audiobooks reader.
+
+00:03:40.200 --> 00:03:41.050
+<v Lex Friedman>That makes sense.
+
+00:03:41.050 --> 00:03:41.651
+<v Lex Friedman>I really do.
+
+00:03:41.651 --> 00:03:43.602
+<v Lex Friedman>I read much more because of the Kindle.
+
+00:03:43.602 --> 00:03:47.203
+<v Lex Friedman>The hard part for me with the Kindle is I have really given up on books.
+
+00:03:47.203 --> 00:03:53.106
+<v Lex Friedman>And if a friend loans me a book, I hand it back to them and just buy the book on the Kindle bookstore because I can't.
+
+00:03:53.106 --> 00:03:53.606
+<v Lex Friedman>Yeah.
+
+00:03:53.356 --> 00:03:55.908
+<v Lex Friedman>It's too, like, in fact, a true story from my life.
+
+00:03:55.908 --> 00:03:58.209
+<v Lex Friedman>Last Friday, I recommended a book to a friend.
+
+00:03:58.209 --> 00:04:00.860
+<v Lex Friedman>And I know this friend hates, doesn't like sad stuff.
+
+00:04:00.860 --> 00:04:03.261
+<v Lex Friedman>Doesn't like sad TV shows, sad songs, sad books.
+
+00:04:03.261 --> 00:04:06.813
+<v Lex Friedman>And I had already read this book, but I read it years ago and loved it.
+
+00:04:06.813 --> 00:04:09.764
+<v Lex Friedman>And then she mentioned I bought it and she's a book reader.
+
+00:04:09.764 --> 00:04:15.567
+<v Lex Friedman>So she bought the actual book and I'm like, oh my God, I just remembered there might be a really sad scene in there.
+
+00:04:15.567 --> 00:04:16.768
+<v Lex Friedman>I have to read it again.
+
+00:04:16.768 --> 00:04:18.519
+<v Lex Friedman>So I'm like speed reading the book.
+
+00:04:18.519 --> 00:04:20.119
+<v Lex Friedman>And I told her I was doing this.
+
+00:04:20.119 --> 00:04:26.422
+<v Lex Friedman>I'm speeding the book all day Saturday and wherever I was, I could keep reading it because I use, I was reading on the Kindle.
+
+00:04:26.422 --> 00:04:29.174
+<v Lex Friedman>But then when I was out with my kid at soccer practice.
+
+00:04:29.174 --> 00:04:30.624
+<v Lex Friedman>I was reading it on my phone.
+
+00:04:30.624 --> 00:04:34.276
+<v Lex Friedman>And then when I got home, I was using my iPad and I was reading it there.
+
+00:04:34.276 --> 00:04:37.828
+<v Lex Friedman>And it was like, it was very, and then I went back to the Kindle again.
+
+00:04:37.828 --> 00:04:38.978
+<v Lex Friedman>It was very convenient.
+
+00:04:38.978 --> 00:04:42.180
+<v Lex Friedman>And I just, I don't understand how people continue to buy books.
+
+00:04:41.950 --> 00:04:43.425
+<v Lex Friedman>They don't work for me anymore.
+
+00:04:43.425 --> 00:04:43.925
+<v Lex Friedman>Yeah.
+
+00:04:43.662 --> 00:04:45.660
+<v Lex Friedman>I say this as a guy who's published books.
+
+00:04:45.660 --> 00:04:46.564
+<v Lex Friedman>I don't want books.
+
+00:04:46.564 --> 00:04:47.230
+<v Lex Friedman>I want eBooks.
+
+00:04:48.570 --> 00:04:50.220
+<v Nejc Žorga Dulmin>But you said you were reading it.
+
+00:04:50.220 --> 00:04:55.070
+<v Nejc Žorga Dulmin>I would probably be just searching for, for words that are sad, you know, just to find the scene.
+
+00:04:55.200 --> 00:04:56.818
+<v Lex Friedman>That would have been smarter.
+
+00:04:56.818 --> 00:04:59.329
+<v Lex Friedman>That is a convenience that those books offer.
+
+00:04:59.329 --> 00:05:00.780
+<v Lex Friedman>I didn't think about that.
+
+00:05:02.840 --> 00:05:07.960
+<v Nejc Žorga Dulmin>It's funny how you were explaining all the benefits that e-books have.
+
+00:05:10.600 --> 00:05:13.934
+<v Lex Friedman>Yeah, but it was, I mean, I liked the book and I hadn't read it in like five years.
+
+00:05:13.934 --> 00:05:15.220
+<v Lex Friedman>So it was good to read it again.
+
+00:05:15.200 --> 00:05:17.434
+<v Nejc Žorga Dulmin>Okay, then at least you have that.
+
+00:05:17.434 --> 00:05:24.334
+<v Nejc Žorga Dulmin>And also with the sync, if you also have the audiobook version, I never used that, but I know it's there.
+
+00:05:24.334 --> 00:05:25.780
+<v Nejc Žorga Dulmin>Did you ever use that?
+
+00:05:25.580 --> 00:05:26.832
+<v Lex Friedman>Yeah, Mark, have you ever used that?
+
+00:05:26.832 --> 00:05:30.240
+<v Lex Friedman>I don't listen to audiobooks that often, but have you ever used that to do the whisper sync thing?
+
+00:05:30.060 --> 00:05:31.459
+<v Mark Bizilj>Don't think so.
+
+00:05:31.459 --> 00:05:40.134
+<v Mark Bizilj>I know it's there, but no, because I just get them on audio, but I don't get Kindle versions.
+
+00:05:40.134 --> 00:05:40.634
+<v Mark Bizilj>Yeah.
+
+00:05:40.300 --> 00:05:41.120
+<v Nejc Žorga Dulmin>Gotcha.
+
+00:05:41.120 --> 00:05:44.571
+<v Lex Friedman>Also for me, I only ever use it to test that feature.
+
+00:05:44.571 --> 00:05:47.240
+<v Lex Friedman>I never actually use it for that purpose.
+
+00:05:48.020 --> 00:05:52.587
+<v Nejc Žorga Dulmin>And I'm just enough of a cheapskate not to buy two things, you know.
+
+00:05:52.587 --> 00:05:56.280
+<v Nejc Žorga Dulmin>I just feel I got the one, I'll use that one, you know.
+
+00:05:56.240 --> 00:05:57.460
+<v Lex Friedman>Yeah, I agree.
+
+00:05:57.920 --> 00:06:05.200
+<v Nejc Žorga Dulmin>Because usually it's audible and then I listen to the audible or I return it because now I can return it anytime.
+
+00:06:05.660 --> 00:06:06.416
+<v Lex Friedman>That's right.
+
+00:06:06.416 --> 00:06:07.520
+<v Lex Friedman>No questions asked.
+
+00:06:07.200 --> 00:06:07.700
+<v Nejc Žorga Dulmin>No, no.
+
+00:06:07.675 --> 00:06:12.421
+<v Nejc Žorga Dulmin>And for books, I think it's like 14 days unless they change something.
+
+00:06:12.421 --> 00:06:12.921
+<v Nejc Žorga Dulmin>Yeah.
+
+00:06:12.820 --> 00:06:25.289
+<v Mark Bizilj>Yeah, that no questions asked thing that I may have once like had a whole bunch of tokens and I kind of got a whole series of books and then I read through two of them.
+
+00:06:25.289 --> 00:06:27.293
+<v Mark Bizilj>I was like, no, nope, nope.
+
+00:06:27.293 --> 00:06:28.629
+<v Mark Bizilj>And try to return.
+
+00:06:28.629 --> 00:06:29.297
+<v Mark Bizilj>The rest.
+
+00:06:29.297 --> 00:06:40.728
+<v Mark Bizilj>And after like three or four, I think it was like, we need to confirm this with something and like, we'll send you an email and click on a link and so on.
+
+00:06:40.728 --> 00:06:44.068
+<v Mark Bizilj>And it's stopped letting me just return them.
+
+00:06:44.068 --> 00:06:46.146
+<v Mark Bizilj>And I think I'm flagged now.
+
+00:06:46.146 --> 00:06:49.560
+<v Mark Bizilj>I think I can't actually return anything else.
+
+00:06:50.850 --> 00:06:52.710
+<v Lex Friedman>A serial returner.
+
+00:06:53.200 --> 00:06:53.933
+<v Nejc Žorga Dulmin>That's funny.
+
+00:06:53.933 --> 00:06:58.840
+<v Nejc Žorga Dulmin>But after all the emails and things and then hula hoops, did you manage to return them?
+
+00:06:58.680 --> 00:07:01.481
+<v Mark Bizilj>I don't think I could return all of them.
+
+00:07:01.481 --> 00:07:04.691
+<v Mark Bizilj>I think it's the same as it's on the App Store.
+
+00:07:04.691 --> 00:07:08.448
+<v Mark Bizilj>You know, like you can return apps, no questions asked.
+
+00:07:08.448 --> 00:07:13.776
+<v Mark Bizilj>But if you do it more than a few times, I think they start showing up pop-ups.
+
+00:07:13.776 --> 00:07:19.445
+<v Mark Bizilj>Before every purchase, at least I think that's how it's in Europe because of a law.
+
+00:07:19.445 --> 00:07:19.945
+<v Mark Bizilj>Yeah.
+
+00:07:19.786 --> 00:07:30.032
+<v Mark Bizilj>Like, if you return it too many times, then before every purchase, you get a pop-up informing you that you must agree that this app is not returnable.
+
+00:07:30.032 --> 00:07:31.398
+<v Mark Bizilj>Something like that.
+
+00:07:31.398 --> 00:07:31.898
+<v Mark Bizilj>Yeah.
+
+00:07:31.700 --> 00:07:39.767
+<v Nejc Žorga Dulmin>Yeah, the law here is really stupid because it says that for digital goods, once you download it, you can't return it.
+
+00:07:39.767 --> 00:07:41.340
+<v Nejc Žorga Dulmin>So that's basically it.
+
+00:07:41.340 --> 00:07:44.348
+<v Nejc Žorga Dulmin>So, you know, how can I return before I try?
+
+00:07:44.348 --> 00:07:55.833
+<v Nejc Žorga Dulmin>You know, I mean, it's, oh, I just, but luckily Apple is actually helping users here and you can return, but if it's too many times, you start getting the notification.
+
+00:07:55.833 --> 00:07:56.333
+<v Nejc Žorga Dulmin>Yeah.
+
+00:07:56.175 --> 00:07:56.675
+<v Nejc Žorga Dulmin>So.
+
+00:07:56.200 --> 00:08:01.060
+<v Lex Friedman>Now, can you return, like, is it Apple's policy that you can return?
+
+00:08:01.060 --> 00:08:05.419
+<v Lex Friedman>Because here you have to, like, it's not the official policy.
+
+00:08:05.419 --> 00:08:19.640
+<v Lex Friedman>You can email them, but it's, you know, you can email them and support will help you out sometimes, but they always tell you it's a one-time exception because Apple doesn't have a return policy here.
+
+00:08:19.700 --> 00:08:21.458
+<v Nejc Žorga Dulmin>I think it's the same, yeah.
+
+00:08:21.458 --> 00:08:29.117
+<v Nejc Žorga Dulmin>I think once you get the invoice, you click the report a problem, and then it's like, I don't want this item or something.
+
+00:08:29.117 --> 00:08:31.502
+<v Nejc Žorga Dulmin>And yeah, it goes through a few times.
+
+00:08:31.502 --> 00:08:32.002
+<v Nejc Žorga Dulmin>Yeah.
+
+00:08:31.816 --> 00:08:32.569
+<v Nejc Žorga Dulmin>Right, Mark?
+
+00:08:32.569 --> 00:08:33.260
+<v Nejc Žorga Dulmin>Am I wrong?
+
+00:08:33.260 --> 00:08:37.720
+<v Mark Bizilj>Yeah, I mean, I only did it like twice because the app was just broken.
+
+00:08:39.200 --> 00:08:43.866
+<v Nejc Žorga Dulmin>Yeah, and if it's broken, you know, we have a good excuse.
+
+00:08:43.866 --> 00:08:45.395
+<v Nejc Žorga Dulmin>Like, this is crap.
+
+00:08:45.395 --> 00:08:46.762
+<v Nejc Žorga Dulmin>Give me my money.
+
+00:08:46.762 --> 00:08:47.486
+<v Nejc Žorga Dulmin>So, yeah.
+
+00:08:47.486 --> 00:08:49.739
+<v Nejc Žorga Dulmin>Oh, about the return things.
+
+00:08:49.739 --> 00:08:55.853
+<v Nejc Žorga Dulmin>I used the, once all my family members went to iOS 11, I told everyone to...
+
+00:08:55.853 --> 00:09:03.737
+<v Nejc Žorga Dulmin>Change the settings for the iCloud subscription because I have the big one with the two terabytes.
+
+00:09:03.737 --> 00:09:04.237
+<v Nejc Žorga Dulmin>Yep.
+
+00:09:04.059 --> 00:09:06.151
+<v Nejc Žorga Dulmin>And so everyone signed up.
+
+00:09:06.151 --> 00:09:12.989
+<v Nejc Žorga Dulmin>And because, you know, I'm the master of this family group, I received like invoices.
+
+00:09:12.989 --> 00:09:22.563
+<v Nejc Žorga Dulmin>With the return money of their one euro, you know, like 50 cents back because they were 14 days in their one euro plan.
+
+00:09:22.563 --> 00:09:27.229
+<v Nejc Žorga Dulmin>And because they switched to my plan, I got 50 cents back.
+
+00:09:27.229 --> 00:09:29.240
+<v Nejc Žorga Dulmin>So that was funny to see.
+
+00:09:31.200 --> 00:09:32.080
+<v Lex Friedman>That is funny.
+
+00:09:32.080 --> 00:09:34.908
+<v Lex Friedman>I have not returned very many apps in my day.
+
+00:09:34.908 --> 00:09:44.020
+<v Lex Friedman>I did one time have to upgrade my wife's iCloud subscription for like a month because she was switching phones and we couldn't back it up easily.
+
+00:09:44.020 --> 00:09:46.722
+<v Lex Friedman>So we said, we can back up the whole thing.
+
+00:09:46.722 --> 00:09:51.435
+<v Lex Friedman>And they said, if you cancel within 30 days, we'll let you downgrade again.
+
+00:09:51.435 --> 00:09:52.252
+<v Lex Friedman>And they did.
+
+00:09:52.252 --> 00:09:53.698
+<v Lex Friedman>It was very convenient.
+
+00:09:53.698 --> 00:09:55.520
+<v Lex Friedman>They were very nice about it.
+
+00:09:55.200 --> 00:09:56.293
+<v Nejc Žorga Dulmin>Fantastic.
+
+00:09:56.293 --> 00:10:04.380
+<v Nejc Žorga Dulmin>And if they're not, we can always yell on Twitter now with 280 characters.
+
+00:10:05.260 --> 00:10:07.860
+<v Lex Friedman>Do either of you have 280 characters yet?
+
+00:10:07.700 --> 00:10:08.460
+<v Nejc Žorga Dulmin>Nope.
+
+00:10:08.460 --> 00:10:11.520
+<v Lex Friedman>Well, this show has three characters.
+
+00:10:13.100 --> 00:10:15.840
+<v Mark Bizilj>I don't think you can get them in Tweetbot.
+
+00:10:16.060 --> 00:10:19.353
+<v Lex Friedman>You don't know that Tweetbot is aware if your account's been upgraded?
+
+00:10:19.353 --> 00:10:21.000
+<v Lex Friedman>Yeah, I think that's probably true.
+
+00:10:21.200 --> 00:10:21.849
+<v Nejc Žorga Dulmin>Oh, yeah.
+
+00:10:21.849 --> 00:10:22.641
+<v Nejc Žorga Dulmin>Yeah, yeah.
+
+00:10:22.641 --> 00:10:24.371
+<v Nejc Žorga Dulmin>But, Lex, how about you?
+
+00:10:24.371 --> 00:10:26.100
+<v Nejc Žorga Dulmin>Are you in the 280 camp?
+
+00:10:25.760 --> 00:10:26.695
+<v Lex Friedman>I haven't checked.
+
+00:10:26.695 --> 00:10:29.553
+<v Lex Friedman>I'm going to check on the web while we're talking here.
+
+00:10:29.553 --> 00:10:33.087
+<v Lex Friedman>Are you reading any 280-character tweets, or are you skipping those?
+
+00:10:33.087 --> 00:10:37.140
+<v Lex Friedman>Like, if you see a tweet that's 280, do you read it, or are you like, eh, nah?
+
+00:10:37.200 --> 00:10:40.591
+<v Mark Bizilj>I'm not going to say, oh, this offends my eyes.
+
+00:10:40.591 --> 00:10:42.250
+<v Mark Bizilj>I'm going to scroll by.
+
+00:10:42.250 --> 00:10:45.352
+<v Mark Bizilj>It's not like that, but they are different.
+
+00:10:45.352 --> 00:10:46.362
+<v Mark Bizilj>They are huge.
+
+00:10:46.362 --> 00:10:51.556
+<v Mark Bizilj>I mean, if you attach a picture, it's usually bigger than the 280 tweet.
+
+00:10:51.556 --> 00:10:53.071
+<v Mark Bizilj>So it's not that big.
+
+00:10:53.071 --> 00:10:54.947
+<v Mark Bizilj>But yeah, they're strange.
+
+00:10:54.947 --> 00:10:57.400
+<v Mark Bizilj>They're just like they look wrong.
+
+00:10:57.400 --> 00:11:02.400
+<v Nejc Žorga Dulmin>Well, let me tell you about my feelings.
+
+00:11:02.400 --> 00:11:03.862
+<v Lex Friedman>That's what we're here for.
+
+00:11:03.862 --> 00:11:04.620
+<v Lex Friedman>Break it down.
+
+00:11:04.700 --> 00:11:05.200
+<v Nejc Žorga Dulmin>Yeah.
+
+00:11:05.185 --> 00:11:06.738
+<v Nejc Žorga Dulmin>My name is Nejc.
+
+00:11:06.738 --> 00:11:07.612
+<v Nejc Žorga Dulmin>And yeah.
+
+00:11:07.612 --> 00:11:08.486
+<v Nejc Žorga Dulmin>Hi, Nejc.
+
+00:11:08.486 --> 00:11:15.960
+<v Nejc Žorga Dulmin>I don't mind it so much because I know the origin of the 140 character limit.
+
+00:11:15.960 --> 00:11:21.007
+<v Nejc Žorga Dulmin>And I totally understand we're sort of used to that.
+
+00:11:21.007 --> 00:11:22.948
+<v Nejc Žorga Dulmin>Limit of characters.
+
+00:11:22.948 --> 00:11:24.210
+<v Nejc Žorga Dulmin>I don't know.
+
+00:11:24.210 --> 00:11:25.181
+<v Nejc Žorga Dulmin>It's 2017.
+
+00:11:25.181 --> 00:11:29.937
+<v Nejc Žorga Dulmin>Things need to change and we have 280 characters.
+
+00:11:29.937 --> 00:11:31.684
+<v Nejc Žorga Dulmin>I think it's fine.
+
+00:11:31.684 --> 00:11:43.138
+<v Nejc Žorga Dulmin>I just don't, because of all the other crap Twitter has problems with, maybe this is not the best focus, but I'm okay.
+
+00:11:43.138 --> 00:11:44.400
+<v Nejc Žorga Dulmin>I don't mind.
+
+00:11:44.700 --> 00:11:58.346
+<v Lex Friedman>I think I have a controversial opinion here because I do feel like I got very accustomed to tweets being short and the fact that they can now be longer for some people and maybe eventually for all of us changes to me what Twitter is a little bit.
+
+00:11:58.346 --> 00:12:01.009
+<v Lex Friedman>But to your point, 140 characters was arbitrary.
+
+00:12:01.009 --> 00:12:03.727
+<v Lex Friedman>It was because of SMS limits and everything else.
+
+00:12:03.727 --> 00:12:04.448
+<v Lex Friedman>And I get it.
+
+00:12:04.448 --> 00:12:05.724
+<v Lex Friedman>And I'm open to change.
+
+00:12:05.724 --> 00:12:06.224
+<v Lex Friedman>But.
+
+00:12:05.945 --> 00:12:16.041
+<v Lex Friedman>I don't think you can go to 280 characters without also opening up editing, which Twitter has been very, very slow on because that's twice the room for typos and mistakes and errors.
+
+00:12:16.041 --> 00:12:24.417
+<v Lex Friedman>I get all the concerns about editing tweets and I understand that they'd have to be able to show a change log and revision history and everything else.
+
+00:12:24.417 --> 00:12:25.360
+<v Lex Friedman>But I don't know.
+
+00:12:25.360 --> 00:12:28.356
+<v Lex Friedman>It's hard enough for me to accept these longer tweets.
+
+00:12:28.356 --> 00:12:32.794
+<v Lex Friedman>I want to at least be able to correct my many mistakes that I introduce in them.
+
+00:12:32.794 --> 00:12:33.294
+<v Lex Friedman>No.
+
+00:12:32.794 --> 00:12:33.739
+<v Nejc Žorga Dulmin>I concur, sir.
+
+00:12:33.739 --> 00:12:38.119
+<v Nejc Žorga Dulmin>But I would, you know, you said the revision log and so on.
+
+00:12:38.119 --> 00:12:47.917
+<v Nejc Žorga Dulmin>But, you know, it could easily be if you fix it in the previous three minutes, we just don't show that because you fixed it quickly.
+
+00:12:47.917 --> 00:12:52.000
+<v Nejc Žorga Dulmin>I guess it was a mistake and it could be fine, I think.
+
+00:12:51.740 --> 00:13:00.538
+<v Mark Bizilj>I mean, it's the same if you just, you know, tweet, look at it, see a problem, delete it and post it again.
+
+00:13:00.538 --> 00:13:03.252
+<v Mark Bizilj>That's what you do with like 30%.
+
+00:13:03.252 --> 00:13:05.225
+<v Mark Bizilj>30% of my tweets anyway.
+
+00:13:05.225 --> 00:13:10.817
+<v Mark Bizilj>So yeah, like most websites don't have an audit trail for the edits.
+
+00:13:10.817 --> 00:13:24.302
+<v Mark Bizilj>So I don't think that's that big of a problem, but I do see why it would be there because Twitter is a bit of a special use case because of its, I guess, magnitude.
+
+00:13:24.302 --> 00:13:27.920
+<v Mark Bizilj>Yeah, I'm more in the text attachments camp.
+
+00:13:27.920 --> 00:13:31.620
+<v Mark Bizilj>If there would be more characters, I would...
+
+00:13:31.620 --> 00:13:33.040
+<v Nejc Žorga Dulmin>That's Gruber camp, right?
+
+00:13:33.040 --> 00:13:33.540
+<v Mark Bizilj>Maybe.
+
+00:13:33.425 --> 00:13:36.121
+<v Mark Bizilj>Yeah, I would rather see text attachments.
+
+00:13:36.121 --> 00:13:37.982
+<v Mark Bizilj>I mean, we already have them.
+
+00:13:37.982 --> 00:13:39.523
+<v Mark Bizilj>You just paste the link.
+
+00:13:39.523 --> 00:13:44.080
+<v Mark Bizilj>But with random websites, you never know when they're going to go away.
+
+00:13:44.080 --> 00:13:47.802
+<v Mark Bizilj>If they were a part of Twitter, that would be much better.
+
+00:13:47.802 --> 00:13:48.380
+<v Mark Bizilj>But yeah.
+
+00:13:48.200 --> 00:13:50.460
+<v Nejc Žorga Dulmin>Or you do a screenshot of the notes.
+
+00:13:50.460 --> 00:13:52.366
+<v Mark Bizilj>Don't do that, everyone.
+
+00:13:52.366 --> 00:13:53.796
+<v Mark Bizilj>I mean, it's fine.
+
+00:13:53.796 --> 00:13:57.211
+<v Mark Bizilj>It's just I don't like non-selectable text.
+
+00:13:57.211 --> 00:13:58.720
+<v Mark Bizilj>It just bothers me.
+
+00:13:59.200 --> 00:13:59.700
+<v Lex Friedman>Yeah.
+
+00:13:59.468 --> 00:14:00.112
+<v Lex Friedman>Oh, I agree.
+
+00:14:00.112 --> 00:14:09.176
+<v Lex Friedman>I, you know, what I liked about the Gruber, the, the text attachment option is I, I, I like keeping things to, I like the, the, the brevity that 140 characters requires.
+
+00:14:09.176 --> 00:14:15.451
+<v Lex Friedman>And I think that if you, if you can basically put in what in blog posts, what they used to call them the jump, right?
+
+00:14:15.451 --> 00:14:19.420
+<v Lex Friedman>If you can put in a jump and say, here's my first 140 and here's the rest.
+
+00:14:19.420 --> 00:14:25.964
+<v Lex Friedman>Like, then you have to make your first 140 compelling enough that I'm going to click or whatever to reveal the other half.
+
+00:14:25.964 --> 00:14:26.464
+<v Lex Friedman>Tap.
+
+00:14:26.178 --> 00:14:26.822
+<v Lex Friedman>I like that.
+
+00:14:26.822 --> 00:14:28.860
+<v Lex Friedman>I think that there is something there.
+
+00:14:29.350 --> 00:14:29.850
+<v Nejc Žorga Dulmin>Yeah.
+
+00:14:29.807 --> 00:14:30.307
+<v Nejc Žorga Dulmin>Yeah.
+
+00:14:30.264 --> 00:14:30.764
+<v Nejc Žorga Dulmin>Okay.
+
+00:14:30.720 --> 00:14:39.856
+<v Nejc Žorga Dulmin>I think we should continue with our topics here or news topics are later, but users don't know that.
+
+00:14:39.856 --> 00:14:40.770
+<v Nejc Žorga Dulmin>Listeners.
+
+00:14:40.770 --> 00:14:41.318
+<v Nejc Žorga Dulmin>Users.
+
+00:14:41.318 --> 00:14:44.881
+<v Nejc Žorga Dulmin>So, High Sierra, this Disk Utility bug.
+
+00:14:44.881 --> 00:14:47.073
+<v Nejc Žorga Dulmin>Mark, this is your camp.
+
+00:14:47.073 --> 00:14:47.573
+<v Nejc Žorga Dulmin>Yeah.
+
+00:14:47.200 --> 00:14:53.657
+<v Mark Bizilj>Yeah, there's just a, I mean, it's not a big problem and not many people got hit by it.
+
+00:14:53.657 --> 00:14:58.258
+<v Mark Bizilj>It was a, but it's really weird and kind of worrying, I guess.
+
+00:14:58.258 --> 00:15:06.125
+<v Mark Bizilj>So in High Sierra, when you made the new partition on a drive, and if you made it APFS and you you select.
+
+00:15:06.125 --> 00:15:09.984
+<v Mark Bizilj>It to be encrypted, and then you enter the password.
+
+00:15:09.984 --> 00:15:16.738
+<v Mark Bizilj>And then if you entered anything into the hint field, it would wrongly save the hint field.
+
+00:15:16.738 --> 00:15:18.667
+<v Mark Bizilj>It wouldn't save the hint.
+
+00:15:18.667 --> 00:15:22.007
+<v Mark Bizilj>It would save the password in the hint field.
+
+00:15:22.007 --> 00:15:23.417
+<v Mark Bizilj>Like, and that's...
+
+00:15:23.417 --> 00:15:24.456
+<v Mark Bizilj>Just so wrong.
+
+00:15:24.456 --> 00:15:27.796
+<v Mark Bizilj>I mean, it's a really simple mistake to make.
+
+00:15:27.796 --> 00:15:35.959
+<v Mark Bizilj>You just kind of put in the wrong variable in the wrong spot in the UI because the whole problem is in the UI.
+
+00:15:35.959 --> 00:15:38.260
+<v Mark Bizilj>It's not an encryption problem.
+
+00:15:38.260 --> 00:15:41.229
+<v Mark Bizilj>It's just a UI like programming problem.
+
+00:15:41.229 --> 00:15:45.978
+<v Mark Bizilj>But it really speaks a lot to like the just lack of QA, I guess.
+
+00:15:45.978 --> 00:15:47.240
+<v Mark Bizilj>I mean, that's...
+
+00:15:47.200 --> 00:15:47.700
+<v Lex Friedman>Yeah.
+
+00:15:47.493 --> 00:15:49.780
+<v Lex Friedman>It does seem like a massive QA failure.
+
+00:15:49.780 --> 00:15:50.280
+<v Lex Friedman>Yeah.
+
+00:15:50.074 --> 00:15:53.592
+<v Lex Friedman>I imagine that testing this stuff is like just a giant pain.
+
+00:15:53.592 --> 00:15:58.166
+<v Lex Friedman>I think it must be super painful to test things like this over and over again.
+
+00:15:58.166 --> 00:15:58.666
+<v Lex Friedman>Yeah.
+
+00:15:58.460 --> 00:16:01.040
+<v Lex Friedman>It seems like a giant miss, like a big miss.
+
+00:16:00.700 --> 00:16:04.049
+<v Mark Bizilj>It's a thing that could be automated, right?
+
+00:16:04.049 --> 00:16:06.408
+<v Mark Bizilj>I mean, it should be automated.
+
+00:16:06.408 --> 00:16:11.887
+<v Mark Bizilj>Things like that should be tested with every incremental release, right?
+
+00:16:11.887 --> 00:16:14.703
+<v Mark Bizilj>Yeah, so it's been fixed immediately.
+
+00:16:14.703 --> 00:16:16.377
+<v Mark Bizilj>So it's not a problem.
+
+00:16:16.377 --> 00:16:19.269
+<v Mark Bizilj>And normal partitions don't have that.
+
+00:16:19.269 --> 00:16:20.334
+<v Mark Bizilj>It's all fine.
+
+00:16:20.334 --> 00:16:22.998
+<v Mark Bizilj>But yeah, just like it's kind of...
+
+00:16:22.998 --> 00:16:30.608
+<v Mark Bizilj>Interesting that a thing like that can get through in a place that you kind of need to be good code.
+
+00:16:30.608 --> 00:16:38.523
+<v Mark Bizilj>I mean, the whole disk utility, honestly, it's been kind of going downhill in its code quality, I guess.
+
+00:16:38.523 --> 00:16:45.753
+<v Mark Bizilj>Like a lot of time when I just want to format a drive, it just said invalid error or something.
+
+00:16:45.753 --> 00:16:49.786
+<v Mark Bizilj>And I don't know why, and I do it again and it works.
+
+00:16:49.786 --> 00:16:50.775
+<v Mark Bizilj>I don't know.
+
+00:16:50.775 --> 00:16:59.679
+<v Mark Bizilj>In two or three versions ago, they just kind of redid Disk Utility, and I don't think it's been as good from then on.
+
+00:16:59.679 --> 00:17:00.179
+<v Mark Bizilj>Yeah.
+
+00:16:59.980 --> 00:17:02.428
+<v Lex Friedman>How do you feel about password hints in general, though?
+
+00:17:02.428 --> 00:17:04.963
+<v Lex Friedman>I agree that Disk Utility is not as good as it used to be.
+
+00:17:04.963 --> 00:17:07.760
+<v Lex Friedman>I'm just surprised that we still have password hints as a thing.
+
+00:17:07.760 --> 00:17:09.360
+<v Mark Bizilj>Yeah, yeah, true.
+
+00:17:09.200 --> 00:17:10.624
+<v Nejc Žorga Dulmin>That is true, yeah.
+
+00:17:10.624 --> 00:17:19.771
+<v Nejc Žorga Dulmin>Well, I guess once the system OSes can, I don't know, do two-factor to send something to the phone, maybe that would help.
+
+00:17:19.771 --> 00:17:20.271
+<v Nejc Žorga Dulmin>Right.
+
+00:17:20.221 --> 00:17:25.019
+<v Nejc Žorga Dulmin>Or send an email to confirm to change the password or something.
+
+00:17:25.019 --> 00:17:27.718
+<v Nejc Žorga Dulmin>I don't think there's anything left.
+
+00:17:27.718 --> 00:17:33.566
+<v Nejc Žorga Dulmin>I mean, if you remove the hint, what is then left for user to try to remember?
+
+00:17:33.566 --> 00:17:34.466
+<v Nejc Žorga Dulmin>That's fair.
+
+00:17:34.466 --> 00:17:36.340
+<v Nejc Žorga Dulmin>I guess that's why, yeah.
+
+00:17:36.200 --> 00:17:37.764
+<v Lex Friedman>That's why it's there, yeah.
+
+00:17:37.764 --> 00:17:38.936
+<v Lex Friedman>Do you have Touch ID?
+
+00:17:38.936 --> 00:17:40.332
+<v Lex Friedman>I know you have Touch ID.
+
+00:17:40.332 --> 00:17:41.561
+<v Lex Friedman>Do you have Apple Pay?
+
+00:17:41.561 --> 00:17:42.061
+<v Lex Friedman>Nope.
+
+00:17:41.620 --> 00:17:42.726
+<v Nejc Žorga Dulmin>Where you are?
+
+00:17:42.726 --> 00:17:43.358
+<v Nejc Žorga Dulmin>Not yet.
+
+00:17:43.358 --> 00:17:43.989
+<v Nejc Žorga Dulmin>Not yet.
+
+00:17:43.989 --> 00:17:45.095
+<v Nejc Žorga Dulmin>We're waiting.
+
+00:17:45.095 --> 00:17:45.595
+<v Nejc Žorga Dulmin>Okay.
+
+00:17:45.490 --> 00:17:54.415
+<v Nejc Žorga Dulmin>Well, we basically, we did have, because we were using a prepaid MasterCard that was based in UK, so that worked.
+
+00:17:54.415 --> 00:17:54.968
+<v Nejc Žorga Dulmin>Gotcha.
+
+00:17:54.968 --> 00:17:57.100
+<v Nejc Žorga Dulmin>But then they shut us down.
+
+00:17:56.700 --> 00:17:58.167
+<v Lex Friedman>Did they crack down on that?
+
+00:17:58.167 --> 00:17:58.667
+<v Lex Friedman>Yeah.
+
+00:17:58.429 --> 00:18:00.368
+<v Lex Friedman>Well, so, you know, today in the U.S.
+
+00:18:00.368 --> 00:18:04.769
+<v Lex Friedman>and probably in some other countries, you can use Apple Pay on your Mac and it'll...
+
+00:18:04.769 --> 00:18:06.498
+<v Lex Friedman>I authenticate you on your phone.
+
+00:18:06.498 --> 00:18:08.123
+<v Lex Friedman>However, it never works for me.
+
+00:18:08.123 --> 00:18:10.009
+<v Lex Friedman>I know this is, I'm a minority case.
+
+00:18:10.009 --> 00:18:13.153
+<v Lex Friedman>It works for many people, but iOS 10, it didn't work for me.
+
+00:18:13.153 --> 00:18:14.725
+<v Lex Friedman>iOS 11, it didn't work for me.
+
+00:18:14.725 --> 00:18:19.598
+<v Lex Friedman>If they could get that to work consistently, I would much rather authenticate as many things.
+
+00:18:19.598 --> 00:18:23.633
+<v Lex Friedman>Like I love that I can authenticate so many things with touch ID on my phone.
+
+00:18:23.633 --> 00:18:24.471
+<v Lex Friedman>And I like when.
+
+00:18:24.471 --> 00:18:26.777
+<v Lex Friedman>It's like, you want to see your credit card?
+
+00:18:26.777 --> 00:18:27.825
+<v Lex Friedman>Give me your finger.
+
+00:18:27.825 --> 00:18:29.606
+<v Lex Friedman>And you want to log into this app?
+
+00:18:29.606 --> 00:18:30.444
+<v Lex Friedman>Use your finger.
+
+00:18:30.444 --> 00:18:34.165
+<v Lex Friedman>And I would love it if I could log into more things on my Mac that way.
+
+00:18:34.165 --> 00:18:40.086
+<v Lex Friedman>I mean, I know that some Macs now have Touch ID built in too, but that to me feels like the solution longer term.
+
+00:18:40.086 --> 00:18:45.378
+<v Lex Friedman>Like use something that I trust biometric style instead of passwords that I have to write a hint for.
+
+00:18:45.378 --> 00:18:45.878
+<v Lex Friedman>Yeah.
+
+00:18:45.540 --> 00:18:46.040
+<v Nejc Žorga Dulmin>Yeah.
+
+00:18:45.953 --> 00:18:50.079
+<v Nejc Žorga Dulmin>Well, the new MacBooks basically have that, right?
+
+00:18:50.079 --> 00:18:52.060
+<v Nejc Žorga Dulmin>So we're getting closer.
+
+00:18:52.700 --> 00:18:54.232
+<v Mark Bizilj>Thank goodness.
+
+00:18:54.232 --> 00:18:59.748
+<v Mark Bizilj>They also have a software escape key, so there's that.
+
+00:18:59.748 --> 00:19:03.629
+<v Mark Bizilj>So, you know, closer and farther away.
+
+00:19:03.629 --> 00:19:04.140
+<v Mark Bizilj>Yeah.
+
+00:19:04.100 --> 00:19:07.500
+<v Lex Friedman>I give the software escape key a thumbs down.
+
+00:19:07.700 --> 00:19:11.965
+<v Mark Bizilj>I mean, the whole keyboard is weird, honestly.
+
+00:19:11.965 --> 00:19:19.105
+<v Mark Bizilj>I just advise someone to maybe find an old 2015 model computer because, yeah.
+
+00:19:19.105 --> 00:19:26.987
+<v Mark Bizilj>Because, I mean, for him, that one is way more expensive and doesn't really add much.
+
+00:19:26.987 --> 00:19:34.035
+<v Mark Bizilj>And I know the touch bar is not going to be something that he'll use at all.
+
+00:19:34.035 --> 00:19:34.869
+<v Mark Bizilj>So, yeah.
+
+00:19:34.869 --> 00:19:36.260
+<v Mark Bizilj>I'm not that...
+
+00:19:36.260 --> 00:19:39.038
+<v Nejc Žorga Dulmin>The MacBook Escape is also the solution, I feel.
+
+00:19:39.038 --> 00:19:40.890
+<v Nejc Žorga Dulmin>If you want the new stuff, yeah.
+
+00:19:40.830 --> 00:19:47.270
+<v Mark Bizilj>Sure, but then you have to have a 13-inch screen, so that's not as good.
+
+00:19:47.200 --> 00:19:48.101
+<v Nejc Žorga Dulmin>Yeah, true.
+
+00:19:48.101 --> 00:19:52.442
+<v Nejc Žorga Dulmin>But I have a, this is, to me, even to me, it's weird.
+
+00:19:52.442 --> 00:19:54.982
+<v Nejc Žorga Dulmin>I guess it will be also to you.
+
+00:19:54.982 --> 00:19:58.012
+<v Nejc Žorga Dulmin>I have a friend, he designs websites.
+
+00:19:58.012 --> 00:20:03.337
+<v Nejc Žorga Dulmin>So, you know, it's like Photoshop and websites and a bit of code.
+
+00:20:03.337 --> 00:20:05.794
+<v Nejc Žorga Dulmin>And he uses a 13 inch MacBook.
+
+00:20:05.794 --> 00:20:06.294
+<v Nejc Žorga Dulmin>Wow.
+
+00:20:06.122 --> 00:20:07.760
+<v Nejc Žorga Dulmin>It's like, how, how?
+
+00:20:07.420 --> 00:20:08.900
+<v Lex Friedman>Yeah, I don't get that at all.
+
+00:20:08.700 --> 00:20:10.883
+<v Nejc Žorga Dulmin>I know he has a bigger monitor.
+
+00:20:10.883 --> 00:20:14.053
+<v Nejc Žorga Dulmin>He connects to it, I don't know, on occasion.
+
+00:20:14.053 --> 00:20:15.884
+<v Nejc Žorga Dulmin>But it's just the MacBook.
+
+00:20:15.884 --> 00:20:18.560
+<v Nejc Žorga Dulmin>It's always on his desk and that's it.
+
+00:20:18.660 --> 00:20:20.828
+<v Lex Friedman>I do think that the touch bar is here to stay.
+
+00:20:20.828 --> 00:20:22.006
+<v Lex Friedman>I think it'll get better.
+
+00:20:22.006 --> 00:20:23.750
+<v Lex Friedman>I think it's going to be on all Macs.
+
+00:20:23.750 --> 00:20:28.840
+<v Lex Friedman>But I believe that eventually all Macs and all Mac keyboards will have the touch bar and there is no escape.
+
+00:20:29.020 --> 00:20:29.760
+<v Mark Bizilj>Yeah.
+
+00:20:29.760 --> 00:20:30.949
+<v Lex Friedman>That was a pun for you.
+
+00:20:30.949 --> 00:20:32.500
+<v Lex Friedman>I don't know if it translated.
+
+00:20:32.500 --> 00:20:33.380
+<v Mark Bizilj>It did.
+
+00:20:34.200 --> 00:20:36.780
+<v Nejc Žorga Dulmin>Mark, hit the bell.
+
+00:20:38.220 --> 00:20:40.963
+<v Mark Bizilj>Wait, I have to fish it out.
+
+00:20:40.963 --> 00:20:44.589
+<v Mark Bizilj>I think I have still a software bell.
+
+00:20:44.589 --> 00:20:47.626
+<v Mark Bizilj>That didn't do anything, right?
+
+00:20:47.626 --> 00:20:48.126
+<v Mark Bizilj>No.
+
+00:20:47.640 --> 00:20:48.414
+<v Nejc Žorga Dulmin>No, sorry.
+
+00:20:48.414 --> 00:20:50.040
+<v Nejc Žorga Dulmin>That was so not so...
+
+00:20:50.040 --> 00:20:52.100
+<v Mark Bizilj>Okay, the software bell does not work anymore.
+
+00:20:52.180 --> 00:20:54.056
+<v Lex Friedman>But at least you heard it, so that's good.
+
+00:20:54.056 --> 00:20:54.860
+<v Lex Friedman>Somebody heard it.
+
+00:20:54.700 --> 00:20:56.596
+<v Mark Bizilj>Nobody heard it.
+
+00:20:56.596 --> 00:21:03.825
+<v Mark Bizilj>I rigged something up through, not Butler, but the other one.
+
+00:21:03.825 --> 00:21:05.959
+<v Mark Bizilj>Alfred, yes, okay.
+
+00:21:05.959 --> 00:21:09.040
+<v Mark Bizilj>When we had the game show.
+
+00:21:09.040 --> 00:21:11.140
+<v Nejc Žorga Dulmin>Well, Alfred is Butler, so.
+
+00:21:11.200 --> 00:21:17.754
+<v Mark Bizilj>Yeah, when we had the game show, I got all the game show sounds on 12345.
+
+00:21:17.754 --> 00:21:23.231
+<v Mark Bizilj>I just pressed in control and 12345 and it would make sounds.
+
+00:21:23.231 --> 00:21:25.297
+<v Mark Bizilj>And I never removed it.
+
+00:21:25.297 --> 00:21:33.018
+<v Mark Bizilj>So on many occasions, I just kind of mash my keyboard and hear and don't remember why.
+
+00:21:33.018 --> 00:21:34.365
+<v Mark Bizilj>That's awesome.
+
+00:21:34.365 --> 00:21:36.520
+<v Mark Bizilj>But now it doesn't work.
+
+00:21:37.200 --> 00:21:44.043
+<v Lex Friedman>I remember in the System 6 or System 7 days, I did something on an old Mac, probably a Mac LC or something very old.
+
+00:21:44.043 --> 00:21:49.882
+<v Lex Friedman>It was so that every time you clicked the mouse, it played a clip of Bart Simpson saying something.
+
+00:21:49.882 --> 00:21:51.770
+<v Lex Friedman>And my mom hated it so, so much.
+
+00:21:51.770 --> 00:21:53.481
+<v Lex Friedman>And I got in so much trouble.
+
+00:21:53.481 --> 00:21:54.247
+<v Lex Friedman>It was great.
+
+00:21:54.247 --> 00:21:55.840
+<v Lex Friedman>I remember that so vividly.
+
+00:21:55.840 --> 00:21:57.556
+<v Mark Bizilj>Every time you click the mouse.
+
+00:21:57.556 --> 00:21:58.940
+<v Mark Bizilj>That's, yeah, that's bad.
+
+00:22:00.780 --> 00:22:02.152
+<v Nejc Žorga Dulmin>That's awesome.
+
+00:22:02.152 --> 00:22:07.550
+<v Nejc Žorga Dulmin>Are you guys excited for the new emojis in iOS 11.1 beta 2?
+
+00:22:07.550 --> 00:22:10.660
+<v Nejc Žorga Dulmin>But now it's also beta 3, so yeah.
+
+00:22:11.440 --> 00:22:19.249
+<v Lex Friedman>I was initially, very early on, not a big emoji fan and turned into a big, big emoji fan.
+
+00:22:19.249 --> 00:22:22.320
+<v Lex Friedman>There are more emojis than we need.
+
+00:22:22.900 --> 00:22:24.860
+<v Nejc Žorga Dulmin>Search is what we need.
+
+00:22:25.200 --> 00:22:26.217
+<v Lex Friedman>Search is what we need.
+
+00:22:26.217 --> 00:22:27.057
+<v Lex Friedman>Yes, you are right.
+
+00:22:27.057 --> 00:22:29.843
+<v Lex Friedman>And I do like that you can type out the word and it'll suggest.
+
+00:22:29.843 --> 00:22:31.877
+<v Lex Friedman>I assume your keyboard language does that too.
+
+00:22:31.877 --> 00:22:33.601
+<v Lex Friedman>But if I type out the word, it doesn't.
+
+00:22:33.601 --> 00:22:34.101
+<v Lex Friedman>Oh.
+
+00:22:33.734 --> 00:22:35.768
+<v Lex Friedman>So sometimes if you start typing out the word.
+
+00:22:35.768 --> 00:22:39.261
+<v Lex Friedman>And actually, this is getting better in the latest iOS 11 betas I have noticed.
+
+00:22:39.261 --> 00:22:43.241
+<v Lex Friedman>In the 11.1 betas, when you start typing a word, it used to show you one emoji suggestion.
+
+00:22:43.241 --> 00:22:50.360
+<v Lex Friedman>But now it takes like the keyboard suggestions as you type and it shoves a couple of them if there are more than one that could match and it crams them together.
+
+00:22:50.360 --> 00:22:52.804
+<v Nejc Žorga Dulmin>I think it's like three off to the right, right?
+
+00:22:52.804 --> 00:22:53.720
+<v Nejc Žorga Dulmin>Yes, that's right.
+
+00:22:53.200 --> 00:22:53.835
+<v Lex Friedman>That's right.
+
+00:22:53.835 --> 00:22:54.335
+<v Lex Friedman>Yeah.
+
+00:22:54.079 --> 00:22:54.861
+<v Lex Friedman>And I like that.
+
+00:22:54.861 --> 00:23:00.770
+<v Lex Friedman>But I would, to your point, Slack has pretty decent emoji search, and I would like the iOS keyboard to do the same thing.
+
+00:23:00.770 --> 00:23:03.701
+<v Lex Friedman>You want to be able to search for exactly the ones you want.
+
+00:23:03.701 --> 00:23:05.459
+<v Lex Friedman>And I want it to fuzzy match, right?
+
+00:23:05.459 --> 00:23:09.220
+<v Lex Friedman>Like as many words as could possibly match that emoji I want it to match for.
+
+00:23:09.200 --> 00:23:09.700
+<v Mark Bizilj>Yes.
+
+00:23:09.468 --> 00:23:14.161
+<v Mark Bizilj>Slack is weird because they just kind of made up words for the emojis.
+
+00:23:14.161 --> 00:23:16.441
+<v Mark Bizilj>They don't use the official terms.
+
+00:23:16.441 --> 00:23:20.062
+<v Mark Bizilj>They just, yes, this one is yay or ta-da or something.
+
+00:23:20.062 --> 00:23:22.878
+<v Mark Bizilj>But yeah, yes, Slack searches, it is good.
+
+00:23:22.878 --> 00:23:27.705
+<v Mark Bizilj>I just really don't like their implementations because they're pictures.
+
+00:23:27.705 --> 00:23:29.381
+<v Mark Bizilj>They're not really emoji.
+
+00:23:29.381 --> 00:23:31.996
+<v Mark Bizilj>But yeah, that's not the point of this.
+
+00:23:31.996 --> 00:23:33.136
+<v Mark Bizilj>Yeah, this point.
+
+00:23:33.136 --> 00:23:35.013
+<v Mark Bizilj>Not the point of this point.
+
+00:23:35.013 --> 00:23:36.220
+<v Mark Bizilj>Yes, good English.
+
+00:23:36.700 --> 00:23:37.200
+<v Lex Friedman>I do.
+
+00:23:36.981 --> 00:23:38.721
+<v Lex Friedman>Still better than my Slovenian.
+
+00:23:38.721 --> 00:23:39.227
+<v Lex Friedman>But I do.
+
+00:23:39.227 --> 00:23:43.045
+<v Lex Friedman>I can imagine, especially given how frequently our president tweets.
+
+00:23:43.045 --> 00:23:45.291
+<v Lex Friedman>I don't know how your politicians tweet.
+
+00:23:45.291 --> 00:23:54.106
+<v Lex Friedman>I could imagine that like maybe the last emoji any of us will ever see is that new one with the guy who has a nuclear explosion happening on top of his head.
+
+00:23:54.106 --> 00:23:57.250
+<v Lex Friedman>It would shock me if that was the last emoji I ever saw.
+
+00:23:57.250 --> 00:23:58.261
+<v Lex Friedman>Like it would not.
+
+00:23:58.261 --> 00:24:00.170
+<v Lex Friedman>I'd be like, oh, that makes sense.
+
+00:24:00.170 --> 00:24:00.670
+<v Lex Friedman>Kaboom.
+
+00:24:00.563 --> 00:24:02.360
+<v Lex Friedman>Like that's, I could believe it.
+
+00:24:02.700 --> 00:24:05.680
+<v Mark Bizilj>Oh, I don't think he actually uses emoji, does he?
+
+00:24:05.980 --> 00:24:07.460
+<v Nejc Žorga Dulmin>No, I don't think so.
+
+00:24:07.140 --> 00:24:09.412
+<v Lex Friedman>Not yet, but would it surprise anybody if he started?
+
+00:24:09.412 --> 00:24:12.156
+<v Lex Friedman>Like, he doesn't know where the emoji are on his phone, clearly.
+
+00:24:12.156 --> 00:24:14.000
+<v Lex Friedman>But if he figures it out, we're in trouble.
+
+00:24:14.200 --> 00:24:19.720
+<v Nejc Žorga Dulmin>Yeah, I don't I don't think anything would surprise me, but I'm sure it could.
+
+00:24:19.720 --> 00:24:23.047
+<v Nejc Žorga Dulmin>And Lex, you said you were not a big emoji fan.
+
+00:24:23.047 --> 00:24:28.850
+<v Nejc Žorga Dulmin>I, I feel the same way that I had the same transition, like not using them at all.
+
+00:24:28.850 --> 00:24:32.389
+<v Nejc Žorga Dulmin>And I know Mark was using them a lot more than me.
+
+00:24:32.389 --> 00:24:38.546
+<v Nejc Žorga Dulmin>And I even remember back then when like only the Japanese keyboard had it or something.
+
+00:24:38.546 --> 00:24:43.784
+<v Nejc Žorga Dulmin>And then there was one app that had some hacky way of enabling it for you.
+
+00:24:43.784 --> 00:24:46.190
+<v Nejc Žorga Dulmin>I don't know if that's iOS 4 or 5.
+
+00:24:46.190 --> 00:24:47.110
+<v Nejc Žorga Dulmin>I don't know.
+
+00:24:47.110 --> 00:24:50.719
+<v Nejc Žorga Dulmin>But yeah, I know that there's like a special thing.
+
+00:24:50.719 --> 00:24:54.258
+<v Nejc Žorga Dulmin>And now it's like everywhere and everyone uses it.
+
+00:24:54.258 --> 00:24:58.292
+<v Nejc Žorga Dulmin>So it's a total transition, I think, for everyone and me.
+
+00:24:58.292 --> 00:24:58.792
+<v Nejc Žorga Dulmin>Yeah.
+
+00:24:58.646 --> 00:24:59.146
+<v Nejc Žorga Dulmin>Yeah.
+
+00:24:59.700 --> 00:25:03.124
+<v Mark Bizilj>By the way, I just want to mention something.
+
+00:25:03.124 --> 00:25:12.711
+<v Mark Bizilj>There's a podcast called Welcome to Macintosh, and they did a really great series of four episodes about how to make an emoji.
+
+00:25:12.711 --> 00:25:16.592
+<v Mark Bizilj>Because the process is actually really interesting.
+
+00:25:16.592 --> 00:25:20.701
+<v Mark Bizilj>I mean, the whole Unicode thing is pretty interesting.
+
+00:25:20.701 --> 00:25:28.386
+<v Mark Bizilj>And it's kind of funny because they're there to preserve all languages or written languages on Earth.
+
+00:25:28.386 --> 00:25:31.277
+<v Mark Bizilj>And now they have to deal with emojis.
+
+00:25:31.277 --> 00:25:33.712
+<v Mark Bizilj>That's inherently kind of funny.
+
+00:25:33.712 --> 00:25:37.973
+<v Mark Bizilj>But yeah, those four episodes, we're going to link them.
+
+00:25:37.973 --> 00:25:39.876
+<v Mark Bizilj>They go through how to...
+
+00:25:39.876 --> 00:25:43.071
+<v Mark Bizilj>Everyone can, anyone can propose an emoji.
+
+00:25:43.071 --> 00:25:46.724
+<v Mark Bizilj>It's not like they don't choose them themselves.
+
+00:25:46.724 --> 00:25:50.300
+<v Mark Bizilj>They just open, they're just open to proposals.
+
+00:25:50.300 --> 00:25:56.691
+<v Mark Bizilj>So you can just write a proposal, submit it to them, and maybe it will get approved.
+
+00:25:56.691 --> 00:26:15.105
+<v Mark Bizilj>So those four episodes are about the guy who runs Macintosh, I don't remember his name right now, like writing a proposal and going through the whole process and actually getting his emoji approved, which is the person in meditating position.
+
+00:26:15.105 --> 00:26:15.790
+<v Mark Bizilj>Ah, nice.
+
+00:26:17.030 --> 00:26:21.146
+<v Lex Friedman>It's Mark Bramhill who does the Welcome to Macintosh podcast.
+
+00:26:21.146 --> 00:26:22.225
+<v Lex Friedman>He's a good guy.
+
+00:26:22.225 --> 00:26:22.725
+<v Lex Friedman>He is.
+
+00:26:23.460 --> 00:26:25.664
+<v Nejc Žorga Dulmin>He has a good name, right, Mark?
+
+00:26:25.664 --> 00:26:26.560
+<v Nejc Žorga Dulmin>That's right.
+
+00:26:26.660 --> 00:26:27.960
+<v Mark Bizilj>Yep, great name.
+
+00:26:28.100 --> 00:26:29.940
+<v Lex Friedman>It's a mark of a good podcaster.
+
+00:26:29.700 --> 00:26:34.803
+<v Mark Bizilj>The last episode was about Audion, which that one's also pretty nice.
+
+00:26:34.803 --> 00:26:38.206
+<v Mark Bizilj>I mean, I just like all the weird Mac history.
+
+00:26:38.206 --> 00:26:38.706
+<v Mark Bizilj>Yes.
+
+00:26:38.502 --> 00:26:39.833
+<v Mark Bizilj>So yeah, that one.
+
+00:26:39.833 --> 00:26:40.333
+<v Mark Bizilj>Yeah.
+
+00:26:40.203 --> 00:26:46.342
+<v Mark Bizilj>Anyway, that's a thing if you want to know more about emoji and how emoji are made.
+
+00:26:46.342 --> 00:26:52.037
+<v Mark Bizilj>And once something becomes emoji, it's always an emoji, which is interesting.
+
+00:26:52.037 --> 00:26:57.140
+<v Mark Bizilj>And that's why we have like 25 trains, because you can't remove them.
+
+00:26:57.700 --> 00:27:01.680
+<v Lex Friedman>Did you guys use Bitmoji at all?
+
+00:27:01.740 --> 00:27:02.800
+<v Mark Bizilj>No.
+
+00:27:02.800 --> 00:27:04.826
+<v Nejc Žorga Dulmin>I have no idea what they are.
+
+00:27:04.826 --> 00:27:05.594
+<v Nejc Žorga Dulmin>So Bitmoji.
+
+00:27:05.594 --> 00:27:12.580
+<v Nejc Žorga Dulmin>I just heard about them like one, I think in the previous Connected, I think someone mentioned them.
+
+00:27:12.200 --> 00:27:12.987
+<v Lex Friedman>It's an app.
+
+00:27:12.987 --> 00:27:16.136
+<v Lex Friedman>It's a third-party keyboard for iOS and Android.
+
+00:27:16.136 --> 00:27:22.107
+<v Lex Friedman>And they now also make a stickers app, although I still prefer the keyboard implementation.
+
+00:27:22.107 --> 00:27:31.423
+<v Lex Friedman>But you basically design a cartoon version of yourself, and then they give it hundreds or even thousands of poses and phrases and expressions.
+
+00:27:31.423 --> 00:27:38.180
+<v Lex Friedman>And so it's basically, it's like a glorified emoji, but it's larger and it's got a version of yourself.
+
+00:27:38.200 --> 00:27:40.422
+<v Nejc Žorga Dulmin>I actually did that.
+
+00:27:40.422 --> 00:27:41.200
+<v Nejc Žorga Dulmin>Forgot.
+
+00:27:42.360 --> 00:27:44.983
+<v Lex Friedman>It's surprisingly popular, like so many things.
+
+00:27:44.983 --> 00:27:49.392
+<v Lex Friedman>First, it was amongst teens, and then it was parents, and now it's many people.
+
+00:27:49.392 --> 00:27:50.564
+<v Lex Friedman>Now it's Myke Hurley.
+
+00:27:50.564 --> 00:27:51.064
+<v Lex Friedman>Right.
+
+00:27:50.899 --> 00:27:59.997
+<v Lex Friedman>They're not nearly as common as emoji or anything, but Slack has a beautiful Bitmoji integration that I love using, and it syncs with your regular Bitmoji account.
+
+00:27:59.997 --> 00:28:00.555
+<v Lex Friedman>It's good.
+
+00:28:00.555 --> 00:28:01.113
+<v Lex Friedman>I'm a fan.
+
+00:28:01.113 --> 00:28:01.783
+<v Lex Friedman>Interesting.
+
+00:28:01.783 --> 00:28:02.341
+<v Lex Friedman>I'm a fan.
+
+00:28:02.341 --> 00:28:02.841
+<v Lex Friedman>Nice.
+
+00:28:02.341 --> 00:28:08.355
+<v Mark Bizilj>I've seen it in Snapchat only, but I just don't like how they look.
+
+00:28:08.355 --> 00:28:10.284
+<v Mark Bizilj>They just look weird.
+
+00:28:10.284 --> 00:28:12.856
+<v Mark Bizilj>The line width is too heavy.
+
+00:28:12.856 --> 00:28:15.520
+<v Mark Bizilj>That's just how I look, Mark.
+
+00:28:15.520 --> 00:28:16.540
+<v Lex Friedman>That's just what I look like.
+
+00:28:19.040 --> 00:28:22.940
+<v Nejc Žorga Dulmin>Mark is in the video effects, so he's super nervous about those things.
+
+00:28:24.180 --> 00:28:25.380
+<v Lex Friedman>I understand.
+
+00:28:26.340 --> 00:28:27.920
+<v Nejc Žorga Dulmin>Where am I, Shono?
+
+00:28:28.700 --> 00:28:32.680
+<v Lex Friedman>Well, I think we should talk about Wi-Fi, if I'm not mistaken.
+
+00:28:32.680 --> 00:28:33.681
+<v Nejc Žorga Dulmin>You are correct.
+
+00:28:33.681 --> 00:28:40.316
+<v Nejc Žorga Dulmin>And Mark, we usually have a, like we call it the paranoid corner, where Mark is the leader of that corner.
+
+00:28:40.316 --> 00:28:41.380
+<v Nejc Žorga Dulmin>So Mark, take us.
+
+00:28:41.380 --> 00:28:42.093
+<v Lex Friedman>How do you say it?
+
+00:28:42.093 --> 00:28:43.480
+<v Lex Friedman>How do you say the paranoid corner?
+
+00:28:43.500 --> 00:28:44.940
+<v Nejc Žorga Dulmin>Paranoidni kotiček.
+
+00:28:44.720 --> 00:28:46.380
+<v Lex Friedman>It sounds better your way, actually.
+
+00:28:47.720 --> 00:28:48.353
+<v Nejc Žorga Dulmin>Okay.
+
+00:28:48.353 --> 00:28:50.760
+<v Nejc Žorga Dulmin>Mark, take it away.
+
+00:28:50.700 --> 00:28:58.873
+<v Mark Bizilj>Yeah, so this is the thing, it's from today, so I don't know that much about it in the details.
+
+00:28:58.873 --> 00:29:08.939
+<v Mark Bizilj>I read everything I could, but the whole technical paper is a bit above my head, so I'll just kind of get through it.
+
+00:29:08.939 --> 00:29:19.092
+<v Mark Bizilj>So, basically, if you use Wi-Fi and you were used to it being secure, it's not anymore, and that's a bit of a problem.
+
+00:29:19.092 --> 00:29:20.726
+<v Mark Bizilj>Uh, just generally.
+
+00:29:20.726 --> 00:29:32.083
+<v Mark Bizilj>And different types of connection are differently secure, depending on which device you use and which authentication schema it uses.
+
+00:29:32.083 --> 00:29:38.277
+<v Mark Bizilj>But in general, just update anything that uses Wi-Fi as soon as you can.
+
+00:29:38.277 --> 00:29:39.740
+<v Mark Bizilj>That's, that's...
+
+00:29:39.740 --> 00:29:41.920
+<v Lex Friedman>Oh, is there already firmware updates for it?
+
+00:29:41.700 --> 00:29:47.249
+<v Mark Bizilj>Most companies, I think, there are because they were disclosed in July.
+
+00:29:47.249 --> 00:29:54.673
+<v Mark Bizilj>It was a secret thing that the whole industry kind of worked to fix, the responsible companies.
+
+00:29:54.673 --> 00:29:57.721
+<v Mark Bizilj>So most routers and stuff have updates.
+
+00:29:57.721 --> 00:30:02.958
+<v Mark Bizilj>Actually, it's not really, really important to update your routers.
+
+00:30:02.958 --> 00:30:06.631
+<v Mark Bizilj>It's more important to update your end devices.
+
+00:30:06.631 --> 00:30:07.569
+<v Mark Bizilj>Interesting.
+
+00:30:07.569 --> 00:30:09.913
+<v Mark Bizilj>And the big problem is that...
+
+00:30:09.913 --> 00:30:13.508
+<v Mark Bizilj>It's most severe on Linux and Android devices.
+
+00:30:13.508 --> 00:30:14.212
+<v Mark Bizilj>Shocking.
+
+00:30:14.212 --> 00:30:16.166
+<v Mark Bizilj>Yeah, like it usually is.
+
+00:30:16.166 --> 00:30:21.636
+<v Mark Bizilj>So anything Android 6 and above, which is like 41% of Android devices.
+
+00:30:21.636 --> 00:30:24.528
+<v Mark Bizilj>What I did, so the whole thing works.
+
+00:30:24.528 --> 00:30:27.967
+<v Mark Bizilj>I'm just going to try to quickly explain it.
+
+00:30:27.967 --> 00:30:37.111
+<v Mark Bizilj>So when you connect to a Wi-Fi network and when it secures a connection, it does what is called a four-way handshake.
+
+00:30:37.111 --> 00:30:48.912
+<v Mark Bizilj>Basically, it negotiates a secret, but like you can have all the parts, but you still can't spy on the secret because it's a fancy cryptographic thing.
+
+00:30:48.912 --> 00:30:52.429
+<v Mark Bizilj>And one part of that, you can kind of just...
+
+00:30:52.429 --> 00:30:53.132
+<v Mark Bizilj>Block it.
+
+00:30:53.132 --> 00:31:06.731
+<v Mark Bizilj>Like when the connection happens, if you're an attacker and you block that part of the connection, the router sends it again and you can block it again and it sends it again.
+
+00:31:06.731 --> 00:31:13.765
+<v Mark Bizilj>And if you capture it enough times, you can work from that to the basically shared secret.
+
+00:31:13.765 --> 00:31:18.767
+<v Mark Bizilj>And that's bad because you don't want to have the shared secret.
+
+00:31:18.767 --> 00:31:23.299
+<v Mark Bizilj>I mean, you do want to have it, but you shouldn't have it.
+
+00:31:23.299 --> 00:31:25.722
+<v Mark Bizilj>So that's kind of how it works.
+
+00:31:25.722 --> 00:31:34.632
+<v Mark Bizilj>I mean, the whole thing, it's like called KRACK, or it's supposed to be a synonym like key reinstallation attacks.
+
+00:31:34.632 --> 00:31:36.820
+<v Mark Bizilj>It's several different bugs.
+
+00:31:36.820 --> 00:31:38.368
+<v Nejc Žorga Dulmin>Yeah, I feel like they do.
+
+00:31:38.368 --> 00:31:44.260
+<v Nejc Žorga Dulmin>I feel like they take the word first and they work backwards to create the, you know, the initials.
+
+00:31:44.200 --> 00:31:44.700
+<v Mark Bizilj>Yes.
+
+00:31:44.473 --> 00:31:49.599
+<v Mark Bizilj>So it's several different bugs all in a paper and they do different things.
+
+00:31:49.599 --> 00:31:58.553
+<v Mark Bizilj>But like the thing is that basically on Android devices, you can just what you can and this is the thing that's demoed on the site.
+
+00:31:58.553 --> 00:32:06.823
+<v Mark Bizilj>You can select, like, on your attacking laptop or whatever, see an Android device and force it to join your fake network.
+
+00:32:06.823 --> 00:32:13.043
+<v Mark Bizilj>And it will think it's still on the same network, and then you can just do anything, right?
+
+00:32:13.043 --> 00:32:21.655
+<v Mark Bizilj>There's a tool called SSL Strip, which strips SSL from websites that don't implement it correctly, which is a lot of websites.
+
+00:32:21.655 --> 00:32:28.216
+<v Mark Bizilj>I mean, not like Facebook and Google, but a lot of random other websites and probably your bank.
+
+00:32:28.216 --> 00:32:29.173
+<v Mark Bizilj>I mean, right?
+
+00:32:29.173 --> 00:32:30.540
+<v Mark Bizilj>So that's a problem.
+
+00:32:30.540 --> 00:32:36.145
+<v Mark Bizilj>And for other devices which don't use that really bad Android thing or even Linux.
+
+00:32:36.145 --> 00:32:43.389
+<v Mark Bizilj>Which is a problem because like a lot of internet of, I mean, all of internet of things devices use Linux.
+
+00:32:43.389 --> 00:32:52.070
+<v Mark Bizilj>So that's, I think that's going to be the, like the biggest problem, like all the light bulbs that are just like running Linux.
+
+00:32:52.070 --> 00:32:58.016
+<v Mark Bizilj>Um, because you can take them over and then you can do anything on the, on the network.
+
+00:32:58.016 --> 00:33:01.570
+<v Mark Bizilj>Um, and yeah, I mean, honestly, should we be afraid?
+
+00:33:01.570 --> 00:33:02.886
+<v Lex Friedman>Should we, should we be worried?
+
+00:33:02.886 --> 00:33:03.790
+<v Lex Friedman>Should we be paranoid?
+
+00:33:03.700 --> 00:33:04.705
+<v Mark Bizilj>No, not really.
+
+00:33:04.705 --> 00:33:05.205
+<v Mark Bizilj>Okay.
+
+00:33:05.040 --> 00:33:07.317
+<v Mark Bizilj>Just update anything that you can.
+
+00:33:07.317 --> 00:33:09.394
+<v Mark Bizilj>Just run around updating stuff.
+
+00:33:09.394 --> 00:33:09.997
+<v Mark Bizilj>And pray.
+
+00:33:09.997 --> 00:33:11.270
+<v Mark Bizilj>As fast as you can.
+
+00:33:11.270 --> 00:33:16.963
+<v Mark Bizilj>And other than that, I mean, like an attacker is going to have to be near you, right?
+
+00:33:16.963 --> 00:33:18.303
+<v Mark Bizilj>So it's not a thing.
+
+00:33:18.303 --> 00:33:19.844
+<v Mark Bizilj>That's going to happen.
+
+00:33:19.844 --> 00:33:26.275
+<v Mark Bizilj>I mean, if you're a valuable company, then this is a good way to get into that valuable company.
+
+00:33:26.275 --> 00:33:31.366
+<v Mark Bizilj>Or if you're a valuable target, this is a good way to get into your network.
+
+00:33:31.366 --> 00:33:38.868
+<v Mark Bizilj>And I think it's going to be something that's going to be exploited for many, many years to come because it's...
+
+00:33:38.868 --> 00:33:42.821
+<v Mark Bizilj>It's the problem is that this is how it's supposed to work.
+
+00:33:42.821 --> 00:33:48.447
+<v Mark Bizilj>So the solution to this problem is actually hacking the standard, like the standard.
+
+00:33:48.447 --> 00:33:49.787
+<v Mark Bizilj>This is not the bug.
+
+00:33:49.787 --> 00:33:51.864
+<v Mark Bizilj>It's a feature of the standard.
+
+00:33:51.864 --> 00:33:52.936
+<v Mark Bizilj>Like things can.
+
+00:33:52.936 --> 00:33:58.830
+<v Mark Bizilj>If the message is not received correctly, it can be sent again and then it works, right?
+
+00:33:58.830 --> 00:33:59.330
+<v Mark Bizilj>Yeah.
+
+00:33:59.165 --> 00:34:06.199
+<v Mark Bizilj>The problem is because of that, you can get the nonce, which is the number that should only be used once.
+
+00:34:06.199 --> 00:34:08.209
+<v Mark Bizilj>You can get it more than once.
+
+00:34:08.209 --> 00:34:09.816
+<v Mark Bizilj>And that is the problem.
+
+00:34:09.816 --> 00:34:14.505
+<v Mark Bizilj>So all the solutions are basically just kind of patches on this thing.
+
+00:34:14.505 --> 00:34:19.329
+<v Mark Bizilj>I mean, it's good because at least you can patch the existing standards.
+
+00:34:19.329 --> 00:34:25.491
+<v Mark Bizilj>You don't have to literally burn down all of Wi-Fi and start anew and start it again, right?
+
+00:34:25.491 --> 00:34:29.042
+<v Mark Bizilj>So the patches are just kind of hacks, but they work.
+
+00:34:29.042 --> 00:34:37.415
+<v Mark Bizilj>And all they do is basically like limit the time, like how many tries you can try before it just says, no, okay, not anymore.
+
+00:34:37.415 --> 00:34:37.915
+<v Mark Bizilj>Yeah.
+
+00:34:37.700 --> 00:34:39.160
+<v Nejc Žorga Dulmin>You're out.
+
+00:34:39.160 --> 00:34:41.140
+<v Mark Bizilj>Okay, I think we understand it.
+
+00:34:41.140 --> 00:34:43.887
+<v Mark Bizilj>So update all the things, that's the thing.
+
+00:34:43.887 --> 00:34:46.825
+<v Mark Bizilj>And it's not really, really, really a problem.
+
+00:34:46.825 --> 00:34:51.680
+<v Mark Bizilj>Unless you have an Android phone, but you're kind of already screwed anyway.
+
+00:34:53.160 --> 00:35:01.216
+<v Nejc Žorga Dulmin>I can already picture all the Not Jony Ive's tweets about this, about the updates for Android.
+
+00:35:01.216 --> 00:35:01.716
+<v Nejc Žorga Dulmin>Yeah.
+
+00:35:01.644 --> 00:35:06.272
+<v Nejc Žorga Dulmin>I'm going to skip the favicons because I see the time.
+
+00:35:06.272 --> 00:35:09.100
+<v Nejc Žorga Dulmin>So let's jump to our mini topics.
+
+00:35:09.100 --> 00:35:12.100
+<v Nejc Žorga Dulmin>AirPods, you have them, right, Lex?
+
+00:35:12.200 --> 00:35:14.960
+<v Lex Friedman>I use them every time I commute into New York City.
+
+00:35:14.960 --> 00:35:22.914
+<v Lex Friedman>I'm in New York City right now as I record, which is like somewhere between an hour and a half and two and a half hours on the bus for me each way.
+
+00:35:22.914 --> 00:35:23.414
+<v Lex Friedman>Oh, wow.
+
+00:35:23.347 --> 00:35:25.133
+<v Lex Friedman>So I listen to podcasts each way.
+
+00:35:25.133 --> 00:35:29.786
+<v Lex Friedman>And I'm a big fan of AirPods for that purpose, because honestly, a big piece of it is.
+
+00:35:29.786 --> 00:35:35.035
+<v Lex Friedman>If I use regular headphones, they mess up my hair, which I don't like doing if I'm going to work.
+
+00:35:35.035 --> 00:35:37.524
+<v Lex Friedman>And if I use, you know, if I'm going to use...
+
+00:35:37.524 --> 00:35:38.769
+<v Lex Friedman>What about the earbuds?
+
+00:35:38.769 --> 00:35:39.269
+<v Lex Friedman>Right.
+
+00:35:39.093 --> 00:35:44.721
+<v Lex Friedman>If I'm going to use earbuds, the Apple earbuds yank out of my ears and most earbuds yank out of my ears.
+
+00:35:44.721 --> 00:35:47.697
+<v Lex Friedman>And so I still have trouble getting AirPods to stay in.
+
+00:35:47.697 --> 00:35:51.701
+<v Lex Friedman>But they don't fall out like they get looser and then I push them back in.
+
+00:35:51.701 --> 00:35:54.786
+<v Lex Friedman>But the corded ones all pull out of my ears all the time.
+
+00:35:54.786 --> 00:35:58.628
+<v Lex Friedman>I think I have stupidly shaped ears, which thanks mom and dad, I guess.
+
+00:35:58.628 --> 00:36:01.009
+<v Lex Friedman>But I I'm a big fan of listening on AirPods.
+
+00:36:01.009 --> 00:36:01.509
+<v Lex Friedman>I was.
+
+00:36:01.333 --> 00:36:08.151
+<v Lex Friedman>My regular complaint, which I've made on The Rebound, available wherever podcasts are sold, is that people can't hear me well.
+
+00:36:08.151 --> 00:36:13.941
+<v Lex Friedman>I would love to use my AirPods for making phone calls, but I get constant complaints that I'm hard to hear.
+
+00:36:13.941 --> 00:36:20.110
+<v Lex Friedman>I don't know if it's the shape of my head or my jaw or my voice or what, but people can't hear me well on AirPods.
+
+00:36:20.110 --> 00:36:26.482
+<v Nejc Žorga Dulmin>But this is totally in opposite of my experience regarding the phone calls.
+
+00:36:26.482 --> 00:36:30.305
+<v Nejc Žorga Dulmin>I don't think I ever had a complaint talking.
+
+00:36:30.305 --> 00:36:30.805
+<v Nejc Žorga Dulmin>Mark?
+
+00:36:30.700 --> 00:36:42.706
+<v Mark Bizilj>I think it's worse than when you're talking on the phone, because I don't think they have as good noise reduction or just the microphones are further away from your mouth.
+
+00:36:42.706 --> 00:36:44.111
+<v Mark Bizilj>So it's not as good.
+
+00:36:44.111 --> 00:36:48.323
+<v Mark Bizilj>And especially when I'm on a bike, nobody can understand me.
+
+00:36:48.323 --> 00:36:50.500
+<v Mark Bizilj>So I usually just don't answer.
+
+00:36:50.720 --> 00:36:53.048
+<v Nejc Žorga Dulmin>Do you speak in a foreign language?
+
+00:36:53.048 --> 00:36:53.548
+<v Nejc Žorga Dulmin>Yeah.
+
+00:36:53.200 --> 00:37:01.443
+<v Mark Bizilj>I'm going to cup my hand in front of my mouth in hopes of it's going to deflect the sound into the AirPod.
+
+00:37:01.443 --> 00:37:04.709
+<v Mark Bizilj>Yeah, other than that, I really like them.
+
+00:37:04.709 --> 00:37:12.796
+<v Mark Bizilj>My biggest problem is just like I'm used to in-ear earphones that would really reduce the outside noise.
+
+00:37:12.796 --> 00:37:14.818
+<v Mark Bizilj>And AirPods don't do that.
+
+00:37:14.818 --> 00:37:17.540
+<v Mark Bizilj>And that's like my biggest problem.
+
+00:37:17.540 --> 00:37:23.295
+<v Mark Bizilj>Like when I'm just walking down a busy street, I just can't hear anything.
+
+00:37:23.295 --> 00:37:27.805
+<v Mark Bizilj>And I really have to crank up any podcast to hear it well.
+
+00:37:27.805 --> 00:37:30.060
+<v Mark Bizilj>So that's my biggest problem.
+
+00:37:30.060 --> 00:37:34.292
+<v Nejc Žorga Dulmin>There's a surprising thing with you, Lex, that you can use them on a bus.
+
+00:37:34.292 --> 00:37:36.726
+<v Nejc Žorga Dulmin>Because I know for a fact that Mark can't.
+
+00:37:36.726 --> 00:37:37.226
+<v Nejc Žorga Dulmin>I can't.
+
+00:37:36.850 --> 00:37:37.575
+<v Mark Bizilj>Oh, why not?
+
+00:37:37.575 --> 00:37:39.025
+<v Mark Bizilj>I can use them on a bus.
+
+00:37:39.025 --> 00:37:41.018
+<v Mark Bizilj>I can't use them on an old train.
+
+00:37:41.018 --> 00:37:42.830
+<v Mark Bizilj>That's where I can't use them.
+
+00:37:42.700 --> 00:37:44.060
+<v Nejc Žorga Dulmin>That's too loud, yeah.
+
+00:37:44.060 --> 00:37:44.560
+<v Lex Friedman>Too loud?
+
+00:37:44.471 --> 00:37:44.971
+<v Lex Friedman>I gotcha.
+
+00:37:44.882 --> 00:37:47.211
+<v Lex Friedman>Yeah, I've even used them on an airplane sometimes.
+
+00:37:47.211 --> 00:37:56.481
+<v Lex Friedman>I prefer to use noise-canceling headphones on an airplane, but there are times when I'm flying in in the morning, like this Monday, a week from today, I'll be flying from, as we record, I'll be flying...
+
+00:37:56.481 --> 00:37:58.947
+<v Lex Friedman>a couple hours in the flights at eight in the morning.
+
+00:37:58.947 --> 00:38:01.413
+<v Lex Friedman>And I have a meeting when I land at 11 in the morning.
+
+00:38:01.413 --> 00:38:06.938
+<v Lex Friedman>So I'll use AirPods there just so that I, again, I don't have to fix my hair when I land and go straight to this meeting.
+
+00:38:06.938 --> 00:38:12.646
+<v Lex Friedman>Um, but yeah, in general, I much prefer noise canceling in a louder situation, but I find that I can still make AirPods work.
+
+00:38:12.646 --> 00:38:15.752
+<v Lex Friedman>I have to crank them up pretty loud, but I can still make them work.
+
+00:38:15.752 --> 00:38:16.252
+<v Lex Friedman>Yeah.
+
+00:38:15.752 --> 00:38:18.940
+<v Nejc Žorga Dulmin>I remember, I think I got them in February.
+
+00:38:18.940 --> 00:38:23.989
+<v Nejc Žorga Dulmin>And Mark, you got them, I don't know, one week before I did, right?
+
+00:38:23.989 --> 00:38:29.792
+<v Nejc Žorga Dulmin>When they started something like that, finally shipping here in this country.
+
+00:38:29.792 --> 00:38:35.368
+<v Nejc Žorga Dulmin>It's I I don't think I almost ever used a cable since then with the phone.
+
+00:38:35.368 --> 00:38:37.252
+<v Nejc Žorga Dulmin>And I have a funny story.
+
+00:38:37.252 --> 00:38:39.588
+<v Nejc Žorga Dulmin>We were at the tap dance class.
+
+00:38:39.588 --> 00:38:45.993
+<v Nejc Žorga Dulmin>I wanted to connect my phone to the speakers there so we can have a song to dance to.
+
+00:38:45.993 --> 00:38:48.631
+<v Nejc Žorga Dulmin>And I'm trying to push the jack in.
+
+00:38:48.631 --> 00:38:53.303
+<v Nejc Žorga Dulmin>And it seems because I have not used it like in a half a year.
+
+00:38:53.303 --> 00:38:59.708
+<v Nejc Žorga Dulmin>All the lint was there stuck and I couldn't push it far enough to get the connection.
+
+00:38:59.708 --> 00:39:03.476
+<v Nejc Žorga Dulmin>So that's how much I don't use the cables anymore.
+
+00:39:03.476 --> 00:39:05.435
+<v Nejc Žorga Dulmin>Just AirPods all the time.
+
+00:39:05.435 --> 00:39:12.142
+<v Nejc Žorga Dulmin>Unless I'm mowing the lawn, then I have the special Anker ones that are in-ear Bluetooth.
+
+00:39:12.142 --> 00:39:14.403
+<v Nejc Žorga Dulmin>Otherwise, AirPods, love them.
+
+00:39:14.403 --> 00:39:19.301
+<v Nejc Žorga Dulmin>I'm not sure I'll change the case for the wireless charging case.
+
+00:39:19.301 --> 00:39:21.335
+<v Nejc Žorga Dulmin>I don't think I'll do that.
+
+00:39:21.335 --> 00:39:23.370
+<v Nejc Žorga Dulmin>Yeah, I don't think I will.
+
+00:39:23.370 --> 00:39:24.323
+<v Lex Friedman>I'll just wait for...
+
+00:39:24.323 --> 00:39:27.317
+<v Lex Friedman>I do wish that it was a little bit easier to see the charge level.
+
+00:39:27.317 --> 00:39:31.944
+<v Lex Friedman>I sometimes have trouble getting the charge to show up on my phone, and I wish that the colors were...
+
+00:39:31.944 --> 00:39:37.570
+<v Lex Friedman>There were more LEDs inside that could give me a sense of how charged the case is, but that's a very minor complaint for me.
+
+00:39:37.200 --> 00:39:48.540
+<v Nejc Žorga Dulmin>And it's funny, I don't know if you guys noticed this, it's funny because sometimes, you know, I know I'm connected to a phone and then I open the case and then my iPad shows the battery levels.
+
+00:39:50.820 --> 00:39:51.990
+<v Lex Friedman>I have seen that.
+
+00:39:51.990 --> 00:39:53.780
+<v Lex Friedman>I know just what you mean.
+
+00:39:53.780 --> 00:39:55.440
+<v Nejc Žorga Dulmin>Yeah, exactly.
+
+00:39:56.200 --> 00:40:08.717
+<v Mark Bizilj>For me, if it doesn't show it when you open it and it doesn't show it on the screen, you can usually go to the widgets tab and there in the battery, it usually shows up there.
+
+00:40:08.717 --> 00:40:14.796
+<v Mark Bizilj>I don't know why it shows up there, but not in the fancy animation page, but it does.
+
+00:40:14.796 --> 00:40:15.440
+<v Mark Bizilj>So, yeah.
+
+00:40:15.060 --> 00:40:16.142
+<v Nejc Žorga Dulmin>Yeah, it does.
+
+00:40:16.142 --> 00:40:16.760
+<v Nejc Žorga Dulmin>It does.
+
+00:40:16.760 --> 00:40:17.669
+<v Lex Friedman>Yeah, you're right.
+
+00:40:17.669 --> 00:40:18.960
+<v Lex Friedman>I'll have to remember that.
+
+00:40:18.960 --> 00:40:22.080
+<v Nejc Žorga Dulmin>Is High Sierra already on your computers, gentlemen?
+
+00:40:22.200 --> 00:40:22.831
+<v Lex Friedman>It is for me.
+
+00:40:22.831 --> 00:40:23.949
+<v Lex Friedman>It took a little while.
+
+00:40:23.949 --> 00:40:25.600
+<v Lex Friedman>It's probably like two weeks late.
+
+00:40:27.320 --> 00:40:29.220
+<v Nejc Žorga Dulmin>Also like on a MacBook?
+
+00:40:29.260 --> 00:40:33.070
+<v Lex Friedman>Yeah, my only Mac that I use with any regularity is a MacBook Pro.
+
+00:40:33.070 --> 00:40:35.726
+<v Lex Friedman>I don't get excited about Mac updates anymore.
+
+00:40:35.726 --> 00:40:37.862
+<v Lex Friedman>I only get excited about iOS updates.
+
+00:40:37.862 --> 00:40:40.980
+<v Lex Friedman>The Mac updates, I don't have any idea what's changed.
+
+00:40:40.980 --> 00:40:41.962
+<v Lex Friedman>I'm not using it.
+
+00:40:41.962 --> 00:40:42.539
+<v Lex Friedman>It's fine.
+
+00:40:42.539 --> 00:40:43.463
+<v Lex Friedman>Things are fine.
+
+00:40:43.463 --> 00:40:44.040
+<v Lex Friedman>That's it.
+
+00:40:44.040 --> 00:40:48.120
+<v Nejc Žorga Dulmin>So there was no worrying about the APFS transition?
+
+00:40:48.200 --> 00:40:54.384
+<v Lex Friedman>I was worried about it, but I decided to install it overnight so that I couldn't watch when it was updating my drive.
+
+00:40:54.384 --> 00:40:57.080
+<v Lex Friedman>And I have no idea how long it took, but it worked.
+
+00:40:56.780 --> 00:40:59.444
+<v Nejc Žorga Dulmin>I can't worry while I sleep.
+
+00:40:59.444 --> 00:40:59.944
+<v Nejc Žorga Dulmin>Yeah.
+
+00:41:00.340 --> 00:41:00.840
+<v Lex Friedman>Exactly.
+
+00:41:00.796 --> 00:41:04.104
+<v Lex Friedman>So I was like, I'll wake up and it'll probably be working.
+
+00:41:04.104 --> 00:41:04.732
+<v Lex Friedman>And it was.
+
+00:41:04.732 --> 00:41:05.232
+<v Lex Friedman>Yay.
+
+00:41:04.732 --> 00:41:08.060
+<v Nejc Žorga Dulmin>Well, I'm pretty sure you had some backups, right?
+
+00:41:08.060 --> 00:41:08.560
+<v Nejc Žorga Dulmin>Yeah.
+
+00:41:08.080 --> 00:41:10.019
+<v Lex Friedman>I use a couple of things for backups.
+
+00:41:10.019 --> 00:41:13.846
+<v Lex Friedman>So I wasn't terrified, but I just knew I would lose a day if it happened.
+
+00:41:13.846 --> 00:41:14.684
+<v Lex Friedman>But it was fine.
+
+00:41:14.684 --> 00:41:15.680
+<v Lex Friedman>It worked out fine.
+
+00:41:15.700 --> 00:41:20.429
+<v Nejc Žorga Dulmin>Well, I have just one iMac, which is my personal slash business iMac.
+
+00:41:20.429 --> 00:41:21.389
+<v Nejc Žorga Dulmin>And I'll wait.
+
+00:41:21.389 --> 00:41:22.417
+<v Nejc Žorga Dulmin>I'll just wait.
+
+00:41:22.417 --> 00:41:28.586
+<v Nejc Žorga Dulmin>And there might be an opportunity with a certain project to get a new iMac, the fancy one.
+
+00:41:28.586 --> 00:41:30.573
+<v Nejc Žorga Dulmin>So I'll have it there anyway.
+
+00:41:30.573 --> 00:41:41.060
+<v Nejc Žorga Dulmin>And with this one, I'll just wait because I can't afford a crash and one day or maybe more to reinstall everything because the time is just too valuable.
+
+00:41:41.200 --> 00:41:45.992
+<v Lex Friedman>I don't blame you, but it's funny because I think that my phone is overall more important to my business success right now.
+
+00:41:45.992 --> 00:41:49.811
+<v Lex Friedman>I mean, I need the computer, but I'll install any update that comes out from my phone at any time.
+
+00:41:49.811 --> 00:41:50.785
+<v Lex Friedman>Beta, not beta, whatever.
+
+00:41:50.785 --> 00:41:52.071
+<v Lex Friedman>I just don't even worry about it.
+
+00:41:52.071 --> 00:41:52.733
+<v Lex Friedman>I don't know why.
+
+00:41:52.733 --> 00:41:54.720
+<v Lex Friedman>It doesn't really make sense, but that's what I do.
+
+00:41:55.200 --> 00:41:55.700
+<v Nejc Žorga Dulmin>Yeah.
+
+00:41:55.680 --> 00:41:57.408
+<v Nejc Žorga Dulmin>Mark, High Sierra.
+
+00:41:57.408 --> 00:41:58.560
+<v Nejc Žorga Dulmin>High Sierra.
+
+00:41:58.700 --> 00:41:59.560
+<v Mark Bizilj>No, not yet.
+
+00:41:59.560 --> 00:42:04.795
+<v Mark Bizilj>I use Adobe products and strangely enough, they haven't been updated yet.
+
+00:42:04.795 --> 00:42:05.512
+<v Mark Bizilj>Strangely.
+
+00:42:05.512 --> 00:42:06.659
+<v Mark Bizilj>Yeah, strangely.
+
+00:42:06.659 --> 00:42:12.683
+<v Mark Bizilj>Even though, you know, we pay them every month and the beta has been out for like...
+
+00:42:12.683 --> 00:42:15.264
+<v Mark Bizilj>Four months now, and no updates yet.
+
+00:42:15.264 --> 00:42:18.634
+<v Mark Bizilj>I mean, there was like a weird bug in InDesign.
+
+00:42:18.634 --> 00:42:21.646
+<v Mark Bizilj>And actually, that one was fixed by Apple.
+
+00:42:21.646 --> 00:42:29.462
+<v Mark Bizilj>Like in the supplemental little update, which they didn't even want to call version 0.1 or 0.01 or something.
+
+00:42:29.462 --> 00:42:30.825
+<v Mark Bizilj>That one was fixed.
+
+00:42:30.825 --> 00:42:36.418
+<v Mark Bizilj>So I guess it was because they did a really big revamp of the graphics, right?
+
+00:42:36.418 --> 00:42:40.863
+<v Mark Bizilj>And just kind of funny in InDesign, like your mouse was a box.
+
+00:42:40.863 --> 00:42:43.086
+<v Mark Bizilj>It was just like a glitchy box.
+
+00:42:43.086 --> 00:42:45.022
+<v Mark Bizilj>It moved around the screen.
+
+00:42:45.022 --> 00:42:46.600
+<v Mark Bizilj>But yeah, other Adobe.
+
+00:42:46.600 --> 00:42:50.540
+<v Nejc Žorga Dulmin>Just to show you how boxed you are in the Adobe ecosystem.
+
+00:42:50.200 --> 00:42:52.197
+<v Mark Bizilj>Yeah, InDesign is the worst.
+
+00:42:52.197 --> 00:43:02.252
+<v Mark Bizilj>Anyway, I mean, I get things in that and then I have to transfer it to like After Effects and I just cry because there's no interoperability.
+
+00:43:02.252 --> 00:43:07.743
+<v Mark Bizilj>I mean, in like Photoshop, Illustrator there is, but in InDesign there's not.
+
+00:43:07.743 --> 00:43:08.956
+<v Mark Bizilj>That's the worst.
+
+00:43:08.956 --> 00:43:11.808
+<v Mark Bizilj>Anyway, yeah, so that's why I'm waiting.
+
+00:43:11.808 --> 00:43:13.948
+<v Mark Bizilj>And there's like other things.
+
+00:43:13.948 --> 00:43:16.871
+<v Mark Bizilj>And I am also in the middle of a project.
+
+00:43:16.871 --> 00:43:22.791
+<v Mark Bizilj>So maybe when it's done, because most of the bugs in Adobe stuff are kind of minor.
+
+00:43:22.791 --> 00:43:24.645
+<v Mark Bizilj>They're not that horrible.
+
+00:43:24.645 --> 00:43:32.632
+<v Mark Bizilj>I think I can, because like if you, mostly if you just have to turn off graphics acceleration and then it works.
+
+00:43:32.632 --> 00:43:47.180
+<v Mark Bizilj>thinking they're gonna update in like a month but maybe i'm gonna i'm gonna go to a high sierra in a in a week and i'm gonna be sad for a month because they won't update or more or more Probably not more.
+
+00:43:47.180 --> 00:43:52.101
+<v Mark Bizilj>I mean, there's only so much you can do to piss off designers, right?
+
+00:43:52.101 --> 00:43:55.452
+<v Mark Bizilj>Sooner or later, you're going to have to do it.
+
+00:43:55.452 --> 00:43:58.519
+<v Mark Bizilj>Or, you know, Twitter is going to get that.
+
+00:43:58.519 --> 00:44:00.944
+<v Mark Bizilj>I mean, they're already angry now.
+
+00:44:00.944 --> 00:44:02.227
+<v Mark Bizilj>So, yeah, not yet.
+
+00:44:02.227 --> 00:44:05.864
+<v Mark Bizilj>But I'm not saying that you shouldn't do it, right?
+
+00:44:05.864 --> 00:44:06.934
+<v Mark Bizilj>Thank goodness.
+
+00:44:06.934 --> 00:44:09.786
+<v Mark Bizilj>But the graphics rewrite was pretty big.
+
+00:44:09.786 --> 00:44:18.701
+<v Mark Bizilj>And the system, I mean, actually, the disk rewrite, I'm pretty sure that's going to be fine because that team is pretty good.
+
+00:44:18.701 --> 00:44:20.555
+<v Mark Bizilj>And that all sounds great.
+
+00:44:20.555 --> 00:44:24.192
+<v Mark Bizilj>The graphics rewrite is a bigger problem because...
+
+00:44:24.192 --> 00:44:26.189
+<v Mark Bizilj>Or optimization or whatever.
+
+00:44:26.189 --> 00:44:32.464
+<v Mark Bizilj>Just because of glitches, of presentation glitches, you know, of glitches on the screen.
+
+00:44:32.464 --> 00:44:38.740
+<v Mark Bizilj>It's not going to like corrupt your project or anything, but just things may look weird.
+
+00:44:38.740 --> 00:44:40.540
+<v Nejc Žorga Dulmin>The graphic anomalies.
+
+00:44:40.820 --> 00:44:44.168
+<v Mark Bizilj>Yeah, on apps that are not updated correctly.
+
+00:44:44.168 --> 00:44:44.668
+<v Mark Bizilj>Yeah.
+
+00:44:44.540 --> 00:44:45.731
+<v Mark Bizilj>So we have that.
+
+00:44:45.731 --> 00:44:47.740
+<v Mark Bizilj>So that's what I'm waiting.
+
+00:44:47.700 --> 00:44:56.040
+<v Nejc Žorga Dulmin>So the next line I wrote here, it was, after I wrote it, it was like, God damn it, now I have to come up with this stuff.
+
+00:44:56.040 --> 00:45:01.140
+<v Nejc Žorga Dulmin>So I wrote down, what's your most loved and most annoying thing in iOS 11?
+
+00:45:01.940 --> 00:45:08.969
+<v Lex Friedman>I've been thinking about this all day, and I've been using iOS 11 so long, I can't even remember exactly what's new.
+
+00:45:08.969 --> 00:45:12.120
+<v Lex Friedman>But I will say, I like the new control center a lot.
+
+00:45:12.120 --> 00:45:13.453
+<v Lex Friedman>I find it very useful.
+
+00:45:13.453 --> 00:45:14.847
+<v Lex Friedman>Yeah, I find it useful.
+
+00:45:14.847 --> 00:45:26.724
+<v Lex Friedman>I'm nervous about it with the iPhone 10, which we'll get to, but I like that I can, I use low power mode a lot when I'm on the bus because I go through so many cell phone towers and wifi networks.
+
+00:45:26.724 --> 00:45:28.966
+<v Lex Friedman>So low power mode helps me out there.
+
+00:45:28.966 --> 00:45:32.541
+<v Lex Friedman>I like having quick access to alarms from a control center.
+
+00:45:32.541 --> 00:45:33.935
+<v Lex Friedman>So I find that helpful.
+
+00:45:33.935 --> 00:45:36.116
+<v Lex Friedman>I don't have an annoyance right now.
+
+00:45:36.116 --> 00:45:40.540
+<v Lex Friedman>There's nothing on my phone that's making me crazy, which is pretty good.
+
+00:45:40.700 --> 00:45:44.526
+<v Nejc Žorga Dulmin>That is, well, yeah, yeah, I know, I know what you mean.
+
+00:45:44.526 --> 00:45:47.669
+<v Nejc Žorga Dulmin>I think I did come up with one annoying thing.
+
+00:45:47.669 --> 00:45:49.241
+<v Nejc Žorga Dulmin>Let me start with that.
+
+00:45:49.241 --> 00:45:53.340
+<v Nejc Žorga Dulmin>And that's the new cover sheet, the old notification center.
+
+00:45:53.340 --> 00:45:58.465
+<v Nejc Žorga Dulmin>It just every time it comes down from the top, it's like, ah, what is this?
+
+00:45:58.465 --> 00:45:59.558
+<v Nejc Žorga Dulmin>So that's not...
+
+00:45:59.558 --> 00:46:00.788
+<v Nejc Žorga Dulmin>I don't like that.
+
+00:46:00.788 --> 00:46:03.179
+<v Nejc Žorga Dulmin>I do agree with the control center.
+
+00:46:03.179 --> 00:46:06.596
+<v Nejc Žorga Dulmin>At first, I thought it's that notification center.
+
+00:46:06.596 --> 00:46:08.850
+<v Nejc Žorga Dulmin>That's why I was a bit surprised.
+
+00:46:08.850 --> 00:46:11.037
+<v Nejc Žorga Dulmin>Yeah, control center is awesome.
+
+00:46:11.037 --> 00:46:13.292
+<v Nejc Žorga Dulmin>I added a bunch of buttons there.
+
+00:46:13.292 --> 00:46:19.441
+<v Nejc Žorga Dulmin>But if I have to pick one thing, it's just the multitasking on the iPad and just the dock.
+
+00:46:19.441 --> 00:46:24.839
+<v Nejc Žorga Dulmin>The dock thing with jumping around through the apps, not using the home button.
+
+00:46:24.839 --> 00:46:25.659
+<v Nejc Žorga Dulmin>I love that.
+
+00:46:25.659 --> 00:46:28.118
+<v Nejc Žorga Dulmin>And I'll pick that as my number one.
+
+00:46:28.118 --> 00:46:28.618
+<v Nejc Žorga Dulmin>Okay.
+
+00:46:28.200 --> 00:46:30.407
+<v Lex Friedman>Okay, well now you gave me some inspiration.
+
+00:46:30.407 --> 00:46:32.162
+<v Lex Friedman>That's also a big annoyance for me.
+
+00:46:32.162 --> 00:46:33.867
+<v Lex Friedman>I like it and I think it's better.
+
+00:46:33.867 --> 00:46:42.041
+<v Lex Friedman>I'm on an iPad Pro as my main computer right now while we're talking, but I find that sometimes that tap and hold thing to move apps into position is very finicky.
+
+00:46:42.041 --> 00:46:44.950
+<v Lex Friedman>Sometimes it just won't go and whatever, and that bugs me.
+
+00:46:44.950 --> 00:46:49.613
+<v Lex Friedman>It seems like this is better than it was, but there's still so much more progress to be made.
+
+00:46:49.613 --> 00:46:50.113
+<v Lex Friedman>I agree.
+
+00:46:50.015 --> 00:46:51.820
+<v Lex Friedman>I'm really excited for the next one.
+
+00:46:51.700 --> 00:46:59.222
+<v Nejc Žorga Dulmin>But I do feel, like you said, big progress has been made, but we still need the details polished.
+
+00:46:59.222 --> 00:47:09.923
+<v Nejc Žorga Dulmin>And the annoying thing, I know if you have the floating window, like app window, I always have trouble grabbing the top to move it around.
+
+00:47:09.923 --> 00:47:11.242
+<v Nejc Žorga Dulmin>I always miss it.
+
+00:47:11.242 --> 00:47:12.715
+<v Nejc Žorga Dulmin>That's super small.
+
+00:47:12.715 --> 00:47:14.809
+<v Nejc Žorga Dulmin>Yeah, I know what you mean.
+
+00:47:14.809 --> 00:47:22.796
+<v Nejc Žorga Dulmin>And yeah, I wanted to add that we feel like, you know, there are still things that need to be polished.
+
+00:47:22.796 --> 00:47:32.101
+<v Nejc Žorga Dulmin>But I know for a fact that if we would just go back for five minutes on the iOS 10, it would be like, what is this crap?
+
+00:47:32.101 --> 00:47:34.040
+<v Nejc Žorga Dulmin>I cannot do this anymore.
+
+00:47:34.040 --> 00:47:35.340
+<v Lex Friedman>So that's fair.
+
+00:47:35.340 --> 00:47:38.580
+<v Nejc Žorga Dulmin>We accepted the new quickly.
+
+00:47:39.370 --> 00:47:40.250
+<v Lex Friedman>That's true.
+
+00:47:40.250 --> 00:47:41.203
+<v Lex Friedman>You're right.
+
+00:47:41.203 --> 00:47:41.703
+<v Lex Friedman>Mark.
+
+00:47:41.203 --> 00:47:49.200
+<v Mark Bizilj>I guess I'm going to say I like the new control center the most, and I hate the new control center the most, too.
+
+00:47:51.440 --> 00:47:55.880
+<v Nejc Žorga Dulmin>I have to consult my book of rules about this.
+
+00:47:57.100 --> 00:48:02.182
+<v Mark Bizilj>I mean, I like the buttons, but just something about the music player.
+
+00:48:02.182 --> 00:48:09.660
+<v Mark Bizilj>I mean, it's okay that it's on the same side, but I don't think it's any quicker than it was in iOS 10.
+
+00:48:09.660 --> 00:48:11.911
+<v Mark Bizilj>Maybe it's even slower somehow.
+
+00:48:11.911 --> 00:48:17.937
+<v Mark Bizilj>Like, before you had to swipe and then there was like all the things in one screen.
+
+00:48:17.937 --> 00:48:22.947
+<v Mark Bizilj>And now you have the two screens, the playing and the sources screen.
+
+00:48:22.947 --> 00:48:23.963
+<v Mark Bizilj>And because...
+
+00:48:23.963 --> 00:48:29.699
+<v Mark Bizilj>Maybe I'm, I don't know, an edge case because I switch my AirPods all the time.
+
+00:48:29.699 --> 00:48:35.144
+<v Mark Bizilj>Like any device I'm in front of, I always switch my AirPods to that device.
+
+00:48:35.144 --> 00:48:35.644
+<v Mark Bizilj>Right?
+
+00:48:35.580 --> 00:48:39.355
+<v Mark Bizilj>I just, I don't leave them on my phone all the time.
+
+00:48:39.355 --> 00:48:45.381
+<v Mark Bizilj>So because of that, I switch all the time and it's just really annoying to do that.
+
+00:48:45.381 --> 00:48:53.804
+<v Mark Bizilj>And if you have more devices there, like they don't, they kind of pop in, like you go to the devices tab or devices.
+
+00:48:53.804 --> 00:48:54.747
+<v Mark Bizilj>Whatever box.
+
+00:48:54.747 --> 00:49:05.565
+<v Mark Bizilj>And like AirPods come second and then three things more come and maybe they're like bumped down and the thing you saw you wanted to press gets moved.
+
+00:49:05.565 --> 00:49:06.582
+<v Mark Bizilj>Then you're...
+
+00:49:06.582 --> 00:49:11.591
+<v Mark Bizilj>You're connecting to an Apple TV and it's like spinning and spinning.
+
+00:49:11.591 --> 00:49:15.512
+<v Mark Bizilj>And while it's doing that, you can't do anything else.
+
+00:49:15.512 --> 00:49:21.683
+<v Mark Bizilj>And then suddenly you see your phone on a TV and it's just not what you wanted to do.
+
+00:49:21.683 --> 00:49:26.112
+<v Mark Bizilj>So yeah, that's, I mean, it's not that different from iOS 10.
+
+00:49:26.112 --> 00:49:29.815
+<v Mark Bizilj>Like those same problems were there in iOS 10 also.
+
+00:49:29.815 --> 00:49:36.785
+<v Mark Bizilj>But the fact that it wasn't like improved really, just in a different place, that bugs me a lot.
+
+00:49:36.785 --> 00:49:41.069
+<v Mark Bizilj>Like I would just want the AirPods button, just click that.
+
+00:49:41.069 --> 00:49:45.570
+<v Mark Bizilj>Like it should be on the lock screen, just connect to AirPods.
+
+00:49:45.700 --> 00:49:50.680
+<v Nejc Žorga Dulmin>Just tap the AirPods on the iPad and connect immediately.
+
+00:49:50.680 --> 00:49:53.820
+<v Lex Friedman>Yeah, that would be nice.
+
+00:49:53.820 --> 00:50:02.690
+<v Nejc Žorga Dulmin>I can imagine me hitting my side of the head with an iPad just to connect to the AirPods.
+
+00:50:02.690 --> 00:50:07.873
+<v Nejc Žorga Dulmin>For the final question, are we getting the iPhone X?
+
+00:50:07.873 --> 00:50:11.361
+<v Nejc Žorga Dulmin>And we'll start with our guest, Mr.
+
+00:50:11.361 --> 00:50:11.861
+<v Nejc Žorga Dulmin>Lex.
+
+00:50:12.200 --> 00:50:13.336
+<v Lex Friedman>I am going to get it.
+
+00:50:13.336 --> 00:50:15.986
+<v Lex Friedman>I'm conflicted about it, but I'm going to get it.
+
+00:50:15.986 --> 00:50:19.989
+<v Lex Friedman>I think it's quite possible that the 8 Plus is the better phone right now.
+
+00:50:19.989 --> 00:50:29.671
+<v Lex Friedman>But I would also hate to buy something that wasn't the newest thing that Apple's coming out because I think that they're going to be all 10s eventually, like all 10 form or style.
+
+00:50:29.671 --> 00:50:35.838
+<v Lex Friedman>The thing that I'm most nervous about with the 10, honestly, is not Face ID, and it's not the lack of home button.
+
+00:50:35.838 --> 00:50:36.811
+<v Lex Friedman>It's none of that.
+
+00:50:36.811 --> 00:50:40.976
+<v Lex Friedman>It's where control center is because I'm a very frequent control center user.
+
+00:50:40.976 --> 00:50:43.032
+<v Lex Friedman>It looks to me like it's too far away.
+
+00:50:43.032 --> 00:50:45.898
+<v Lex Friedman>The good news is it's in the top right corner, right?
+
+00:50:45.898 --> 00:50:49.739
+<v Lex Friedman>You have to reach all the way to the top right and get it to come down.
+
+00:50:49.739 --> 00:50:52.660
+<v Lex Friedman>And reachability is gone since there's no home button.
+
+00:50:52.660 --> 00:50:56.933
+<v Lex Friedman>But my hope is they can and will fix it in software if my opinion is not alone.
+
+00:50:56.933 --> 00:50:57.798
+<v Lex Friedman>Maybe I'm wrong.
+
+00:50:57.798 --> 00:50:59.205
+<v Lex Friedman>Maybe it'll be super easy.
+
+00:50:59.205 --> 00:51:03.911
+<v Lex Friedman>But it looks to me like I'll have to juggle the phone in my hand to hit control center.
+
+00:51:03.911 --> 00:51:07.697
+<v Lex Friedman>And I'm on low power mode and flashlight and alarm clock all the time.
+
+00:51:07.697 --> 00:51:10.023
+<v Lex Friedman>And so I'm hoping that they will change it.
+
+00:51:10.023 --> 00:51:10.780
+<v Lex Friedman>But we'll see.
+
+00:51:10.640 --> 00:51:13.560
+<v Nejc Žorga Dulmin>Do you know about the shortcuts for the flashlight?
+
+00:51:13.280 --> 00:51:13.780
+<v Lex Friedman>No.
+
+00:51:13.420 --> 00:51:15.240
+<v Lex Friedman>What's the shortcut for the flashlight?
+
+00:51:15.020 --> 00:51:17.784
+<v Nejc Žorga Dulmin>It's actually the button is already on the lock screen.
+
+00:51:17.784 --> 00:51:18.840
+<v Nejc Žorga Dulmin>So you're good there.
+
+00:51:18.700 --> 00:51:19.347
+<v Lex Friedman>Oh, that's right.
+
+00:51:19.347 --> 00:51:19.847
+<v Lex Friedman>That's right.
+
+00:51:19.843 --> 00:51:20.604
+<v Lex Friedman>I forgot about that.
+
+00:51:20.604 --> 00:51:21.747
+<v Lex Friedman>It will be on the lock screen.
+
+00:51:21.747 --> 00:51:23.841
+<v Lex Friedman>So I'll have to retrain my brain to be able to do that.
+
+00:51:23.841 --> 00:51:27.688
+<v Lex Friedman>But there's enough other retraining that has to happen with the new phone that I think it'll be fine.
+
+00:51:27.688 --> 00:51:29.440
+<v Lex Friedman>But I do intend to pre-order it when it's out.
+
+00:51:29.440 --> 00:51:30.760
+<v Nejc Žorga Dulmin>And what's your current phone?
+
+00:51:30.760 --> 00:51:32.000
+<v Lex Friedman>I'm on a 7 Plus.
+
+00:51:32.120 --> 00:51:32.912
+<v Nejc Žorga Dulmin>Ah, nice.
+
+00:51:32.912 --> 00:51:33.412
+<v Nejc Žorga Dulmin>Yeah.
+
+00:51:33.353 --> 00:51:36.787
+<v Nejc Žorga Dulmin>Well, let me tell you about our phones.
+
+00:51:36.787 --> 00:51:39.340
+<v Nejc Žorga Dulmin>I have 6 Plus and Mark has 6.
+
+00:51:39.340 --> 00:51:43.153
+<v Lex Friedman>I figured that out before because you were talking about the headphone jack and I was like, oh, I got it.
+
+00:51:43.153 --> 00:51:43.653
+<v Lex Friedman>Oh, yeah.
+
+00:51:43.200 --> 00:51:44.627
+<v Nejc Žorga Dulmin>Ah, nice, sneaky.
+
+00:51:44.627 --> 00:51:46.727
+<v Nejc Žorga Dulmin>But it's not 6s, it's 6+.
+
+00:51:46.727 --> 00:51:50.253
+<v Nejc Žorga Dulmin>So it's really struggling with the iOS 11.
+
+00:51:50.253 --> 00:51:55.711
+<v Nejc Žorga Dulmin>And, you know, after three years, three year wait, I feel like...
+
+00:51:55.711 --> 00:51:58.314
+<v Nejc Žorga Dulmin>I deserve to have an iPhone 10.
+
+00:51:58.314 --> 00:52:01.757
+<v Nejc Žorga Dulmin>So I'm getting the specced out iPhone 10.
+
+00:52:01.757 --> 00:52:02.257
+<v Nejc Žorga Dulmin>Nice.
+
+00:52:02.177 --> 00:52:07.047
+<v Nejc Žorga Dulmin>And I think I have some friends where iPhones are ordered.
+
+00:52:07.047 --> 00:52:11.245
+<v Nejc Žorga Dulmin>So I might have one in my hand on 3rd of November.
+
+00:52:11.245 --> 00:52:14.436
+<v Nejc Žorga Dulmin>So I'm really looking forward to that.
+
+00:52:14.436 --> 00:52:19.558
+<v Nejc Žorga Dulmin>And maybe, you know, the form is a bit smaller than the plus.
+
+00:52:19.558 --> 00:52:27.367
+<v Nejc Žorga Dulmin>So I do hope, like you, that I can easily reach the control center from the top right corner.
+
+00:52:27.367 --> 00:52:38.534
+<v Nejc Žorga Dulmin>But that was my, that's also my, like, little annoyance that maybe I won't get it, get to the control center as fast as I can do now.
+
+00:52:38.534 --> 00:52:39.710
+<v Nejc Žorga Dulmin>But we'll see.
+
+00:52:39.710 --> 00:52:44.160
+<v Nejc Žorga Dulmin>We can talk in three months and see how are we doing.
+
+00:52:44.700 --> 00:52:46.085
+<v Lex Friedman>Sounds good.
+
+00:52:46.085 --> 00:52:47.123
+<v Lex Friedman>And Mark?
+
+00:52:47.123 --> 00:52:47.700
+<v Lex Friedman>Yeah.
+
+00:52:48.780 --> 00:52:50.560
+<v Mark Bizilj>Yeah, so I'm on a six.
+
+00:52:50.280 --> 00:52:51.757
+<v Lex Friedman>Are you sticking with your six?
+
+00:52:51.757 --> 00:52:52.257
+<v Lex Friedman>No.
+
+00:52:52.760 --> 00:52:54.027
+<v Mark Bizilj>I deserve a 10 too.
+
+00:52:54.027 --> 00:52:57.959
+<v Mark Bizilj>It's ridiculously expensive, but yeah, I've been saving up.
+
+00:52:57.959 --> 00:53:08.625
+<v Mark Bizilj>Because, you know, like a year or maybe even two years ago, we were like, the rumors of the, you know, new iPhone is going to be totally different and whatever.
+
+00:53:08.625 --> 00:53:10.158
+<v Mark Bizilj>I was like, okay, fine.
+
+00:53:10.158 --> 00:53:11.358
+<v Mark Bizilj>I'm going to wait.
+
+00:53:11.358 --> 00:53:13.091
+<v Mark Bizilj>I'm going to get that one.
+
+00:53:13.091 --> 00:53:13.691
+<v Mark Bizilj>So, yeah.
+
+00:53:13.691 --> 00:53:16.890
+<v Mark Bizilj>But yeah, the control center is also my biggest.
+
+00:53:16.890 --> 00:53:17.957
+<v Mark Bizilj>Biggest problem.
+
+00:53:17.957 --> 00:53:27.089
+<v Mark Bizilj>I mean, because especially I'm a lefty, so maybe there's even more like reaching involved with your left hand to get to the right corner.
+
+00:53:27.089 --> 00:53:34.955
+<v Mark Bizilj>And just like trying to visualize because it's going to be kind of the same size as the six, just a little bit bigger.
+
+00:53:34.955 --> 00:53:42.154
+<v Mark Bizilj>So I'm kind of trying to reach the top, not corner of the screen, but top corner of the phone with my thumb.
+
+00:53:42.154 --> 00:53:43.820
+<v Mark Bizilj>And I can't really do it.
+
+00:53:43.820 --> 00:53:45.487
+<v Mark Bizilj>No, I can't really do it.
+
+00:53:45.487 --> 00:53:47.220
+<v Mark Bizilj>So yeah, that's a problem.
+
+00:53:49.260 --> 00:53:54.680
+<v Nejc Žorga Dulmin>Well, I guess, guys, that this is the show.
+
+00:53:54.880 --> 00:53:56.205
+<v Lex Friedman>Well, thank you so much for having me.
+
+00:53:56.205 --> 00:53:57.320
+<v Lex Friedman>This was a real pleasure for me.
+
+00:53:57.320 --> 00:53:59.760
+<v Lex Friedman>It was fun to get to talk to you guys and meet you for the first time.
+
+00:53:59.740 --> 00:54:00.870
+<v Nejc Žorga Dulmin>Same back to you, Lex.
+
+00:54:00.870 --> 00:54:03.900
+<v Nejc Žorga Dulmin>It was wonderful having you here, and I hope you come back.
+
+00:54:03.900 --> 00:54:04.400
+<v Nejc Žorga Dulmin>I will.

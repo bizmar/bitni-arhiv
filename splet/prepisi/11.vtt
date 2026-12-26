@@ -1,0 +1,1947 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:02.280 --> 00:00:05.413
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v 11.
+
+00:00:05.413 --> 00:00:07.588
+<v Nejc Žorga Dulmin>epizodu Bitnih pogovorov.
+
+00:00:07.588 --> 00:00:08.632
+<v Nejc Žorga Dulmin>Danes je 26.
+
+00:00:08.632 --> 00:00:16.464
+<v Nejc Žorga Dulmin>novembra 2012, moj ime je Nejc Žorga Dulmin, z mano pa ste še Alan Pepelko in Mark Bizilj.
+
+00:00:16.464 --> 00:00:27.429
+<v Nejc Žorga Dulmin>Prejšnjič smo omenjali tehnično pomoč in pristope in programe in namige in podobne stvari, danes pa imamo bolj sproščeno temo.
+
+00:00:27.429 --> 00:00:35.086
+<v Nejc Žorga Dulmin>Pogledali si bomo nekaj iOS igr, ki jih radi igramo in zakaj in kakšne igre so nam všeč.
+
+00:00:35.086 --> 00:00:46.573
+<v Nejc Žorga Dulmin>Imamo pa tudi še en intervju z Žigom iz Dawn of Play, slovenske razvijalske skupine, ki je izdala pred kratkim igro Dream of Pixels.
+
+00:00:46.573 --> 00:00:56.580
+<v Nejc Žorga Dulmin>Bomo pa začel z enim kratkim opisom igre, ki jo je za stop napisal Boštjan Gorenc Pižama v svoji bedančevi beležki.
+
+00:01:00.700 --> 00:01:01.200
+<v Boštjan Gorenc - Pižama>Tetris.
+
+00:01:01.138 --> 00:01:19.593
+<v Boštjan Gorenc - Pižama>Veliki uničevalec produktivnosti še pred prihodom družabnih omrežij in kmetovalskih simulacij, pri katerih gre večina zapravljenega časa na rovaš vabljenja drugih omrežencev, kremple digitalnih farm, ter tretji največji ruski izvozni artikel, takoj za vodko in kvazi lezbičnimi dekliškimi dueti.
+
+00:01:19.593 --> 00:01:28.852
+<v Boštjan Gorenc - Pižama>Sam sem se z njim srečal tik po osnovni šoli, ko sem dobil svoj prvi osebni računalnik in padanje četverokockastih tetrominov me je takoj zasvojilo.
+
+00:01:28.852 --> 00:01:43.679
+<v Boštjan Gorenc - Pižama>Toliko, da sem se kot fazan celo odpravil na prvenstvo naše gimnazije, kjer sem sicer že v prvem krogu naletel na kasnejšega zmagovalca, brzoprstega karateista, ki je kljuval tipke s hitrostjo, ki bi mu jo zavidel pospeševalnik v CERN-u.
+
+00:01:43.679 --> 00:01:57.693
+<v Boštjan Gorenc - Pižama>Se mi je pa vseeno godilo, ko sem med tistim edinim dvobojem poslušal pohvale starejših dijakov, da igram kot hoopy frood, ter da vem, kje imam brisačo, in kar je bilo še podobnega odobravajočega izrazja štoparskega vodnika.
+
+00:01:57.693 --> 00:02:00.508
+<v Boštjan Gorenc - Pižama>A z obvladovanjem Tetris-a pride prekletstvo.
+
+00:02:00.508 --> 00:02:02.573
+<v Boštjan Gorenc - Pižama>Kamorkoli se ozreš, vidiš vrzeli.
+
+00:02:02.573 --> 00:02:12.895
+<v Boštjan Gorenc - Pižama>Med odstavki v časopisnem stolpcu, med stavbami v veduti starega mesta, med povrtjem raztresenim na pladnju, In jih v mislih skušaš zapolniti z ustreznimi tetromini.
+
+00:02:12.895 --> 00:02:18.400
+<v Boštjan Gorenc - Pižama>Še ko sanjaš, se ti pred očmi izrisujejo ogromne klade, v katere usmerjaš padajoče like.
+
+00:02:18.400 --> 00:02:25.970
+<v Boštjan Gorenc - Pižama>In te sanje slehernega tetrisaškega zanesenjaka si je za izhodišče vzela skupina slovenskih razvijalcev igr Dawn of Play.
+
+00:02:25.970 --> 00:02:29.849
+<v Boštjan Gorenc - Pižama>V mobilni in tablični igri Dream of Pixels počnemo natanko to.
+
+00:02:29.849 --> 00:02:30.350
+<v Boštjan Gorenc - Pižama>Sanjamo.
+
+00:02:30.350 --> 00:02:34.666
+<v Boštjan Gorenc - Pižama>Le da razbijajo iluzijo gradnje, ki nam jo je ponujal izvirni Tetris.
+
+00:02:34.666 --> 00:02:39.609
+<v Boštjan Gorenc - Pižama>Če tudi so nas tam prepričevali, da gre za gradnjo, je bilo bistvo v podiranju.
+
+00:02:39.609 --> 00:02:43.612
+<v Boštjan Gorenc - Pižama>Igra, ki govori eno, počne pa nekaj drugega, povsem nasprotnega.
+
+00:02:43.612 --> 00:02:46.490
+<v Boštjan Gorenc - Pižama>V snu pikslov ne ulepšujejo dejanskega stanja.
+
+00:02:46.490 --> 00:02:55.874
+<v Boštjan Gorenc - Pižama>Iz monolitske gmote, ki počasi drsi proti nami in nam preti, da nam bo legla na prsi, ter nas prebudila, moramo za podaljšavanje sanj to klado rušiti.
+
+00:02:55.874 --> 00:03:02.881
+<v Boštjan Gorenc - Pižama>Iz njih jemljamo tetromin za tetrominom, kakor nam jih ponuja igra in upamo, da se sanje ne bodo nikdar končale.
+
+00:03:02.881 --> 00:03:19.710
+<v Boštjan Gorenc - Pižama>Slavoj Žižek bi ob Dream of Pixels bržda zaključil, da gre za prikrito propagando novih revolucionarnih gibanj, ki nas skušajo prepričati, da moramo za doseg blaženega stanja, to je resničnosti, ki se bo približala idealu sanj, začeti rušiti sistem, ki pritiska na nas.
+
+00:03:19.440 --> 00:03:27.623
+<v Boštjan Gorenc - Pižama>Da gre za alegorijo upora posameznika proti dušeči družbi, ki mu jemlje možnost uživati v dejanskosti, ki si jo želi.
+
+00:03:27.623 --> 00:03:33.708
+<v Boštjan Gorenc - Pižama>In bi obenem popljuval zaslon, ki bi bil zaradi tega manj odziven na drgnjenje s prsti.
+
+00:03:33.708 --> 00:03:34.967
+<v Boštjan Gorenc - Pižama>Kar bi bila škoda.
+
+00:03:34.967 --> 00:03:41.961
+<v Boštjan Gorenc - Pižama>Kajti Sanje pikslov ponuje o čudovito igraljsko izkušnjo, ki jo velja preizkusiti in se jim predati.
+
+00:03:41.961 --> 00:03:42.941
+<v Boštjan Gorenc - Pižama>Jaz sem se ji.
+
+00:03:42.941 --> 00:03:48.536
+<v Boštjan Gorenc - Pižama>Tako močno, da mi je moral urednik Martin zapleniti iPad, da sem mu spisal tole.
+
+00:03:48.536 --> 00:03:49.935
+<v Boštjan Gorenc - Pižama>In če smem dodati...
+
+00:03:49.935 --> 00:03:55.600
+<v Boštjan Gorenc - Pižama>Dream of Pixels je tetriščina, ki je najbolje prilagojena za dotikabilne zaslone.
+
+00:03:59.140 --> 00:04:05.130
+<v Nejc Žorga Dulmin>Zdele pa še sledi intervju z Žigom Hajdukovićem iz Dawn of Play.
+
+00:04:05.130 --> 00:04:11.213
+<v Nejc Žorga Dulmin>Zdaj pa z nami Žiga iz Dawn of Play, soustanovitelj Dawn of Play.
+
+00:04:11.213 --> 00:04:17.858
+<v Nejc Žorga Dulmin>Žiga, zdaj je ven prišel v Dream of Pixels, mislim ene 14 dni je zunaj.
+
+00:04:17.858 --> 00:04:20.291
+<v Nejc Žorga Dulmin>Kako vam kaj gre trenutno?
+
+00:04:20.291 --> 00:04:26.000
+<v Nejc Žorga Dulmin>Jaz sem videl, da so revijuji zelo pozitivni iz celega sveta.
+
+00:04:26.700 --> 00:04:33.784
+<v Žiga Hajduković>Ja, reviuji so odlični, tudi customer reviuji in ratingi na App Store.
+
+00:04:33.784 --> 00:04:37.630
+<v Žiga Hajduković>Tukaj smo čisto posekali pričakovanja.
+
+00:04:37.630 --> 00:04:42.488
+<v Žiga Hajduković>Vse gre, kaj 5 zvezdic, 90 od 100 in 100 od 100.
+
+00:04:42.488 --> 00:04:46.030
+<v Žiga Hajduković>Tako da iz tega vidika gre odlično.
+
+00:04:46.030 --> 00:04:54.431
+<v Žiga Hajduković>Kar se pa tiče tako iz prodajnega, pa ne morem reči, da smo bili že na zeleni veji.
+
+00:04:54.431 --> 00:04:58.580
+<v Žiga Hajduković>Gre pa tako kar zanesljivo in pač naprej.
+
+00:04:58.730 --> 00:05:04.970
+<v Nejc Žorga Dulmin>In torej imaš številko downloadov, kolikor ti je bila igra prenesena?
+
+00:05:05.870 --> 00:05:06.870
+<v Žiga Hajduković>Ja.
+
+00:05:06.990 --> 00:05:08.670
+<v Nejc Žorga Dulmin>Na mesto zelo?
+
+00:05:08.200 --> 00:05:09.481
+<v Žiga Hajduković>Kako te upaš?
+
+00:05:09.481 --> 00:05:14.998
+<v Žiga Hajduković>Skupna številka se že bliža enim deset tisoč, bom rekel.
+
+00:05:14.998 --> 00:05:30.860
+<v Žiga Hajduković>Zdaj, res je ena skupna številka z zanimivostjo, je že tam čez 15 tisoč, ampak opažamo, da je tko kar ena dobra tretjina kitajskih piratov, zraven menjša sčrene.
+
+00:05:32.720 --> 00:05:37.640
+<v Nejc Žorga Dulmin>Kako hitro so pojstili, da so Kitajci prišli svojo verzijo ven?
+
+00:05:37.460 --> 00:05:38.765
+<v Žiga Hajduković>V minute.
+
+00:05:38.765 --> 00:05:44.420
+<v Žiga Hajduković>Za ure, rečem, zihar, da ne pretiravam.
+
+00:05:46.940 --> 00:05:58.100
+<v Nejc Žorga Dulmin>Kaj pa države, kjer so najbolj prodanih koso, oziroma v kateri državi največ igrajo Dream of Pixels?
+
+00:05:58.860 --> 00:06:01.308
+<v Žiga Hajduković>Največ je definitivno v Ameriki.
+
+00:06:01.308 --> 00:06:08.040
+<v Žiga Hajduković>Kitajci so kar dost navalili, ampak se pravim, velika večina od njih je kitajske pirato.
+
+00:06:09.680 --> 00:06:14.783
+<v Nejc Žorga Dulmin>Če se prav spomnim, je bila ideja za igro tvoja.
+
+00:06:14.783 --> 00:06:15.283
+<v Nejc Žorga Dulmin>Ja.
+
+00:06:15.102 --> 00:06:26.160
+<v Nejc Žorga Dulmin>A nam poveš kako je še vzaj razvoj od one ideje pa naprej pa do danes to tega, kaj je prišla v trgovino?
+
+00:06:26.700 --> 00:06:28.757
+<v Žiga Hajduković>Lahko povem celo zgodbo.
+
+00:06:28.757 --> 00:06:29.257
+<v Žiga Hajduković>Ker?
+
+00:06:29.100 --> 00:06:36.984
+<v Žiga Hajduković>Tako, nekega dne sem šel spati in že nekaj tudi sem razmišljal, ko pa bi kakšno igro obrnil.
+
+00:06:36.984 --> 00:06:41.612
+<v Žiga Hajduković>V Reversu, ne vem kako mi je prišla ta ideja na pamet.
+
+00:06:41.612 --> 00:06:47.611
+<v Žiga Hajduković>Veš, to je bila neka glavna tema, da bi obrnil eno igro, obratno smer.
+
+00:06:47.611 --> 00:06:55.753
+<v Žiga Hajduković>In potem sem pač razmišljal, zakaj če že obračam, zakaj ne bi pač one legendarne, najbolj take.
+
+00:06:55.753 --> 00:07:02.524
+<v Žiga Hajduković>Kaj je tudi moja, tako, v bistvu top number one game ever, obrnil kar te, a ne.
+
+00:07:02.524 --> 00:07:03.895
+<v Žiga Hajduković>In sem se lotil.
+
+00:07:03.895 --> 00:07:08.008
+<v Žiga Hajduković>Naslednji dan sem skodiral en tak prvi prototip.
+
+00:07:08.008 --> 00:07:11.779
+<v Žiga Hajduković>Moja žena je bila tako čelit, plej, testaka.
+
+00:07:11.779 --> 00:07:14.350
+<v Žiga Hajduković>In potem pa ene treh iteracij.
+
+00:07:14.350 --> 00:07:22.235
+<v Žiga Hajduković>Po treh večerih sem še dokaj solidno vezil s kojim fanom, da sem jo še malo na širš pokazal.
+
+00:07:22.235 --> 00:07:25.063
+<v Žiga Hajduković>Kažmo prijatelju predvsem pa pač.
+
+00:07:25.063 --> 00:07:31.148
+<v Žiga Hajduković>V ekipi, kar smo potem to stvar malo resno predebatirali, nekaj stvari.
+
+00:07:31.148 --> 00:07:33.976
+<v Žiga Hajduković>Prva verzija je bila res taka še.
+
+00:07:33.976 --> 00:07:39.633
+<v Žiga Hajduković>Imela še tako en drug game over, recimo Next lik je bil prikazana.
+
+00:07:39.633 --> 00:07:55.230
+<v Žiga Hajduković>Ampak takrat, kaj pač, to je bilo vse še čisto random, naključno, in takrat, kaj pač next fall, če si si tako situacijo čudno naredil, ne lahko next lik, ni mogo nekjer vam prijetno.
+
+00:07:55.230 --> 00:07:57.630
+<v Žiga Hajduković>Zato je bil to game over pa.
+
+00:07:58.860 --> 00:08:04.640
+<v Nejc Žorga Dulmin>Aha, torej, če ti je igra ta klik dala, kaj ga nismo mogo nekamor položiti, si pač zgubil.
+
+00:08:04.700 --> 00:08:05.316
+<v Žiga Hajduković>Tako je.
+
+00:08:05.316 --> 00:08:09.551
+<v Žiga Hajduković>Se je dogajalo, da si špilo, špilo, špilo in game over.
+
+00:08:09.551 --> 00:08:19.869
+<v Žiga Hajduković>In potem si je moral res zelo paziti na un next, da boš res tega zdaj kaj navrsti, tok lepo dal ven, da bo un next tudi čeprš v nekam.
+
+00:08:19.869 --> 00:08:23.488
+<v Žiga Hajduković>To je že tako preveč ultra hardcore strategija.
+
+00:08:23.488 --> 00:08:27.878
+<v Žiga Hajduković>Tako da pa smo to malo lajšal, pa šli bolj v casual vode.
+
+00:08:27.878 --> 00:08:28.725
+<v Žiga Hajduković>Zelo dobro.
+
+00:08:28.725 --> 00:08:46.820
+<v Žiga Hajduković>Razmišljamo, da bi kdaj razrezli nekakšne hardcore fene, ki bi jih vedeli ali pa ali pa celo probali nekakšen algoritem za ta next, da bi bilo možno, samo to je skoraj nekako nekako, kot smo razmišljali, že tako matematično, praktično.
+
+00:08:47.410 --> 00:08:52.190
+<v Nejc Žorga Dulmin>Ja, en tak nightmare pro mode.
+
+00:08:52.700 --> 00:08:53.691
+<v Žiga Hajduković>Tako nekako.
+
+00:08:53.691 --> 00:09:00.301
+<v Žiga Hajduković>In potem smo šli čez pari iteracij, da smo imeli to, kar je danes na Kongregatu.
+
+00:09:00.301 --> 00:09:06.746
+<v Žiga Hajduković>Ta verzija je nastala en dan, pri tem se je moja druga hčerka rodila, lani 15.
+
+00:09:06.746 --> 00:09:07.324
+<v Žiga Hajduković>julija.
+
+00:09:07.324 --> 00:09:14.677
+<v Žiga Hajduković>In do konca leta smo še nekako malo spiljali, sem pa kaj kdaj, čisto nečkeno malenkostno.
+
+00:09:14.677 --> 00:09:19.387
+<v Žiga Hajduković>In to je zdaj to, kar je na Kongregatu, podpravljen delo.
+
+00:09:19.387 --> 00:09:24.096
+<v Žiga Hajduković>Tudi ljudje nas probajo, če hoče, kako stvar zgleda, res.
+
+00:09:24.096 --> 00:09:26.409
+<v Žiga Hajduković>Brez da na iOS kupijo stvar.
+
+00:09:26.409 --> 00:09:30.292
+<v Žiga Hajduković>To se mi zdi tudi dobra ideja, da imamo to gor.
+
+00:09:30.292 --> 00:09:33.845
+<v Žiga Hajduković>Drugače pa ljudem tudi kar pomaga tutorial.
+
+00:09:33.845 --> 00:09:37.646
+<v Žiga Hajduković>Ko sem ga tutorial, smo kar preprosto posneli.
+
+00:09:37.646 --> 00:09:40.703
+<v Žiga Hajduković>Iz igre pa smo ga dal gor na YouTube.
+
+00:09:40.703 --> 00:09:51.774
+<v Žiga Hajduković>Recimo v petek je bil v Zeit Online, Cajt, tam nemški Cajteng, pa so tutorial dal na to video, niti ne trailer je, mislim na to člank.
+
+00:09:51.774 --> 00:09:53.674
+<v Žiga Hajduković>To bi bilo kar zanimiv.
+
+00:09:53.674 --> 00:10:01.936
+<v Žiga Hajduković>No skratka, ta zgodba, pač potem, po bistvu januarja, smo še letos začeli resno to delati, retro ta.
+
+00:10:01.936 --> 00:10:06.646
+<v Žiga Hajduković>Naši predpomeri, Jan, smo nahecali, da začel to kodirati.
+
+00:10:06.646 --> 00:10:11.851
+<v Žiga Hajduković>Jan, naš art direktor je, začel študirati grafične ideje, temo.
+
+00:10:11.851 --> 00:10:15.156
+<v Žiga Hajduković>Pa smo malo prišli nekako do tega, da...
+
+00:10:15.156 --> 00:10:23.665
+<v Žiga Hajduković>Na začetku smo imeli dejansko plantko, kar je narediti tako enostavno grafiko, tako pač hardkor puzzle.
+
+00:10:23.665 --> 00:10:40.933
+<v Žiga Hajduković>Čim predem radimo tudi, da bomo ven, ker je pač špil, da je gameplay tako dober sam poseb, pa smo pa malo že študirali bolj naprej, pa smo rekli, da jim bomo probali to grafiko malo dvigniti na naslednji nivo.
+
+00:10:40.933 --> 00:10:47.626
+<v Žiga Hajduković>Tudi tova ni stopala, ker drugač se delavno skupimo v tej množici na App Store-u.
+
+00:10:47.626 --> 00:10:52.831
+<v Žiga Hajduković>Tako da je potem retro skodiral par prototipov tega prelivanja.
+
+00:10:52.831 --> 00:10:57.540
+<v Žiga Hajduković>Navier-Stokesove enačbe implementiral za simulacijo Dima.
+
+00:10:58.300 --> 00:11:01.970
+<v Žiga Hajduković>Počakali smo na tekočini in to nam je bilo všeč.
+
+00:11:01.970 --> 00:11:08.238
+<v Žiga Hajduković>Potem smo pa to uspeli še malo in to je zdaj to, kar je doneslavka, gor v oblakih.
+
+00:11:08.238 --> 00:11:13.208
+<v Žiga Hajduković>In res kuri, CPU in GPU na polno, zdaj zaradi te grafične podobe.
+
+00:11:13.208 --> 00:11:19.400
+<v Žiga Hajduković>Tako da zdaj razmišljamo, da bi tudi dal kakšen retro skin za antiheating system.
+
+00:11:19.400 --> 00:11:21.360
+<v Nejc Žorga Dulmin>Za iPhone 3GS?
+
+00:11:21.700 --> 00:11:22.738
+<v Žiga Hajduković>Ja, recimo.
+
+00:11:22.738 --> 00:11:24.814
+<v Žiga Hajduković>Vsi se malo segrevajo.
+
+00:11:24.814 --> 00:11:26.607
+<v Žiga Hajduković>Vsi device švicajo.
+
+00:11:26.607 --> 00:11:32.740
+<v Žiga Hajduković>Smo na iPhone 3GS, pa za iPod touch imamo lower graphics profile.
+
+00:11:32.740 --> 00:11:37.081
+<v Žiga Hajduković>Malo drugačna grafika, slabša, manj teksturje.
+
+00:11:37.081 --> 00:11:46.140
+<v Žiga Hajduković>Se vidi, če pogledaš eno v drugi, če pa ne vidiš v nekaj ali pa te prve, pa ne veš nekih razlik.
+
+00:11:46.040 --> 00:11:49.200
+<v Nejc Žorga Dulmin>Ja, pa 3GS itak nima retino zaslone, tako da.
+
+00:11:49.200 --> 00:11:51.280
+<v Žiga Hajduković>Ja, ja, ja.
+
+00:11:51.220 --> 00:11:53.612
+<v Nejc Žorga Dulmin>Nima je kaj za skoristati.
+
+00:11:53.612 --> 00:11:58.120
+<v Nejc Žorga Dulmin>Ej, kako je pa na, oziroma, imaš še kaj o zgodbi?
+
+00:11:58.120 --> 00:12:00.325
+<v Žiga Hajduković>Pa ne, no, niti ne, no.
+
+00:12:00.325 --> 00:12:01.476
+<v Žiga Hajduković>je prihodno.
+
+00:12:01.476 --> 00:12:05.119
+<v Žiga Hajduković>Vseh lih to je, jaz sem hotel še reči.
+
+00:12:05.119 --> 00:12:09.146
+<v Žiga Hajduković>Retro je najbolj tako, kar se tiče glasbi.
+
+00:12:09.146 --> 00:12:13.652
+<v Žiga Hajduković>Dosta tega preposluša po internetu, tudi pozna.
+
+00:12:13.652 --> 00:12:22.376
+<v Žiga Hajduković>Tudi slovenske artiste, ki smo jih potem prosili, smo se odločili, da bi jih zbral muzikon.
+
+00:12:22.376 --> 00:12:33.210
+<v Žiga Hajduković>Od slovenskih in jih je tudi on kontaktiral za dovoljenje, pa smo izbrali soundtrack, ki smo ga vključili v igro.
+
+00:12:33.210 --> 00:12:35.415
+<v Žiga Hajduković>To je nekako ta zgodba.
+
+00:12:35.415 --> 00:12:46.920
+<v Žiga Hajduković>Nami je en izmed njih še efekte pomagal dokončati, tako da smo še efekte spravili s profesionalno skupino, da je proper.
+
+00:12:47.700 --> 00:13:01.660
+<v Nejc Žorga Dulmin>Če se ne motim, ugibam, ugibam zdaj, glede na svoje izkušnje, ki sem igral, da je mogoče največja pritožba uporabnikov na vrhu, ki se Game Center obvestila prikažajo in ne videš naslednjega lika.
+
+00:13:01.770 --> 00:13:05.130
+<v Žiga Hajduković>Ja, ja, pa ne samo Game Center obvestila.
+
+00:13:05.130 --> 00:13:06.800
+<v Nejc Žorga Dulmin>Tudi notification, ja.
+
+00:13:06.700 --> 00:13:11.057
+<v Žiga Hajduković>Ja, pa te game center obvesti, da lahko še nekako rešimo.
+
+00:13:11.057 --> 00:13:20.000
+<v Žiga Hajduković>V ne obvesti, da pa kričemo, da ne vem, pozovemo uporabnike, da si do not disturb, mojo to vklopijo, ali pa kaj tega.
+
+00:13:20.820 --> 00:13:26.176
+<v Nejc Žorga Dulmin>Ja, sam mislim, da do not disturb ne bo pomagal.
+
+00:13:26.176 --> 00:13:33.540
+<v Nejc Žorga Dulmin>Samo, če telefon spi, kada je prižgan, mislim, da to ni aktiviran.
+
+00:13:33.200 --> 00:13:35.362
+<v Žiga Hajduković>Pa nisem še dosti izobražen.
+
+00:13:35.362 --> 00:14:01.080
+<v Žiga Hajduković>Am, ne vem, skratka, imamo ene ideje, pač kako to rešiti, ne vem, mogoče bi ta lik še nekam drugama narisali, ne, mogoče v ozadje, klip subtilno, nekako v oblake v zadji, tako, ko so ti level napisani, ne vem, to je ena pač taka ideja, zdaj čisto, ki sem jo imel, pa še nisem sploh nekomu, ne sem nekomu predebatiral, tako da ne vem.
+
+00:14:01.200 --> 00:14:44.228
+<v Nejc Žorga Dulmin>Točno to, kar si rekel, da bi bila tako prozorna nekje, mislim prosojna nekje nad oblaki, to s tem sem tudi jaz razmišljal, ker v bistvu moraš res, pravzaprav zgorna vrstico moraš odmisliti, torej treba dati nekam drugam, ampak posod druge je pa že prostor za samo igro in sem pač pomislil, da bi se mogoče res da lahko prosojno pa nekam gor na vrh verjetno.
+
+00:14:44.228 --> 00:14:52.160
+<v Nejc Žorga Dulmin>Pozornosti na našem kanalu so prijatelji in prijatelji prijatelji.
+
+00:14:51.200 --> 00:14:53.444
+<v Žiga Hajduković>Ne, smo se potrudili, da ne.
+
+00:14:53.444 --> 00:14:54.405
+<v Žiga Hajduković>Na iPhone 4.
+
+00:14:54.405 --> 00:14:58.252
+<v Žiga Hajduković>V bistvu ta zadnja vrstica že malo potone notra.
+
+00:14:58.252 --> 00:15:05.143
+<v Žiga Hajduković>Čisto spodna vrstica je že malo potonena od podrope ekrana, da ti ne dosežeš več malo.
+
+00:15:05.143 --> 00:15:08.909
+<v Žiga Hajduković>Preden je čist konc, čist game To je Game Over.
+
+00:15:08.909 --> 00:15:15.640
+<v Žiga Hajduković>ono opet se pa že mal prej začne, v bistvu, ko še ni prelezla masa čisto do dna, ne.
+
+00:15:15.640 --> 00:15:20.688
+<v Žiga Hajduković>Če veš, tako začne ona belina, pa bom postopek game over, jane.
+
+00:15:20.688 --> 00:15:21.570
+<v Žiga Hajduković>Ja, ja, ja.
+
+00:15:21.570 --> 00:15:25.176
+<v Žiga Hajduković>Tako da je nekako, noben se ne pritožuje, no.
+
+00:15:25.176 --> 00:15:26.057
+<v Žiga Hajduković>Glede tega.
+
+00:15:26.057 --> 00:15:27.900
+<v Žiga Hajduković>Iste šanse so, ne, pač.
+
+00:15:27.700 --> 00:15:41.047
+<v Nejc Žorga Dulmin>Ja, ja, ja, v bistvu ste na iPhoneu štirje tako, ka bi na videz imel spodaj daljši zaslona, ne?
+
+00:15:41.047 --> 00:15:42.031
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:15:42.031 --> 00:15:54.394
+<v Nejc Žorga Dulmin>Kaj gre potem že z zaslona, ampak še ni konc, ker predvideva pač, da, mislim predvideva.
+
+00:15:54.394 --> 00:15:56.361
+<v Nejc Žorga Dulmin>Ja, ja, dobro.
+
+00:15:56.361 --> 00:16:07.320
+<v Nejc Žorga Dulmin>A so vas rezultati uporabnikov, torej rezultati v igri, kaj presenetili potem?
+
+00:16:09.700 --> 00:16:12.939
+<v Žiga Hajduković>Ja, Eden nas je posebej presenetil.
+
+00:16:12.939 --> 00:16:14.976
+<v Žiga Hajduković>Miljon smo že zlomila.
+
+00:16:14.976 --> 00:16:19.326
+<v Žiga Hajduković>Prej prvi ga je sicer naš testar, Jure Čuhalev.
+
+00:16:19.326 --> 00:16:21.455
+<v Žiga Hajduković>Gandalfar na Twitterju.
+
+00:16:21.455 --> 00:16:28.767
+<v Žiga Hajduković>On je eden izmed naših lead playtesterjev, ki nam je pomagal v zadnjih mesecih.
+
+00:16:28.767 --> 00:16:36.726
+<v Žiga Hajduković>Skoraj smo mu dali prek testne verzije prek TestFlighta, tako kot še par deset drugim.
+
+00:16:36.726 --> 00:16:43.946
+<v Žiga Hajduković>On je bil en izmed najbolj vrednih, se mu moramo še enkrat posebej zahvaljati.
+
+00:16:43.946 --> 00:16:46.815
+<v Žiga Hajduković>In on je ta prvi zlomil miljon.
+
+00:16:46.815 --> 00:16:57.089
+<v Žiga Hajduković>A potem, ko smo špili, sem poslal promo kode, še tudi s tem indie developerem, ko smo dal pazlje od njih noter.
+
+00:16:57.089 --> 00:17:04.771
+<v Žiga Hajduković>Sem temu od Mikey Shorts, Mike Meade je en izmed dveh, ki so naredili Mikey Shorts.
+
+00:17:04.771 --> 00:17:12.638
+<v Žiga Hajduković>Nam je dovolil, da Mikey Shortsa damo, da ga Mikey, ki je noter v špilu, bila pazili.
+
+00:17:12.638 --> 00:17:21.153
+<v Žiga Hajduković>Sme šli v promo kod in on je tako, par desetkrat je igral in je zlomil milijon, milijon sto.
+
+00:17:21.153 --> 00:17:27.262
+<v Žiga Hajduković>Zdaj so pa že tudi 1.300.000, pa mislim, da je že 1.500.000 notri.
+
+00:17:27.262 --> 00:17:33.371
+<v Žiga Hajduković>Mislim tako, lej, jaz nisem še prišel do milijona, ampak jaz tvor.
+
+00:17:33.371 --> 00:17:52.530
+<v Žiga Hajduković>Zdaj imamo že malo stenečne krize, no, z tega vsega marketinga pa tega, pač Twitter, Facebook, email, TouchArcade forum, Twitter, Facebook, email, TouchArcade forum, cikla, pač kaj ga delam že, relise dalje.
+
+00:17:52.500 --> 00:17:56.960
+<v Nejc Žorga Dulmin>Pa pri Nightmare sem videl, da neka Azijka prišla na 10 sekund.
+
+00:17:57.700 --> 00:18:18.560
+<v Žiga Hajduković>Ja, deset sekund smo tudi mi nekako deset cela, ne vem koliko, dvanaj, sem ne vem več, kjer je na iPadu, pa kjer je na iPhoneu, da se tako je dosti razlikeno posledati, ampak ja, v obih smo že tudi mi tako dosegali nekaj deset, dvanaj sekund, ampak ja, te so kar hudi že, težko je posekati to.
+
+00:18:19.200 --> 00:18:26.360
+<v Nejc Žorga Dulmin>Ko ste dal aplikacijo v odobritev v App Store, kako je šlo s postopkom?
+
+00:18:27.220 --> 00:18:29.022
+<v Žiga Hajduković>Je bilo je kar živčno.
+
+00:18:29.022 --> 00:18:40.158
+<v Žiga Hajduković>Prej smo počakali, vse smo vedeli, da bomo počakali, samo pač obstaja en sajt, kjer piše, da so napisani nekak poprečni časi reviewanja.
+
+00:18:40.158 --> 00:18:49.084
+<v Žiga Hajduković>V nekem času pa pač ljudje tako prosto volno te podatke gor dajo, kar me spomne, da moram do tega prispevati.
+
+00:18:49.084 --> 00:18:53.342
+<v Žiga Hajduković>In potem pač po devetih dneh, to je bilo v bistvu...
+
+00:18:53.342 --> 00:18:59.156
+<v Žiga Hajduković>V nedeljo zvečer, pa ne pred četrtkom, malo več kaj en teden do relisa.
+
+00:18:59.156 --> 00:19:04.315
+<v Žiga Hajduković>Kaj je to, deset dni pred napovedanim relisom so nam rejectala.
+
+00:19:04.315 --> 00:19:10.456
+<v Žiga Hajduković>In to zavrnitev smo tako težje sprejeli, ker je bila v bistvu dosta taka...
+
+00:19:10.456 --> 00:19:18.645
+<v Žiga Hajduković>Prejmenovati je bilo treba Game Center Leaderboarde, kjer je pisal Shattered iPad, iPhone Nightmare.
+
+00:19:18.645 --> 00:19:23.558
+<v Žiga Hajduković>To verjetno, če od daleč pogleda nekdo iz Apple, mu ni všeč.
+
+00:19:23.558 --> 00:19:30.683
+<v Žiga Hajduković>Mi pa nismo to niti pomislili, ker smo to delali samo zato, da smo ločali med deviceji.
+
+00:19:30.683 --> 00:19:32.894
+<v Žiga Hajduković>Imamo ločen iPad in iPhone.
+
+00:19:32.894 --> 00:19:33.876
+<v Žiga Hajduković>Leaderboard.
+
+00:19:33.876 --> 00:19:36.906
+<v Žiga Hajduković>Kaj, iPad ima 10 stolpcev, a ne more.
+
+00:19:36.906 --> 00:19:38.380
+<v Žiga Hajduković>Ta pa je drugačni.
+
+00:19:38.380 --> 00:19:40.918
+<v Žiga Hajduković>Ni tukaj iPhone 5, pa iPhone 4.
+
+00:19:40.918 --> 00:19:42.720
+<v Žiga Hajduković>To je čisto drug game.
+
+00:19:44.980 --> 00:19:47.940
+<v Nejc Žorga Dulmin>Na druge lestvice shodijo rezultati.
+
+00:19:47.700 --> 00:19:51.707
+<v Žiga Hajduković>Tako je, ker ima več stolpcev, pa tudi malo majhno stic.
+
+00:19:51.707 --> 00:19:53.638
+<v Žiga Hajduković>Je čisto, je dosti drugače.
+
+00:19:53.638 --> 00:20:00.292
+<v Žiga Hajduković>In skratka, tako smo jih ločali takrat in to jim ni bilo všeč in so nam rejectali tako čisto.
+
+00:20:00.292 --> 00:20:05.873
+<v Žiga Hajduković>Pa če obstaja, ne, zavrnitve v večjih oblikah, ampak ta naša je bila najhujša.
+
+00:20:05.873 --> 00:20:09.808
+<v Žiga Hajduković>Zelo dosta nepotrebnem, ampak vseeno smo res popravili.
+
+00:20:09.808 --> 00:20:15.747
+<v Žiga Hajduković>V petih minutah sem jaz skupaj podvigoriral nove, da se to vse preko online naredi.
+
+00:20:15.747 --> 00:20:22.329
+<v Žiga Hajduković>Ta imena se tudi poznajo v igri v petih minutah vsem po svetu, da se to pred vsem pa naloži.
+
+00:20:22.329 --> 00:20:26.193
+<v Žiga Hajduković>In še enkrat, a bilo določi, si isti binary, kaj prej.
+
+00:20:26.193 --> 00:20:28.840
+<v Žiga Hajduković>Čeprav je bil binary rejected status.
+
+00:20:28.510 --> 00:20:30.170
+<v Nejc Žorga Dulmin>A ja, seveda.
+
+00:20:31.080 --> 00:20:33.200
+<v Žiga Hajduković>In potem smo se spet tresali.
+
+00:20:33.200 --> 00:20:40.803
+<v Žiga Hajduković>In potem v soboto zjutri še pred unim četrtkom so začeli spet in review, dobiš status in review od njih.
+
+00:20:40.803 --> 00:20:50.454
+<v Žiga Hajduković>Push notification pride in potem čakaš, da oni ta postopek spravijo skozi pred in rečejo, ali je accepted, approved ali je rejected.
+
+00:20:50.454 --> 00:20:52.355
+<v Žiga Hajduković>In potem smo čakali skozi.
+
+00:20:52.355 --> 00:20:59.665
+<v Žiga Hajduković>Namest običajnih par urov, zelo na večen dan, čisto tako do nedelje, pozno zvečer, da je končno prv.
+
+00:20:59.665 --> 00:21:01.420
+<v Žiga Hajduković>In potem smo v bistvu...
+
+00:21:01.420 --> 00:21:04.810
+<v Nejc Žorga Dulmin>Považite šli odpiret šampanc.
+
+00:21:06.210 --> 00:21:07.943
+<v Žiga Hajduković>Ja, skorjo, skorjo.
+
+00:21:07.943 --> 00:21:15.694
+<v Žiga Hajduković>Mislim res v bistvu, da mi je ta kamen dol padel, da smo v bistvu pozabljali šampanc.
+
+00:21:15.694 --> 00:21:19.250
+<v Žiga Hajduković>Počasi je bil čas pošiljati promo kode.
+
+00:21:19.250 --> 00:21:23.354
+<v Žiga Hajduković>Ko ti je odobril, dobiš promo kode in je del.
+
+00:21:23.354 --> 00:21:29.282
+<v Žiga Hajduković>Prije relisa smo šele dobili promo kode in ni bilo veliko poplam.
+
+00:21:29.282 --> 00:21:32.747
+<v Žiga Hajduković>Zato smo začeli pošiljati reviewerjem.
+
+00:21:32.747 --> 00:21:41.410
+<v Žiga Hajduković>S počasi bi bilo fajno imeti vse v zoom na dan relisa, ampak počasi smo jih imeli tudi kasneje.
+
+00:22:18.240 --> 00:22:21.860
+<v Nejc Žorga Dulmin>Kako je v iOS trgovini in kako je v Android trgovini?
+
+00:22:22.200 --> 00:22:37.079
+<v Žiga Hajduković>V iOS trgovini je problem v narekovajih ta, da moraš naprej po faksu poslati številko kreditne kartice in 100 dolarjev na let plačati za licenco, da si Apple developer.
+
+00:22:37.079 --> 00:22:41.508
+<v Žiga Hajduković>Pa imeti moraš mek in pač Maca, da lahko razvijaš.
+
+00:22:41.508 --> 00:22:49.390
+<v Žiga Hajduković>To licenco 100 dolarjev na let moraš plačati, če hočeš nekakršen kvalitivizacij spraviti.
+
+00:22:49.390 --> 00:22:51.427
+<v Žiga Hajduković>Pozdravljeni na kanalu.
+
+00:22:51.427 --> 00:23:00.195
+<v Žiga Hajduković>Zdaj so se že tudi kar dost popravili, glede tega tudi v njihovo portale je že dost vse izboljšalo.
+
+00:23:00.195 --> 00:23:02.409
+<v Žiga Hajduković>Za vse te stvari štimati.
+
+00:23:02.409 --> 00:23:09.140
+<v Žiga Hajduković>Pri Googlu je pa tako, na Google Play, ki je pač ta največji Android market.
+
+00:23:09.140 --> 00:23:20.034
+<v Žiga Hajduković>Je problem za slovenske developerje, slovenske firme, splošno to, ker ne moremo imeti paid aplikacij, lahko imamo sam free.
+
+00:23:20.034 --> 00:23:31.991
+<v Žiga Hajduković>In zatem je sicer 25 dolarjev, pa lažje plačaš, pa ni treba imeti Maca, pa ne vem kaj, ampak je pa ta problem za slovenske developerje.
+
+00:23:31.991 --> 00:23:36.685
+<v Žiga Hajduković>Se pravi, prvič moraš sprejeti firmo, ki je v tujini.
+
+00:23:36.685 --> 00:23:43.150
+<v Žiga Hajduković>Najboljši v Ameriki, najboljše so pogoji za naprej, če že kaj razmišljaš.
+
+00:23:43.150 --> 00:23:47.490
+<v Žiga Hajduković>Lahko pa tudi greš na Easy, pa v Avstriji odpreš.
+
+00:23:48.020 --> 00:23:57.140
+<v Nejc Žorga Dulmin>A zdaj, če imaš free aplikacijo v Google Play, potem lahko imaš ti slovensko firmo, pa dobiš potem cash od reklam, ali to tudi ne gre?
+
+00:23:57.200 --> 00:23:59.124
+<v Žiga Hajduković>Ne, ne še od tega ne gre.
+
+00:23:59.124 --> 00:24:03.049
+<v Žiga Hajduković>V bistvu, kolikor jaz vem, tudi z reklamami ne gre.
+
+00:24:03.049 --> 00:24:11.053
+<v Žiga Hajduković>Za reklame prav specifično nisem zihren, ampak siguren sem pa za vse te pač tfore in-app purchase in to.
+
+00:24:11.053 --> 00:24:18.980
+<v Žiga Hajduković>Drugače po reklama, niti ne razmišljam o preveč resnosti, da bih vgrajeval razne reklame za naše špile.
+
+00:24:19.540 --> 00:24:20.820
+<v Nejc Žorga Dulmin>Ja, seveda.
+
+00:24:21.720 --> 00:24:24.207
+<v Žiga Hajduković>Tako da, ja, bomo videli vse.
+
+00:24:24.207 --> 00:24:41.784
+<v Žiga Hajduković>Drugače pa, ja, potem se pravi, ok, odpreš firmo, drugi, pa imaš problem, v bistvu še taka je z davki, tam je cela komplikacija in stvar vam daje taka, da v bistvu Google Play nekako, ti postavaš tam ceno.
+
+00:24:41.784 --> 00:24:49.244
+<v Žiga Hajduković>Brez davka in potem oni davk nabijajo na une cene, odvisno v kateri državi v Evropi si.
+
+00:24:49.244 --> 00:25:00.477
+<v Žiga Hajduković>Ti pa potem kot firma dobiš se to na računi in moraš ti davke rihtati, pa jih vračunavati, pa nazaj, pa ne vem kaj, pa gor, pa dol.
+
+00:25:00.477 --> 00:25:05.278
+<v Žiga Hajduković>Skratka, pač rešitev tukaj je, da greš prek publisherja.
+
+00:25:05.278 --> 00:25:09.909
+<v Žiga Hajduković>Ali pa da si že velik in da to nekako tako naštudiraš.
+
+00:25:09.909 --> 00:25:14.710
+<v Žiga Hajduković>Res je, da nisem še čisto resno naštudiral, ampak to je.
+
+00:25:14.710 --> 00:25:25.428
+<v Žiga Hajduković>To sem že prebral na nekaj parih mestih, ko so developeri zato obupali in so dali, ali pa stvari sam tako na free ali pa nič.
+
+00:25:25.428 --> 00:25:31.602
+<v Žiga Hajduković>Se pravi, pač nek sort je pa bližša pod, bi bila tle, ne, za razmisliti.
+
+00:25:31.602 --> 00:25:39.490
+<v Žiga Hajduković>Pol ta tret, ne, tudi zelo velik problem, v bistvu, je pa pač fragmentacija, ne, z Androidi.
+
+00:25:39.490 --> 00:25:43.863
+<v Žiga Hajduković>Pač Androidi so že par tisoč različnih naprava, ne.
+
+00:25:43.863 --> 00:25:52.695
+<v Žiga Hajduković>Pa Apple-e so pa tri, a ne, v bistvu, ok, dobro, zdaj, mogoče pet bi lahko rekli, ne, da jih je že, ne.
+
+00:25:52.695 --> 00:25:54.410
+<v Žiga Hajduković>Počasi nekaj zgodov.
+
+00:26:10.700 --> 00:26:16.940
+<v Nejc Žorga Dulmin>Če bi se odločil, da sam štir nula, štir pokrivate, je to ne vem, par procentov?
+
+00:26:16.940 --> 00:26:24.436
+<v Žiga Hajduković>Ja, v nekak, vse se izboljšuje, vse folk nora kupuje te štir Androide, štir plus, pa tako.
+
+00:26:24.436 --> 00:26:35.180
+<v Žiga Hajduković>Mislim, da bi res razmišljalo nekaj tazga, da bi sam štir plus pokrivalo, če bi šli, sej imamo naslednji let, bomo videli kaj bo.
+
+00:26:36.700 --> 00:26:40.760
+<v Nejc Žorga Dulmin>Na iOS-u pa, kaj podpirate, 5 pa 6?
+
+00:26:41.200 --> 00:26:46.016
+<v Žiga Hajduković>Ja, 5 plus podpiramo, 4.3 smo odstranili podporo.
+
+00:26:46.016 --> 00:26:48.767
+<v Žiga Hajduković>Tudi smo imeli dosti težave.
+
+00:26:48.767 --> 00:26:59.873
+<v Žiga Hajduković>Ni toliko lahko podpirati toliko starih verzij z Apple-om kot ta nov Xcode, to orodje za razvoj in razinštaliraš.
+
+00:26:59.873 --> 00:27:10.094
+<v Žiga Hajduković>Nekako hkrati padajo stari simulatori stran in potem moraš se telo vladi, da v bistvu dobiš tisto nazaj.
+
+00:27:10.094 --> 00:27:12.354
+<v Žiga Hajduković>Na koncu smo za teh 5%.
+
+00:27:12.354 --> 00:27:17.170
+<v Žiga Hajduković>Naši prijatelji so ko so rekli, da bomo pozabili.
+
+00:27:17.170 --> 00:27:22.461
+<v Nejc Žorga Dulmin>Je pa tudi nekaj novejše verzije razvojnih orodij.
+
+00:27:22.461 --> 00:27:34.630
+<v Nejc Žorga Dulmin>Moje tudi nekatere pristope laže kot če podpiraš iOS 4, kjer so nekaj stvari bolj zapletene za narediti kot poznam.
+
+00:27:35.200 --> 00:27:40.850
+<v Žiga Hajduković>Ja, ne, sej, to že, ampak sej bi mogo, mislim, mi tako bi mogo v obeh delati, pa, ne.
+
+00:27:40.850 --> 00:27:51.220
+<v Žiga Hajduković>Mi bi mogo se nove narediti v novem urodju, ne, v zastarej, pa pol nazaj iti na zastarega, pa pol predelati tisto, da bi delali pa še narediti za stare, ne.
+
+00:27:51.100 --> 00:27:55.180
+<v Nejc Žorga Dulmin>Ja, sam za tak mejhn odstotek, ne, sej tog dela naložiti.
+
+00:27:55.200 --> 00:27:55.941
+<v Žiga Hajduković>Ja, vse je.
+
+00:27:55.941 --> 00:27:59.244
+<v Žiga Hajduković>Ko smo probali, pa smo vložili par ur, pa ni šlo.
+
+00:27:59.244 --> 00:28:03.760
+<v Žiga Hajduković>Ni šlo na čisto simple, tako da smo pa kratkrat rašpustili premjer.
+
+00:28:05.780 --> 00:28:13.140
+<v Nejc Žorga Dulmin>Lani se mi zdi, da ste izdal tisto igro, miselno, ali pa puzzle igro Twinoo.
+
+00:28:13.140 --> 00:28:22.920
+<v Nejc Žorga Dulmin>In za me zanima, zdaj, ko je Dream of Pixels ven prišel, je to vplival na download Twinoo aplikacije?
+
+00:28:23.920 --> 00:28:26.625
+<v Žiga Hajduković>Tako je bilo, celo zgodbo gre tako.
+
+00:28:26.625 --> 00:28:32.808
+<v Žiga Hajduković>Mi smo imeli plan, da še updatamo Twinoo in Monkey Labour, še našo to prvo igro.
+
+00:28:32.808 --> 00:28:41.001
+<v Žiga Hajduković>In da jih damo na free, ko pač Dream of Pixels izdamo in da damo not pač tudi pop-up-e za Dream of Pixels.
+
+00:28:41.001 --> 00:28:42.006
+<v Žiga Hajduković>To smo imeli.
+
+00:28:42.006 --> 00:28:46.720
+<v Žiga Hajduković>Nekih par tisoč tih Twinoo in Monkey Labour do zdaj prodanih.
+
+00:28:46.720 --> 00:28:57.309
+<v Žiga Hajduković>Sva smo rekla, da ko bodo na free, bo zihar še kdo zdownloadoval, ker se to hitro širi novica opravi z dropih, ki gre avtomatsko po netu.
+
+00:28:57.309 --> 00:29:06.970
+<v Žiga Hajduković>Ampak kaj je bila pa velika zanimivost, je ta, da v soboto popovdni nas je AppAdvice izbral v svojemu fičerju Apps Gone Free.
+
+00:29:06.970 --> 00:29:14.235
+<v Žiga Hajduković>Tudaj in tudi v svojo aplikacijo porinu Twinoo, da je pač to ena izmed free njihovih izbranih.
+
+00:29:14.235 --> 00:29:27.065
+<v Žiga Hajduković>To je tako, kot v bistvu Free App a Day, samo da te oni kar sami zberajo, ni tako ono, da plačaš, da si potem feature na njihovi aplikaciji, kot kratkrat advertising.
+
+00:29:27.065 --> 00:29:30.466
+<v Žiga Hajduković>Takrat naprej je tako vse vmeh eksplodiralo.
+
+00:29:30.466 --> 00:29:30.966
+<v Žiga Hajduković>V 26.
+
+00:29:30.852 --> 00:29:35.799
+<v Žiga Hajduković>večer v soboto je šlo tako po par tavžant na uro, Twinoojev dol.
+
+00:29:35.799 --> 00:29:42.600
+<v Žiga Hajduković>In tako da smo jih imeli v treh dneh 150 tavžant in zdaj jih ima že čez četvrt milijona.
+
+00:29:43.830 --> 00:29:45.610
+<v Nejc Žorga Dulmin>Wow, hude številko.
+
+00:29:46.840 --> 00:29:49.747
+<v Žiga Hajduković>Počasi se naši kanali.
+
+00:29:49.747 --> 00:29:54.504
+<v Žiga Hajduković>Naši predmeti so od 8 do 9 milijona.
+
+00:29:54.504 --> 00:29:59.130
+<v Žiga Hajduković>Dobivamo tudi malo mešane reviewje.
+
+00:29:59.130 --> 00:30:03.094
+<v Žiga Hajduković>Ampak večinoma so pet zvezdic.
+
+00:30:03.094 --> 00:30:07.455
+<v Žiga Hajduković>En bag je v Game Centru od Apple.
+
+00:30:07.455 --> 00:30:13.005
+<v Žiga Hajduković>Ampak ok, ne bi si to preveč lepo obdaril.
+
+00:30:13.005 --> 00:30:15.780
+<v Žiga Hajduković>Pet zvezdic, skratka.
+
+00:30:19.200 --> 00:30:24.175
+<v Nejc Žorga Dulmin>Evo lej ti še jaz nekaj opišem izkušnjo z Dream of Pixels.
+
+00:30:24.175 --> 00:30:32.152
+<v Nejc Žorga Dulmin>Sva bila z ženo v avtu in ona je že prej igrala Dream of Pixels, je videla pri meni in pač...
+
+00:30:32.152 --> 00:30:37.213
+<v Nejc Žorga Dulmin>Časih, če preveč pade v kakšno igro, potem igra ure in ure.
+
+00:30:37.213 --> 00:30:48.450
+<v Nejc Žorga Dulmin>In iz tega razloga, ker je toliko fajn, pač toliko je všeč igra, se pač boji, da bi jo ful igrala in noče namestiti na svoj iPhone.
+
+00:30:48.450 --> 00:30:51.881
+<v Nejc Žorga Dulmin>In potem ga meni vzame in igra pri meni.
+
+00:30:51.881 --> 00:30:57.713
+<v Nejc Žorga Dulmin>In sem bil v avtu, kjer imam Bluetooth povezavo z audijem, z zvokom.
+
+00:30:57.713 --> 00:30:58.571
+<v Nejc Žorga Dulmin>Tako da...
+
+00:30:58.571 --> 00:31:06.634
+<v Nejc Žorga Dulmin>V zadnjih, torej midva smo se vozili v avtu po obvoznici v Ljubljani, ona je imela moj iPhone.
+
+00:31:06.634 --> 00:31:30.995
+<v Nejc Žorga Dulmin>iPhone je oddajal glasbo, ki je bilo, mislim, da Pirates of the Caribbean, Pirates of the Caribbean se je vrtelo po zvočnikih in ona je hkrati igrala Dream of Pixels in vsake tok, ko je nekaj podrla, oziroma, ko se je zvok v Dream of Pixels spremenil, ali pa se je bilo tisto grmenje.
+
+00:31:30.995 --> 00:31:33.825
+<v Nejc Žorga Dulmin>V igri je to vse po avtu bobnelo.
+
+00:31:33.825 --> 00:31:42.317
+<v Nejc Žorga Dulmin>Vozila sva se, ona igrala igro, po bluetoothu sta bila parjena, pa še Dream of Pixels efekt izrava.
+
+00:31:42.317 --> 00:31:44.032
+<v Nejc Žorga Dulmin>Odklop od situacije.
+
+00:31:44.032 --> 00:31:56.470
+<v Nejc Žorga Dulmin>Pa recimo, da grmljenje so bili tok glasni, da sploh nisem zdaj zihar, a vi zvok izklopite, če se v ozadju predvaja glasba ali je to oboje skupi?
+
+00:31:56.680 --> 00:32:00.540
+<v Žiga Hajduković>Ja, muziko zihar izklopimo, zdaj za zvok si me pa najdo.
+
+00:32:00.200 --> 00:32:08.603
+<v Nejc Žorga Dulmin>Ne, ne, ne, sej zvok ni, zvok, efekti zihar niso, to vem, ker je, ker je garmel, pa tudi, kaj je podrla vrstico, je fajn, puh, je, ne, tisti efekt.
+
+00:32:08.603 --> 00:32:09.975
+<v Nejc Žorga Dulmin>No, no, vse je zato, je.
+
+00:32:09.975 --> 00:32:13.748
+<v Nejc Žorga Dulmin>Ker musike pa res nisem slišal, ne, in sem hotel preveriti s tabo.
+
+00:32:13.748 --> 00:32:14.320
+<v Nejc Žorga Dulmin>Ne, če bi.
+
+00:32:13.748 --> 00:32:22.433
+<v Žiga Hajduković>Če bi muska, tako je, zato natančno smo oddiagnosirali ta bug glih predvčerajšnjim, ko je še en poslal prav video, v bistvu je tako.
+
+00:32:22.433 --> 00:32:36.460
+<v Žiga Hajduković>Če zaženeš, če uspreš neko muziko, si jo daš špilati in potem zaženeš Dream of Pixels iz nula, da ga nisi imel v ozadju, ne bo prekinilo une muske, v zad, jo bo pustil in ne bo začel Dream of Pixels muske igrati.
+
+00:32:36.200 --> 00:32:39.397
+<v Nejc Žorga Dulmin>Ampak Dream of Pixels muska tudi ne bo šla čez, ne?
+
+00:32:39.397 --> 00:32:40.777
+<v Nejc Žorga Dulmin>Ne, ne bo šla čez, ne.
+
+00:32:40.777 --> 00:32:42.720
+<v Nejc Žorga Dulmin>Je pač ni, je takrat ugasnjena.
+
+00:32:42.720 --> 00:32:45.180
+<v Žiga Hajduković>Ne bi dve na enkrat igrali, pa sigurno ne mogoče.
+
+00:32:44.980 --> 00:32:46.104
+<v Nejc Žorga Dulmin>Aha, no, no, no.
+
+00:32:46.104 --> 00:32:47.860
+<v Nejc Žorga Dulmin>Ja, ne, pol je super, ja.
+
+00:32:48.200 --> 00:33:03.699
+<v Žiga Hajduković>Je pa druga stvar, da če samo preklopiš na Dream of Pixels, da vmes zamenjaš pa daš muziko, pa preklopiš nazaj, se pa ne bo to zgodilo in bo pač povozila muziko, tako da jo moraš ugasniti v Dream of Pixels.
+
+00:33:03.699 --> 00:33:07.009
+<v Žiga Hajduković>To pa bomo zdaj zrihtali, tako da ni panike.
+
+00:33:07.009 --> 00:33:16.338
+<v Žiga Hajduković>Imamo enih par takih manjših za polikata, res miniaturnih, neče tako, da bi skoraj kdo dal kakšne slabše revije zaradi tega.
+
+00:33:16.338 --> 00:33:21.680
+<v Žiga Hajduković>Bilo so še najhujši problemčič, da se notifikacije ne pojavijo čez lik.
+
+00:33:22.890 --> 00:33:23.810
+<v Nejc Žorga Dulmin>Ja.
+
+00:33:23.450 --> 00:33:25.730
+<v Žiga Hajduković>da na iPadu spet je vse v redu.
+
+00:33:26.150 --> 00:33:28.937
+<v Nejc Žorga Dulmin>Sveda, ta bi tisto dosti mečkan.
+
+00:33:28.937 --> 00:33:39.390
+<v Nejc Žorga Dulmin>V teli epizodi govorimo o igrah na iOS-u, pa bi samo še vprašal, kjer so, če ne šta, nekaj tvojih priljubljenih iOS igr.
+
+00:33:39.700 --> 00:33:41.476
+<v Žiga Hajduković>Dobro vprašanje.
+
+00:33:41.476 --> 00:33:46.028
+<v Žiga Hajduković>Letos sem hkrati hkrati igral v Fullrata.
+
+00:33:46.028 --> 00:33:50.579
+<v Žiga Hajduković>Flux je bila ena takšna, pa Polymer tudi.
+
+00:33:50.579 --> 00:33:54.797
+<v Žiga Hajduković>Slideri so mogoče malo menej obskurne.
+
+00:33:54.797 --> 00:34:11.227
+<v Žiga Hajduković>Zdaj, ena malo bolj znana, ko sem jo igral tako v glih zdaj, pač v zadnjih parih tednih, da sem malo tudi ta stres prekinil, je bila pa Letterpress.
+
+00:34:11.227 --> 00:34:13.780
+<v Žiga Hajduković>To pa bo že kdo poznal.
+
+00:34:13.550 --> 00:34:17.790
+<v Nejc Žorga Dulmin>Jaja, smo jo že enkrat omenili, Letterpress je huda, huda.
+
+00:34:18.860 --> 00:34:24.448
+<v Žiga Hajduković>Drugače pa itak vse une igre, ki jih imamo nota, v Puzzle-ih tudi.
+
+00:34:24.448 --> 00:34:28.427
+<v Žiga Hajduković>Mi smo pač še tako naredili neke sorte tribute.
+
+00:34:28.427 --> 00:34:38.164
+<v Žiga Hajduković>Mi smo pazle v Dream of Pixels, naredili v obliki likov in stvari in predmetov iz znanih indie game-ov v tej sceni.
+
+00:34:38.164 --> 00:34:40.958
+<v Žiga Hajduković>In tako tudi naših priljubljenih.
+
+00:34:40.958 --> 00:34:49.001
+<v Žiga Hajduković>In imamo tako tudi recimo od Feza, pač od Phila Fisha, ta je tako dost legendarna na tej sceni.
+
+00:34:49.001 --> 00:34:56.875
+<v Žiga Hajduković>Pa imamo Mikey Shortsa, recimo, kar je zdaj zadnje čase še kar pač dost tak priljubljen špil.
+
+00:34:56.875 --> 00:35:01.616
+<v Žiga Hajduković>In na Evo S so tudi neke sorte Speedrun Mario varijanta.
+
+00:35:01.616 --> 00:35:09.152
+<v Žiga Hajduković>Še tako, tudi s Terryjem Cavanaghom, Super Hexagonom smo se pogovarjali, da mi je dovolj.
+
+00:35:09.152 --> 00:35:14.909
+<v Žiga Hajduković>Vse smo tudi vprašali, zadovoljeni je seveda, da smo jih poključili.
+
+00:35:14.909 --> 00:35:22.360
+<v Žiga Hajduković>To smo tudi tako dost pozno naredili, tudi tudi nekaj dovoljenih dobeli še lepo kasneje.
+
+00:35:22.360 --> 00:35:32.012
+<v Žiga Hajduković>Dost smo ponosni tudi na Passage, Passage je špil od enega zelo znanega gamedizajnerja, umetnika, Jasona Rohrerja.
+
+00:35:32.012 --> 00:35:39.716
+<v Žiga Hajduković>On mi je tudi potem pomejlal, da je tako zres briljanten kvot, na katerega smo fok ponosni.
+
+00:35:39.716 --> 00:35:46.574
+<v Žiga Hajduković>In tudi jaz, že posebej, ker je komentiral, da je to zres briljanten game design.
+
+00:35:46.574 --> 00:35:56.395
+<v Žiga Hajduković>Tako imam ta kvot tudi potem na web page, sem ga še vprašal, če lahko ta kvot njega vzamem, kar nalepim na web page.
+
+00:35:56.395 --> 00:35:58.766
+<v Žiga Hajduković>Pa ukvirem, pa dam na steno.
+
+00:35:58.766 --> 00:36:01.560
+<v Žiga Hajduković>To je pravzaprav čudovita igrača.
+
+00:36:31.400 --> 00:36:35.840
+<v Nejc Žorga Dulmin>Hvala, da smo počvekali, pa se lepo mej in do naslednjič.
+
+00:36:35.560 --> 00:36:38.482
+<v Žiga Hajduković>Ja, ni za kaj, hvala za priložnost.
+
+00:36:38.482 --> 00:36:38.982
+<v Žiga Hajduković>Adio.
+
+00:36:43.120 --> 00:36:49.780
+<v Nejc Žorga Dulmin>Intervjuja je konec, zdaj nam bo pa kar Alan zaupal, katere igre rad igraš na iOS?
+
+00:36:50.700 --> 00:36:51.406
+<v Alan Rener>Na iOS.
+
+00:36:51.406 --> 00:36:58.668
+<v Alan Rener>V bistvu, preden je prišla ta Dream of Pixels, nisem skoraj noben igral.
+
+00:36:58.668 --> 00:37:03.711
+<v Alan Rener>Malo sem se z jeznimi ptiči kregal in onimi pujsi.
+
+00:37:03.711 --> 00:37:09.359
+<v Alan Rener>No, v bistvu najbolj pa sem igral eno simulacijo vožnja.
+
+00:37:09.359 --> 00:37:10.772
+<v Alan Rener>Real Racing 2.
+
+00:37:10.772 --> 00:37:17.328
+<v Alan Rener>Imel po sebi všeč, ki lahko jo igram tako na iOS-u kot na OS X-u.
+
+00:37:17.328 --> 00:37:23.077
+<v Alan Rener>V bistvu gre, voziš avte nekaj kot nek klon Gran Turismo.
+
+00:37:23.077 --> 00:37:26.103
+<v Alan Rener>Na tak način se pravi najprej.
+
+00:37:26.103 --> 00:37:30.036
+<v Alan Rener>Maš en budžet denarja, potem z dirkami.
+
+00:37:30.036 --> 00:37:33.062
+<v Alan Rener>Najprej narediš nekaj izpitov.
+
+00:37:33.062 --> 00:37:37.500
+<v Alan Rener>Mislim, ali tukaj ni izpitov, se ne spomnim.
+
+00:37:37.580 --> 00:37:38.640
+<v Nejc Žorga Dulmin>Mislim, da ne.
+
+00:37:53.050 --> 00:37:56.247
+<v Alan Rener>za naprej pogoji za druge dirke.
+
+00:37:56.247 --> 00:38:09.134
+<v Alan Rener>Dobro je pri tej igri, če igraš na Macu, lahko uporabiš iPhone kot joystick za vozit, tako da res ga obračaš in deluje kot volan.
+
+00:38:09.134 --> 00:38:19.325
+<v Alan Rener>Ni lahko tako sinhronizirano, da Kjer končam na telefonu, da potem prižgem na Macu, nadaljujem od tam.
+
+00:38:19.325 --> 00:38:30.614
+<v Alan Rener>Moram uporabiti trik, da dejansko loadam tisto zadnjo shranjeno igro, kjerkoli že sem, ali na Macu ali na iPhone.
+
+00:38:30.614 --> 00:38:34.310
+<v Alan Rener>Tako da imam to grobo sinhronizacijo.
+
+00:38:34.700 --> 00:38:54.910
+<v Nejc Žorga Dulmin>Pri, tudi jaz špilam tale Real Racing 2, oziroma pač tale Malman, ampak sem ga igral in zelo dober pri tej igri je, da podpira tudi izhod na TV, prek kabla ali pa prek Airplaya, torej po zraku na Apple TV recimo in imaš potem možnost.
+
+00:38:54.910 --> 00:39:03.201
+<v Nejc Žorga Dulmin>Če tako preklopaš iPhone na TV, imaš potem drugačno sliko na iPhone, kot jo imaš na televizorju.
+
+00:39:03.201 --> 00:39:13.047
+<v Nejc Žorga Dulmin>Na TV gledaš ti dejansko sliko, ko vozaš v krog po tisti progi, ampak tlele na iPhone pa vidiš zemljevid, vidiš...
+
+00:39:13.047 --> 00:39:17.884
+<v Nejc Žorga Dulmin>Mislim, da uvrstitve pa čase pa ene take informacije so.
+
+00:39:17.884 --> 00:39:32.221
+<v Nejc Žorga Dulmin>Tako da čisto zelo se transformira ta način igranja iz tega majhnega zaslona na velik zaslon, plus v bistvu dobiš ekstra mini zaslon z nekimi dodatnimi informacijami.
+
+00:39:32.221 --> 00:39:40.080
+<v Nejc Žorga Dulmin>In takrat, kada tako špilam, imam res počutek, da imam en PlayStation, ki gre v žep v roki.
+
+00:39:41.700 --> 00:39:45.419
+<v Alan Rener>Ko se uporabi to za Maca, ni na tak način.
+
+00:39:45.419 --> 00:39:57.548
+<v Alan Rener>V bistvu se preko brskalnika povežeš na en naslov IP, pač v lokali na tvojega računalnika in potem je tam ta povezava do druge kot volan.
+
+00:39:57.548 --> 00:40:04.100
+<v Alan Rener>Potem pa na zaslonu na telefonu se vidi samo ozadje in pa pedal pa bremza.
+
+00:40:04.860 --> 00:40:08.589
+<v Nejc Žorga Dulmin>Ja, ja, ker to je drugačen način povezovanja.
+
+00:40:08.589 --> 00:40:14.720
+<v Nejc Žorga Dulmin>Pri tej tvoji varianti je pravzaprav samo volan, telefon deluje kot volan.
+
+00:40:14.720 --> 00:40:18.863
+<v Nejc Žorga Dulmin>Kaj pa pri tebi Mark, kaj imaš ti z zeleno iPhone?
+
+00:40:18.863 --> 00:40:21.100
+<v Nejc Žorga Dulmin>Kaj ti največ kur baterijo?
+
+00:40:21.100 --> 00:40:22.471
+<v Mark Bizilj>No, trusno mi...
+
+00:40:22.471 --> 00:40:43.298
+<v Mark Bizilj>Jaz tudi sem vel od igrac, ne, toliko zelo, mislim, ne vem, večinoma jih igram tako, no, ko moram nekje čakati ali pa se dolgočasim ali pa nekje, tako so same, večinoma so same take igrce, ki jih lahko prijmaš, pet minut igraš, pa spustiš, ne.
+
+00:40:43.298 --> 00:40:51.784
+<v Mark Bizilj>Ampak je dobro, da zdaj bi začel prvi krog z eno tako malo resno, ker smo že bili pri Real Racingu.
+
+00:40:51.784 --> 00:41:01.554
+<v Mark Bizilj>In taj, se mi se tudi za iPhone, ampak za iPadu res pride do izraza, imenuje se Sword and Sworcery z dvojnim V-om.
+
+00:41:01.554 --> 00:41:06.097
+<v Mark Bizilj>Torej namest Sword and Sorcery je Sword and Sworcery.
+
+00:41:06.097 --> 00:41:11.325
+<v Mark Bizilj>In taka, fule lepa igrca, tako sicer ima tak čisto svoj stil.
+
+00:41:11.325 --> 00:41:26.924
+<v Mark Bizilj>Pač tako, ti si striček in potem s tipkanjem ga, mislim s tapkanjem ga vodiš, okoli se bojuješ, bojuješ, bojuješ, se bojuješ z raznimi pošastmi in rešuješ ta zanimljiv svet, ki je...
+
+00:41:26.924 --> 00:41:27.695
+<v Mark Bizilj>Zanimivo.
+
+00:41:27.695 --> 00:41:30.267
+<v Mark Bizilj>Zanimivo svetu, zelo zanimivo.
+
+00:41:30.267 --> 00:41:39.866
+<v Mark Bizilj>Ja, igrca ma tako osembitno estetiko, ful je inkorporirana muska noter, ki je posebej narejena, ki je res dobra.
+
+00:41:39.866 --> 00:41:41.666
+<v Mark Bizilj>Taka ful je zanimiva.
+
+00:41:41.666 --> 00:41:48.265
+<v Mark Bizilj>Mislim, povredni najbolj zanimiva je Alice igrce, ki se je od vseh špilo, no.
+
+00:41:48.265 --> 00:41:50.151
+<v Mark Bizilj>Čist tako iz koncepta.
+
+00:41:50.151 --> 00:41:57.179
+<v Mark Bizilj>Tako da ja, ta je taka, ki ne moreš jo sam pet minut špilati, ampak rabiš kaj, ne.
+
+00:41:57.179 --> 00:41:59.664
+<v Mark Bizilj>Ne vem, par ur, da je obrneš.
+
+00:41:59.664 --> 00:42:01.550
+<v Mark Bizilj>Ko Sword and Sworcery.
+
+00:42:01.700 --> 00:42:05.921
+<v Nejc Žorga Dulmin>Ok, povezave bojo na bitni.dulmin.si.
+
+00:42:05.921 --> 00:42:14.821
+<v Nejc Žorga Dulmin>Jaz imam pa eno, ki jo z Majo zelo veliko igrava in se imenuje Ticket to Ride.
+
+00:42:14.821 --> 00:42:28.626
+<v Nejc Žorga Dulmin>In gre za to, da imaš ti en tak zemljevid Amerike, lahko tudi Evrope, z večjimi mesti, ki so povezani z železniško progo.
+
+00:42:28.626 --> 00:42:29.881
+<v Nejc Žorga Dulmin>In potem...
+
+00:42:29.881 --> 00:42:47.566
+<v Nejc Žorga Dulmin>In vsaka ta proga ima različne barve, je različne barve in kupeš ti vozovnice, recimo Chicago, New York, a pa rečemo New York, Las Vegas, da bomo malo del.
+
+00:42:47.566 --> 00:43:02.512
+<v Nejc Žorga Dulmin>Povezati te dve progi, povežeš jih tako kot želiš, ker lahko greš ti po najdaljši progi čisto okrog po Amerike ali pa po najkrajši.
+
+00:43:02.512 --> 00:43:14.378
+<v Nejc Žorga Dulmin>In je čisto odvisno, kakšno taktiko hočeš izbrati, ker imaš lahko ti Chicago New York pa New York Vegas.
+
+00:43:14.378 --> 00:43:25.559
+<v Nejc Žorga Dulmin>In zdaj lahko ti to povežeš čisto na svoj način, glavno da se pač te proge prekrivajo ena z drugo.
+
+00:43:25.559 --> 00:43:30.579
+<v Nejc Žorga Dulmin>Pravzaprav tam imaš 50 vagonov, je omejitev.
+
+00:43:30.579 --> 00:43:34.230
+<v Nejc Žorga Dulmin>In zelo kar fajn, fajn igra, no.
+
+00:43:34.230 --> 00:43:49.290
+<v Nejc Žorga Dulmin>Fajn je v živo potem, če so vsi v isti sobi in nekomu zablokiraš pot, pa se mu potem lahko direktno smejš v brk, takoj tam na mestu.
+
+00:43:49.290 --> 00:44:05.720
+<v Nejc Žorga Dulmin>Tako no, lušna igra, nenasilna, zabavna taka, sej mogoče kdo pozna iz pravih namiznih igr, ampak so jo zelo lepo predelali za iPhone in za iPad.
+
+00:44:09.870 --> 00:44:13.337
+<v Nejc Žorga Dulmin>Tako da, ticket to ride.
+
+00:44:13.337 --> 00:44:14.059
+<v Nejc Žorga Dulmin>Alan?
+
+00:44:14.059 --> 00:44:14.559
+<v Nejc Žorga Dulmin>Jo?
+
+00:44:14.492 --> 00:44:16.370
+<v Nejc Žorga Dulmin>Povej naprej.
+
+00:44:16.850 --> 00:44:17.634
+<v Alan Rener>Amnezijo.
+
+00:44:17.634 --> 00:44:19.290
+<v Alan Rener>Zdaj imam amnezijo.
+
+00:44:19.570 --> 00:44:22.330
+<v Nejc Žorga Dulmin>A ti imaš amnezijo ali je igra amnezija?
+
+00:44:22.200 --> 00:44:24.026
+<v Alan Rener>Igrica Amnesija.
+
+00:44:24.026 --> 00:44:27.107
+<v Alan Rener>Eda, kako je to v angliško?
+
+00:44:27.107 --> 00:44:28.020
+<v Alan Rener>Amnesia.
+
+00:44:28.020 --> 00:44:29.960
+<v Alan Rener>The Dark Descent.
+
+00:44:29.960 --> 00:44:34.182
+<v Alan Rener>To je ena taka fajn, strašljiva igra.
+
+00:44:34.182 --> 00:44:36.921
+<v Alan Rener>Prvoosebna dogodivščina.
+
+00:44:36.921 --> 00:44:46.964
+<v Alan Rener>V bistvu si nekdo, ki se zbudi nekje in ne veš nič, nekdo si, nekje si, ne zakaj si tam.
+
+00:44:46.964 --> 00:44:58.604
+<v Alan Rener>Se zbudiš v enih zaporih, ne veš nič in samo hodiš in počasi odkrivaš ta svet, v katerem si se znašel.
+
+00:44:58.604 --> 00:45:05.108
+<v Alan Rener>Skozi igro pač dobivaš neke razne beležke, knjige, pisma.
+
+00:45:05.108 --> 00:45:10.928
+<v Alan Rener>Počasi sestavlja zgodba, kaj se je zgodilo s teboj.
+
+00:45:10.928 --> 00:45:18.574
+<v Alan Rener>Čar te igrice je zelo temna in je narejena zato, da se igra v temi.
+
+00:45:18.574 --> 00:45:22.340
+<v Alan Rener>Zelo slabo se vidi nekatere dele.
+
+00:45:23.440 --> 00:45:26.440
+<v Nejc Žorga Dulmin>Torej v temi, ti ugasneš luč, pa greš po temi.
+
+00:45:26.200 --> 00:45:35.265
+<v Alan Rener>Najboljše ugasneš luči v sobi in da jo igraš, ker pride najbolj do izraza vse tisto strašljivo okolje.
+
+00:45:35.265 --> 00:45:41.930
+<v Alan Rener>Pa kako se kar naenkrat pojavijo tam neke čudna bitja, ki še ne veš kaj so.
+
+00:45:41.930 --> 00:45:43.885
+<v Alan Rener>Neki peklenski stvari.
+
+00:45:43.885 --> 00:45:48.418
+<v Alan Rener>Nimaš nobenih orožji, z ničemer jih ne moreš obiti.
+
+00:45:48.418 --> 00:45:54.817
+<v Alan Rener>Lahko samo bežiš pred njimi, morda jim vržeš kakšen stol, kakšno škatlo.
+
+00:45:54.817 --> 00:46:06.903
+<v Alan Rener>Ampak, če imaš srečo, jih malo upočasniš, ampak so zelo hitri in če te enkrat zagledajo, je velika, velika verjetnost, da te bojo ubili.
+
+00:46:06.903 --> 00:46:12.236
+<v Alan Rener>Še ena stvar je, čim manj se treba zadrževati v temi, ker...
+
+00:46:12.236 --> 00:46:23.878
+<v Alan Rener>Pri tem, ko si v temi, bolj te strah, bolj nor postajaš in se potem tudi slika megli in težje vidiš, kaj se dogaja naprej v igrici.
+
+00:46:23.878 --> 00:46:35.076
+<v Alan Rener>Vmes so potem še kakšni taki rahli puzzli za rešiti, nekaj treba nekam nest ali sestaviti nek stroj, ampak je relativno lahko.
+
+00:46:35.076 --> 00:46:42.452
+<v Alan Rener>Namen igrice tudi ni, da jo čim prej končaš, ampak da se uživiš v ta ambient noter.
+
+00:46:42.452 --> 00:46:43.163
+<v Alan Rener>Tako to.
+
+00:46:43.163 --> 00:46:44.585
+<v Alan Rener>Še nisem končal.
+
+00:46:44.585 --> 00:46:46.540
+<v Alan Rener>Ampak, je, strašljiva.
+
+00:46:46.980 --> 00:46:48.212
+<v Nejc Žorga Dulmin>Ok, cool.
+
+00:46:48.212 --> 00:46:52.320
+<v Nejc Žorga Dulmin>Mark, kjer je tvoja naslednja?
+
+00:46:52.700 --> 00:47:04.297
+<v Mark Bizilj>Ja, evo, ena taka, ki je pa malo bolj hitra, to so v bistvu dve igrce, ampak dobro, sta praktično iste.
+
+00:47:04.297 --> 00:47:32.896
+<v Mark Bizilj>Spell Tower, in to je sicer, kako bi rekel, kot kar neka križanka zadeva uganka, pa če ti imaš mrežo črk in potem potegneš s prstom in sestaviš neko besedo, in eno besedo, ki sestaviš, tam pol ploščke zginajo, zadeva pade dol in pa mora vse te ploščke...
+
+00:47:32.896 --> 00:47:35.711
+<v Mark Bizilj>Pozornosti in poslušalce.
+
+00:47:35.711 --> 00:47:38.525
+<v Mark Bizilj>Pozornosti in poslušalce.
+
+00:47:38.525 --> 00:48:05.548
+<v Mark Bizilj>pač ne vem, da ti v bistvu skozi nove dol padajo, ali pa da ti skozi, pač lahko, vsak, če ga rešiš eno besedo, ti padajo nove vrste dol ali pa, da ti kar skozi padajo vsake deset sekund in moraš pač kaj uspiti Čim hitreje delati besede, ne?
+
+00:48:05.548 --> 00:48:09.488
+<v Mark Bizilj>Pol lahko to v multiplayeru špilaš.
+
+00:48:09.488 --> 00:48:20.297
+<v Mark Bizilj>Ta druga, ki je pa prakčno ista, s tem da je ta ekstremna verzija tega, se imenuje Puzzle Juice.
+
+00:48:20.297 --> 00:48:23.337
+<v Mark Bizilj>In sicer deluje je pa tako.
+
+00:48:23.337 --> 00:48:27.841
+<v Mark Bizilj>Najprej padajo kocke, kakor pri Tetrisu.
+
+00:48:27.841 --> 00:48:37.524
+<v Mark Bizilj>Izmišljivalno dogodivščino, da si te pač, ne vem, delaš besede, je Puzzle Juice zakon.
+
+00:48:37.524 --> 00:48:41.690
+<v Mark Bizilj>Edin je pa zelo težka igrca, ampak...
+
+00:48:42.200 --> 00:48:43.256
+<v Nejc Žorga Dulmin>Ok, super.
+
+00:48:43.256 --> 00:48:51.281
+<v Nejc Žorga Dulmin>Jaz imam še eno, ki je izvira iz pravega namiznega okolja in to je Activity.
+
+00:48:51.281 --> 00:48:53.076
+<v Nejc Žorga Dulmin>Poznate Activity?
+
+00:48:53.076 --> 00:48:53.576
+<v Nejc Žorga Dulmin>Ja.
+
+00:48:53.393 --> 00:48:56.772
+<v Nejc Žorga Dulmin>In so jo priredili prav za iPad.
+
+00:48:56.772 --> 00:49:11.660
+<v Nejc Žorga Dulmin>In kar je res noro, pri vseh teh igrah, ki nikoli niso slišali za slovenščino, je, da imaš ta Activity v angleščini, nemščini in slovenščini.
+
+00:49:11.540 --> 00:49:13.900
+<v Mark Bizilj>Ne slovaščini, slovenščini.
+
+00:49:14.920 --> 00:49:18.821
+<v Nejc Žorga Dulmin>Torej je v angleščini, nemščini in slovenščini.
+
+00:49:18.821 --> 00:49:37.910
+<v Nejc Žorga Dulmin>In je res super zato, ker imaš dobro igro na voljo v slovenščini, ker pri tej igri pa res rabiš slovenščino, ker je z angleško, mogoče nekaj prijateljstva se loh špila, ampak nikoli ni to tako fajn, kakor da imaš to v slovenščini.
+
+00:49:37.910 --> 00:49:47.289
+<v Nejc Žorga Dulmin>No in je igra za iPad, ki ti lepo prikaže celo tisto igralno površino, kjer je tista kača, kjer se hodi do cilja.
+
+00:49:47.289 --> 00:50:01.066
+<v Nejc Žorga Dulmin>Potem imaš eno od teh praktičnosti, da ko si na vrsti, da moraš nekaj narisati, to lahko rišeš direktno na iPadu, ti igra ponudi tam en tak zvezek in lahko tam rišeš.
+
+00:50:01.066 --> 00:50:05.050
+<v Nejc Žorga Dulmin>Odštevalnik časa ma, vsakeč, ko je kdo na vrsti.
+
+00:50:05.050 --> 00:50:19.492
+<v Nejc Žorga Dulmin>En tak super bonus pri vsem pa je, da če imaš poleg iPada še iPhone, ti lahko iPhone služi kot remote, kot daljinček, na nek način za tisto kartico, ki jo ti vzameš iz polja.
+
+00:50:19.492 --> 00:50:28.871
+<v Nejc Žorga Dulmin>Ti rečeš, jaz bi številko 5 za 5 točkov gibal in ta kartica skoči na iPhone in potem tapneš in jo lahko pogledaš.
+
+00:50:28.871 --> 00:50:37.917
+<v Nejc Žorga Dulmin>In je super, ker pač ostali tega seveda ne vidijo, ker ne bi samo tisti, ki je na vrsti, pogledal to kartico.
+
+00:50:37.917 --> 00:50:42.399
+<v Nejc Žorga Dulmin>In takrat ti iPhone služi za pregledovanje teh kartic.
+
+00:50:42.399 --> 00:50:52.027
+<v Nejc Žorga Dulmin>In se je obnesel super, midva z Majo sva probala sicer ena na ena, kar je malo izziv v Activityju, ampak nam je šlo.
+
+00:50:52.027 --> 00:50:53.604
+<v Nejc Žorga Dulmin>Ja, jaz sem zgubil.
+
+00:50:53.604 --> 00:50:57.837
+<v Nejc Žorga Dulmin>Poveže se zelo simpel prek Wi-Fi ali pa Bluetootha.
+
+00:50:57.837 --> 00:51:13.440
+<v Nejc Žorga Dulmin>No, vedno na koncu vsake igre te potem igre vpraša, kaj časa zmanjka, ali ste uspešno opravili nalogo in povej potem tisto ključno besedo in rečeš da, ne, tako da pač povešaj tist, kaj je.
+
+00:51:44.610 --> 00:51:46.343
+<v Nejc Žorga Dulmin>In to je Activity.
+
+00:51:46.343 --> 00:51:49.231
+<v Nejc Žorga Dulmin>Sam da čak, sam da vidim ceno.
+
+00:51:49.231 --> 00:51:53.179
+<v Nejc Žorga Dulmin>Cena je 1,79 evra, to je ta iPad verzija.
+
+00:51:53.179 --> 00:52:02.132
+<v Nejc Žorga Dulmin>Ta daljinček, oziroma remote za iPhone, ki ti služi za tisto kartico pogledat, je pa zastonj.
+
+00:52:02.132 --> 00:52:05.502
+<v Nejc Žorga Dulmin>Tako da, v bistvu, torej igra 1,79.
+
+00:52:05.502 --> 00:52:06.850
+<v Nejc Žorga Dulmin>V slovenščini.
+
+00:52:06.700 --> 00:52:07.780
+<v Alan Rener>Ej.
+
+00:52:08.620 --> 00:52:15.069
+<v Nejc Žorga Dulmin>Evo, glih še za en krog mislim, da bomo imeli čas, tako da Alan, katero imaš še za nas pripravljeno?
+
+00:52:15.069 --> 00:52:15.569
+<v Nejc Žorga Dulmin>Še eno.
+
+00:52:15.700 --> 00:52:20.216
+<v Alan Rener>In sicer The Secrets of Da Vinci.
+
+00:52:20.216 --> 00:52:35.268
+<v Alan Rener>Prej pri amneziji nisem povel, da je tisto igrica za Mac oziroma tudi druge računalniške, operacijske sisteme.
+
+00:52:35.268 --> 00:52:39.921
+<v Alan Rener>Mislim, ne za tablice in telefone.
+
+00:52:39.921 --> 00:52:45.531
+<v Alan Rener>No, ta je tudi taka, Secrets of Da Vinci.
+
+00:52:45.531 --> 00:52:50.731
+<v Alan Rener>Nima nobene veze z Da Vincijevo šifro.
+
+00:52:50.731 --> 00:52:51.962
+<v Alan Rener>Na srečo.
+
+00:52:51.962 --> 00:53:00.583
+<v Alan Rener>Zelo umirjena igra, no, še ne preganja, ni nič časovno omejeno.
+
+00:53:00.583 --> 00:53:07.288
+<v Alan Rener>Mirno se sprehajaš okoli in rešuješ razne uganki.
+
+00:53:07.288 --> 00:53:08.520
+<v Alan Rener>To je to.
+
+00:53:08.520 --> 00:53:10.500
+<v Nejc Žorga Dulmin>Ok, cool.
+
+00:53:10.500 --> 00:53:13.140
+<v Nejc Žorga Dulmin>Gospod Mark.
+
+00:53:13.200 --> 00:53:13.976
+<v Mark Bizilj>Pozdrav!
+
+00:53:13.976 --> 00:53:14.946
+<v Mark Bizilj>Evo, okej.
+
+00:53:14.946 --> 00:53:15.819
+<v Mark Bizilj>Daj pa...
+
+00:53:15.819 --> 00:53:25.420
+<v Mark Bizilj>Okej, tu še ena taka igrca, ki je kratka in enostavna, ki se lahko špilaš pet minut ali pa tri ure.
+
+00:53:25.420 --> 00:53:28.330
+<v Mark Bizilj>Ker je tudi zelo taka adiktiv.
+
+00:53:28.330 --> 00:53:32.209
+<v Mark Bizilj>Ampak, nimam pojma, točno kako razložit.
+
+00:53:32.209 --> 00:53:34.343
+<v Mark Bizilj>Jmenuje se Async Corp.
+
+00:53:34.343 --> 00:53:35.410
+<v Mark Bizilj>Async Corp.
+
+00:53:35.410 --> 00:53:39.968
+<v Mark Bizilj>Ideja za tem je, da delaš paketke na internetu.
+
+00:53:39.968 --> 00:53:49.570
+<v Mark Bizilj>Ko prižgeš igrcov, si kot nek uslužbenec in se loginaš in pošliš inbox, email, kot jih firma pošle.
+
+00:53:49.570 --> 00:53:55.292
+<v Mark Bizilj>V glavnem, ko greš v samo igrco, ne vem, da težko razložim.
+
+00:53:55.292 --> 00:54:09.840
+<v Mark Bizilj>Na levi pa desni strani so dva blokca raznobarvnih kvadratkov in potem, s tem, ko ti tapkaš na eni pa drugi strani, jih premikaš čez, torej dva bloka.
+
+00:54:38.100 --> 00:54:41.306
+<v Mark Bizilj>ti poderejo dol in ti da točke, ne?
+
+00:54:41.306 --> 00:54:59.167
+<v Mark Bizilj>Isto tako ene pet game mode-ov je, mislim, taj ena zmed spet onih takih kratkih adikti igric, ki ima tako zanimivo mehaniko in in ne vem, nek tak rahel, kaj bi rekel, humor v tem, ko je narejena.
+
+00:54:59.167 --> 00:55:04.021
+<v Mark Bizilj>Čeprav je dokaj obenem tudi zgleda ful sterilno tako.
+
+00:55:04.021 --> 00:55:07.135
+<v Mark Bizilj>Sami raznobarvni kvadratki so kaj.
+
+00:55:07.135 --> 00:55:23.531
+<v Mark Bizilj>In potem najtežji del tega je, kdaj moraš narediti, recimo 40 kvadratkov na vsake strani v 4 različnih barvah in kdaj moraš tako narediti, da se iz vseh teh 40 narediš iste barve.
+
+00:55:23.531 --> 00:55:29.118
+<v Mark Bizilj>Pozornosti izdejo na obeh straneh, kar je praktično nemogoče.
+
+00:55:29.118 --> 00:55:32.141
+<v Mark Bizilj>Tako da imam še 5 game modov itd.
+
+00:55:32.141 --> 00:55:39.560
+<v Mark Bizilj>Async Corp, sploh ne vem kje sem za to slišel in še na nobenem čartu nisem videl.
+
+00:55:40.750 --> 00:55:42.590
+<v Nejc Žorga Dulmin>To moram probati.
+
+00:55:43.230 --> 00:55:47.250
+<v Mark Bizilj>V vsakem krščenem videu si pogledajte, ker je res res res težko razložiti.
+
+00:55:49.700 --> 00:55:52.407
+<v Nejc Žorga Dulmin>Bom, bom objavil link je do videa.
+
+00:55:52.407 --> 00:55:57.502
+<v Nejc Žorga Dulmin>Jaz bi pa omenil še tale, mislim, da ga vsi igramo, Letterpress.
+
+00:55:57.502 --> 00:56:01.562
+<v Nejc Žorga Dulmin>Toliko fletna igra, da bi jo prav še enkrat omenil.
+
+00:56:01.562 --> 00:56:10.000
+<v Nejc Žorga Dulmin>Čeprav mislim, da Mark, ti, jaz tebe, na tvoj, ti si na vrsti, mi dva igrava in te čakam tako že en teden.
+
+00:56:10.000 --> 00:56:11.700
+<v Alan Rener>Ja, Mark, jaz te tudi čakam.
+
+00:56:11.700 --> 00:56:14.300
+<v Mark Bizilj>Ja, jaz ti je obzor, da igraš igro.
+
+00:56:14.200 --> 00:56:23.333
+<v Nejc Žorga Dulmin>No, bom jaz še Letterpress opisat, pa kar uskočit, če bom kakšen ključen del pozabil.
+
+00:56:23.333 --> 00:56:28.920
+<v Nejc Žorga Dulmin>Torej gre za to, da imaš ti mrežo Črk, ki je velika.
+
+00:56:29.240 --> 00:56:30.740
+<v Mark Bizilj>15 znakov.
+
+00:56:34.320 --> 00:56:40.181
+<v Nejc Žorga Dulmin>Kar narediš je, da potapkaš te črke in sestaveš neko besedo.
+
+00:56:40.181 --> 00:56:49.950
+<v Nejc Žorga Dulmin>In zdaj, katerekoli črke si ti uporabil, ko si sestavljal to besedo, te znaki se pobarvajo na modro.
+
+00:56:49.950 --> 00:56:54.150
+<v Nejc Žorga Dulmin>Število teh črk pomeni število tvojih točk.
+
+00:56:54.150 --> 00:57:05.971
+<v Nejc Žorga Dulmin>Zdaj pa na vrsti tvoj soigravc, torej igra ena na ena poteka prek interneta, prek Game Centra povabeš drugega uporabnika.
+
+00:57:05.971 --> 00:57:15.153
+<v Nejc Žorga Dulmin>Zdaj pa, ko bo soigravc na vrsti, pa lahko uporabi vse črke, ki so na tej mreži in tudi tvoje.
+
+00:57:15.153 --> 00:57:23.945
+<v Nejc Žorga Dulmin>In kadarkoli bo on tvoje črke uporabil, bo on dobil plus točke, ti pa minus za vsako črko.
+
+00:57:23.945 --> 00:57:33.323
+<v Nejc Žorga Dulmin>Na ta način se počas vedno več pik ima vsak od igravcev, vedno več polje pokritih na tej plošči.
+
+00:57:33.323 --> 00:57:42.505
+<v Nejc Žorga Dulmin>Potem je še en tak strateški, ki igra se potem po nekaj črkah počas, začne strateško odvijati.
+
+00:57:42.505 --> 00:57:52.762
+<v Nejc Žorga Dulmin>Če imaš neko črko, okrog katere so same tvoje črke, potem ta črka postane temne barve, temno-modre barve.
+
+00:57:52.762 --> 00:58:07.709
+<v Nejc Žorga Dulmin>In takrat soigravc, on sicer lahko uporab to črko, ko bo delal nova beseda, ampak ne bo pa koristil nobene točke, ne bo dobil točke in teb je ne bo vzel.
+
+00:58:07.709 --> 00:58:31.935
+<v Nejc Žorga Dulmin>Boštjana se začne dogajati vsak iz svojega kota, po vsak svoji strani, počas začne te svoje črke tako barvati in vedno več teh temno modrih črk proba dobiti, ne, ker s tem zelo onemogoča soigravcu, da bi dobil ekstra pike in se mi zdi, da povnenje.
+
+00:58:31.935 --> 00:58:37.015
+<v Nejc Žorga Dulmin>Počasi se v 4-5 besedih zadeva zelo strateško obrne.
+
+00:58:37.015 --> 00:58:49.030
+<v Nejc Žorga Dulmin>Ne gledaš več, koliko dolgo besedo boš sestavil, ampak bolj kje boš te črke vzel, da boš čim bolj obvaroval te svoje znake.
+
+00:58:49.160 --> 00:58:51.900
+<v Nejc Žorga Dulmin>Se tudi ti upazi to, Alan, Mark?
+
+00:58:52.200 --> 00:58:53.093
+<v Mark Bizilj>Ja, daj peti.
+
+00:58:53.093 --> 00:58:53.593
+<v Mark Bizilj>Ja.
+
+00:58:53.299 --> 00:58:59.071
+<v Mark Bizilj>Skoraj, hejc, in kakšni ljudi se tega sploh ne zavedajo, njih je zelo lahko zmagati.
+
+00:58:59.071 --> 00:59:03.400
+<v Mark Bizilj>Vsaj, če so novi igralci, pa si niso lahko nekaj brali navodil.
+
+00:59:04.220 --> 00:59:04.720
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:59:04.699 --> 00:59:08.664
+<v Nejc Žorga Dulmin>Jaz sem prvič mogel kar help pogledat, kaj zdaj to pomeni.
+
+00:59:08.664 --> 00:59:11.535
+<v Nejc Žorga Dulmin>Aha, te so zvarovani, tam so pike, tam ne.
+
+00:59:11.535 --> 00:59:26.987
+<v Nejc Žorga Dulmin>ne, pa najprej mi sploh ni bilo, jaz sem gledal konec igre, ne, ker en, ker sem z nekom igral in je bilo vedno Po naključju smo končali igro, ko je on prišel do 20 pik in smo mislili, aha, do 20 je, ko on nabere 20 pike, konc.
+
+00:59:26.987 --> 00:59:33.140
+<v Nejc Žorga Dulmin>Je pa konc takrat, ko so vsa polja, vse črke porabljene in takrat igra samodejno zaključi.
+
+00:59:33.140 --> 00:59:37.379
+<v Nejc Žorga Dulmin>Ne glede na to, kdo je bil zadnji, ampak samo kdo ima več pik.
+
+00:59:37.379 --> 00:59:47.156
+<v Nejc Žorga Dulmin>In ja, kot si Mark takrat že omenil, da je igra zelo, zelo odzivna, zelo taka simpatična, zelo preprosta je, ampak zelo odzivna, zelo hit se...
+
+00:59:47.156 --> 00:59:55.360
+<v Nejc Žorga Dulmin>Ma, jaz kar včasih kar malo klikam na ene dele zaslona, zato ker vse tako se lepo premika, vse se tako poveča, pomanjša.
+
+00:59:55.220 --> 00:59:56.380
+<v Alan Rener>Ja, jaz tudi.
+
+00:59:56.200 --> 00:59:59.153
+<v Mark Bizilj>Če swipaš na igro, to kaj je remove.
+
+00:59:59.153 --> 01:00:16.540
+<v Mark Bizilj>Da, da, mislim, tukaj je izjemno dober primer take tekoče, lepe animacije, nekak najboljša, kakor je lahko le na iPhone animacija, ker se tiče, da je tekoča in taka prijazna in lepa in luštkana in vesela, ne vem.
+
+01:00:16.200 --> 01:00:17.359
+<v Nejc Žorga Dulmin>Točno tako.
+
+01:00:17.359 --> 01:00:28.949
+<v Nejc Žorga Dulmin>Zdaj pa čist preden zaključma, moramo pa še kakšno reči o Dream of Pixels, glede na to, da smo že že prej nas.
+
+01:00:28.949 --> 01:00:34.955
+<v Nejc Žorga Dulmin>Alan, čestitim za več kot miljon točk v klasičnem načinu.
+
+01:00:34.955 --> 01:00:43.700
+<v Nejc Žorga Dulmin>Povej, kako je bilo tam, od 500 tisoč do miljon sto, povej mi, koliko si se tresel.
+
+01:00:43.700 --> 01:00:47.318
+<v Alan Rener>Meni se panika začne tam na 700, 800, 1000.
+
+01:00:47.318 --> 01:00:53.461
+<v Alan Rener>Zdaj zadnje igre, ko igram, navadno pridem za 600, potem pa kaj zafrknem.
+
+01:00:53.461 --> 01:00:59.435
+<v Alan Rener>Ja, najprej mi je bil cilj tebe, Nejc, premagati in je bila motivacija.
+
+01:00:59.435 --> 01:01:00.361
+<v Alan Rener>Potem pa...
+
+01:01:00.361 --> 01:01:05.578
+<v Alan Rener>Pozor, pa tako, pa sem igral, igral, sem videl, koliko to gre.
+
+01:01:05.578 --> 01:01:16.096
+<v Alan Rener>In sem igral in igral in naenkrat nisem niti, skoč ne gledam rezultata med igro, ker če gledam, potem, uu, zdaj moram paziti.
+
+01:01:16.096 --> 01:01:21.565
+<v Alan Rener>Tako da raje ne vem, kakšen je rezultat in samo igram in stiskam.
+
+01:01:21.565 --> 01:01:27.540
+<v Alan Rener>In kar naenkrat je bil tisti, koliko bil, miljon, sto ali nekaj tašnih.
+
+01:01:27.540 --> 01:01:28.040
+<v Alan Rener>Ja.
+
+01:01:27.792 --> 01:01:28.718
+<v Alan Rener>Neverjetno.
+
+01:01:28.718 --> 01:01:32.420
+<v Alan Rener>Tudi tiste, tisti Nightmare, ko si že zanič.
+
+01:01:34.100 --> 01:01:39.460
+<v Nejc Žorga Dulmin>Ja, Nightmare, ki je na začetku da tiste kocke na zaslon, ki jih moraš najprej odstraniti.
+
+01:01:39.460 --> 01:01:42.080
+<v Nejc Žorga Dulmin>V bistvu cilj je, da jih odstraneš čim prej.
+
+01:01:42.200 --> 01:01:56.766
+<v Alan Rener>Kako je, tistih 20 sekund tvojih, ali pa tudi manj, ko sem gledal ljudi, ko sem imel koliko, eni deset, nepojmljivo mi je bilo, kako lahko tako hitro nekaj narediš.
+
+01:01:56.766 --> 01:02:13.641
+<v Alan Rener>Tisto sem se pa veliko bolj matral, matral in sem že obupal in zadnjo igro sem čisto se izklopil hotenje narediti dober rezultat in sem samo skoraj da naključno tapkal in naenkrat 14 sekund.
+
+01:02:13.641 --> 01:02:14.618
+<v Alan Rener>Neverjetno.
+
+01:02:14.618 --> 01:02:20.214
+<v Alan Rener>Pa dobra taktika in še en nasvet za tisti, za klasično verzijo.
+
+01:02:20.214 --> 01:02:26.520
+<v Alan Rener>Kaj ti dajo veliko točk je, da se potrudiš, tisti lik, ko je osvetljen.
+
+01:02:26.900 --> 01:02:29.400
+<v Nejc Žorga Dulmin>Ja, tisti bonus lik.
+
+01:02:29.200 --> 01:02:30.911
+<v Alan Rener>Tisti bonus, ja.
+
+01:02:30.911 --> 01:02:33.691
+<v Alan Rener>Jaz sem šel na to taktiko.
+
+01:02:33.691 --> 01:02:37.540
+<v Alan Rener>Če se le da, probam tisto napolniti.
+
+01:02:38.200 --> 01:02:40.403
+<v Nejc Žorga Dulmin>Kaj pa da s palčko podiraš?
+
+01:02:40.403 --> 01:02:42.280
+<v Nejc Žorga Dulmin>A to pa nisi to gledal.
+
+01:02:43.460 --> 01:02:44.680
+<v Alan Rener>Kako s palčko?
+
+01:02:44.700 --> 01:02:52.315
+<v Nejc Žorga Dulmin>Torej, da probaš štir vrstice naenkrat podret, s palčko, s tisto, kar so štiri pokončne.
+
+01:02:52.315 --> 01:02:58.545
+<v Nejc Žorga Dulmin>Aš tako, ko pri Tetrisu, največ pik si dobil, če si štir naenkrat podrl.
+
+01:02:58.545 --> 01:03:10.660
+<v Nejc Žorga Dulmin>In tle je tudi tako, če podereš štiri vrstice naenkrat, če zaključeš na koncu štiri, je pač več pik, ampak praviš, da na to nisi nač gledal.
+
+01:03:10.700 --> 01:03:12.637
+<v Alan Rener>Ne, na to ne.
+
+01:03:12.637 --> 01:03:15.020
+<v Alan Rener>Nisem opazil še.
+
+01:03:15.520 --> 01:03:20.620
+<v Nejc Žorga Dulmin>Sej ta je bolj rizična, ker moraš pač čakati, da pride palička pravočasno, ali ne?
+
+01:03:20.500 --> 01:03:21.000
+<v Alan Rener>Ja.
+
+01:03:20.872 --> 01:03:22.857
+<v Alan Rener>Sej vedno pride.
+
+01:03:22.857 --> 01:03:27.200
+<v Alan Rener>Samo moraš počakati, kašen lik čez.
+
+01:03:28.340 --> 01:03:34.280
+<v Nejc Žorga Dulmin>Mark, ti si zadnjič glih med snemanjem podcasta kupil Dream of Pixels in kako je po enem tednu?
+
+01:03:34.700 --> 01:03:37.652
+<v Mark Bizilj>Priznavam, sem jaz grozen igralc.
+
+01:03:37.652 --> 01:03:38.278
+<v Mark Bizilj>Grozen.
+
+01:03:38.278 --> 01:03:43.020
+<v Mark Bizilj>Do zdaj mi ni ratal čez sto tisoč prijet, tako da ja.
+
+01:03:44.720 --> 01:03:48.460
+<v Nejc Žorga Dulmin>No naslednjič, če mu spet vprašajo, da boš lahko poveš, da vpovede.
+
+01:03:48.460 --> 01:03:50.989
+<v Mark Bizilj>Koliko časa traja, da prideš do...
+
+01:03:50.989 --> 01:03:56.120
+<v Mark Bizilj>Koliko časa čist samga igranja traja, da prideš do, ne vem, milijona.
+
+01:03:56.200 --> 01:04:08.057
+<v Nejc Žorga Dulmin>Ne, men se zdi, da pol nekje, ko prideš nad 500 tisoč, se to zelo hitro povečuje, zato ker z višjimi stopnjami dobiš več pik, kar rešuješ stvar.
+
+01:04:08.057 --> 01:04:09.703
+<v Nejc Žorga Dulmin>Tako da ni linearno.
+
+01:04:09.703 --> 01:04:15.220
+<v Nejc Žorga Dulmin>Se to bo Alan lahko povedal, ker greš od 600 do miljon, zelo hitro.
+
+01:04:16.200 --> 01:04:24.190
+<v Alan Rener>Na začetku se zelo vleče, gre počasi dol in lahko čaraš in delaš kar češ, nabiraš točke počasi.
+
+01:04:24.190 --> 01:04:27.723
+<v Alan Rener>Potem pa, ko enkrat pospeši, gre pa hitro.
+
+01:04:27.723 --> 01:04:37.059
+<v Alan Rener>Ne znam pa povedati, koliko to traja, ali igram pet minut ali deset minut, nivam pojma, sploh ne gledam na uro.
+
+01:04:37.059 --> 01:04:45.386
+<v Alan Rener>Niti, ker ne gledam rezultata med igro, niti to ne vem, v koliko času prijem do kakšnega rezultata.
+
+01:04:45.386 --> 01:04:46.900
+<v Alan Rener>Lahko pa pogledam.
+
+01:04:47.470 --> 01:04:48.856
+<v Mark Bizilj>Še eno vprašanje.
+
+01:04:48.856 --> 01:04:52.850
+<v Mark Bizilj>A ste vidva igrali ful tetris, kot v preteklosti?
+
+01:04:52.550 --> 01:04:54.610
+<v Nejc Žorga Dulmin>Ja, kar veliko.
+
+01:04:54.700 --> 01:04:55.541
+<v Mark Bizilj>Aha, okej.
+
+01:04:55.541 --> 01:04:57.896
+<v Mark Bizilj>To mogoče tudi malo razloži.
+
+01:04:57.896 --> 01:05:08.579
+<v Mark Bizilj>Ker men je, jisem prav lahko bi objavljal moje fejle, ker enkrat se bo dobesedno iz leve strani do desne strani diagonalo pikt.
+
+01:05:08.579 --> 01:05:11.103
+<v Mark Bizilj>Samo ena je bila eno bolj dol.
+
+01:05:11.103 --> 01:05:14.720
+<v Mark Bizilj>Ja, ne vem, ko bi točno povratila, ampak...
+
+01:05:16.040 --> 01:05:17.748
+<v Nejc Žorga Dulmin>Ja, se zdi je bilo pravzaprav.
+
+01:05:17.748 --> 01:05:21.620
+<v Nejc Žorga Dulmin>Boš naslednjič ti špilo, pa bova midva opazovala, pa potem povedala.
+
+01:05:23.400 --> 01:05:24.260
+<v Mark Bizilj>Hrajšne.
+
+01:05:25.660 --> 01:05:27.200
+<v Nejc Žorga Dulmin>Ok.
+
+01:05:26.220 --> 01:05:29.720
+<v Mark Bizilj>pa ful dobra igrca, zelo je tako adiktivni.
+
+01:05:32.500 --> 01:05:37.147
+<v Nejc Žorga Dulmin>Današnja je bila bolj zabavna, tako da dajmo kar zapakirati tole 11.
+
+01:05:37.147 --> 01:05:37.693
+<v Nejc Žorga Dulmin>epizodo.
+
+01:05:37.693 --> 01:05:40.700
+<v Nejc Žorga Dulmin>Hvala Alan, povej nam, kje te lahko najdemo.
+
+01:05:40.700 --> 01:05:43.025
+<v Alan Rener>Twitter afnaalanpepelko.
+
+01:05:43.025 --> 01:05:49.807
+<v Alan Rener>Pišite me lahko tudi v Game Centru, pa me izzovete na Dream of Pixels.
+
+01:05:49.807 --> 01:05:52.519
+<v Alan Rener>Tam pa imam nick Alanondolo.
+
+01:05:52.519 --> 01:05:54.360
+<v Alan Rener>Al-a-n-o-n-d-o-l-o.
+
+01:05:55.360 --> 01:06:02.483
+<v Nejc Žorga Dulmin>Ja, prosim, naj ga nekdo izzove in naj premaga, da ne bo sam govoril, da je mene premagal.
+
+01:06:02.483 --> 01:06:03.512
+<v Nejc Žorga Dulmin>Super, hvala.
+
+01:06:03.512 --> 01:06:08.260
+<v Nejc Žorga Dulmin>Mark, povej nam, kater spletni iskalnik bomo spoznali danes.
+
+01:06:09.240 --> 01:06:11.457
+<v Mark Bizilj>Ali mi predlagate kakšnega?
+
+01:06:11.457 --> 01:06:13.756
+<v Mark Bizilj>Na pamet ne vem več še obaj.
+
+01:06:13.756 --> 01:06:29.934
+<v Mark Bizilj>Mislim, da smo s tem denom zaključili našo serijo spletnih brskalnikov in rekli, ker da, greste na, recimo, biz.si, B-B-I-Z-R-R-P-I-K-A-SI, ki je moj blog, slash, ne vem kaj in malinko je do vsega.
+
+01:06:29.934 --> 01:06:30.434
+<v Mark Bizilj>In ja.
+
+01:06:30.426 --> 01:06:40.116
+<v Mark Bizilj>Na žalost zmanjkalo brskalnikov, mislim verjetnih ni, ampak se mislim, da smo odpustili še kdaj daljce do brskalnikov.
+
+01:06:40.116 --> 01:06:45.700
+<v Mark Bizilj>Če sem pa še kakšen panteg spomnil, pa bomo nadaljevali tole serijo.
+
+01:06:45.700 --> 01:06:46.464
+<v Nejc Žorga Dulmin>Ok, super.
+
+01:06:46.464 --> 01:06:57.386
+<v Nejc Žorga Dulmin>Moje ime je Nejc, na Twitterju me najdete pod vzdevkom NejcD, sicer se ukvarjam z izobraževanjem, gradim e-tečaje in pišem tudi za jabolko.org.
+
+01:06:57.386 --> 01:07:03.954
+<v Nejc Žorga Dulmin>Povezave do vseh stvari, ki smo jih omenili v tej epizodi, najdete na bitni.dulmin.si.
+
+01:07:03.954 --> 01:07:10.065
+<v Nejc Žorga Dulmin>Naslednjič bomo govorili o Inbox Zero, metodologiji praznega e-poštnega predala.
+
+01:07:10.065 --> 01:07:14.342
+<v Nejc Žorga Dulmin>Hvala, da ste bli z nami in lepo se mejte do naslednjič.
+
+01:07:14.342 --> 01:07:14.842
+<v Nejc Žorga Dulmin>Živjo!
+
+01:07:15.810 --> 01:07:16.950
+<v Alan Rener>Lep pozdrav!

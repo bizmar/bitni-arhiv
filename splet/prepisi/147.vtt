@@ -1,0 +1,1779 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.520 --> 00:00:07.123
+<v Alan Rener>Dobar dan in lepo pozdravljeni v 147.
+
+00:00:07.123 --> 00:00:09.558
+<v Alan Rener>epizodi bitnih pogovorov.
+
+00:00:09.558 --> 00:00:11.214
+<v Alan Rener>Danes je torej 4.
+
+00:00:11.214 --> 00:00:16.960
+<v Alan Rener>oktober 2016 in danes sva z vami Alan Rener in Mark Bizilj.
+
+00:00:16.700 --> 00:00:18.000
+<v Mark Bizilj>Živjo, Alan.
+
+00:00:18.000 --> 00:00:19.300
+<v Mark Bizilj>Živjo, Mark.
+
+00:00:19.300 --> 00:00:20.708
+<v Mark Bizilj>Ja, Nejca ni.
+
+00:00:20.708 --> 00:00:21.792
+<v Mark Bizilj>Ima gužvo.
+
+00:00:21.792 --> 00:00:32.300
+<v Mark Bizilj>Tako da sva izjemno pripravljena in bova definitivno speljala epizodo, ki bo ista kot vse ostale.
+
+00:00:32.000 --> 00:00:38.280
+<v Alan Rener>Tako, danes sva full accidental, no še bolj kot običajno.
+
+00:00:38.280 --> 00:00:41.440
+<v Mark Bizilj>Ker se bolj nič ni zgodilo, to je del problema.
+
+00:00:41.700 --> 00:00:56.317
+<v Alan Rener>Tudi, pa to je tako, kaj znam, jaz sem imel druge stvari in nisem kaj dosti sledil, kar bi se zgodilo ali kaj takega, tudi nisem kaj dosti preverjal.
+
+00:00:56.317 --> 00:01:04.166
+<v Alan Rener>Testiral, iOS desetke, pa Siere, nekaj že, bomo o tem kasneje govorili, o Sieri.
+
+00:01:04.166 --> 00:01:15.840
+<v Alan Rener>Ja, moj glas je malo tak, bolj bogi, včeraj sem bil na koncertu, sem pel zraven pevca, mislim ne na odru, ampak spodaj.
+
+00:01:15.810 --> 00:01:17.110
+<v Mark Bizilj>Sam zase.
+
+00:01:17.830 --> 00:01:22.470
+<v Alan Rener>Ja, sam zase, itak se me ni slišalo, ampak glas je odšel.
+
+00:01:22.700 --> 00:01:24.800
+<v Mark Bizilj>A imaš kakšen čaj?
+
+00:01:25.000 --> 00:01:27.351
+<v Alan Rener>Ne, v bistvu nisem nič vzel.
+
+00:01:27.351 --> 00:01:30.206
+<v Alan Rener>Sem več ali manj cel dan bil tiho.
+
+00:01:30.206 --> 00:01:31.297
+<v Alan Rener>Zdaj govorim.
+
+00:01:31.297 --> 00:01:31.797
+<v Alan Rener>Ok.
+
+00:01:31.549 --> 00:01:34.320
+<v Alan Rener>Ja, upam, da bo zdržalo do konca.
+
+00:01:34.020 --> 00:01:35.100
+<v Mark Bizilj>Jaz tudi.
+
+00:01:35.720 --> 00:01:37.460
+<v Alan Rener>Ker že zdaj je čud.
+
+00:01:38.340 --> 00:01:41.842
+<v Mark Bizilj>Če imaš kakšen kozarc vode pri sebi, spi vloče.
+
+00:01:41.842 --> 00:01:44.300
+<v Mark Bizilj>Če kaj pa nimaš si ga pejt iskat.
+
+00:01:44.200 --> 00:01:45.712
+<v Alan Rener>Hvala, bom šel.
+
+00:01:45.712 --> 00:02:04.260
+<v Alan Rener>Najprej, da upeljem, da nam je Matej, naš poslušalec, poslal eno vprašanje in normalno bi na hitro preletel jaz v vprašanje, in bom prašal tebe, Mark, kaj nas vprašuje, če lahko poveš.
+
+00:02:05.940 --> 00:02:25.860
+<v Mark Bizilj>Sprašuje, da če vemo za kakšno aplikacijo, ki ti sledi porabi podatkov na telefonu, na iOS-u in ki ti tudi da opozorilo ob nekem, ko boš presegel neko količino podatkov in to opozorilo mora biti vidno, ne sme biti na podlagi tega, da moraš vsak dan.
+
+00:02:25.860 --> 00:02:35.940
+<v Mark Bizilj>Aplikacijo posebi pržgati in tako naprej, ne, ampak mora permanentno delat v ozadju in ti da to pozorilo, to je njegova želja.
+
+00:02:38.130 --> 00:02:54.807
+<v Alan Rener>In, a vem, okej, jaz ne poznam nič tega, nisem, žal nikoli niti, znam, a nismo morda kdaj omenjali nekaj podobnega, ali je to Nejc govoril v zvezi z Mekom?
+
+00:02:54.807 --> 00:02:55.307
+<v Alan Rener>Da.
+
+00:02:56.200 --> 00:02:59.480
+<v Mark Bizilj>Ja, pač na Macu imamo še en mod, to je vreden.
+
+00:03:00.940 --> 00:03:05.016
+<v Alan Rener>Ja, to je to, ja, potem sem to zamešal.
+
+00:03:05.016 --> 00:03:07.420
+<v Alan Rener>Ne, TripMode, TripMode.
+
+00:03:07.420 --> 00:03:28.740
+<v Alan Rener>Jaz imam pač toliko podatkov, da mi to praktično ne rabi, ker za mojo rabo več mesecov preizkušeno nisem nikoli prišel do, mislim, redko sem prišel do 80%, mogoče 90% sem največ zdaj v tem planu, ki imam.
+
+00:03:30.700 --> 00:03:50.594
+<v Mark Bizilj>Tukaj gleda kot da je, da on mogoče plačuje po megabajtu in pa če je rekel tudi, da je mu prišlo nekaj čudnega pake, ki je mu je Music App prenesel 7 gigabajtu podatkov na telefon, čeprav so že bili na telefonu, ne vem, in gledam, da je imel pa veliko račun in zdaj pač malo gleda to.
+
+00:03:50.594 --> 00:03:51.365
+<v Mark Bizilj>Ja, ne vem.
+
+00:03:51.365 --> 00:04:01.242
+<v Mark Bizilj>Edina moja ideja, ki tudi nisem preveril, je to, da se mi zdi, da se da pri operaterju naštima, da ti oni pošle SMS, preden prekoračiš nekaj.
+
+00:04:01.242 --> 00:04:12.169
+<v Mark Bizilj>Če proponovati je bolj to, če imaš nekaj zakupljeno, preden pridejo, ne vem, ko pridejo 90% zakupljeno, ti pa pošle SMS, ampak če se pa to obračuna, ne vem.
+
+00:04:12.169 --> 00:04:16.232
+<v Mark Bizilj>megabajte ali nekje, pa ne vem točno, kako to funkcionira.
+
+00:04:16.232 --> 00:04:23.728
+<v Mark Bizilj>Ker si definitivno poklical operaterja in vprašal, če se da, kaj narediti na to temo, z kakšnimi upozorili.
+
+00:04:23.728 --> 00:04:27.160
+<v Mark Bizilj>Ker mislim, da je to najbolj zanesljivo od vsega.
+
+00:04:28.180 --> 00:04:31.608
+<v Alan Rener>To je v bistvu upozorilo pred...
+
+00:04:31.608 --> 00:04:38.679
+<v Alan Rener>Mislim, to je pred tem, ko ti potečejo te podatke, tako upozorilo.
+
+00:04:38.679 --> 00:04:39.179
+<v Alan Rener>Ja.
+
+00:04:39.440 --> 00:04:58.199
+<v Mark Bizilj>Oziroma, če lahko naštimaš, da ne vem, če ti račun prese, če imaš pač tak plan, da ti računajo po megabajtu, potem mogoče imaš nekaj, da če pride račun več kot toliko, pa toliko evrov, da ti pošlo sporočilo, ne, in zmišljujem si, sej ne vem, če to niti možno, ampak jaz bi vprašal, no.
+
+00:04:58.199 --> 00:05:05.308
+<v Mark Bizilj>Ker tako, drgače pa če kdo od poslušalcev kaj o tem ve, naj nam prosim pošlje mejl, al pa nam tvitne ali pa.
+
+00:05:05.308 --> 00:05:07.480
+<v Mark Bizilj>Ne vem, so več ali manj možnosti.
+
+00:05:07.530 --> 00:05:09.679
+<v Alan Rener>Ja, nam napiše pismo.
+
+00:05:09.679 --> 00:05:23.901
+<v Alan Rener>Naprej v tem vprašanju, ki se veže na music, če smo mi doživeli kdaj kaj podobnega, da nam je aplikacija music, ki je prenašala dol stvari.
+
+00:05:23.901 --> 00:05:26.970
+<v Alan Rener>Ti si imel kdaj kaj podobnega?
+
+00:05:27.490 --> 00:05:29.950
+<v Mark Bizilj>Ne, mislim, ne vem, mogoče.
+
+00:05:30.200 --> 00:05:35.662
+<v Alan Rener>Nisem zasledil, da bi kje ljudje govorili o tej napaki.
+
+00:05:35.662 --> 00:05:44.400
+<v Alan Rener>Prav konkretno se, mogoče je bil en tak en, kaj se reku, mogoče enkratna napaka, ne vem.
+
+00:05:44.340 --> 00:05:46.560
+<v Mark Bizilj>Ja, jaz tudi ne vem.
+
+00:05:46.700 --> 00:06:09.251
+<v Alan Rener>Še ne odkrit bug, kot jih ima, ker meni se enkrat, sicer muzika, zdaj ne vem koliko časa že nisem naročen, čudna taka napaka je bila, verjetno se mi že omenil, ko mi je, se pravi pesmi, ki sem imel downloadane od muzika, od naročnine muzika.
+
+00:06:09.251 --> 00:06:21.978
+<v Alan Rener>Neki se je zaštekal in sem ga mogel ne vem kolikor krat resetirati in potem je kar spremenil tiste pesmi v purchased, se pravi kupljene.
+
+00:06:21.978 --> 00:06:30.680
+<v Alan Rener>In tako da vzaj imam ene tri komade, ki se je iTunes odločil, da sem jih kupil, pa jih nisem.
+
+00:06:31.560 --> 00:06:34.369
+<v Mark Bizilj>Ok, Apple Music je čudno, ne?
+
+00:06:34.369 --> 00:06:34.869
+<v Mark Bizilj>Ja.
+
+00:06:34.369 --> 00:06:44.300
+<v Alan Rener>Ja, Apple Music, no, si, to sem, to, to sem povel to primer, ker se dogajajo take napake v muziku in, samo jate, ta napaka je druga.
+
+00:06:44.200 --> 00:06:45.007
+<v Mark Bizilj>Ja, sem res.
+
+00:06:45.007 --> 00:07:09.019
+<v Mark Bizilj>Ne vem, ki je tudi Apple Music, vem, da ti, pač, ti ne prene, če ti imaš novo telefon, ti, pač, vsakič, ki, v bistvu, daš novo, a je, zgodno, sveže, moraš na novo downloadi muziko z Apple Music, a ne, nekako, nekako ne moreš reči, pač, downloadi vse, kukor vem, zmeram, pač, v bistvu, ti, če imaš Apple Music, rečeš, pač, vsak album posebej ne ga downloada.
+
+00:07:09.019 --> 00:07:15.745
+<v Mark Bizilj>Vsaj tako je bilo v mojih izkušnjah vzaj, ker lih tko, ko smo že lih do tega prišli, sem se spomnil.
+
+00:07:15.745 --> 00:07:33.972
+<v Mark Bizilj>Jaz sem zdaj, ne vem, naslednji mesec bom zdaj šel dol iz Google Musica in probal z en mesec spet Apple Music in bom videl, kako bo šlo, ker sem od vseh ljudi videl, da so njiho priporočila znatno boljša sploh za tip muzike, ki je meni všeč, kar je fajn in, ja, no, bomo.
+
+00:07:33.972 --> 00:07:59.060
+<v Mark Bizilj>V naslednjih epizodah, če kaj na to temo bomo rekel, ker zdaj imaš pač ono, da koliko je Spotify, da ti priporoča pač nove stvari, pa stvari, ki misli, da ti bo všeč, tako stvari, ki jih že poznaš, ne, tudi ta T2 playlist ni več, to, ki tizga for you in intro tu, ne vem kaj, vsej upam, da ne, ampak za zdaj še ne vem, ker še nisem preklopil, tako da to je nekaj za naprej.
+
+00:07:59.200 --> 00:08:08.250
+<v Alan Rener>No, naravno te novice so tudi mene tako dale misliti, kaj pa če bi jaz to probal, ker zgleda dobro ta, zgleda dobro priporočila.
+
+00:08:08.250 --> 00:08:19.280
+<v Alan Rener>Kar me je čisto tako mimogrede spomnilo pred uradnim začetkom, ko sem jaz iskal priporočila, me je zdaj, si me spomnil z muzikom, kaj sem hotel priporočati.
+
+00:08:19.700 --> 00:08:20.776
+<v Mark Bizilj>Tako da, jej!
+
+00:08:20.776 --> 00:08:23.092
+<v Mark Bizilj>Lahko zapišiš v zapiske, ok.
+
+00:08:23.092 --> 00:08:50.231
+<v Mark Bizilj>Ja, no, še na temu nazaj, torej, bitni pogovori afna gmail.com, če kdo ve kakšen, mislim, uporablja redno kakšen app, ki ima funkcijo, da te upozori, ko si presegel neke podatke, prez, da ga moraš odprt vsak dan in če tu pač veš, da to dela, ne samo, da si pisal, da piša, da dela, ampak veš, da to dela, prosim, mail ali tweet.
+
+00:08:50.231 --> 00:08:50.976
+<v Mark Bizilj>In hvala.
+
+00:08:50.976 --> 00:08:52.300
+<v Mark Bizilj>To, ja, tako je.
+
+00:08:52.810 --> 00:08:55.990
+<v Alan Rener>No, a kaj se pa kaj dogaja v Sieri?
+
+00:08:56.570 --> 00:09:01.371
+<v Mark Bizilj>Čaki, prejšnjič sem govoril, pa sem ene par stvari pozabil.
+
+00:09:01.371 --> 00:09:03.650
+<v Mark Bizilj>In kaj so te tvoje izkušnje?
+
+00:09:05.240 --> 00:09:17.724
+<v Alan Rener>Ja, ena izkušnja je ta, ne vem, če bi sploh omenil, ker nisem prepričan, da je povezano s Sierro, tako da jo bom pustil.
+
+00:09:17.724 --> 00:09:19.389
+<v Alan Rener>Ampak drugače...
+
+00:09:19.389 --> 00:09:23.551
+<v Alan Rener>Mi dela vse ok, tudi še ko je bila beta.
+
+00:09:23.551 --> 00:09:30.209
+<v Alan Rener>Noben program ni jokal, da nekaj ne dela, da bi kaj bilo narobe.
+
+00:09:30.209 --> 00:09:33.642
+<v Alan Rener>Mogoče tista stvar, ki jo opažam.
+
+00:09:33.642 --> 00:09:44.566
+<v Alan Rener>Je nek čuden glitch, ki se pojavi v Safariju in sicer, za ga probam reproducirati, pa mi ne uspe, je tak.
+
+00:09:44.566 --> 00:10:06.518
+<v Alan Rener>Sem v bistvu tam, ker imam majhen ekran, imam jaz na safari na fullscreen in tam zgorej, ko je med v nasivina, v prostor med tem gumbom za odpret sidebar in url vrstico, tam notr včasih, ko preskakujem med temi.
+
+00:10:06.518 --> 00:10:24.100
+<v Alan Rener>zavihki, mi je kot da ne bi naredilo do konca vse tiste ozadjevni efekt, veš, ki se vidi transparentno, je kar neka črta tam, provno, kot da bi bilo slabo sprogramirano.
+
+00:10:23.700 --> 00:10:49.370
+<v Mark Bizilj>Ok, moj čuden bag, ki mislim, da je od Siere, čeprav nisem ziher, ampak vem, da sem ga zdaj ful opazil, da se ne spomnim, da sem ga doživel do zdaj, ki je tak zelo specifičen in sicer, če si v drugem oknu, recimo, jaz sem pač skozi odprt tweetbot pa Safari v svojem primarnem oknu, ne, in če sem recimo, da je tweetbot v spredju, če pač Safari pa v zadju, če jaz...
+
+00:10:49.370 --> 00:10:55.137
+<v Mark Bizilj>S tem, da je Tweetbot v zadju, kliknem na en drug tab, kakor tisti je aktiven, ne?
+
+00:10:55.137 --> 00:10:55.637
+<v Mark Bizilj>Ja.
+
+00:10:55.348 --> 00:10:59.638
+<v Mark Bizilj>Bo v istem času Safari šel v sprede in tab se bo zamenil, ne?
+
+00:10:59.638 --> 00:11:01.818
+<v Mark Bizilj>Tako kot bi pričakal, da se bo.
+
+00:11:01.818 --> 00:11:02.318
+<v Mark Bizilj>Ja.
+
+00:11:02.029 --> 00:11:02.529
+<v Mark Bizilj>Ok.
+
+00:11:02.029 --> 00:11:03.770
+<v Alan Rener>To sem zdaj probal in tako naredi.
+
+00:11:03.700 --> 00:11:15.332
+<v Mark Bizilj>Če pa jaz recimo sem v Tweetbotu, pa hočem odprti nov tab, s tem da pritisnem plus, ki je čisto na koncu tabov, ker očitno jaz tist plus dolgokrat uporabljam, brez da jim ti vendar uporabljam.
+
+00:11:15.332 --> 00:11:24.056
+<v Mark Bizilj>Pa, ko kliknem na plus, najprej samo preklopi na okno safarija in ne naredi nove taba in pa ga treba še enkrat klikniti in potem naredi nov tab.
+
+00:11:24.056 --> 00:11:26.600
+<v Mark Bizilj>In mislim, da je to drugačko, kar je bilo.
+
+00:11:26.700 --> 00:11:40.532
+<v Alan Rener>Evo, zdaj, meni dela isto, ker sem sprobal hkrati, ko si govoril in se ne spomnim, kako je bilo, ampak ne bi pa pričakoval takšnega obnašanja.
+
+00:11:40.532 --> 00:11:42.480
+<v Alan Rener>To bi moglo odpreti.
+
+00:11:42.700 --> 00:11:43.440
+<v Mark Bizilj>Direktno.
+
+00:11:43.440 --> 00:11:44.426
+<v Mark Bizilj>Se strinjam.
+
+00:11:44.426 --> 00:11:45.823
+<v Mark Bizilj>Tako, mala stvar.
+
+00:11:45.823 --> 00:12:01.605
+<v Mark Bizilj>Zdaj, tista stvar, ki, pač ena stvar, ki na nov naložiš, se lahko še vredno fali, Siero gor na računalnik, dela en velik kup stvari v ozadju, sploh če pač greš iz enega sistema na drugega, ne?
+
+00:12:01.605 --> 00:12:10.236
+<v Mark Bizilj>Ena stvar je tudi, da, oziroma, prva stvar je tudi, da arhiv, pač ne arhivira, analizira vse fotografije.
+
+00:12:10.236 --> 00:12:12.291
+<v Mark Bizilj>Kar traja kar nekaj časa.
+
+00:12:12.291 --> 00:12:12.791
+<v Mark Bizilj>Ja.
+
+00:12:12.537 --> 00:12:23.798
+<v Mark Bizilj>In v istem času tudi, v istem času, mislim, oziroma tisto, kar se hoti reči, je to, da, sorry, dobu se nek mail in je čisto zelo pozorno.
+
+00:12:23.798 --> 00:12:24.538
+<v Mark Bizilj>Ja, mail.
+
+00:12:24.538 --> 00:12:28.812
+<v Mark Bizilj>Ok, tisto, kar tudi, ne, ne, bla, bla, bla, bla, ok.
+
+00:12:28.812 --> 00:12:34.319
+<v Mark Bizilj>Fotke, se obrazi ne sinkajo med napravami, kar je izjemno nadležno.
+
+00:12:34.319 --> 00:12:35.717
+<v Mark Bizilj>Mislim, da se ne.
+
+00:12:35.717 --> 00:12:37.114
+<v Mark Bizilj>Mislim, da se ne.
+
+00:12:37.114 --> 00:12:45.087
+<v Mark Bizilj>Tako da zdaj ima vsaka, plus mislim, da se tudi klasifikacija predmetov ne sinkajo med napravami.
+
+00:12:45.087 --> 00:12:56.019
+<v Mark Bizilj>Ampak načeloma bi, mislim, da mogo biti ista klasifikacija od vseh naprav, ampak načeloma pač vsaka naprava more svoje delo narediti.
+
+00:12:56.019 --> 00:12:58.485
+<v Mark Bizilj>Kar je tako super neoptimalno.
+
+00:12:58.485 --> 00:13:06.376
+<v Mark Bizilj>In je definitivno nekaj, kar bi se preko Keychaina na nek mod lahko varno sinkalo med napravami.
+
+00:13:06.376 --> 00:13:09.581
+<v Mark Bizilj>To, ok, druga stvar je pa optimizacija.
+
+00:13:09.581 --> 00:13:11.307
+<v Mark Bizilj>Do tega nismo prišli.
+
+00:13:11.307 --> 00:13:14.349
+<v Mark Bizilj>Do optimizacije prišli na dva načina.
+
+00:13:14.349 --> 00:13:17.390
+<v Mark Bizilj>Eno je, da klikneš na About this Mac.
+
+00:13:17.390 --> 00:13:33.747
+<v Mark Bizilj>In greš na storage in daš manage in potem imaš tam tako stvar in na te poli stvari piše recommendations in potem imaš storage in iCloud, optimize storage, empty trash automatically pa reduce clutter.
+
+00:13:33.747 --> 00:13:55.940
+<v Mark Bizilj>In prva stvar z tudi na iCloud tista pač scary zadeva, ki je v Sieri, katero jaz ne bi imel prežgano in pač zdaj kar nekje pač Apple ljudi so pač, ne vem, že sem snemljel, pač nekaj, to je to, ki ti desktop pa dokumente, ti stare dokumenti, ki misliš, ne uporabljaš tih.
+
+00:13:55.900 --> 00:13:58.490
+<v Mark Bizilj>Zbriše z računalnika pa naloži na iCloud.
+
+00:13:58.490 --> 00:14:05.440
+<v Mark Bizilj>S tem, da je en moment, ki to predstavlja, ki v bistvu ni dokumentane temne tle, ampak je v neki začasni mapi.
+
+00:14:06.380 --> 00:14:20.360
+<v Alan Rener>Ampak ti zbriše tudi, naj bi zbrisalo tudi dokumente, ki, mislim, tudi če imaš plac tih zbriše, ali to je, govorimo, je vedno, ko govorimo o tem optimizaciji, je vedno gre za plac.
+
+00:14:20.200 --> 00:14:24.520
+<v Mark Bizilj>Kriza črno škatlo, katero ne razumemo točno, kako deluje.
+
+00:14:25.620 --> 00:14:28.380
+<v Alan Rener>Lepo, ko so zanimive take škatle.
+
+00:14:28.880 --> 00:14:42.118
+<v Mark Bizilj>Recimo primer, če se nasnele, je imel na desktopu en kup audiofailov za podcast, ki je za monterat in potem je šel na avion in potem je hotel med letom zamonterati podcast in ugotovil, da jih ni več tam.
+
+00:14:42.118 --> 00:14:43.357
+<v Mark Bizilj>Tako je stvari, ne?
+
+00:14:43.357 --> 00:15:02.202
+<v Mark Bizilj>Ja, se mi zdi, da je to, ali pa ne vem, na oglede nasginja, ali smo imeli pač fajl, čeprav imeli Mac dost placa, mislim, da imeli dost placa, ampak zdaj, kaj je dost placa, je tudi zelo relativno, ne, ker meni recimo Backblaze začne opozarjati, da imam malo placa, takrat, ker imam 200 GB.
+
+00:15:02.202 --> 00:15:03.833
+<v Mark Bizilj>Še prostora na disku, ne?
+
+00:15:03.833 --> 00:15:12.049
+<v Mark Bizilj>Ali 250 celo, če probam s 500 GB v cel diski, to dobesedno do polovica in pod nobenim kriterijom je s temo najbolj malo placa.
+
+00:15:12.049 --> 00:15:18.244
+<v Mark Bizilj>Ampak poglejte, pozorite krat, kaj pač ne vem, je njihov kriterij 2 TB ali nekaj, ne vem točno.
+
+00:15:18.244 --> 00:15:19.548
+<v Mark Bizilj>To je ta prva stvar.
+
+00:15:19.548 --> 00:15:28.939
+<v Mark Bizilj>Pač, ker imaš v bistvu dve stvari, eno imaš, da se sinka in drugo imaš, da ti tudi briše, potem, da se sinka, stvari, ki misli, da jih ne rabiš.
+
+00:15:28.939 --> 00:15:40.220
+<v Mark Bizilj>Tako da, sinkanje pač desktopa, ok, jaz dosti dam projekte na desktop, tako da imam kdaj, ne vem, pred dvema tedna sem imel 70 giga stvari na desktopu, tako da, to ni za me.
+
+00:15:41.190 --> 00:15:43.170
+<v Alan Rener>Če, kako pa to izključiš?
+
+00:15:43.200 --> 00:15:45.436
+<v Mark Bizilj>Po defoltu mislim, da ni vključeno.
+
+00:15:45.436 --> 00:15:49.078
+<v Mark Bizilj>Za te stvari greš v iCloud nastavitve in jih tam vklopiš.
+
+00:15:49.078 --> 00:16:00.194
+<v Mark Bizilj>Druga stvar, Optimize Storage, v bistvu kar to ni, je večinoma, da če imaš v movie stvari iz iTunesa, TV oddaje in filme, ki si že gledal pred dolgim časom, ti jih pa zbriše.
+
+00:16:00.194 --> 00:16:13.100
+<v Mark Bizilj>Pa še en plus to kar naredi je, da ti briše, če ti uporabljaš Apple Mail, Apple Mail ti je do zdaj downloadal celo knjižnico vsega kar si imel in če si imel recimo Gmail je bilo to več kot 20 GB stvari.
+
+00:16:13.100 --> 00:16:13.600
+<v Mark Bizilj>Ne?
+
+00:16:13.291 --> 00:16:26.324
+<v Mark Bizilj>Zdaj pa v bistvu pač pobriše to knjižnico in downloada aktivno samo tist, ka rabeš, ker je men za Gmail dost boljš, ker je zpa Gmail enotr en velik kup mailov, ki ima en kup attachmentov, ki jih ne rabim.
+
+00:16:26.324 --> 00:16:31.819
+<v Mark Bizilj>Mislim, ki jih je dobro imeti, takrat ki jih rabeš, ampak ne rabim jih pa samo nositi.
+
+00:16:31.819 --> 00:17:00.760
+<v Mark Bizilj>In to je še ena stvar, ki sem izvedel, da sem imel kratko dva, tri dni, pač ga pisali, ne vem, Optima, ne, kaj že pisali, ne vem, Mail Delete ali neki tazga ali Mail Demon ali ne vem več, točno kaj pisali, ampak ko sem pošel gledati, pač kratko dva, tri dni, sem videl, da je pač Mac skos nekaj delal in ko sem pošel, sem videl, da briše maile, tako zelo zelo počasno, ker verjetno jih varno briše, ne vem, točno kaj, furo, zakaj to vse je tako trajalo.
+
+00:17:00.900 --> 00:17:02.577
+<v Mark Bizilj>Verjetno jih varno briše.
+
+00:17:02.577 --> 00:17:19.346
+<v Mark Bizilj>Tako da je kar nekaj časa to procesirali, pa imaš Empty Trash Automatically, torej stvari, ki so, ki košno 30 dnega zbriše, potem ta Reduce Clutter je pa v bistvu nek tak primerjalnik dokumentov, ki ti najde pač stvari, ki so dvojniki in tako naprej.
+
+00:17:19.346 --> 00:17:25.651
+<v Mark Bizilj>Tako da, meni je ta panel všeč, pač ta desktop cloud je problematičen, vse druge pa pozitivno.
+
+00:17:25.651 --> 00:17:30.480
+<v Mark Bizilj>Meni je z 250 GB naredili 320 GB v prostor, in sem bil super zadovoljen.
+
+00:17:30.480 --> 00:17:34.950
+<v Alan Rener>Aha, 200 še prostega, ti je naredilo 300.
+
+00:17:34.700 --> 00:17:36.497
+<v Mark Bizilj>Ja, 250 do 300 nekaj.
+
+00:17:36.497 --> 00:17:50.962
+<v Mark Bizilj>Čisto samo od tega, da je pobrisal cache, pobrisal, jaz mislim, da nisem bilo nobenih TV oddaj, downloadanih, ampak ne vem, pač te stvari sem klopil in se je to skotilo.
+
+00:17:50.962 --> 00:17:55.927
+<v Mark Bizilj>Tako da ne vem točno kje ta plac se naredila, ampak ga je.
+
+00:17:55.927 --> 00:18:00.720
+<v Mark Bizilj>Tako da za me je to z malo zvezdico od iClouda je dober.
+
+00:18:00.700 --> 00:18:04.400
+<v Alan Rener>Ja, no vidiš, jaz imam 211 od 500 prostih.
+
+00:18:04.420 --> 00:18:09.580
+<v Mark Bizilj>Ja, jaz sem zdaj na 289 odšel nazaj, tako da ni dok časa.
+
+00:18:09.700 --> 00:18:18.973
+<v Alan Rener>Veš, smišno je, to je ena klasika, od sem dal 500 notr, sem mislil, a se bo dovolj, kje bom jaz to porabil.
+
+00:18:18.973 --> 00:18:22.613
+<v Alan Rener>Evo, sem že 300 zapolnil, eno, kje, zakaj.
+
+00:18:22.613 --> 00:18:24.260
+<v Alan Rener>No, sej vem, zakaj.
+
+00:18:24.260 --> 00:18:25.040
+<v Alan Rener>Ni težko.
+
+00:18:25.040 --> 00:18:30.500
+<v Alan Rener>To ni, v bistvu, vso glasbo in vse slike imam lokalno, tako da.
+
+00:18:31.200 --> 00:18:38.019
+<v Mark Bizilj>To, to, to, ta deljena, deljena copy-paste zadeva, jaz ne vem, če mi že kdaj v življenju delala.
+
+00:18:38.019 --> 00:18:47.608
+<v Mark Bizilj>Tisto, kar je v redu, kar se tega tiče, je, da je v bistvu aktivno je samo minuto ali dve in potem ti povrne nazaj to, kar je bilo v...
+
+00:18:47.608 --> 00:19:00.961
+<v Mark Bizilj>Klipboard, torej ni tako, da če jo še nekaj kopiram na telefonu, ti jo potem zbrisa klipboard na računalniku, ne, ti ga ne bo, samo za minuto dve dela in potem pride nazaj, dokler si imel.
+
+00:19:00.961 --> 00:19:02.240
+<v Mark Bizilj>Ali ste pa delali?
+
+00:19:02.730 --> 00:19:05.850
+<v Alan Rener>Se pravi, ma to moraš imeti tisti bluetooth.
+
+00:19:06.200 --> 00:19:08.146
+<v Mark Bizilj>Ja, Bluetooth 4 mora biti, ne?
+
+00:19:08.146 --> 00:19:15.929
+<v Mark Bizilj>Ampak zdaj sem sproboval, zdaj sem, tist, ko sem govoril, sem sproboval in zdaj delal, prvič v življenju mi je to delal.
+
+00:19:15.929 --> 00:19:28.318
+<v Mark Bizilj>Še ena stvar, ki je, je to, da ona dva se zmenta in šele ko ti pritisneš paste, se ukaz dejansko stori in če recimo fotka mora potem preko Bluetootha, ne vem če sa, downloadati na računalnik.
+
+00:19:28.318 --> 00:19:38.501
+<v Mark Bizilj>Tako da traja malo časa, tudi če je dolg tekst, kdaj traja malo časa, kar je čudno, ker pritisneš V in se nič ne zgodi, mislim, command V in se nič ne zgodi.
+
+00:19:38.501 --> 00:19:46.090
+<v Mark Bizilj>Zato je, ker v bistvu ne shera naprej v računalnik, ampak samo se poveže in potem, ko želiš zadevo, šele prenese čez.
+
+00:19:46.090 --> 00:19:54.846
+<v Mark Bizilj>kar ne vem iz nekega nivoja varnosti je verjetno boljša, ampak kar se tiče preč tega, da moraš dajem pol čakati na paste je pa bizarno.
+
+00:19:54.846 --> 00:19:55.346
+<v Mark Bizilj>Res.
+
+00:19:55.106 --> 00:19:56.662
+<v Mark Bizilj>Kaj še tazega pri Sieri?
+
+00:19:56.662 --> 00:20:02.500
+<v Mark Bizilj>Mislim, da ne vem, to tabi v vseh zadevah jaz v bistvu nisem niti sprobil verjetno v redu.
+
+00:20:02.700 --> 00:20:11.760
+<v Alan Rener>Ne, studi ne, ker tabe uporabljam v Safari, Finder, v drugih, pa nisem res, niti spomnil se probati.
+
+00:20:11.760 --> 00:20:13.300
+<v Alan Rener>Tweetbot ima, ha?
+
+00:20:13.200 --> 00:20:16.403
+<v Mark Bizilj>Tweetbot ima kolumne, že od zmeram.
+
+00:20:16.403 --> 00:20:17.867
+<v Mark Bizilj>Ja, ima kolumne.
+
+00:20:17.867 --> 00:20:20.613
+<v Mark Bizilj>Tudi ne uporabljam se na enko.
+
+00:20:20.613 --> 00:20:21.254
+<v Mark Bizilj>Kolone.
+
+00:20:21.254 --> 00:20:35.439
+<v Mark Bizilj>Kot vem, lahko v več al manj vseh aplikacijah narediš tabe v vseh aplikacijah, ki so relativno moderni, ampak ne vem, verjetno v Pages je to rata uporabno.
+
+00:20:35.439 --> 00:20:36.080
+<v Mark Bizilj>Recimo?
+
+00:20:36.080 --> 00:20:36.995
+<v Mark Bizilj>Let's try.
+
+00:20:36.995 --> 00:20:39.100
+<v Mark Bizilj>Ok, test v živo, dajmo.
+
+00:20:39.200 --> 00:20:43.800
+<v Alan Rener>test v živo, zakaj, new document, blank, jaz je treba.
+
+00:20:43.500 --> 00:20:44.680
+<v Mark Bizilj>Ok, comment,
+
+00:20:46.440 --> 00:20:47.360
+<v Alan Rener>ne.
+
+00:20:48.300 --> 00:20:51.180
+<v Mark Bizilj>Ali pa mogoče Pages še ne dela, ker ni dost nativen.
+
+00:20:52.020 --> 00:20:54.540
+<v Alan Rener>Ja, to je kdo vektor.
+
+00:20:54.540 --> 00:20:57.300
+<v Alan Rener>Ne pa divka za, za tab.
+
+00:20:57.700 --> 00:20:58.581
+<v Mark Bizilj>Ok, ga ni.
+
+00:20:58.581 --> 00:20:59.462
+<v Mark Bizilj>Ok, ga ni.
+
+00:20:59.462 --> 00:21:01.841
+<v Mark Bizilj>Mogoče pa ga nismo, ne vem.
+
+00:21:01.841 --> 00:21:04.837
+<v Mark Bizilj>Dobro, no, to se je končalo dobro.
+
+00:21:04.837 --> 00:21:13.999
+<v Mark Bizilj>Jaz se tudi zdaj prav ne morem spomniti nobene aplikacije, ki bi to prišlo prav, pa že nimati zdaj tebo.
+
+00:21:13.999 --> 00:21:14.499
+<v Mark Bizilj>Nope?
+
+00:21:15.120 --> 00:21:16.670
+<v Alan Rener>Ja.
+
+00:21:16.670 --> 00:21:18.220
+<v Alan Rener>Ne.
+
+00:21:18.520 --> 00:21:19.940
+<v Mark Bizilj>Ok, moving on.
+
+00:21:20.820 --> 00:21:22.580
+<v Alan Rener>Kujp, nardi novo okno.
+
+00:21:22.420 --> 00:21:23.740
+<v Mark Bizilj>To ni tab.
+
+00:21:23.700 --> 00:21:26.372
+<v Alan Rener>Ja, vem, a komand T?
+
+00:21:26.372 --> 00:21:30.380
+<v Alan Rener>Nardi novo okno, namesto taba.
+
+00:21:30.460 --> 00:21:36.523
+<v Mark Bizilj>Ej, pa če tu so naju vprašali, če imava kakšno mnenje o teoretičnih novih Macbookerih.
+
+00:21:36.523 --> 00:21:40.260
+<v Mark Bizilj>A imaš kakšno mnenje o teoretičnih novih Macbookerih?
+
+00:21:40.620 --> 00:21:44.979
+<v Alan Rener>To sta vidva z Nejcem, nekaj že začela v prejšnjo epizodu.
+
+00:21:44.979 --> 00:21:45.580
+<v Alan Rener>A nista?
+
+00:21:45.940 --> 00:21:49.340
+<v Mark Bizilj>Ja, mislim, da so v Macbookih nasplošno.
+
+00:21:49.200 --> 00:21:52.980
+<v Alan Rener>Na splošno štezo povarjamo čipih je bilo.
+
+00:21:52.680 --> 00:21:53.195
+<v Mark Bizilj>Ja, ok.
+
+00:21:53.195 --> 00:21:55.990
+<v Mark Bizilj>Torej, Airi še zmeram niso retina, ne?
+
+00:21:55.990 --> 00:21:57.975
+<v Mark Bizilj>Upam, da bojo gre reti, ne?
+
+00:21:57.975 --> 00:21:58.784
+<v Mark Bizilj>Ja, ni što.
+
+00:21:58.784 --> 00:22:04.447
+<v Mark Bizilj>Ampak jaz bi delal, ne vem, 50, Airi so zdaj taki, ne vem, jaz v pisarni pač.
+
+00:22:04.447 --> 00:22:07.242
+<v Mark Bizilj>Več al manj, da vsi ljudje imajo Aire.
+
+00:22:07.242 --> 00:22:19.451
+<v Mark Bizilj>Prejšnjič, ko si je nekdo kupil novega Aira, ki si se pač, jaz sem rekel, daj, če lahko počakaš, mogoče počakaš še malo, ampak je bilo nujno in so kupili novega Aira.
+
+00:22:19.451 --> 00:22:24.820
+<v Mark Bizilj>In ne, so pač za normalne ljudi res tisti računalniki, ki kupiš od Apple.
+
+00:22:24.820 --> 00:22:27.688
+<v Mark Bizilj>Ne vem, no, to, pač, to je moje mnenje.
+
+00:22:27.688 --> 00:22:31.145
+<v Mark Bizilj>Pač, in ker nimajo retine, je to malo žalostno.
+
+00:22:31.145 --> 00:22:38.352
+<v Mark Bizilj>Sicer imajo zaslon, ki je pač malo bolj oster, kot normalen zaslon, ampak še zmeram v njih retina.
+
+00:22:38.352 --> 00:23:01.740
+<v Mark Bizilj>Tako da zdaj, jaz vidim oboje, no, povedano, tudi, da bo sam Reval dano vproti znotraj in da bo še zmeram to ostal un workhorse, pač ta najcenejši MacBook, ki se za ga splača kupiti, mogoče bo celo ceno še malo dol dal, čeprav to imam, in zdaj delajo že dok časa, da je res vse zoptimizirano in tato in jih pač delajo.
+
+00:23:02.200 --> 00:23:04.580
+<v Alan Rener>Pa misliš, da bojo pustili neretino?
+
+00:23:05.120 --> 00:23:16.165
+<v Mark Bizilj>Ja, možno, da je bilo pač, da je njihov plan, da pač to bo tako, kako je bil ta star MacBook Pro, da bo pač še zmeram laufu in da jih bo pač prej al slej, bo MacBook zamenil.
+
+00:23:16.165 --> 00:23:19.085
+<v Mark Bizilj>To je ena teorija, ki sem se jo lahko spomnil.
+
+00:23:19.085 --> 00:23:21.180
+<v Mark Bizilj>Ne vem, če je to Nejčeva teorija.
+
+00:23:21.180 --> 00:23:23.780
+<v Alan Rener>Je, gle, je.
+
+00:23:24.200 --> 00:23:35.543
+<v Mark Bizilj>To bo naslednja verzija Macbooka, pač tako dobro že, pa se bo cena znižila, če se bo, se bo mogla, da boš pač to kupo namest Aira in da bo Airi pač počas šel stran.
+
+00:23:35.543 --> 00:23:38.240
+<v Mark Bizilj>To je, ne vem, to sem se nekaj spomnil.
+
+00:23:38.240 --> 00:23:46.400
+<v Alan Rener>Ampak misliš, da nekaj časa še bojo Airi, da ga ne bo ta Macbook One zamenil.
+
+00:23:48.800 --> 00:23:53.965
+<v Mark Bizilj>Trenutno MacBook One ne zamenja Aira, ne, zato ker je dražji in počasnejši.
+
+00:23:53.965 --> 00:23:57.409
+<v Mark Bizilj>Dokor ne bo primerljiv z njimi, jih ne bo zamenil.
+
+00:23:57.409 --> 00:24:04.640
+<v Mark Bizilj>Ko pa bo, pa pa jih bo lahko, ne, razen če bo dal še novega Aira, ampak ne vem, ful, prej, da si podobna.
+
+00:24:04.640 --> 00:24:13.180
+<v Mark Bizilj>Pa zdaj si nista podobna, zaradi tega, ker je MacBook ima tako specializirano uporabo, več al manj za ljudi, ki letijo okol.
+
+00:24:15.700 --> 00:24:16.200
+<v Alan Rener>Ja.
+
+00:24:16.055 --> 00:24:40.636
+<v Alan Rener>mjeno to tu je mnenje o Airu to prvo mnenje Markovo hvala lepa da bomo kaj na novice čakaj, jaz sem zaprl si to ja, jako, sem zaprl, ne verj novice, seveda, pojdimo Apple je splavil Spoken Editions kaj je to?
+
+00:24:40.636 --> 00:24:44.300
+<v Alan Rener>danes sem to prvič videl Hvala.
+
+00:24:43.700 --> 00:24:50.380
+<v Mark Bizilj>Splavi se sliši kot slaba, ne, no, to je Nejc napisal, samo tako za rekvenico.
+
+00:24:50.080 --> 00:25:00.760
+<v Alan Rener>Ne, ne, ne, v bistvu je dobra stvar, ker to, tudi splaviš na reko, gre in oziroma splaviš, gre barka v vodo.
+
+00:25:00.200 --> 00:25:03.819
+<v Mark Bizilj>Ja, ja, to je ena definicija te besede.
+
+00:25:03.819 --> 00:25:05.026
+<v Mark Bizilj>Ja, to je to.
+
+00:25:05.026 --> 00:25:06.882
+<v Mark Bizilj>To je bila mišljena.
+
+00:25:06.882 --> 00:25:14.120
+<v Mark Bizilj>Ok, koliko res to razumem, so to v bistvu prebrane verzije časopisov in zadev?
+
+00:25:14.120 --> 00:25:15.500
+<v Alan Rener>Si probal že?
+
+00:25:15.500 --> 00:25:18.880
+<v Mark Bizilj>Ne, nimam kakšnega posebnega interesa.
+
+00:25:19.060 --> 00:25:23.233
+<v Alan Rener>Ja, ne, pač samo za probat, jaz tudi ne.
+
+00:25:23.233 --> 00:25:29.180
+<v Alan Rener>Sem sprobal in zelo spominja na tisto, kaj je bil, Umano?
+
+00:25:30.420 --> 00:25:30.920
+<v Mark Bizilj>Kaj?
+
+00:25:30.895 --> 00:25:32.200
+<v Mark Bizilj>Se spomneš?
+
+00:25:32.000 --> 00:25:32.500
+<v Alan Rener>Umano?
+
+00:25:32.460 --> 00:25:32.960
+<v Alan Rener>Ne.
+
+00:25:32.690 --> 00:25:39.669
+<v Alan Rener>Tista aplikacija, ki so, to je nekaj, ki si je priporočal, pa dosti uporabljal, se spomnem.
+
+00:25:39.669 --> 00:25:43.887
+<v Alan Rener>Aplikacija, kjer so ljudje, prostovoljci, brali novice.
+
+00:25:43.887 --> 00:25:51.020
+<v Alan Rener>Tako da to je bolj vredno ta Spoken Editions, so bolj profesionalni bralci, ki berejo novice.
+
+00:25:51.200 --> 00:25:53.860
+<v Mark Bizilj>A to vsebuje reklame?
+
+00:25:53.860 --> 00:26:02.739
+<v Alan Rener>Ne, jaz sem samo nahitro poslušal par izsekov, ne od začetka do konca in na začetku ni bilo nobene.
+
+00:26:02.739 --> 00:26:09.644
+<v Alan Rener>Samo reklo, this is spoken edition of, ne vem, Wired Science in potem novica.
+
+00:26:09.644 --> 00:26:10.900
+<v Alan Rener>In jo prečita.
+
+00:26:10.900 --> 00:26:13.158
+<v Mark Bizilj>Same bi bilo to v bistvu perfektno, ne?
+
+00:26:13.158 --> 00:26:25.780
+<v Mark Bizilj>Moj največji problem tega, da jaz ne, pa če da bi potem mogel iskat tem članke, ki bo, oni imajo verjetno samo, one za svoje najboljše članke, ali pa za članki, ki mislijo, da so najboljši, naredijo spoken edicije, ne?
+
+00:26:25.780 --> 00:26:31.364
+<v Alan Rener>Ja, in v bistvu, en članek je ena epizoda tega podcasta.
+
+00:26:31.364 --> 00:26:32.760
+<v Alan Rener>Da tako rečem.
+
+00:26:32.200 --> 00:26:35.793
+<v Mark Bizilj>Ko bistvu je podcast, ne lahko se ga tudi v Overcastu najde.
+
+00:26:35.793 --> 00:26:41.900
+<v Mark Bizilj>A so potem različni spoken editioni za vsako revijo, posebej ali do en velik feed, kamor je vse noter.
+
+00:26:41.700 --> 00:26:44.712
+<v Alan Rener>Ne, ne, so različni, za različne.
+
+00:26:44.712 --> 00:26:59.133
+<v Alan Rener>Samo je treba, saj sem samo v Overcastu iskal, je treba res napisati spoken edition v ednini, ker če ne dobiš nek star podcast spoken edition, ki je samo ena.
+
+00:26:59.133 --> 00:27:05.614
+<v Alan Rener>Ker prvo sem tisto našel in vidim, o, samo eden je in to je vse v enem.
+
+00:27:05.614 --> 00:27:10.360
+<v Alan Rener>Pol vidim zadnje, ne vem, 2006 ali kaj, ne vem kdaj.
+
+00:27:10.360 --> 00:27:11.181
+<v Alan Rener>To ni to.
+
+00:27:11.181 --> 00:27:13.098
+<v Alan Rener>Tako da ja, ima vsak.
+
+00:27:13.098 --> 00:27:22.134
+<v Alan Rener>Zdaj se tukaj, ne vem, Wired je noter, pa še nekaj teh znanih imen, ki se mi je sicer zdaj pozabil.
+
+00:27:22.134 --> 00:27:37.103
+<v Alan Rener>Tako da, ja, in ne samo, da je en podcast en novičarski portal, ampak imajo sekcije, recimo Wired Science je po sebi, Wired Technology, Wired ono, vsaki je po sebi.
+
+00:27:37.103 --> 00:27:40.480
+<v Alan Rener>Tako da imaš zbrane vsaj po tematiki.
+
+00:27:40.700 --> 00:27:57.895
+<v Mark Bizilj>To, ja, no, sliši se, ne vem, no, ker za me pač v teoriji je to perfektno, ker jaz sem tak čuden človek, mislim, z, ne vem, resno posebnimi potrebami, ki pač jaz vse, kar je daljši, kot ne vem, paragraf, naredim, da mi računalnik prebere, ne.
+
+00:27:57.895 --> 00:28:07.132
+<v Mark Bizilj>In zato pač, če vidiš, članki, ki so jih dejansko ljudje prebrali, se sliši super, ampak problem je, da se meni tega ne da iskati.
+
+00:28:07.132 --> 00:28:21.626
+<v Mark Bizilj>Zdaj, mogoče imajo te članki tudi link v članku samem, zdaj še nisem na tazga naletel, ne vem, ker meni je zelo enostavno videti članko, ki je označen tekst, pa stisnem dve tipki in mi računalnik prebere.
+
+00:28:21.626 --> 00:28:37.400
+<v Mark Bizilj>Je čist dober zame, razumem in je ok, tudi pač, da je v nekem pravem bralcu mi v bistvu ne doda nič tako pomembnega, da bi jaz se hotel naročiti na nekaj podcaste, samo zato, da bi to imel, čisto iz mojega osebnega vidika.
+
+00:28:40.140 --> 00:28:48.326
+<v Alan Rener>Ja, zdaj, tle edino imaš to, če se naročiš na ta podcast, pa dobiš ono, kar ti oni servirajo.
+
+00:28:48.326 --> 00:28:48.826
+<v Alan Rener>Ja.
+
+00:28:48.590 --> 00:28:55.279
+<v Alan Rener>In zdaj, to niso vsi članki, ampak kot si prej reku, tisti, ki oni izberajo.
+
+00:28:55.279 --> 00:28:59.240
+<v Alan Rener>Tako da no, Slate, Huffington Post, a kaj to?
+
+00:28:59.500 --> 00:29:00.960
+<v Mark Bizilj>Huffington Post.
+
+00:29:00.960 --> 00:29:02.421
+<v Mark Bizilj>Huffington Post.
+
+00:29:02.421 --> 00:29:04.520
+<v Mark Bizilj>Ti niso, ti so, veliko.
+
+00:29:04.200 --> 00:29:14.200
+<v Alan Rener>Lifehacker, spoken edition, Boston News, Gadgets in Tech, Mashable, Mashable, Wired, Reuters.
+
+00:29:16.420 --> 00:29:18.640
+<v Mark Bizilj>Večinoma so kar ta velika imena.
+
+00:29:18.640 --> 00:29:29.209
+<v Alan Rener>To je v bistvu tako, ko ti imaš ene hitre novice na radio, pa si imaš tako ene take zbrane novice na podcastu.
+
+00:29:29.209 --> 00:29:32.283
+<v Alan Rener>A ga omenimo ta event naslednji?
+
+00:29:32.283 --> 00:29:32.783
+<v Alan Rener>Ja.
+
+00:29:32.572 --> 00:29:47.560
+<v Alan Rener>No, no kaj se še dogajalo, ta teden je bil Google event, jaz ga seveda nisem gledal, mislim ne seveda, seveda ker nisem nič itak počel v zvezi s tem, ampak.
+
+00:29:47.230 --> 00:29:59.730
+<v Mark Bizilj>Kar je treba razumeti, da se je končalo dobesedno, ne vem, eno uro preden smo šli snemat in ja, jaz tudi nisem imel časa, tako da zdaj samo gremo hitro čez, čez tako strneno verzijo, ampak nej.
+
+00:30:00.700 --> 00:30:02.460
+<v Alan Rener>ko komentiramo naslednje.
+
+00:30:03.560 --> 00:30:12.906
+<v Mark Bizilj>Torej, zdaj dolgo pričakovani Pixel telefon, ki pač slike so bile leakane že nekaj časa.
+
+00:30:12.906 --> 00:30:14.818
+<v Mark Bizilj>Zgleda kot iPhone.
+
+00:30:14.818 --> 00:30:16.199
+<v Mark Bizilj>Pač od zunaj.
+
+00:30:16.199 --> 00:30:18.960
+<v Mark Bizilj>Pač tako, da si lahko eti.
+
+00:30:19.200 --> 00:30:20.768
+<v Alan Rener>Čaki, da ga odprem.
+
+00:30:20.768 --> 00:30:30.337
+<v Alan Rener>Ja, mislim, sij, to sem, ja, isti je, ampak to je ono, ki sem rekel zanič že za pri tej obliki za sedemko in šestko.
+
+00:30:30.337 --> 00:30:33.142
+<v Alan Rener>To je ultimativna oblika telefona.
+
+00:30:33.142 --> 00:30:35.122
+<v Alan Rener>To je, to je perfekcija.
+
+00:30:35.122 --> 00:30:38.340
+<v Alan Rener>Tako, malo za hec, malo za res govorim.
+
+00:30:38.040 --> 00:30:38.880
+<v Mark Bizilj>Nejo.
+
+00:30:38.880 --> 00:30:41.540
+<v Alan Rener>Ampak, kaj, kam če.
+
+00:30:41.200 --> 00:30:41.700
+<v Mark Bizilj>šit.
+
+00:30:41.508 --> 00:30:48.662
+<v Mark Bizilj>Ja, mislim, pač zaoblen kvadar je, to je pač, to je res, ni lih veliko druga se narediti, no.
+
+00:30:48.662 --> 00:31:08.432
+<v Mark Bizilj>Ne, sej tist, kar pač bolj to, da zgleda isto, je pač, koliko je zaoblen, pa pač pozicija kamere, pa koliko so spodne zvočnike narejeni, pa koliko so linije z anteno narejene, ne, pač to so tiste stvari, ki nakazujo iPhone, pa koliko je zvoč, v glavnem, no.
+
+00:31:08.432 --> 00:31:09.894
+<v Mark Bizilj>Sej, to je res, ja.
+
+00:31:09.894 --> 00:31:12.125
+<v Mark Bizilj>To v bistvu ni pomembno, pač.
+
+00:31:12.125 --> 00:31:32.588
+<v Mark Bizilj>tisto, kar je pač v treh barvah pride, ki so malo zanimive imena, Quite Black, Really Blue pa Very Silver, zdaj je pač Twitter konstantno, ne, kaj že un meme, sem nekako se več imenuje, a veš, wow, Very Silver, Quite Black, wow, v glavnem, to, Pomer uvedet ma zeseb.
+
+00:31:32.588 --> 00:31:33.588
+<v Mark Bizilj>se je spodnj.
+
+00:31:33.588 --> 00:31:57.435
+<v Mark Bizilj>Ja, no tisto, kar je zanimivo, pač, torej, eno, ne vem, zdaj točno, kdo je dizajnal telefon, ali Google izdeluje ga HTC, ampak samo v neki izdelovalski obliki, ni, ni, kot razumem, ni HTC-ov dizajn, ampak je dejansko Google-ov dizajn, pač Nexus linijo so zdaj ukinil, in ima tudi svoj launcher in svoje ikonce.
+
+00:31:57.435 --> 00:32:08.590
+<v Mark Bizilj>V bistvu, ne vem, meni zdaj na prvi pogled iz eno uro podatkov izgleda zelo, kot da so oni ratali proizvajalec svojega lastnega Android telefona.
+
+00:32:08.590 --> 00:32:13.129
+<v Mark Bizilj>V smislu, da ni čisto tak Android tist, kar so oni dal gor.
+
+00:32:13.129 --> 00:32:24.975
+<v Mark Bizilj>Ampak, tako kot drugi proizvajalci dal svoje lastne dodatne funkcije, je da v Google tudi so lastne dodatne funkcije, ki so ekskluzivne za njihov telefon.
+
+00:32:24.975 --> 00:32:39.822
+<v Mark Bizilj>Pocen pa tudi nima funkcij pocen telefona, pač kamera, oni trdijo, da je celo boljša kot iPhone 7 kamera, ker bomo videli po testih, če je bilo, ja no, mislim se, pač senzor je od Sony, pač ni.
+
+00:32:39.822 --> 00:32:43.130
+<v Mark Bizilj>Zna se zgoditi, da ga je še kdo drug kupil.
+
+00:32:43.130 --> 00:33:03.670
+<v Mark Bizilj>Leče pa mislim, da je Apple dizajna, ampak to, pač plus Google ima zelo dobro tehnologijo za procesiranje fotk, ker imajo pač zdaj že kar dolgo zgodovino tega in ti pač vsa njihova magic dela čez, ko nardiš fotko, pač ful dobro HDR, njihova magic stabilizacijo videa.
+
+00:33:03.570 --> 00:33:26.670
+<v Mark Bizilj>plus, ko maš ta telefon, imaš neomejeno backupiranje v Google Photos, v polni resoluciji, ne v pomanjšani resoluciji, kot je drugače zastonj, to, ne vem, ja no, Customizing Launcher pa še en kup teh stvari, pa pač pride za Google Assistant-om, ki je to zdaj ena zmed prvih naprav, poleg Allo, appa, ki vsebuje Google Assistant, to.
+
+00:33:27.200 --> 00:33:32.900
+<v Alan Rener>To ni mala stvar, da imaš neomejen prostor za slike in stvari.
+
+00:33:33.020 --> 00:33:39.500
+<v Mark Bizilj>Drgače imaš Google Photos neomejen prostor, ampak če so nad 18 megapikselov, tih pomanjšajo.
+
+00:33:39.500 --> 00:33:40.506
+<v Alan Rener>Ti manjšajo, ja.
+
+00:33:40.506 --> 00:33:43.400
+<v Alan Rener>Ampak je, da imaš polno resolucijo, neomejeno.
+
+00:33:43.200 --> 00:33:52.014
+<v Mark Bizilj>Ja, ampak mislim, da jih še zmeram, če boš tudi dal 100% jpeg fotko, 100% kvalitetno jpeg fotko, gor jo bo mogoče on izoptimiziral malo.
+
+00:33:52.014 --> 00:33:55.708
+<v Mark Bizilj>Pač te optimizacije so večinoma nevidne človeškemu očesu.
+
+00:33:55.708 --> 00:34:14.955
+<v Mark Bizilj>Če pogledaš pa celo fotko, če pa hočeš potem to fotko downloadati, pa še kaj ji narediti, ne, pa jo recimo posvetljiti, potem niti karkoli, potem pa mogoče ta kvaliteta, brez nekaj, malo bi bilo ekstremno posvetljeno, potem ne, ne vem kaj fotka, ne bo več tako dobre kvalitete kot je bil original.
+
+00:34:14.955 --> 00:34:18.325
+<v Mark Bizilj>Ker pa če nekaj podatkov je bilo zavrženih, ki ti...
+
+00:34:18.325 --> 00:34:25.130
+<v Mark Bizilj>Pač v izgledu trenutne fotke nič ne pomagajo, ampak če pa hočeš fotko ful posvetliti, boš robo se narobe.
+
+00:34:25.130 --> 00:34:29.407
+<v Mark Bizilj>Zdaj sem se pač zmislil nek primer, ampak to bi definitivno držal.
+
+00:34:29.407 --> 00:34:35.239
+<v Mark Bizilj>Čeprav jpegi nasplošno niso dobri na to temo, tudi če so ful kvalitetni, pa jpeg ni za to.
+
+00:34:35.239 --> 00:34:57.597
+<v Mark Bizilj>To, potem so svoji Daydream headset, ki pač Google ima ta inicijativo, ki je basically demo skopirati Samsungov Galaxy Gear, Gear VR, več al manj so ponaredili vse njihove funkcije in svoj lastni headset ven dal, ampak ta headset je ni samo za Samsung, ampak je lahko katerkoli proizvajalec, mislim ne z headset, ampak pač z funkcijo v telefonu.
+
+00:34:57.597 --> 00:35:01.875
+<v Mark Bizilj>ugraditi, tako da je super in bo pa že več let omel, kar je super.
+
+00:35:01.875 --> 00:35:04.661
+<v Mark Bizilj>To tak je, ne vem, šamec in stranoma pilot.
+
+00:35:04.661 --> 00:35:15.484
+<v Mark Bizilj>To, potem so, zdaj Google svoj lasten Wi-Fi router, še en, to je ful hecen, ker so pred časom so že en ga dal, s katerim niso več radili, ne znam, če je počasi zginil.
+
+00:35:15.484 --> 00:35:22.937
+<v Mark Bizilj>Google, dostkrat, pač ima veliki skupin noter, ki ena ne ve, kaj druga dela, ne razumem, čisto, kako pride do tega.
+
+00:35:22.937 --> 00:35:41.082
+<v Mark Bizilj>Tako zdaj njihov un router, zdaj je mesh, mislim ima en kup stvari, da ne vem, lahko imaš nadzor, mislim ne nadzor, ampak pač otrokom omejiš dostop po nekem času ali pa po nekih podatkih, pa pač lahko imaš mesh mrežo, a to zdaj pač ta nova stvar v v routerjih, ki so končno nekje.
+
+00:35:41.082 --> 00:35:58.580
+<v Mark Bizilj>Precej stare specifikacije se je začelo uporabljati, se mi zdi, mislim, da ni ful novo, ampak da imaš lahko več ruterev, ki so inteligentno skupaj povezani in ti povečajo prostor na način, ki dejansko funkcionira, ker stories, repeatere in tako naprej ne dela ful dober.
+
+00:35:59.720 --> 00:36:03.931
+<v Mark Bizilj>To, kar še je Chromecast Ultra, ki je pač Chromecast 4K.
+
+00:36:03.931 --> 00:36:13.329
+<v Mark Bizilj>In po 69 dolarju, kar je zelo dobra cena in spet so na novo oznanili svoj, oziroma ne, zdaj ima celo shipdate Google Home, 4.
+
+00:36:13.329 --> 00:36:20.247
+<v Mark Bizilj>november, 199 dolarju, kar je tudi kar v redu cena in zraven dobiš še 6 mesecev YouTube Red.
+
+00:36:20.247 --> 00:36:46.263
+<v Mark Bizilj>Na naročnino, to je tist YouTube brez reklam z dodatnim kontentom, ki mislim, da se ga da kupiti v Sloveniji, tudi verjetno se tega Homea ne bo dal kupiti v Sloveniji, v bistvu v vseh tega, mogoče se bo nekaj dal dobiti, Pixel telefon skoraj zihar, če ne pač direktno v trgovini, ampak pač preko interneta, to verjetno deja ali vse drugo, pa pač.
+
+00:36:46.263 --> 00:37:01.827
+<v Mark Bizilj>Ne vem, Chromecast isto, pač Home, pa to pa ne, lahko podprto, tako da bom videl, no, ampak, kako da, mene zanimijo in tudi, ne vem, po mojem mnenju gre v pravo smer, ampak pač v del Google je, pač, da, pač.
+
+00:37:01.827 --> 00:37:07.692
+<v Mark Bizilj>Ti daš njim vse svoje podatke in oni ti dajo nazaj dejansko uporabno storitev.
+
+00:37:07.692 --> 00:37:20.850
+<v Mark Bizilj>Mislim, da so edini na svetu, kjer je ta računica, jaz dam teb vse svoje podatke, ti mi daš uporabno storitev, se dejansko vredno splača za večino ljudi, zdaj po mojem mnenju.
+
+00:37:20.850 --> 00:37:30.549
+<v Mark Bizilj>In včasih ena z njihoj stvari uporablja mene, ne, pač kukor lih, ampak če bi komu jaz dal svoje podatke, bi Googlu, ker je pač...
+
+00:37:30.549 --> 00:37:49.272
+<v Mark Bizilj>Ob enem, poleg Facebooka, pa če več ne moreš Facebook pa Google, ki sta ta največji firma, ki bi lahko naredila slabost v rist mojih podatkih, no ob enem druhih nima toliko, ampak če vzamem Facebook pa kakšne vroke, bolj zaupam Google kot Facebooku.
+
+00:37:49.272 --> 00:37:49.772
+<v Mark Bizilj>Zakaj?
+
+00:37:49.723 --> 00:37:52.580
+<v Mark Bizilj>Ne vem čisto točno, ampak kim, recimo.
+
+00:37:54.700 --> 00:37:55.715
+<v Alan Rener>Te razumem.
+
+00:37:55.715 --> 00:38:04.297
+<v Alan Rener>Ni bilo nekih takih močnih, ni bilo nobenih primerov, da bi prišlo v javnost, da bi kaj bilo.
+
+00:38:04.297 --> 00:38:11.494
+<v Alan Rener>Pa tudi, kot si rekel, dobiš neko storitev iz teh podatkov, ki so ti uporabne.
+
+00:38:11.494 --> 00:38:16.200
+<v Alan Rener>Lahko z njimi nekaj počneš, dones slike, pa ne vem.
+
+00:38:16.700 --> 00:38:22.340
+<v Mark Bizilj>Čeprav meni Google Now, Google Now je skor uporabljan kot Comic Relief.
+
+00:38:22.340 --> 00:38:25.460
+<v Alan Rener>Ja, ki ti včasih tweetneš.
+
+00:38:25.120 --> 00:38:31.023
+<v Mark Bizilj>Ja, včasih tweetnem, ne vem, če ki kaj, zato mi je šlo na smeh, ampak nisem tweetnil.
+
+00:38:31.023 --> 00:38:35.675
+<v Mark Bizilj>Kaj pač, a veš, od spodi napiše, you have shown an interest in, ne?
+
+00:38:35.675 --> 00:38:36.175
+<v Mark Bizilj>Ja.
+
+00:38:35.884 --> 00:38:43.661
+<v Mark Bizilj>In potem je bil interes pač nečesa, ampak mi je pokazal čist drug člank, zato ker je pač beseda ima več pomenov.
+
+00:38:43.661 --> 00:38:48.522
+<v Mark Bizilj>In mene je zanimljivo, zdaj, ja, ne spomnim se več kaj, točno je bilo.
+
+00:38:48.522 --> 00:39:01.161
+<v Mark Bizilj>Ne, ne spomno se kaj je bilo, ampak ena dvoumna beseda, ena specifična stvar me zanima in potem je pokazal neko čist banalno novico za drug pomen besede in se zasmejo, ker dolg časa.
+
+00:39:01.161 --> 00:39:13.314
+<v Mark Bizilj>To pa pač občasno kaj tako not pride, ki si ti, jaz nočem tega videti, daj mi stran to in potem, čeprav zdaj so njihove, jaz nočem tega videti, daj mi stran to, na voljo, pač.
+
+00:39:13.314 --> 00:39:26.300
+<v Mark Bizilj>Stvari, da je malo bolj granularne, zdaj lahko pač izklopaš temo, lahko izklopaš kraj, iz katerih je novica prišla, spletno stran ali pa pač tudi temu, včasih pa ne mi kazati novic sploh.
+
+00:39:26.300 --> 00:39:30.605
+<v Mark Bizilj>Tako da recimo, da je malo bolj, čeprav še zmeram, ne vem, no.
+
+00:39:30.605 --> 00:39:34.702
+<v Mark Bizilj>A veš, meni recimo zanima Tesla, SpaceX in tako naprej, ne?
+
+00:39:34.702 --> 00:39:35.202
+<v Mark Bizilj>Ja.
+
+00:39:34.911 --> 00:39:41.230
+<v Mark Bizilj>A pa ob enem pa potem dobim vse mogoče trače v Elonu Musku, ko me ne zanima, niti malo, ne?
+
+00:39:41.700 --> 00:39:44.100
+<v Alan Rener>Ja, ja, razumem, to bi mogli nek...
+
+00:39:44.140 --> 00:39:45.520
+<v Mark Bizilj>V isti stvar.
+
+00:39:45.820 --> 00:39:52.080
+<v Alan Rener>Ja, to je že inteligenca pol umetna, ki bi mogla polni machine learning, da bi zna ločiti.
+
+00:39:51.840 --> 00:39:59.076
+<v Mark Bizilj>Ja, saj, kaj si je, pač nekaj je, ne vem no, pač nima kvaliteta članek...
+
+00:39:59.076 --> 00:40:09.187
+<v Mark Bizilj>To je nekaj, kar je subjektivno, jaz presodim kaj kvaliteta, ampak meni se zdi, da pač njihova tako...
+
+00:40:09.187 --> 00:40:20.883
+<v Mark Bizilj>Dost, ker pač klikbejt stvari vrže ven ne pa dejanskih kvalitetnih člankov in to je tisto, kar me skoraj najbolj moti.
+
+00:40:20.883 --> 00:40:26.930
+<v Mark Bizilj>Pač poleg tega, da mi priporočate, občasno pa še kaj drugega.
+
+00:40:26.930 --> 00:40:31.985
+<v Mark Bizilj>Pač ja, no, ta, pač klikbejt članki, to je problem.
+
+00:40:31.985 --> 00:40:48.638
+<v Mark Bizilj>Okej, aha, no, ker že govorimo o firmah, katerih zaupamo na internetu, zdaj ena nova novica iz Yahooja, ki je tudi zelo nova in bomo mogoče še kaj o tem rekli, Reuters.
+
+00:40:48.638 --> 00:41:18.574
+<v Mark Bizilj>So v bistvu dobili iz nekega, ne vem, vira, pač podatke, da Yahoo je v bistvu za NSA oziroma za neko ameriško vladno organizacijo, pač inštaleru v svoj sistem maila zadevo, ki pač sledi ključnim besedam in če so ključne besede noter, pač to naprej pošle v to vladno organizacijo, pač vzpostavil zadevo.
+
+00:41:18.574 --> 00:41:44.643
+<v Mark Bizilj>In to je že v leta 2015 tam, ki je njihov, plus to so dal noter, brez da so njihovi varnostni ekipi spoh povedali in ki je varnostna ekipa to najdla, so mislili, da so bili zhekani, potem so jim povedali in takrat je njihov šef pač varnosti šel z firme lansk let.
+
+00:41:44.643 --> 00:41:53.763
+<v Mark Bizilj>Ampak ni bilo razloga, zakaj je šel, pač povedem ga spoh, ampak je šel, ne, jaz bi tudi šel.
+
+00:41:53.763 --> 00:41:54.263
+<v Mark Bizilj>Ja.
+
+00:41:53.763 --> 00:41:56.560
+<v Alan Rener>Ja, super logika.
+
+00:42:14.150 --> 00:42:24.720
+<v Mark Bizilj>In mislim, da Google in drugi email providerji tudi na svojih strežnikih nimajo nekega šifriranja, ki oni čez katerega ne vidijo.
+
+00:42:24.720 --> 00:42:31.275
+<v Mark Bizilj>Oni vidijo čez svoje šifriranje, ker je šifriranje sam čez pot do na strežnikih.
+
+00:42:31.275 --> 00:42:45.450
+<v Mark Bizilj>Ni v bistvu, ni pač, mail ni end-to-end encrypted, kot vemo, tako da mogoče ima tudi druge firme to, pa so bile pač primorane, da so tiho, ker so bile, mislim, Yahoo je bil.
+
+00:42:45.450 --> 00:42:46.188
+<v Mark Bizilj>PGP, PGP.
+
+00:42:46.188 --> 00:42:51.186
+<v Mark Bizilj>Ja, se vem, ampak PGP ima tudi svoje velike, velike probleme.
+
+00:42:51.186 --> 00:42:51.686
+<v Mark Bizilj>Ja.
+
+00:42:51.432 --> 00:42:53.972
+<v Mark Bizilj>Tako da, ne vem, pač v glavnem.
+
+00:42:53.972 --> 00:43:05.033
+<v Mark Bizilj>Zgodba se je verjetno še kam razvila in trenutno pač jaz priporočam branje tega članka in naslednjič povemo kaj več, ampak to ni dober.
+
+00:43:05.033 --> 00:43:05.689
+<v Mark Bizilj>Ne znam.
+
+00:43:05.689 --> 00:43:06.590
+<v Mark Bizilj>Nek ti mal.
+
+00:43:07.200 --> 00:43:08.005
+<v Alan Rener>Ne, ni.
+
+00:43:08.005 --> 00:43:15.829
+<v Alan Rener>Zdaj čakaj, ko bom prebral, bo še huje, kot samo to, kar si povedal.
+
+00:43:15.829 --> 00:43:20.892
+<v Alan Rener>Ja, no, mi raj, lahko gremo naprej verjetno.
+
+00:43:20.892 --> 00:43:23.653
+<v Alan Rener>Jaz pol slabo povezujem.
+
+00:43:23.653 --> 00:43:26.760
+<v Alan Rener>Mirai botnet, kaj pa je to?
+
+00:43:26.700 --> 00:43:45.030
+<v Mark Bizilj>To je pa, ačka sem, sem zelo prejšnič, Brian Krebs je tisti, ki je bil spletno strano, raznih zadevah in potem je izpostavil v eno botnet skupino in potem se ga DDoS-a, zelo eno dodosa skupino in potem se ga DDoS-a, doli z interneta za neki časa.
+
+00:43:45.030 --> 00:43:49.277
+<v Mark Bizilj>No in Mirai je v bistvu botnet omrežje, ki je to izvedlo.
+
+00:43:49.277 --> 00:44:04.850
+<v Mark Bizilj>Zdajstva nekak, pač tako zakor me je predvsem zanimiva, da so pač pred parimi, pred enim tednom ali pred parimi dnevi, so v bistvu avtori Mirai botneta, mislim so objavili javno source kodo do njihova botneta.
+
+00:44:04.850 --> 00:44:07.011
+<v Mark Bizilj>Pač špekulirano je, da pač...
+
+00:44:07.011 --> 00:44:17.219
+<v Mark Bizilj>Avtori ponavadi objavijo kodo do njihove zadeve, ki vidijo, da so autoriteti že malo preveč blizu in s tem, ki jo razpršijo po internetu.
+
+00:44:17.219 --> 00:44:24.074
+<v Mark Bizilj>Če nekdo najde, da mu oni na svojem računalniku je, je lahko trdijo, da so pravno vdali tam.
+
+00:44:24.074 --> 00:44:29.588
+<v Mark Bizilj>V bistvu je neka vrsta, kako zakriješ svoje sledi, s tem, da pač razpršiš.
+
+00:44:29.588 --> 00:44:31.674
+<v Mark Bizilj>Se je zelo logično v bistvu.
+
+00:44:31.674 --> 00:44:47.918
+<v Mark Bizilj>S tem so pač svoj nadzor nad tem omrežjem so pač vrgel stran, ampak pač v resnici so bili primorani ga vreč stran, zdaj, ker pač so jim, ne vem, oblasti sledile, recimo, verjetno ali pa so saj mislili, da jim verjetno.
+
+00:44:47.918 --> 00:44:53.730
+<v Mark Bizilj>To no, in to je ta botnet spletnih kamer, printerjev in DVR-ov in takih zadev.
+
+00:44:53.730 --> 00:44:56.530
+<v Alan Rener>Vseh vzrosnih stvari.
+
+00:44:56.530 --> 00:44:57.030
+<v Alan Rener>Ja.
+
+00:44:57.200 --> 00:45:03.389
+<v Mark Bizilj>Počakali smo, da je resnična krija source koda, da se je reverse inženiralo.
+
+00:45:03.389 --> 00:45:22.444
+<v Mark Bizilj>Zelo besedno se je ta stvar SSH pa telnet notri v naprave, z default gesli, ki so večinoma root ali pa admin, pa admin ali pa root ali pa 9.5 ali pa 8.8 ali pa nekaj, to mi je celo geslo, celo list, ampak 80 jih je, pač 80 kombinacij.
+
+00:45:22.444 --> 00:45:25.620
+<v Mark Bizilj>uporabniških imen in gesel in to je to.
+
+00:45:25.620 --> 00:45:31.809
+<v Mark Bizilj>Cel ta botnet z milijoni naprav ima 80 uporabniških imen in gesel, to je to.
+
+00:45:31.809 --> 00:45:51.842
+<v Mark Bizilj>Tako da, zdaj je v bistvu ratal še en drug iz tega in zdaj se malo borijo med sabo, ker dva imata zdaj več tih kamer pod kontrolo, ker je ena fora v tem, da očitno je napisan tako, da ni stalno v hardware-u kamere, ampak se z resetom kamere se...
+
+00:45:51.842 --> 00:45:53.634
+<v Mark Bizilj>se gre dol iz sistema.
+
+00:45:53.634 --> 00:45:59.823
+<v Mark Bizilj>Mislim, pač, ki se kamero resetiraš, se spet na novo, pač je čista spet, ne?
+
+00:45:59.823 --> 00:46:13.911
+<v Mark Bizilj>Ampak je tudi zdaj zelo veliko, folka skenira internet za te kamere, ker je nek port 4800 neki, ki je odprt in če vidiš, da je ta port odprt, je skoraj verjetno taka kamera.
+
+00:46:13.911 --> 00:46:22.380
+<v Mark Bizilj>In te kamere so pač še en kup nekih kitajskih proizvajalcev, pa tudi neki Samsung, pa ne vem kaj še vse.
+
+00:46:22.380 --> 00:46:25.556
+<v Mark Bizilj>V članku je lista, ampak jih je veliko.
+
+00:46:25.556 --> 00:46:36.223
+<v Mark Bizilj>In ni dobro, kapolj partnika s nezakrep z napadnjo bi bil napad na nek francoski telekom operater in šel čez en terabit na sekundo.
+
+00:46:36.223 --> 00:46:36.723
+<v Mark Bizilj>Jopi.
+
+00:46:36.631 --> 00:46:57.559
+<v Mark Bizilj>Tako da ja, to, pač, ne vem, zanimivo, recimo, da to je, ker pač, ja, zdaj, kaj ti kamero resetiraš, pač v parih minutah je spet ownana, ne, in še drug problem je to, da ti se sicer lahko vpišeš noter v svoj, v pač, admin panel in potem spremeniš tam geslo.
+
+00:46:57.559 --> 00:47:03.748
+<v Mark Bizilj>Kar pač, če ima kdo kakšno tako stvar, prosim spremenite te admin gesla, ne?
+
+00:47:03.748 --> 00:47:11.810
+<v Mark Bizilj>Ampak najverjetnej pri večino teh kamer je admin geslo za administracijo preko spletnega strežnika.
+
+00:47:12.050 --> 00:47:22.418
+<v Mark Bizilj>Drgačno, oziroma ni povezano skupaj z admin geslom od telnet, oziroma SSH strežnika.
+
+00:47:22.418 --> 00:47:22.918
+<v Mark Bizilj>Aha.
+
+00:47:22.911 --> 00:47:25.503
+<v Mark Bizilj>Razumieš, kaj mislim?
+
+00:47:25.503 --> 00:47:27.108
+<v Mark Bizilj>Sta različne.
+
+00:47:27.108 --> 00:47:27.608
+<v Mark Bizilj>Ja.
+
+00:47:27.478 --> 00:47:27.978
+<v Mark Bizilj>Ja.
+
+00:47:27.848 --> 00:47:40.931
+<v Mark Bizilj>In v večino primerih, ki pač odmova s administrativno geslo, spremiš samo to, da spletne strani geslo, ne?
+
+00:47:40.931 --> 00:47:43.770
+<v Mark Bizilj>Na telnetu ostane isti.
+
+00:47:43.770 --> 00:47:57.840
+<v Mark Bizilj>In velika, velika večina ljudi pač ne bo znala spremeniti noter unga gesla, ki pač moraš v Linuxu to narediti, ne?
+
+00:47:57.840 --> 00:47:58.704
+<v Mark Bizilj>Ja, ja.
+
+00:47:58.704 --> 00:48:19.563
+<v Mark Bizilj>Ker sam z tem, ki vse te zadeve dobijo podatke na enem portu in sam z tem, ki ta en obskuren port blokiraš, če vidiš, da se veliko tega dogaja, bistvo te zadeve ustaviš.
+
+00:48:19.563 --> 00:48:25.981
+<v Mark Bizilj>Tako da ISP-i sami lahko aktivno ustavijo te stvari.
+
+00:48:25.981 --> 00:48:28.820
+<v Mark Bizilj>To je kar se tega tiče.
+
+00:48:29.200 --> 00:48:35.377
+<v Alan Rener>A, dejva malo špekulirat.
+
+00:48:35.377 --> 00:48:36.860
+<v Alan Rener>O čem?
+
+00:48:37.080 --> 00:48:39.364
+<v Mark Bizilj>O keramičnih iPhonejih.
+
+00:48:39.364 --> 00:48:39.864
+<v Mark Bizilj>Čaki.
+
+00:48:39.540 --> 00:48:42.900
+<v Alan Rener>Ne, to te bom potem vprašal.
+
+00:48:42.900 --> 00:48:43.400
+<v Alan Rener>Ok.
+
+00:48:43.260 --> 00:48:46.620
+<v Alan Rener>Ki meni tega linka ne odpre.
+
+00:48:46.620 --> 00:48:47.460
+<v Alan Rener>Mislim.
+
+00:48:47.460 --> 00:48:53.460
+<v Alan Rener>Jaz čim vidim link Quora, naravno tam, ono, zakaj.
+
+00:48:53.460 --> 00:48:55.860
+<v Alan Rener>Dober, ma nima veze.
+
+00:48:55.700 --> 00:48:59.560
+<v Mark Bizilj>Saj to je čisto res, ampak meni dela, nisem vpisan in dela.
+
+00:48:59.860 --> 00:49:04.569
+<v Alan Rener>Ja, ne vem, jaz čim ono vidim, samo zaprem in glej, daj drugi link.
+
+00:49:04.569 --> 00:49:07.380
+<v Alan Rener>Kaj se moram s tem ukvarjati, kaj je to?
+
+00:49:07.980 --> 00:49:20.081
+<v Mark Bizilj>Ja, no, nažalost je to odgovor napisan, ker na Quori je tkaj dost, ne vem, pač dejansko ljudi, ki vejo, kaj delajo, napiše nazaj odgovor, ki je dolg.
+
+00:49:20.081 --> 00:49:39.003
+<v Mark Bizilj>In to je tudi nekdo, ki je tako, ne vem, je nekdo, pač Brian, Roemmele, ne vem, Roemmele recimo, ki malo se gleda v njegovo zgodovino in napisa kar neki stvari, pač v raznih Apple zadevah, pač njegove ideje in to, kako bi lahko bilo.
+
+00:49:39.003 --> 00:49:39.503
+<v Mark Bizilj>Hrm.
+
+00:49:39.328 --> 00:49:42.008
+<v Mark Bizilj>In ta je pač iz česa bo iPhone 8.
+
+00:49:42.008 --> 00:49:45.744
+<v Mark Bizilj>In njegova prečtevljaja je tudi oboz keramike.
+
+00:49:45.744 --> 00:49:54.027
+<v Mark Bizilj>In potem je tak dolg članek, ki pač gre, če zakaj je keramika kul, znamo, zakaj je kompozit, nekaj to.
+
+00:49:54.027 --> 00:49:56.220
+<v Mark Bizilj>Zirkonija, nekaj, cirkonij?
+
+00:49:56.780 --> 00:49:58.264
+<v Alan Rener>Ehm, ne.
+
+00:49:58.264 --> 00:49:59.191
+<v Alan Rener>Čaki.
+
+00:49:59.191 --> 00:50:02.158
+<v Alan Rener>Moram preveriti.
+
+00:50:02.158 --> 00:50:04.384
+<v Alan Rener>Ok, preveri.
+
+00:50:04.384 --> 00:50:06.980
+<v Alan Rener>Kako si rekel?
+
+00:50:06.980 --> 00:50:10.179
+<v Mark Bizilj>Z, I, R, C, O, N, I, A, N.
+
+00:50:10.179 --> 00:50:10.917
+<v Mark Bizilj>Zir...
+
+00:50:10.917 --> 00:50:31.833
+<v Mark Bizilj>Trd, ampak ob enem ni super lomljiv, ima ful dobre lasnosti, da je zelo prevoden za elektromagnetno sevanje in ob enem je še boljši kot aluminij s tem, da odvede toploto.
+
+00:50:31.833 --> 00:50:46.473
+<v Mark Bizilj>Tako da to so vse stvari, ki jih hočeš imeti v svoji napravi, ki mora biti v istem času tanjša in trša, kar je problem.
+
+00:50:46.473 --> 00:51:11.080
+<v Mark Bizilj>In pač on skozi zadevo pač izpostavi, da je Apple v bistvu v času, v zadnjih parih letih, ki je ful patentiral pač izdelavo stvari iz cirkona, ker pač ta prva stvar, ki so naredili, je bila Apple ura.
+
+00:51:15.190 --> 00:51:27.235
+<v Mark Bizilj>Kakor vemo Apple ura, čeprav je ta najdraža Apple ura, trenutno ima mičkene probleme, da ko se cirkoni, keramika, ko se ohladi, niso robovi, tem, ko se steklo dotika.
+
+00:51:27.235 --> 00:51:38.554
+<v Mark Bizilj>Kaj se steklo dotika keramike, občasno imajo, tako niso čist, čist 100% ravni, ampak tako malo bigevagi grejo, čist, čist, čist, čist malo v določenih urah.
+
+00:51:38.554 --> 00:51:42.907
+<v Mark Bizilj>In ne vem točno, če lahko pa tako uro vrneš ali ne, ali kaj.
+
+00:51:42.907 --> 00:51:50.235
+<v Mark Bizilj>Ampak to je ena stvar, ki jo bo veliko mogel ugotoviti in rešiti, preden bo dal novo iPhone tako ven.
+
+00:51:50.235 --> 00:51:56.548
+<v Mark Bizilj>Ampak tisto, kar je tudi kool, je da lahko tako material teoretično reši tudi prozoren.
+
+00:51:56.548 --> 00:52:00.901
+<v Mark Bizilj>Mislim se je, da je mini-loft teoretično reši tudi prozoren.
+
+00:52:00.901 --> 00:52:16.792
+<v Mark Bizilj>To, ja no, tako da prvič po njegovi ti razpostavljeni teoriji, v bistvu to zelo perfektni material, če jim ga pa rata zdaj v enem letu ugotoviti, kako govoriti v dost velkih količinah, dost natančno, za dost malo narja.
+
+00:52:16.792 --> 00:52:36.237
+<v Mark Bizilj>Kjer je in nekak Aluminijo so obdelali pač oni so to poljubi začeli z tem hardcore cnc-enjem Aluminija in da jih industrija vjela so rabili približno ne vem dve let in zdaj ne vem Huawei čisto dobro čisto dobro v tem ko Apple in dobiš pač Huawei telefoni, ki so imajo.
+
+00:52:36.237 --> 00:52:40.808
+<v Mark Bizilj>Isti finiš kot Apple telefoni in so pač lih tko dobro narejeni.
+
+00:52:40.808 --> 00:52:51.474
+<v Mark Bizilj>In to je dober način, kako bi zdaj šli naprej, bili spet unikatni za neki čas in bi spet mogli jih drugi ujeti, ker mislim, da Apple zelo rad dela.
+
+00:52:51.474 --> 00:52:54.884
+<v Mark Bizilj>Plus pač njihovi telefoni bili dejansko boljši.
+
+00:52:54.884 --> 00:53:05.115
+<v Mark Bizilj>Kaj tukaj noter je tudi, ne vem, če je bila točno ta teorija, kdaj je rečena, čeprav mi je toliko logično, da bi rekla, da mogla biti skoraj.
+
+00:53:05.115 --> 00:53:07.364
+<v Mark Bizilj>A veš, kaj Apple je z iPhone 6?
+
+00:53:07.364 --> 00:53:11.210
+<v Mark Bizilj>So pač hotel, so imeli plan, da bo steklo iz safirja.
+
+00:53:11.710 --> 00:53:13.290
+<v Alan Rener>Ja, ja, točno.
+
+00:53:13.200 --> 00:53:18.612
+<v Mark Bizilj>In jim ni ratal narediti dejanskega safirnega stekla in potem je šel vse skup v maloro, ne?
+
+00:53:18.612 --> 00:53:28.782
+<v Mark Bizilj>In so potem dali čez pač normalno steklo in meni se to zdi tako logično, ampak jaz nisem spomnil, da bi to teorijo dejansko rekli, čeprav vrednic moja, ki je tako logično.
+
+00:53:28.782 --> 00:53:30.744
+<v Mark Bizilj>Zdaj, zakaj so se šestke krivile?
+
+00:53:30.744 --> 00:53:35.740
+<v Mark Bizilj>Zato, ker so predvidevali, da bo čez safirno steklo, ki je izjemno trdo, ki ni kriv.
+
+00:53:35.740 --> 00:53:39.460
+<v Alan Rener>Ja, to je bila tvoja teorija, meni se zdi, da si jaz to slišal prvič pri...
+
+00:53:39.200 --> 00:53:39.700
+<v Mark Bizilj>tebi.
+
+00:53:39.532 --> 00:53:40.396
+<v Mark Bizilj>Dobro, super.
+
+00:53:40.396 --> 00:53:42.390
+<v Mark Bizilj>Ok, tukaj tudi spostavljam se.
+
+00:53:42.390 --> 00:53:43.187
+<v Mark Bizilj>Se uspavnem.
+
+00:53:43.187 --> 00:53:49.235
+<v Mark Bizilj>Meni se je tudi prej zdelo logično, da nismo to rekli, ampak se pravi nisem spomnil, da bi.
+
+00:53:49.235 --> 00:53:53.887
+<v Mark Bizilj>In zato potem 6s so potem to izboljšali, pač, ki so trčeli v minišlji.
+
+00:53:53.887 --> 00:54:02.261
+<v Mark Bizilj>Ker pač za šestko so mislili, da bo imel Safir še pač do, ne vem, par mesecev prej in potem niso mogli več spremeniti dizajna.
+
+00:54:02.261 --> 00:54:03.789
+<v Mark Bizilj>In zdaj pač Hvala lepa.
+
+00:54:03.789 --> 00:54:22.198
+<v Mark Bizilj>Njegova teorija je tudi, da so potem hitro začeli vlagati v ker v bistvu v tistem času vidiš, da so začeli en kup patentov za keramiko delati, so potem začeli vlagati v keramiko, ampak še niso toliko daleč, da bi lahko telefon naredili z njega in zato je zdaj ta tretji iPhone.
+
+00:54:22.198 --> 00:54:23.394
+<v Mark Bizilj>Na dizajnu šestke.
+
+00:54:23.394 --> 00:54:23.894
+<v Mark Bizilj>Ja.
+
+00:54:23.594 --> 00:54:37.351
+<v Mark Bizilj>In zato je pač v njegove teoriji bo pol naslednji bo keramičen, ki bi že mogel biti, ampak pač vse je premaknal za en let naprej, zaradi tega, ker so imeli pač idejo, da bo safirja in potem se to ni obnesel.
+
+00:54:37.351 --> 00:54:37.949
+<v Mark Bizilj>Zanimivo.
+
+00:54:37.949 --> 00:54:40.740
+<v Mark Bizilj>In potem je pač to zamaknal njihove plane.
+
+00:54:41.020 --> 00:54:41.725
+<v Alan Rener>Zanimivo.
+
+00:54:41.725 --> 00:54:45.880
+<v Alan Rener>To bo pol ta naslednji special iPhone, karkoli že bo.
+
+00:54:46.200 --> 00:54:50.620
+<v Mark Bizilj>Mogoče totalno ne bo, ampak to je meni se sliši kot teorija.
+
+00:54:51.300 --> 00:54:53.676
+<v Alan Rener>Special zvezdico, ja.
+
+00:54:53.676 --> 00:55:00.240
+<v Alan Rener>A poveva še naša priporočila ali pa končava, ker smo na...
+
+00:55:00.620 --> 00:55:02.820
+<v Mark Bizilj>E, lahko je priporočila.
+
+00:55:03.220 --> 00:55:04.200
+<v Alan Rener>Kako?
+
+00:55:03.880 --> 00:55:06.620
+<v Mark Bizilj>Se bo najsmonter, v redu greš na priporočila.
+
+00:55:06.200 --> 00:55:08.075
+<v Alan Rener>In greva še na priporočila.
+
+00:55:08.075 --> 00:55:11.896
+<v Alan Rener>Torej, verjetno, kako je že to, da jaz prvi priporočam?
+
+00:55:11.896 --> 00:55:12.451
+<v Alan Rener>No, dej.
+
+00:55:12.451 --> 00:55:13.632
+<v Alan Rener>Kako naredi Nejc?
+
+00:55:13.632 --> 00:55:16.480
+<v Alan Rener>Ko on vodi, on zadnji priporoča ali prvi?
+
+00:55:16.480 --> 00:55:17.228
+<v Mark Bizilj>Vse vse eno.
+
+00:55:17.228 --> 00:55:19.160
+<v Mark Bizilj>Me si zdi, da nekaj je vse eno.
+
+00:55:19.160 --> 00:55:21.688
+<v Alan Rener>Torej, bom jaz priporočal.
+
+00:55:21.688 --> 00:55:28.493
+<v Alan Rener>Ok, samo da odprem priporočilo, ker nisem imel časa do zdajga odpreti.
+
+00:55:28.493 --> 00:55:31.215
+<v Alan Rener>Zakaj pa se mi je to zaprlo?
+
+00:55:31.215 --> 00:55:32.382
+<v Alan Rener>Nisem zaprl.
+
+00:55:32.382 --> 00:55:49.881
+<v Alan Rener>Za vse ljubitelje glasbe, spred sva omenila Apple Music, pa kako ima dobra priporočila, ta nova, moramo videti, če preveriti, ampak ena od teh stream zadev so tudi razne playliste.
+
+00:55:49.881 --> 00:56:02.811
+<v Alan Rener>In sem našel en blog, v enega tipa, saj mislim, da je tip, no, masi nevažno, nekega avtorja, ki ustvarja albume, ki niso nikoli bili.
+
+00:56:02.811 --> 00:56:05.047
+<v Alan Rener>Albums That Never Were.
+
+00:56:05.047 --> 00:56:13.991
+<v Alan Rener>Se pravi, on ne naredi samo playlistov, ampak če so kašni različni, različne izdaje komadov.
+
+00:56:13.991 --> 00:56:38.199
+<v Alan Rener>Ali ne izdanih komadov, kašni bootlegi, demoti, vse on se to skupaj zmontira, naredi neko postprodukcijo čez, tako da jih levelira, da zgledajo vsi enako posneti, čeprav so iz različnih virov in sestavi albume, ki niso nikoli uradno izšli od skupin.
+
+00:56:38.199 --> 00:56:42.477
+<v Alan Rener>Recimo tako en primer, ne vem, kot kasnejši.
+
+00:56:42.477 --> 00:56:46.657
+<v Alan Rener>Albumi Beatlov po, kaj je že to zadnji bil?
+
+00:56:46.657 --> 00:56:57.546
+<v Alan Rener>Ne, ne, ne, mi je zdaj zbežalo, v glavnem zadnji album Beatlov, ono za me potem, ja, sem ga vedel, sem ga vedel.
+
+00:56:57.546 --> 00:56:59.101
+<v Alan Rener>Zdaj, let it be.
+
+00:56:59.101 --> 00:57:19.225
+<v Alan Rener>In, kaj sem, ja, vzame potem, ko so šli narazen, je vsako od Beatlov delal svoje komade, no, on jih je vzel in sestavil nekako tako smiselno, kaj bi bilo, če pa Beatli ne bi razpadli in bi naredili ta album.
+
+00:57:19.225 --> 00:57:27.003
+<v Alan Rener>In on to vse to zmontira skupaj in naredi na tašen album, ki ni nikoli obstajal.
+
+00:57:27.003 --> 00:57:34.100
+<v Alan Rener>In kašne zadeve so ful dobro posrečil in so zelo lepo poslušljive zadeve.
+
+00:57:34.100 --> 00:57:47.030
+<v Alan Rener>A tako, sicer moram reči, da to je tako malo na mej legalnosti, ampak ej, je blog, zaenkrat so vse stvari gor, se jih da downloadati.
+
+00:57:46.980 --> 00:58:02.182
+<v Alan Rener>Pri nekaterih prvih je napisal, da je dobo obvestilo, hej, ti kršiš, ne smeš tega delati in zato tam ni, ampak pri drugih še ni dobil tega, torej, to kar so stvari.
+
+00:58:02.182 --> 00:58:11.730
+<v Alan Rener>Če pa to ni lih, če se vam ne zdi v redu, ki je legalno pač dobite vsaj idejo, katere komade poslušati.
+
+00:58:11.730 --> 00:58:12.564
+<v Alan Rener>To je to.
+
+00:58:12.564 --> 00:58:14.140
+<v Alan Rener>Mark, kaj pa nam?
+
+00:58:14.140 --> 00:58:16.290
+<v Mark Bizilj>Sliši se, moj je tudi glas.
+
+00:58:16.290 --> 00:58:18.129
+<v Alan Rener>Ja, čakaj, ne znam.
+
+00:58:18.129 --> 00:58:21.130
+<v Alan Rener>Mark, kaj pa tvoje priporočilo?
+
+00:58:20.700 --> 00:58:31.359
+<v Mark Bizilj>Moje priporočilo je tudi glasbeno, teoretično, čeprav je glasba, katera jaz osebno ne bi brez vizualne komponente poslušal, recimo.
+
+00:58:31.359 --> 00:58:32.254
+<v Mark Bizilj>To je cool.
+
+00:58:32.254 --> 00:58:51.293
+<v Mark Bizilj>Res, ne, občasno moram komu kakšen komad priporočati in potem, pa če sem zmeraj preko Google Play-a, poslušam in potem najdem in potem prvič v življenju vidim video spot in sem čisto keran in potem mi je skoraj bad to share-at naprej.
+
+00:58:51.293 --> 00:58:54.548
+<v Mark Bizilj>Ne, to se že parkrat zgodilo, v glavnem.
+
+00:58:54.548 --> 00:58:56.826
+<v Mark Bizilj>No, to je osciloskop muzika.
+
+00:58:56.826 --> 00:59:01.057
+<v Mark Bizilj>Torej, to je muzika, ki zgleda dobro na osciloskopu.
+
+00:59:01.057 --> 00:59:19.690
+<v Mark Bizilj>S tem, da je pač lev kanal in desen kanal sta pač v bistvu odklon od sredine, ja, bolj ko je glasen, bolj kratko od sredine in pač nek glasbenik, ne vem, komplicirano ime ma, kaj ga bom verjetno zelo rekel, je Jerobeam Fenderson.
+
+00:59:19.690 --> 00:59:23.433
+<v Mark Bizilj>Jerobeam, ne, Jerobeam, Jerobeam, nekaj tazga.
+
+00:59:23.433 --> 00:59:27.338
+<v Mark Bizilj>Je pač, on je verjetni tih razvetov, ki to dela.
+
+00:59:27.338 --> 00:59:47.761
+<v Mark Bizilj>Imel je Kickstarter pred kakšnim letom nazaj, pač ono, daj, jaz naredim ta album, daj to podprt in zdaj so vsi te komadi zastonj zunij in so tudi isto na YouTubeu je nekak tist, kar bi jaz priporočil, da naredijo razen, če imaš še, vedno, svoj lasten.
+
+00:59:47.761 --> 00:59:55.491
+<v Mark Bizilj>Osciloskop doma, potem pa lahko to sam noter vštekaš in boš imel svoj lasten osciloskop zadevo.
+
+00:59:55.491 --> 00:59:55.991
+<v Mark Bizilj>Wow.
+
+00:59:55.816 --> 01:00:02.814
+<v Mark Bizilj>Torej, težko je razložiti, ampak on je v bistvu 3D zadeve in ikonce in ne vem kaj vse.
+
+01:00:02.814 --> 01:00:08.590
+<v Mark Bizilj>Pač, ugotovil je, kateri zvoki na osciloskopu naredijo zanimive oblike.
+
+01:00:08.590 --> 01:00:15.344
+<v Mark Bizilj>Pč, zato ker večino glasbe, ki gledaš na osciloskopu, je pač zmazek, v zmazake, ne?
+
+01:00:15.344 --> 01:00:29.420
+<v Mark Bizilj>Njegove stvari pa, pč, imajo zato zelo bizaren zvok, ki dosti, ker ti je zelo šumeč, ampak na osciloskopu pa vidiš pač slikce in vidiš, pč, stvari, animacije in tako naprej.
+
+01:00:29.990 --> 01:00:33.528
+<v Mark Bizilj>Tako da, ja no, jaz definitivno priporočam ogled.
+
+01:00:33.528 --> 01:00:38.654
+<v Mark Bizilj>Od teh novih pesmi mi je še najbolj zanimiv Asteroids, 7k na playlisti.
+
+01:00:38.654 --> 01:00:48.546
+<v Mark Bizilj>Nisem v bistvu vseh pogledal, drugače pa tudi starejše videote, ki so isto na to temo in tudi na predavanje, ki to dela, pa skupaj z tem.
+
+01:00:48.546 --> 01:00:59.232
+<v Mark Bizilj>S projektom je tudi ene par drugih stvari, kot so neki plug-ini za 3D, za blender, pa en program, ki v bistvu ti simulira osciloskop na računalniku.
+
+01:00:59.232 --> 01:01:12.157
+<v Mark Bizilj>S tem, da zato, da ti dobiš pač te res dobre, lepe slike na osciloskopu, rabiš dejansko komade, ki so ful, ful dober sampleni, ne vem, 96 kHz ali nekaj tazga, ker vse drugo pač...
+
+01:01:12.157 --> 01:01:14.467
+<v Mark Bizilj>sicer rata preveč zablurano, no.
+
+01:01:14.467 --> 01:01:30.496
+<v Mark Bizilj>Ampak te videje, ki so na YouTubeu, so dejansko pač v črni sobi posneti, v temni sobi posneti ekran analognega osciloskopa, kjer se tudi črte se vidijo, ne, če pozorno pogledaš, ali pa tudi ne pozorno, ker so precej vidne.
+
+01:01:30.496 --> 01:01:43.782
+<v Mark Bizilj>Ampak ja, torej, to je glasba, recimo temu narejena, zato da dela kulske slike na osciloskopu in je ob enem relativno približno poslušljiva elektronska glasba, če imaš zelo čudni okus.
+
+01:01:43.782 --> 01:01:57.284
+<v Mark Bizilj>pač jaz nikoli življenjem mislim, meni je všeč, če nekdo tako ga zna, ampak bi se mogel res čudno počutiti, da bi šel to poslušati brez vizualne komponente, kjer je pač večinoma tako, ne?
+
+01:01:57.284 --> 01:02:07.031
+<v Mark Bizilj>mogoče bo no nekako tako, da bi šel kakšno sample to, ok super, to je zgledal zelo zanimivo in tako bom šel gledati in poslušati Hvala.
+
+01:02:07.031 --> 01:02:07.531
+<v Mark Bizilj>Hrm.
+
+01:02:08.020 --> 01:02:09.202
+<v Alan Rener>Kaj se zdi?
+
+01:02:09.202 --> 01:02:11.675
+<v Alan Rener>Zgubu sem moje zapiske.
+
+01:02:11.675 --> 01:02:12.320
+<v Alan Rener>Pauza.
+
+01:02:12.060 --> 01:02:14.060
+<v Mark Bizilj>Ta zvuk bi bil definitivno neki.
+
+01:02:14.980 --> 01:02:16.260
+<v Alan Rener>Kaj bi bil neki?
+
+01:02:16.140 --> 01:02:18.060
+<v Mark Bizilj>ki ne bi kar razstavljali.
+
+01:02:19.360 --> 01:02:20.620
+<v Alan Rener>Dovevač, kaj delam.
+
+01:02:20.360 --> 01:02:21.120
+<v Mark Bizilj>Ok.
+
+01:02:21.700 --> 01:02:24.468
+<v Alan Rener>Zdaj moram odpirati zapiske.
+
+01:02:24.468 --> 01:02:26.050
+<v Alan Rener>Zakaj sem zaprl?
+
+01:02:26.050 --> 01:02:30.004
+<v Alan Rener>Ne vem, zdaj sem zaprl, ampak sem zaprl.
+
+01:02:30.004 --> 01:02:40.582
+<v Alan Rener>Ja, ko smo že v zapiskih, te bomo povedali še, ne, mejte, bom zdaj na koncu povedal, tako da ne bo problem.
+
+01:02:40.582 --> 01:02:45.920
+<v Alan Rener>Mark, najprej tebe, kje te lahko najdemo na internetu.
+
+01:02:46.740 --> 01:02:53.100
+<v Mark Bizilj>Na svojo najboljše iskalno škatlo napišite Bizmar ali Mark Bizilj, nekako ste našli in to je to.
+
+01:02:53.100 --> 01:02:58.060
+<v Alan Rener>Mark se je mogoče se ustavil, ker sem pozabil povedati, da imamo zapakirati epizodo.
+
+01:02:58.000 --> 01:03:00.120
+<v Mark Bizilj>No, da imamo zapakirati.
+
+01:03:01.060 --> 01:03:25.985
+<v Alan Rener>ne morem zapakirati Mark je povedal, kje se ga najde mene pa najdete na Twitteri pod vzdevkom areneran, drugače pa vse, kar smo danes omenili, teh nekaj par stvari najdete na bitnipogovori.si poševnica 147 Na Twitterju smo Bitni Pogovori, e-pošta je Bitni Pogovori, pri gmail pika com.
+
+01:03:25.985 --> 01:03:36.042
+<v Alan Rener>In smo tudi v Slacku iTunes, če kaj uporabljate, če ste tam, lahko nam napišete kakšno oceno, kakšno zvezdico, tve.
+
+01:03:36.042 --> 01:03:40.940
+<v Alan Rener>Drugače se pa lepo imejte, do naslednjič in lep pozdrav.
+
+01:03:41.050 --> 01:03:42.190
+<v Mark Bizilj>Adio.
+
+01:03:52.340 --> 01:04:03.240
+<v Alan Rener>Na različnih koncihlih je bilo začelo začeti odgačati na različnih koncihlih.
+
+01:04:02.700 --> 01:04:30.647
+<v Mark Bizilj>Kar zdaj slišimo je vesoljska ladja, ki leti okol, zdaj so neki asteroidi, zdaj krogec, zdaj je, pač taka muzika zgleda več manj kot zmazek, ne, pač, ampak se je vrtil v krogu, tako da recimo, da je še nekaj z tega naredil, ampak zelo malokrat v njegovih komadih je pač taka muzika, ki se sliši kot nekaj, ne, večinoma je bolj piski in poki in zadeve in ritmi.
+
+01:04:30.647 --> 01:04:57.353
+<v Mark Bizilj>mhm, zato sem to priporočil, ker ta komad se še najbolj sliši kot komad, ker drugi so bolj, drugi so bolj to, lepo, ja, ok, ja, seš, enkrat, če kaj to gledaš, je dosti bolj, pač, gledljivo, kot poslušljivo, recimo, ne vem, no, ampak meni všeč, tako, če si nekaj, Fascinirano, ste bolj kot, da bi bilo to nekaj, kar bi jaz hotel vsak dan delati.
+
+01:04:57.353 --> 01:04:59.138
+<v Mark Bizilj>Sej razmišljam, mislim.
+
+01:04:59.138 --> 01:04:59.638
+<v Mark Bizilj>Ja.
+
+01:04:59.371 --> 01:04:59.871
+<v Mark Bizilj>Ok.
+
+01:04:59.604 --> 01:05:00.104
+<v Mark Bizilj>Je to.
+
+01:05:00.070 --> 01:05:01.312
+<v Mark Bizilj>Je to ful dobro.
+
+01:05:01.312 --> 01:05:01.812
+<v Mark Bizilj>Adio.

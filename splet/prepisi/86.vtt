@@ -1,0 +1,2112 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.540 --> 00:00:06.534
+<v Nejc Žorga Dulmin>Dobro dan in lepo pozdravljeni v 86.
+
+00:00:06.534 --> 00:00:08.614
+<v Nejc Žorga Dulmin>epizodu Bitnih pogovorov.
+
+00:00:08.614 --> 00:00:09.612
+<v Nejc Žorga Dulmin>Danes je 23.
+
+00:00:09.612 --> 00:00:10.610
+<v Nejc Žorga Dulmin>januar 2015.
+
+00:00:10.610 --> 00:00:15.600
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa sta še Mark Bizilj.
+
+00:00:17.260 --> 00:00:18.740
+<v Mark Bizilj>Pozdravljen Nejc.
+
+00:00:18.500 --> 00:00:21.340
+<v Nejc Žorga Dulmin>In vrnil se je Alan Rener.
+
+00:00:22.240 --> 00:00:23.680
+<v Alan Rener>Čau, čau, že bi bil.
+
+00:00:23.680 --> 00:00:26.240
+<v Nejc Žorga Dulmin>In Mark, povej nam, kdo je še z nami?
+
+00:00:26.200 --> 00:00:28.560
+<v Mark Bizilj>Nam je še Brina.
+
+00:00:29.460 --> 00:00:30.659
+<v Nejc Žorga Dulmin>Fantastično.
+
+00:00:30.659 --> 00:00:39.151
+<v Nejc Žorga Dulmin>No, dones naš live začetek ni bil live, mislim, ni bil tako točen, kot smo se želeli.
+
+00:00:39.151 --> 00:00:43.846
+<v Nejc Žorga Dulmin>Mark je kriv, no, to je povzetek, Mark je kriv.
+
+00:00:43.846 --> 00:00:49.042
+<v Nejc Žorga Dulmin>Stvari ob devetih niso delale, tako da ura je 26.09.
+
+00:00:49.042 --> 00:00:50.740
+<v Nejc Žorga Dulmin>Ampak ko Pa kuzi.
+
+00:00:50.740 --> 00:00:51.300
+<v Mark Bizilj>Aja, pa res.
+
+00:00:51.160 --> 00:00:54.060
+<v Alan Rener>se zgodile stvari.
+
+00:00:53.700 --> 00:01:12.949
+<v Nejc Žorga Dulmin>Ja, ja, ja, ampak, no, ko že govorimo o tem, zakaj se nam je kaj zalomilo, je tudi krivo to, da imamo čist nov setup, oziroma Mark je naštimov nov setup, ker je ven pošel en cool app za podcasteri in take in drugačne zvočne snemalce, Audio Hijack 3.
+
+00:01:12.949 --> 00:01:15.500
+<v Nejc Žorga Dulmin>Mark, boš malo več o tem povedal.
+
+00:01:15.500 --> 00:01:16.280
+<v Mark Bizilj>A to je nadaljevanje.
+
+00:01:16.580 --> 00:01:22.729
+<v Nejc Žorga Dulmin>Ja, zato, ker o setupu kdaj kaj povemo, pa sem dal kar zdajle na začetek.
+
+00:01:22.729 --> 00:01:26.940
+<v Nejc Žorga Dulmin>Povej, Mark, kaj je toliko dobro v Audio Hijack 3?
+
+00:01:30.120 --> 00:01:38.915
+<v Mark Bizilj>No, v programi je tako, da mogoče imaš še ene par problemov, kot smo jih danes tukaj najdel danes.
+
+00:01:38.915 --> 00:01:50.673
+<v Mark Bizilj>Ampak, mislim, da če ima niso bili problemi s hijackom, so bili problemi s tem, da nisem doma in sem pozabil, da je treba narediti.
+
+00:01:50.673 --> 00:01:55.070
+<v Mark Bizilj>port forwarding na routerju, zato da dela stream.
+
+00:01:55.070 --> 00:01:59.019
+<v Mark Bizilj>In ker ni to moj router, je to malo problem.
+
+00:01:59.019 --> 00:02:09.610
+<v Mark Bizilj>V glavnem, Audio Hijack je stvar, kjer lahko pač vzamaš na Macu audio iz različnih aplikacij in ga daš v druge stvari.
+
+00:02:09.610 --> 00:02:12.123
+<v Mark Bizilj>Zdaj, ali je to za snemanje?
+
+00:02:12.123 --> 00:02:19.661
+<v Mark Bizilj>Jaz to uporabljam čisto kot en app, ki vlada vsem, za naše streamanje in vse mogoče.
+
+00:02:19.661 --> 00:02:21.097
+<v Mark Bizilj>In je ful fancy.
+
+00:02:21.097 --> 00:02:39.047
+<v Mark Bizilj>Lahko ga pa tudi, ful smešna uporaba, ker sem videl, da preprosto rečeš, ok, vsa moj sistem audio, dej ga čez ojačevalnik in ga pošlj ven čez zvočnik in imaš v bistvu Boom, aplikacijo v Audio Hijacku.
+
+00:02:39.047 --> 00:02:42.996
+<v Mark Bizilj>To je taka malo smešna uporaba, ampak da se.
+
+00:02:42.996 --> 00:02:57.805
+<v Mark Bizilj>Karkoli, ki je živ zvok, ga lahko vzameš iz karkoli, mu narediš stvari in potem ga ali predvajaš čez nek output ali ga shraneš ali lahko ga tudi strimaš priko mreža.
+
+00:02:57.805 --> 00:03:04.357
+<v Mark Bizilj>Očitno je v Apple zadevah nek AUNetSend pa AUNetReceive, tako da lahko...
+
+00:03:04.357 --> 00:03:07.318
+<v Mark Bizilj>Z enega kompa na drugega pošilja.
+
+00:03:07.318 --> 00:03:19.704
+<v Mark Bizilj>V to stream lahko daš kjerkoli ugrajen ta Apple efekt ali pa tudi kjerkoli v to sestavo, čepak efekt, zvok, ne vem, ali echo ali pa nekaj.
+
+00:03:19.704 --> 00:03:20.332
+<v Mark Bizilj>Ne vem.
+
+00:03:20.332 --> 00:03:26.345
+<v Mark Bizilj>Bom atemptiral dati echo v naš stream, zato da bom to demonstriral.
+
+00:03:26.345 --> 00:03:29.038
+<v Mark Bizilj>To definitivno ni slaba ideja.
+
+00:03:29.038 --> 00:03:31.730
+<v Mark Bizilj>To definitivno ni slaba ideja.
+
+00:03:31.490 --> 00:03:32.443
+<v Nejc Žorga Dulmin>Ne, spoh, ne.
+
+00:03:32.443 --> 00:03:33.690
+<v Nejc Žorga Dulmin>To bo zelo dobro.
+
+00:03:34.440 --> 00:03:37.885
+<v Mark Bizilj>Na našem strimu bi zdaj mogo biti Echo, Echo, Echo.
+
+00:03:37.885 --> 00:03:43.763
+<v Mark Bizilj>Sicer nažalost ne poslušam našega strima, tako da ne vem, če je delal, ampak mogoče je.
+
+00:03:43.763 --> 00:03:45.451
+<v Mark Bizilj>No, zdaj sem ga izklopil.
+
+00:03:45.451 --> 00:03:51.531
+<v Mark Bizilj>V glavnem, ti imaš tak zaslon, kjer imaš Skype, potem gre čez meter in potem gre v rekord.
+
+00:03:51.531 --> 00:03:56.125
+<v Mark Bizilj>Povem še eno verzi v Skype, ki gre čez metr, pa ima možnost jakosti.
+
+00:03:56.125 --> 00:04:05.110
+<v Mark Bizilj>In potem se združi skupaj z mojim predvajalnikom glasbe, ki imam na streamu še zmeraj pržganega, pa bi ga lahko sedaj počas pavziral.
+
+00:04:05.110 --> 00:04:09.433
+<v Mark Bizilj>To in potem gre v output, katerega požere naš streaming program.
+
+00:04:09.433 --> 00:04:11.730
+<v Mark Bizilj>V glavnem, skoč sestavljaš zadeve.
+
+00:04:11.730 --> 00:04:13.689
+<v Mark Bizilj>Ne znam, nič boljš razložiti.
+
+00:04:13.689 --> 00:04:18.553
+<v Mark Bizilj>Tako so kocke, ki se pod njih črtami povežejo na tako avtomatičen način.
+
+00:04:18.553 --> 00:04:26.390
+<v Mark Bizilj>V bistvu, to je pač nodalni interfejs, ampak je to najbolj intuitiven tak interfejs, ki sem ga dajkoli dozdej videl.
+
+00:04:26.390 --> 00:04:31.119
+<v Mark Bizilj>Se tako stvari povežejo, če ga daš skupi in se v bistvu povežejo samo.
+
+00:04:31.119 --> 00:04:37.063
+<v Mark Bizilj>Ponavadi moraš tako črtice potegniti iz ene strane, da je v drugo stvar, v tretjo stvar.
+
+00:04:37.063 --> 00:04:40.239
+<v Mark Bizilj>To bi se pa v bistvu tako samo skupaj povezali.
+
+00:04:40.239 --> 00:04:49.291
+<v Mark Bizilj>In tudi posod, ko gre zvok, dejansko vidiš pač črtica iz enega, drugo, tretja, tako rata svetlejša in širša, odvisno od jakosti zvoka.
+
+00:04:49.291 --> 00:04:53.547
+<v Mark Bizilj>In v bistvu ful vizualno vidiš točno, kaj se dogaja pred teboj.
+
+00:04:53.547 --> 00:04:55.641
+<v Mark Bizilj>In vse maš lepo na enem ekranu.
+
+00:04:55.641 --> 00:04:56.925
+<v Mark Bizilj>In je res fajn, ja.
+
+00:04:56.925 --> 00:04:57.425
+<v Mark Bizilj>Sweet.
+
+00:04:58.090 --> 00:05:00.090
+<v Nejc Žorga Dulmin>Po imaš sweet setup zdaj, ha?
+
+00:05:01.200 --> 00:05:03.600
+<v Mark Bizilj>In potem je v devk na delah.
+
+00:05:06.060 --> 00:05:09.345
+<v Nejc Žorga Dulmin>No, bomo do naslednjič poštudirali.
+
+00:05:09.345 --> 00:05:21.078
+<v Nejc Žorga Dulmin>No, mene pa na, mislim nas na Twitteru je nekdo sprašal, za kva se ne vidi zapiskov, noter prenemo na iPhoneu naših zapiskov.
+
+00:05:21.078 --> 00:05:33.561
+<v Nejc Žorga Dulmin>Zelo podoben čas je tudi en komentar bil na strani, da bi bilo cool, če bi bili zapiski tudi na telefonu na voljo, ne samo na strani.
+
+00:05:33.561 --> 00:05:42.290
+<v Nejc Žorga Dulmin>In da jaz se zauživim, kako imamo zdaj in zakaj imamo tako zdaj in kaj bom probal spremeniti.
+
+00:05:42.290 --> 00:05:44.449
+<v Nejc Žorga Dulmin>Trenutno imaš tako v...
+
+00:05:44.449 --> 00:06:01.907
+<v Nejc Žorga Dulmin>tistmu xml, v kjer so napisani vsi podatki o epizodah, pač vrstni red epizod je tam, opis epizoda je tam, ime epizoda je tam, kakšen tip faila je tam, vsa tista šara je tam not napisana.
+
+00:06:01.907 --> 00:06:02.407
+<v Nejc Žorga Dulmin>In...
+
+00:06:02.377 --> 00:06:10.167
+<v Nejc Žorga Dulmin>Apple, ker je zelo močen na tem podcast področju, ima neke svoje tege tam na voljo.
+
+00:06:10.167 --> 00:06:22.932
+<v Nejc Žorga Dulmin>In ti v bistvu noter v XML upišeš opis epizode, ki je tako nečem standarden teg, pa je pa poseben teg, ki je nek iTunes description teg.
+
+00:06:22.932 --> 00:06:27.250
+<v Nejc Žorga Dulmin>Naši naslove in opise epizoda so naši naslovi.
+
+00:06:27.250 --> 00:06:29.972
+<v Nejc Žorga Dulmin>iTunes tam izpiše samo tekst.
+
+00:06:29.972 --> 00:06:36.824
+<v Nejc Žorga Dulmin>Ne izpiše nobenih linkov in nobenih, ki tam bila nedela in vse te stvari.
+
+00:06:36.824 --> 00:06:39.076
+<v Nejc Žorga Dulmin>V glavnem, sam tekst je.
+
+00:06:39.076 --> 00:06:46.961
+<v Nejc Žorga Dulmin>In potem se je mi zdel brez veze tam naštevat stvari, ker itak ne moreš klikati nač.
+
+00:06:46.961 --> 00:06:53.437
+<v Nejc Žorga Dulmin>In potem sem rekel, ok, to ne bom delal, itak folk ne uporablja tega.
+
+00:06:53.437 --> 00:06:56.628
+<v Nejc Žorga Dulmin>Pač Overcast, Instacast, whatever.
+
+00:06:56.628 --> 00:06:58.881
+<v Nejc Žorga Dulmin>In sem to spuščal, a ne?
+
+00:06:58.881 --> 00:07:03.480
+<v Nejc Žorga Dulmin>Sem pustil samo un klasičen opis, kaj je v XML-u.
+
+00:07:03.480 --> 00:07:05.639
+<v Nejc Žorga Dulmin>Pa pač na strani, a ne?
+
+00:07:05.639 --> 00:07:07.610
+<v Nejc Žorga Dulmin>To pa itak, da imamo.
+
+00:07:09.120 --> 00:07:09.811
+<v Nejc Žorga Dulmin>No, ampak.
+
+00:07:09.811 --> 00:07:12.161
+<v Nejc Žorga Dulmin>Poj pa pršu podcast app za iPhone.
+
+00:07:12.161 --> 00:07:14.856
+<v Nejc Žorga Dulmin>In tam noter pa delajo te linki HTML-a.
+
+00:07:14.856 --> 00:07:19.347
+<v Nejc Žorga Dulmin>In sem videl, kaj sem šel gledat upgrade od kolegov iz Aparatusa.
+
+00:07:19.347 --> 00:07:19.969
+<v Nejc Žorga Dulmin>In tam...
+
+00:07:19.969 --> 00:07:21.628
+<v Nejc Žorga Dulmin>so linki bili prikazani.
+
+00:07:21.628 --> 00:07:24.392
+<v Nejc Žorga Dulmin>Tako da zgleda, da HTML tam očitno dela.
+
+00:07:24.392 --> 00:07:29.989
+<v Nejc Žorga Dulmin>Jaz ga bom za naslednjo epizodo spejstal noter, isto kot ga dam za klasičen opis.
+
+00:07:29.989 --> 00:07:31.233
+<v Nejc Žorga Dulmin>Pa bomo pa videli.
+
+00:07:31.233 --> 00:07:32.339
+<v Nejc Žorga Dulmin>Bi mogli delati.
+
+00:07:32.339 --> 00:07:38.282
+<v Nejc Žorga Dulmin>Ker sem preveril njihovo epizodo na iPhone, tukaj so bili linki, ki jih pogledaš na...
+
+00:07:38.282 --> 00:07:52.172
+<v Nejc Žorga Dulmin>Na iTunes, na računalniku, imaš pač samo nek grd seznam, pa še tako čisto oblikovanje, čisto podrto, ker tam ni neč, na tem je samo čisti tekst in potem tako čudno se prikaže in mi to ni bilo pač všeč.
+
+00:07:52.172 --> 00:07:56.456
+<v Nejc Žorga Dulmin>Ampak zgleda zdaj okej, ne, folki tako na iPhoneu poslušajo...
+
+00:07:56.456 --> 00:08:00.464
+<v Nejc Žorga Dulmin>Če so tam v podcast app, ne, bo vsaj pol zapiski uporabni.
+
+00:08:00.464 --> 00:08:05.371
+<v Nejc Žorga Dulmin>Tako da bom, not bom ruknul v HTML, pa bom preveril, kaj se bo zgodilo.
+
+00:08:05.371 --> 00:08:13.940
+<v Nejc Žorga Dulmin>To bi lahko zdaj že s prejšnjim epizodam delal, pa sem rekel, da jih bom to zdaj zdaj razložil, pa bomo videli, če bo delal.
+
+00:08:13.940 --> 00:08:16.220
+<v Nejc Žorga Dulmin>Če ne, se bomo pa še mali igrali.
+
+00:08:16.500 --> 00:08:24.860
+<v Alan Rener>Kako pa naredijo tisti podcasti, ki jih poslušamo, ki imajo tudi v Overcastu, pa v Instacastu, je vedno jim pokazalo.
+
+00:08:24.860 --> 00:08:26.460
+<v Nejc Žorga Dulmin>Se v Overcastu.
+
+00:08:25.700 --> 00:08:26.907
+<v Mark Bizilj>V podcastu imamo.
+
+00:08:26.907 --> 00:08:29.180
+<v Mark Bizilj>A ni tu samo problem v podcastu?
+
+00:08:29.180 --> 00:08:30.556
+<v Nejc Žorga Dulmin>To je samo v Apple-ovih.
+
+00:08:30.556 --> 00:08:32.620
+<v Nejc Žorga Dulmin>Yes, yes, se ti pravim, na podcastu.
+
+00:08:33.140 --> 00:08:36.540
+<v Alan Rener>Vediš, koliko jaz gledam naše zapiske v podcastu.
+
+00:08:36.480 --> 00:08:40.960
+<v Nejc Žorga Dulmin>Se ti pravim, vsi normalne tega berejo, samo Apple bere svoje.
+
+00:08:40.960 --> 00:08:41.840
+<v Mark Bizilj>A ne?
+
+00:08:42.640 --> 00:08:49.285
+<v Nejc Žorga Dulmin>Ker imaš, saj, ja, tako da ja, bom dodal naslednjič, no, pa bomo videli.
+
+00:08:49.285 --> 00:08:51.500
+<v Nejc Žorga Dulmin>To, to je bil follow-up.
+
+00:08:51.940 --> 00:08:52.920
+<v Mark Bizilj>Ok.
+
+00:09:02.580 --> 00:09:03.800
+<v Alan Rener>Jaz se na začetku si...
+
+00:09:03.280 --> 00:09:07.820
+<v Nejc Žorga Dulmin>pripravljeni.
+
+00:09:10.700 --> 00:09:15.900
+<v Mark Bizilj>Rabeš imeti staro verzijo GarageBanda, ker so to v novej verziji ven vzeli.
+
+00:09:15.900 --> 00:09:17.600
+<v Nejc Žorga Dulmin>A, no, še to no sej.
+
+00:09:17.600 --> 00:09:23.240
+<v Mark Bizilj>V uradni verzi, zdaj, tudi, da ga spoh več ni noter, ampak moraš downloadati pač iz nekje staro verzijo.
+
+00:09:25.280 --> 00:09:37.215
+<v Nejc Žorga Dulmin>No, pa še eno nadaljevanje imamo pred, mislim, da kaj je iOS 8, ko smo imeli še bete, smo govorili o tej integraciji 1Passworda noter v app.
+
+00:09:37.215 --> 00:09:38.920
+<v Nejc Žorga Dulmin>Pa mislim, da smo...
+
+00:09:38.700 --> 00:09:42.320
+<v Mark Bizilj>A je to zdaj dejansko prišlo v epizodo?
+
+00:09:43.540 --> 00:09:45.281
+<v Nejc Žorga Dulmin>Ja, meni se zdi.
+
+00:09:45.281 --> 00:09:47.240
+<v Nejc Žorga Dulmin>Pa imamo skrajšal.
+
+00:09:47.240 --> 00:09:52.780
+<v Mark Bizilj>Jaz se spomnim, da smo to odprli, pa nam ni bilo čisto najbolj jasno, kaj je fora.
+
+00:09:54.700 --> 00:09:56.780
+<v Nejc Žorga Dulmin>Mislim, da smo skrajšali na verzijo vendar.
+
+00:09:57.340 --> 00:10:00.940
+<v Mark Bizilj>Ja, in meni se zdi, da je koršno različno, kaj je fora.
+
+00:10:00.660 --> 00:10:04.920
+<v Nejc Žorga Dulmin>No, daj povej, zdaj še enkrat od začetka in potem še dodaš, kaj je LastPass.
+
+00:10:05.200 --> 00:10:11.321
+<v Mark Bizilj>Ok, 1Password je nekaj open source rešitev, da se lahko appi integrirajo v 1Password 2.
+
+00:10:11.321 --> 00:10:21.312
+<v Mark Bizilj>Torej, da greš ti v prvi app, recimo ne vem Overcast, in ko se moraš v njihov račun not vpisati, si lahko, ne vem če ima Overcast to funkcijo.
+
+00:10:21.312 --> 00:10:26.167
+<v Mark Bizilj>ampak recimo, si imel tam zraven pač geslo, si imel 1Password gumbek.
+
+00:10:26.167 --> 00:10:33.132
+<v Mark Bizilj>In če si imel v 1Password Overcast app spravljen noter, ti je potem izpolnil tvojo geslo in zadeve.
+
+00:10:33.132 --> 00:10:39.464
+<v Mark Bizilj>Kaj pač takrat meni ni bilo jasno, zakaj to dobro, ker itak je tak že un Safari extension.
+
+00:10:39.464 --> 00:10:46.500
+<v Mark Bizilj>Če se prav spomnim, jaz sem v spominu, da takrat tega nismo pogruntali, ampak mogoče pa smo, ne vem.
+
+00:10:46.500 --> 00:10:51.090
+<v Nejc Žorga Dulmin>Ja, ne, glih ta del nam ni bilo jasno, zakaj bi to uporabljalo, če že obstaja extension.
+
+00:10:51.200 --> 00:10:56.260
+<v Mark Bizilj>No sej, fora je v tem, da to je samo v Safari Extension, v vseh drugih appih pa ni, ne?
+
+00:10:56.840 --> 00:10:57.887
+<v Nejc Žorga Dulmin>Ja, sej.
+
+00:10:57.887 --> 00:10:59.980
+<v Nejc Žorga Dulmin>Ja, to je čuden.
+
+00:11:00.940 --> 00:11:07.276
+<v Mark Bizilj>Safari je edina stvar, ki lahko dobi password za tebo, da ti sistem vpiše.
+
+00:11:07.276 --> 00:11:13.441
+<v Mark Bizilj>V drugih appih pa ti to stvar integriraš, ki duplicira Safari extension.
+
+00:11:13.441 --> 00:11:18.493
+<v Mark Bizilj>Eno, kar sem videl, je Prompt, ki je od Panica, app za SSH.
+
+00:11:18.493 --> 00:11:22.946
+<v Mark Bizilj>Al pa se mi zdi, da ima Screens tudi, kaj je za VNC.
+
+00:11:22.946 --> 00:11:27.312
+<v Mark Bizilj>Pa ogledam, se mi zdi, da je okoli 200 appov komot.
+
+00:11:27.312 --> 00:11:35.875
+<v Mark Bizilj>Torej, ki si v appu in se moraš not vpisati v App, Če imaš to kaj spravljeno v 1Passwordu, ti ga da.
+
+00:11:35.875 --> 00:11:47.178
+<v Mark Bizilj>In tudi tudi jaz, kar je še bolj cool, je to, da je tudi jaz, ko Open Source in drugi password Appi se lahko tudi integrirajo noter.
+
+00:11:47.178 --> 00:12:14.578
+<v Mark Bizilj>Torej, če imaš več kot samo 1Password na telefonu, ali pa tudi če sploh nimaš 1Passworda, pa imaš recimo LastPass, ki so zdaj dodali to funkcijo noter, Lahko isto vidiš gumb za 1Password v appu, ga klikneš in potem se ti odpre tako un share sheet, ki imaš noter več možnosti od vseh Password appov, ki imaš instaliranih.
+
+00:12:14.578 --> 00:12:17.917
+<v Mark Bizilj>V mojem primeru se pokaže LastPass tam.
+
+00:12:17.917 --> 00:12:23.568
+<v Mark Bizilj>In ga kliknem in potem mi vpraša, če hoče kredenciale not vpisati.
+
+00:12:23.568 --> 00:12:32.987
+<v Mark Bizilj>In to stvar, ta najboljša uporaba, ki sem jaz zdaj videl, so ugradili v Chrome, v prenovljen Chrome brskalnik.
+
+00:12:32.987 --> 00:12:37.182
+<v Mark Bizilj>Torej, če zdaj downloadaš Chrome za iOS, lahko...
+
+00:12:37.182 --> 00:12:57.818
+<v Mark Bizilj>ki je prenovljen, ja, zdaj bomo to točko še noter vrgel, v bistvu ni ful drastično z drugače in pač edina stvar, ki je fajn, je to, da oni imajo tudi ta extension podpirov in lahko pač passworde v Chrome-u izpolnjuješ preko appa, kar je win.
+
+00:12:57.818 --> 00:12:58.318
+<v Mark Bizilj>Ok.
+
+00:12:58.075 --> 00:13:23.420
+<v Mark Bizilj>Pa dodal so še ta continuity, da lahko iz enega, pač zdaj je v bistvu skor na istem kot Safari, tako da, če pač jaz recimo sem šel na Safari zaradi continuity-a pa tega gas-ljuba tega, ne, je zdaj mobilen Chrome nekak skor na istem spet, čeprav honestly mi je mobilen Safari bolj všeč, še zmeram.
+
+00:13:23.320 --> 00:13:33.780
+<v Mark Bizilj>in tudi normalno za pari je kar okej, tako da ne enčeš na zelo nakromno, ampak ne, ali pa ne, ampak pa če je zdaj to, da je definitivno veliko bolj možnost kot je pa prej.
+
+00:13:34.500 --> 00:13:35.189
+<v Nejc Žorga Dulmin>Alright.
+
+00:13:35.189 --> 00:13:35.791
+<v Nejc Žorga Dulmin>Ja, to.
+
+00:13:35.791 --> 00:13:38.460
+<v Nejc Žorga Dulmin>Pa LastPass je prišel, ven, ne?
+
+00:13:39.560 --> 00:13:50.609
+<v Alan Rener>To je prišlo, sedaj je že zunaj, prišlo je za Maca, tako da je zdaj ena taka lepa aplikacija za Mac.
+
+00:13:50.609 --> 00:13:53.040
+<v Alan Rener>Da štartam, kaj povem.
+
+00:13:54.300 --> 00:13:57.980
+<v Nejc Žorga Dulmin>Ker jaz sem to malo preskočil, pa gremo kar na LastPass.
+
+00:13:58.840 --> 00:14:00.895
+<v Alan Rener>Ja, sej, govorimo o tem.
+
+00:14:00.895 --> 00:14:05.861
+<v Alan Rener>Mark, kaj si rekel, se mi je zdelo, da si imel en dobro...
+
+00:14:05.861 --> 00:14:06.460
+<v Alan Rener>Ne, ne.
+
+00:14:05.861 --> 00:14:08.960
+<v Mark Bizilj>Jaz jo nisem inštaleril, ker ne vem, zakaj bi jo rabil.
+
+00:14:10.620 --> 00:14:19.320
+<v Alan Rener>Ok, ena stvar, zakaj bi jo rabil, samo da preverim pred narečem, je to.
+
+00:14:21.180 --> 00:14:25.920
+<v Mark Bizilj>Torej ta LastPass aplikacija je zdaj v bistvu isto, kot dobiš z 1Passwordom.
+
+00:14:25.920 --> 00:14:31.720
+<v Mark Bizilj>Da ni samo plugin v browser, ampak da imaš stand-alone aplikacijo, kjer lahko vse lepo videš.
+
+00:14:31.720 --> 00:14:33.580
+<v Alan Rener>Tako je, tvoj cel vault.
+
+00:14:33.700 --> 00:14:43.955
+<v Mark Bizilj>Ja, ker do zdaj, ki si ti hotel svoj trezor videti v enem kursu, se ti je v bistvu odprl spletno stran, ker ti je lokalno v browserju dekriptiral tvoj blob, gesel in ti ga je pokazal.
+
+00:14:43.955 --> 00:14:50.400
+<v Mark Bizilj>Zdaj so pa v bistvu naredili aplikacijo, ki to isto stvar naredi, pa mogoče malo lepša, kar ni hodil spletno stran.
+
+00:14:50.100 --> 00:14:51.735
+<v Alan Rener>In veš, kaj je cool?
+
+00:14:51.735 --> 00:14:54.925
+<v Alan Rener>Jaz sem zdaj to odprl in je vse prazno.
+
+00:14:54.925 --> 00:14:55.661
+<v Alan Rener>A, zakaj?
+
+00:14:55.661 --> 00:15:00.240
+<v Alan Rener>Ok, pa zaradi nekega razloga je prazno, ampak ni prazno.
+
+00:15:00.700 --> 00:15:03.020
+<v Mark Bizilj>Ja, to je prva verzija, pač.
+
+00:15:03.020 --> 00:15:07.182
+<v Alan Rener>Ja, ok, ampak kul stvar je, ki zdaj lahko v...
+
+00:15:07.182 --> 00:15:29.080
+<v Alan Rener>V browserju v Safari, veš, to sem v eni nekaj epizod nazaj omenil, ko smo govorili o tem, da nisi mogel kopirati gesla ali pa uporabniškega imena od LastPassa, ko si kliknul v gumb, ko se ti odpre dol okence, ker imaš, pač potem razne stvari.
+
+00:15:29.200 --> 00:15:36.915
+<v Mark Bizilj>Lahko narediš, da te ga avtomatsko izpolne, ampak če ga pa hočeš kopirati, pa v Chromu je gumb, no, kopiraj geslo.
+
+00:15:36.915 --> 00:15:48.420
+<v Mark Bizilj>V safariju moraš iti pa v edit, oknček z geslom, narediti, da ti pokaže geslo, izbrati geslo in ga skopirati in potem daš pač prekliči na okno v edit, kar je malo butast.
+
+00:15:48.200 --> 00:15:52.186
+<v Alan Rener>Je butasto, ampak s ta novo verzijo zdaj tega ni več.
+
+00:15:52.186 --> 00:15:54.819
+<v Alan Rener>Zdaj obstaja tisti kopiraj pasvort.
+
+00:15:54.819 --> 00:15:58.880
+<v Alan Rener>Sicer je obstajalo tudi prej, če si omogočil pod view.
+
+00:15:58.980 --> 00:16:01.100
+<v Mark Bizilj>Tisti je isto, kot da ne obstaja.
+
+00:16:01.600 --> 00:16:05.834
+<v Alan Rener>Ja, vem, samo ono je grdo, ampak je delovalo.
+
+00:16:05.834 --> 00:16:09.880
+<v Alan Rener>Sem lahko kopiral gesla, to hočem povedati.
+
+00:16:10.140 --> 00:16:15.240
+<v Mark Bizilj>Ja, sam si dobil ta najgrši uporabniški vmesnik na svetu.
+
+00:16:15.200 --> 00:16:19.210
+<v Alan Rener>Se strinjam, ampak jaz imam full screen in ga nisem videl.
+
+00:16:19.210 --> 00:16:21.560
+<v Alan Rener>Tako da sem preživel nekako s tem.
+
+00:16:21.700 --> 00:16:23.880
+<v Mark Bizilj>Ja, ne, tist je...
+
+00:16:23.880 --> 00:16:25.240
+<v Alan Rener>Ja, vem, grozno je.
+
+00:16:25.240 --> 00:16:32.322
+<v Mark Bizilj>Dej, Alan, po možnosti si naredi nek screenshot tistega, zato da lahko poslušalci videočenku pripom.
+
+00:16:32.322 --> 00:16:33.739
+<v Mark Bizilj>Ja, ja, ker to je...
+
+00:16:33.739 --> 00:16:35.580
+<v Mark Bizilj>Tist je pa, pač, je kar...
+
+00:16:35.580 --> 00:16:37.040
+<v Alan Rener>Se da še kaj dobro.
+
+00:16:37.040 --> 00:16:45.400
+<v Mark Bizilj>Jaz mam občutek, da je tist neka programerska funkcija, ki nikoli niso mislil pokazati svetu, ali vsaj upam, ker je posebna vrstica.
+
+00:16:47.240 --> 00:16:48.892
+<v Nejc Žorga Dulmin>Ja, kaj je zdaj?
+
+00:16:48.892 --> 00:16:52.300
+<v Nejc Žorga Dulmin>Kje ste se ne bi zelo zaključila?
+
+00:16:52.320 --> 00:16:54.320
+<v Mark Bizilj>Ne, jaz čakam, da gre naprej.
+
+00:16:55.220 --> 00:16:56.780
+<v Nejc Žorga Dulmin>No, pa pojmo naprej.
+
+00:16:58.460 --> 00:17:04.600
+<v Mark Bizilj>Ne, se mi zdi, da je hotel povedati, kaj je tako doberga z Mac Appom, pa nikoli ni prišel do tega, se mi zdi.
+
+00:17:04.200 --> 00:17:15.656
+<v Alan Rener>Ne, sem prišel do tega, da to je to deluje, da sedaj tudi v Safari-u tisti vtičnik lahko pač kopiraš gesla stvari s tem appom, ki zdaj obstaja.
+
+00:17:15.656 --> 00:17:18.940
+<v Alan Rener>In ne rabiš več upali tiste grde vrstice.
+
+00:17:19.240 --> 00:17:25.260
+<v Mark Bizilj>Čaki, ampak zakaj, če imaš app, lahko kopiraš stvari, če ga pa nimaš, pa ne moreš?
+
+00:17:25.260 --> 00:17:30.120
+<v Alan Rener>Ne vem, to meni ni jasno, ampak sem preizkusil in deluje tako.
+
+00:17:30.700 --> 00:17:31.621
+<v Mark Bizilj>Zanimivo.
+
+00:17:31.621 --> 00:17:32.121
+<v Mark Bizilj>Ja.
+
+00:17:31.928 --> 00:17:51.365
+<v Mark Bizilj>Jaz zdaj upam, da to ni omejitev, ne vem, safarija nekak, ampak da mogoče je una verzija, ki je v Appu novejša, kukor tako je plugin za browser, pa bo v browserju prišlo nazaj, upam, ugibam.
+
+00:17:51.365 --> 00:17:51.865
+<v Mark Bizilj>Nem.
+
+00:17:51.774 --> 00:17:53.820
+<v Mark Bizilj>Ampak, ja, zanimivo.
+
+00:17:53.700 --> 00:17:56.800
+<v Nejc Žorga Dulmin>In ne veš kaj je še zanimivo?
+
+00:17:56.800 --> 00:17:57.300
+<v Nejc Žorga Dulmin>Kaj?
+
+00:17:57.228 --> 00:18:01.504
+<v Nejc Žorga Dulmin>Mitični iPad Pro, ki naj bi imel stylus.
+
+00:18:01.504 --> 00:18:02.787
+<v Nejc Žorga Dulmin>Kaj mislimo?
+
+00:18:02.787 --> 00:18:17.860
+<v Nejc Žorga Dulmin>Jaz mislim, da je čisto mogoče, ker bi bila to čisto vsekakor naprava, ki bi imela lahko velik poudark na risanju, ker je pač velik prostora.
+
+00:18:18.700 --> 00:18:41.797
+<v Mark Bizilj>Ja, tukaj mora biti pač un stajlus ala Wacom, torej stajlus, ki ni tak, ki jih imamo zdaj, ki so plastični prsti, kot so rekli na ATPU, ampak je pač ta pravi stajlus, ki je v zaslonu vgrajena tehnologija, ki ne samo da najde prste, najde pač točno lokacijo konice tega.
+
+00:18:41.797 --> 00:19:07.556
+<v Mark Bizilj>kot so, pač to svet normalno so to grafične tabelce, pač Wacom tabelce, ne, in ta tehnologija je bila še dosti tukaj reda v, pač v tabelce, Samsung je imel ena par z Wacom tehnologijo, pa Microsoft je imel tudi neki, Tako da, pač v glavnom, kar hočem reči, je, da če bo samo nek stylus, je brez veze.
+
+00:19:07.556 --> 00:19:21.552
+<v Mark Bizilj>Morajo biti pač tako, da je res unovnujen, natančen in da ima dejansko, ne samo, da se ti dotikaš, ampak da ima, koliko trdo noter pritiskaš, pa pod kakšnim kotom.
+
+00:19:21.552 --> 00:19:27.648
+<v Mark Bizilj>Ko pač v takom stvari dejansko lahko zmeri, pod kakšnim kotom ti držiš.
+
+00:19:27.648 --> 00:19:32.800
+<v Mark Bizilj>Svinčnik in na 2048 nivojev, koliko trdo ga pritiskaš noter.
+
+00:19:32.800 --> 00:19:36.320
+<v Mark Bizilj>To je tist kar je, ta pomemben del tukaj.
+
+00:19:36.700 --> 00:19:44.454
+<v Nejc Žorga Dulmin>Ja, zato, ker če bi oni dali ven, pa bi bilo gotovo nekaj, kar bi delali z iPadom, ful dober.
+
+00:19:44.454 --> 00:19:50.540
+<v Nejc Žorga Dulmin>Ne samo zato, ker je velika naprava, ker teh third partyjev je čez glavo.
+
+00:19:50.540 --> 00:19:55.793
+<v Nejc Žorga Dulmin>Se mi zdi, da bi bilo res nekaj, kar bi ful ti zraven prinesel.
+
+00:19:55.793 --> 00:20:01.213
+<v Nejc Žorga Dulmin>Ne samo ena palčka, ampak to ima res neke funkcionalnosti ekstra.
+
+00:20:01.213 --> 00:20:02.297
+<v Nejc Žorga Dulmin>To bi bilo...
+
+00:20:02.297 --> 00:20:04.881
+<v Nejc Žorga Dulmin>To je bilo čist smiselno, a ne?
+
+00:20:04.881 --> 00:20:09.050
+<v Nejc Žorga Dulmin>In nima veze, kaj Jobs kaj reku na iPhone dogodku.
+
+00:20:09.050 --> 00:20:11.267
+<v Mark Bizilj>Ja, za slikarje, če vidim, ne.
+
+00:20:11.267 --> 00:20:13.705
+<v Mark Bizilj>Mislim, za slikarje, recimo temu.
+
+00:20:13.705 --> 00:20:24.270
+<v Mark Bizilj>Plus, če hočeš, recimo, urejati fotke, ne, tudi tako ne kot slikarjem, pa kot retuša in take zadeve, da lahko na iPadu to ful lepo funkcionira.
+
+00:20:24.270 --> 00:20:24.770
+<v Mark Bizilj>Ja.
+
+00:20:24.492 --> 00:20:26.930
+<v Mark Bizilj>In pač zdaj si pač omejen s prst.
+
+00:20:28.200 --> 00:20:39.796
+<v Nejc Žorga Dulmin>Ja, pa tudi pa imaš lahko bolj kompleksen interfejs, ki so stvari mogoče malo manjše, pa pač je bolj praktično, če imaš takrat stajlus.
+
+00:20:39.796 --> 00:20:42.201
+<v Nejc Žorga Dulmin>Torej, ja, generalno smo za.
+
+00:20:42.201 --> 00:20:42.802
+<v Nejc Žorga Dulmin>V redu.
+
+00:20:42.802 --> 00:20:43.302
+<v Nejc Žorga Dulmin>Ja.
+
+00:20:44.500 --> 00:20:49.520
+<v Mark Bizilj>Mislim, da je nek tako še veliko čudni lag v Skype, ker sedaj malo težko pogovarjamo.
+
+00:20:49.520 --> 00:20:51.340
+<v Nejc Žorga Dulmin>Ne, pa mislim, da gre kar v redu.
+
+00:20:51.200 --> 00:20:56.440
+<v Mark Bizilj>A no, jaz se, da vem, ful se mi zdi imamo velike pauze med stvarmi.
+
+00:20:56.300 --> 00:21:00.300
+<v Alan Rener>Ja, ampak to je bolj unijen, se mi zdi, da je bolj naravni lag kot pa.
+
+00:21:00.300 --> 00:21:04.300
+<v Nejc Žorga Dulmin>Ja, to je ono, to je ono, kar vsi čakamo, bo kdo še kaj rekel.
+
+00:21:04.880 --> 00:21:05.380
+<v Mark Bizilj>Ja.
+
+00:21:05.253 --> 00:21:11.100
+<v Mark Bizilj>Ja, se mi zdi, ker smo se ga rešili pred časom.
+
+00:21:11.100 --> 00:21:16.460
+<v Nejc Žorga Dulmin>Je Mark, lej, na začetku si nas tiči, si iz ritma vrgo, zdaj pa to to.
+
+00:21:16.460 --> 00:21:17.900
+<v Mark Bizilj>Ja, ja, grozno.
+
+00:21:19.340 --> 00:21:20.943
+<v Nejc Žorga Dulmin>Ej Mark, kaj še grozen?
+
+00:21:20.943 --> 00:21:24.220
+<v Nejc Žorga Dulmin>NSA in iPhone, kaj bo, nekje je ven prišlo, ne?
+
+00:21:24.200 --> 00:21:34.071
+<v Mark Bizilj>Ja, ja, sem pač en spet lep dolg člank v tem, kako NSA trenira svoje internetne hekerje, pač več o meni.
+
+00:21:34.071 --> 00:21:43.183
+<v Mark Bizilj>Pač o nekem oddelku, ko pač v bistvu njihove metode za, ne za difenzivo, ampak za napadanje pač.
+
+00:21:43.183 --> 00:21:52.295
+<v Mark Bizilj>No in pač tem je bilo en kup dokumentov in en izmed teh je pač, kako sledijo iPhone uporabnikom.
+
+00:21:52.295 --> 00:22:15.075
+<v Mark Bizilj>In pač ta stvar je, se mi zdi od vsega v tem članku, ki je ne vem 30 sličnih dokumentov, med drugim en ful dober blogpost, kako nekdo, tako, pač, mislim, dobesedno bere se kot blogpost, kar je ful smešen, kako pač nekdo probal drd SSH, pač.
+
+00:22:15.075 --> 00:22:22.194
+<v Mark Bizilj>Pač narediti v bistvu backdoor v SSH strežnik na Linuxu, kar je tako scary.
+
+00:22:22.194 --> 00:22:38.140
+<v Mark Bizilj>SSH je tisto, ki se pač ljudje, pač če hočeš preko interneta upravljati nek strežnik se preko SSH, ki je secure, povežeš noter, da prek terminala, pač to je za, ne vem.
+
+00:22:38.200 --> 00:22:40.834
+<v Nejc Žorga Dulmin>To je Secure Shell, gaust je to to?
+
+00:22:40.834 --> 00:22:41.334
+<v Nejc Žorga Dulmin>Ja.
+
+00:22:40.834 --> 00:22:47.783
+<v Mark Bizilj>pač, torej terminal, a je še ono, ki je komandna vrstica, pač prek interneta varno.
+
+00:22:47.783 --> 00:22:56.013
+<v Mark Bizilj>No sej, se mi zdi, da večino poslušalcev ve, ampak če slučajno kdo ne ve, pač za vsak slučaj, ne.
+
+00:22:56.013 --> 00:22:58.220
+<v Mark Bizilj>Ok, v glavnem, no, iPhone.
+
+00:22:58.220 --> 00:23:06.450
+<v Mark Bizilj>Fuli, pač, če imaš ti mrežo prisluškovalno, ki srka cel internet, ne, lahko dela zanimive stvari.
+
+00:23:06.450 --> 00:23:15.614
+<v Mark Bizilj>In sicer, kar so v bistvu delali, je to, da so prestregali nekriptirane podatke, ki so jih Appi uporabljali.
+
+00:23:15.614 --> 00:23:27.663
+<v Mark Bizilj>A veš, do iOS 6, se mi zdi, so lahko Appi dobili unik identifier od telefona, ki je nekaj tako dolgo številka, ki je za vsak telefon unikatna.
+
+00:23:27.663 --> 00:23:34.282
+<v Mark Bizilj>In so ga lahko uporabljali za recimo oglašovanje, za trekanje pri oglašovanju.
+
+00:23:34.282 --> 00:23:49.640
+<v Mark Bizilj>No, oni so v bistvu pač jemali cel internet, mislim pač skeniral cel internet in so videli pakete, ki so jih oglaševalska mreža, pa appi za sinhronizacijo pač, ne vem, podatkov, ne.
+
+00:23:49.640 --> 00:24:12.210
+<v Mark Bizilj>Če so bili v teh paketih, pač te številke unikatne številke telefonov, ki so vse to prestregali, so lahko skenirali samo za te cifre in v bistvu pač niso nikoli prišli v telefon ali pa kar koli, ampak so pač videli paketi, ki vsebujejo to cifro, grejo iz tega IP-ja.
+
+00:24:12.210 --> 00:24:18.914
+<v Mark Bizilj>Zdaj pač te povezave med oglaševalskimi omrežji in iPhone niso bile kriptirane.
+
+00:24:18.914 --> 00:24:21.799
+<v Mark Bizilj>Tako da so v bistvu slabo varnost.
+
+00:24:21.799 --> 00:24:29.520
+<v Mark Bizilj>Če bi tu nekdo hotel normalno zlorabljati, bi bil mogel biti na istem routerju, kako si ti.
+
+00:24:29.520 --> 00:24:44.030
+<v Mark Bizilj>Recimo, da bi mogli biti na nekem javnem WiFi-u in potem bi lahko nekdo videl, da pač od nekoga iPhone nekriptirano pošilja svoj identificator v neko omrežje oglaševalsko.
+
+00:24:45.040 --> 00:24:54.204
+<v Mark Bizilj>Oni, ki pa imajo cel internet na voljo, pa lahko v bistvu pač samo iščejo te cifre in vidijo, s kerih IPjev prihajajo.
+
+00:24:54.204 --> 00:24:58.088
+<v Mark Bizilj>Tako da, tako so lahko sledili uporabnikom iPhone.
+
+00:24:58.088 --> 00:25:00.883
+<v Mark Bizilj>Zdaj od iOS šest, se mi zdi, naprej.
+
+00:25:00.883 --> 00:25:21.231
+<v Mark Bizilj>Ne smejo, pač Appi več ne dobijo od 100% cifre, ampak je neka cifra, ki se generira vsakeč, kateri formatiraš telefon, pa lahko greš v settings, pa rečeš, če rečeš Limited Tracking, pa dejansko aplikacije ni te cifre ne dobijo, lahko jo pa tudi resetiraš vsakeč.
+
+00:25:21.231 --> 00:25:22.319
+<v Mark Bizilj>Zdaj, pa če...
+
+00:25:22.319 --> 00:25:27.833
+<v Mark Bizilj>Večino Apple je ratal malo boljši, kar se tiče varnosti v zadnjem času.
+
+00:25:27.833 --> 00:25:36.454
+<v Mark Bizilj>Če pa še zmeram, mislim, ne vem, za oglaševalsko mrežo, ful tko nisem lih super zihar, kolk jih varnost zanima.
+
+00:25:36.454 --> 00:25:44.220
+<v Mark Bizilj>Čeprav, mogoče se med sabo mal ne marajo, pa mogoče iz tazga vidika bi bilo kakšno varnost vklopilo.
+
+00:25:44.220 --> 00:25:55.481
+<v Mark Bizilj>Ampak ja, pogledam, kar hočem reči, da še zmeram so te neke unikatne cifre, ampak jih lahko spremeniš in lahko jih načeloma tudi mogoče izklopaš.
+
+00:25:55.481 --> 00:26:00.529
+<v Mark Bizilj>In če pač ni varna povezava, jo lahko načeloma še zmeram najdejo.
+
+00:26:00.529 --> 00:26:03.170
+<v Mark Bizilj>Ampak ni to grozno, kakor je bilo.
+
+00:26:04.200 --> 00:26:09.977
+<v Nejc Žorga Dulmin>Ok, polema obož, pravš.
+
+00:26:09.977 --> 00:26:12.740
+<v Nejc Žorga Dulmin>A ne, Mark?
+
+00:26:13.060 --> 00:26:17.284
+<v Mark Bizilj>Ja, mislim, pač so zelo iznajdljivi, no.
+
+00:26:17.284 --> 00:26:27.420
+<v Mark Bizilj>Če imaš globalno mrežo, ki lahko searcha pač vse pakete na svetu, lahko čuda stvari narediš, ne.
+
+00:26:27.700 --> 00:26:28.544
+<v Nejc Žorga Dulmin>Ja, itak je.
+
+00:26:28.544 --> 00:26:31.848
+<v Nejc Žorga Dulmin>Fantastično oziroma, pač, ne, tako fantastično.
+
+00:26:31.848 --> 00:26:41.340
+<v Nejc Žorga Dulmin>Ampak bolj fantastična je pa Backblaze Drive statistika, ne, torej, kako zdržijo tisti trdi diski pri Backblaze-u, ki jih je kar velik.
+
+00:26:41.740 --> 00:26:45.680
+<v Mark Bizilj>Ja, sej, pač, sej, mi smo že ene parkrat to imeli, oni so občasno...
+
+00:26:45.680 --> 00:26:47.980
+<v Nejc Žorga Dulmin>Eni so enkrat že oznali, nil tole, ja.
+
+00:26:47.700 --> 00:26:52.403
+<v Mark Bizilj>Ja, so imeli blogposte, pač vsake pol leta dajo en update.
+
+00:26:52.403 --> 00:26:58.808
+<v Mark Bizilj>Pač blogpost, ki je ono, ok, imamo 40 tisoč takih diskov, toliko so nam crknil.
+
+00:26:58.808 --> 00:27:03.186
+<v Mark Bizilj>Zdaj so pa dejansko ril neko stran, pač backblaze.com.
+
+00:27:03.186 --> 00:27:25.726
+<v Mark Bizilj>Ki je bolj tako, eno je ful bolj lepo napisana, pač razloži kaj, kaj, pa lepe tabelce so pa tako in to bojo dejansko update-ali vsake par mesecev in zdaj ni več en blog post, ampak je to stran, ki se bo vsake par mesecev update-ala statistike in vse lepo živi na tej eni strani.
+
+00:27:25.726 --> 00:27:35.051
+<v Mark Bizilj>In pač, mislite, najhujši so bili Seagate diski, en tera pa pol, ki jih je skorščeno iz procenta crkelnih, crkelno.
+
+00:27:35.051 --> 00:27:36.267
+<v Mark Bizilj>To je ful vrek.
+
+00:27:36.267 --> 00:27:40.321
+<v Mark Bizilj>Naši prijatelji so najbolji Hitachi, oziroma HGST.
+
+00:27:40.321 --> 00:27:45.591
+<v Mark Bizilj>Sej, Seagate je imel eno generacijo diskov, ki so bili res slabi.
+
+00:27:45.591 --> 00:27:48.834
+<v Mark Bizilj>In tisto jim je pokvarjalo vse številke.
+
+00:27:48.834 --> 00:27:52.726
+<v Mark Bizilj>Načeloma njihovi novi diski niso več tako slabi.
+
+00:27:52.726 --> 00:27:56.375
+<v Mark Bizilj>Ampak pač ena generacija je bila zelo grozna.
+
+00:27:56.375 --> 00:28:09.996
+<v Mark Bizilj>No to in potem imamo pač še ena par takih stvari, zakaj se diski pokvarjajo, pač neke njihove izkušnje, kolik slike njihova data centra, pa en zanimiv graf cene diskov.
+
+00:28:09.996 --> 00:28:10.888
+<v Mark Bizilj>skozi leta.
+
+00:28:10.888 --> 00:28:19.725
+<v Mark Bizilj>Ker se je ful vid, kako je šla cena dol, dol, dol, in potem je bila na Tajskem poplava ali tsunami ali nekaj.
+
+00:28:19.725 --> 00:28:25.320
+<v Mark Bizilj>In pač na Tajskem je večino teh tovaren in je šla cena ful nazaj gor.
+
+00:28:25.040 --> 00:28:29.180
+<v Nejc Žorga Dulmin>Ja, iz ene 4,3 dolarja na 6,5.
+
+00:28:29.700 --> 00:28:32.170
+<v Mark Bizilj>In zdaj počas spet hod nazaj.
+
+00:28:32.170 --> 00:28:55.420
+<v Mark Bizilj>Ja, to in pač njihove, to je meni ena z najboljših zgod, ko sem videl, sem še enkrat rekel tle, pač proti koncu strani, ki so, pač neki časov so v oktoberu 2017 ugotovili, da je, pač takrat, ko je bila lih ta poplava, da so diski v ohišjih ceneje, kot diski brez v ohišjih.
+
+00:28:56.960 --> 00:28:58.340
+<v Nejc Žorga Dulmin>Ceneje kaj?
+
+00:28:58.960 --> 00:29:08.566
+<v Mark Bizilj>Torej, diski, ki so bili kupljeni v ohišjih, ala My Book, so bili ceneje kot diski brez ohišij.
+
+00:29:08.566 --> 00:29:09.880
+<v Mark Bizilj>Za neki časa.
+
+00:29:09.920 --> 00:29:11.220
+<v Nejc Žorga Dulmin>A res tako?
+
+00:29:11.220 --> 00:29:19.920
+<v Mark Bizilj>Ja, tako da so za par mesecev vsi njihovi zaposleni šli po vseh mogočih trgovinah v okolici in kupali vse diske, kakor so jih lahko kupili.
+
+00:29:19.920 --> 00:29:22.580
+<v Nejc Žorga Dulmin>In potem so to razstavili in vzeli diske.
+
+00:29:22.200 --> 00:29:24.609
+<v Mark Bizilj>Ja, in so jih razstavili in dal noter.
+
+00:29:24.609 --> 00:29:29.300
+<v Mark Bizilj>Ker je bilo nekaj časa, nekako, kar so jih kupili eno paleto od naročnika.
+
+00:29:30.120 --> 00:29:31.800
+<v Nejc Žorga Dulmin>Takrat ne, ker je bila kriza.
+
+00:29:31.800 --> 00:29:33.473
+<v Mark Bizilj>Ja, ker je bila kriza.
+
+00:29:33.473 --> 00:29:37.504
+<v Mark Bizilj>Tako da je taka ful hecna zgodba o te njihovi zadevi.
+
+00:29:37.504 --> 00:29:43.057
+<v Mark Bizilj>Pa kako so jim nehali prodajati diske in potem so šli skozi bolj narazen.
+
+00:29:43.057 --> 00:29:51.271
+<v Mark Bizilj>Pa če vsak šel domov obiskat sorodnike je vse po vseh trgovinah po poti ustavil in vse po dvajh diske kupil.
+
+00:29:51.271 --> 00:29:54.238
+<v Mark Bizilj>v glavnem, ja, tako zlohicensko odboje.
+
+00:29:54.238 --> 00:30:02.300
+<v Mark Bizilj>To, ja, backblaze, cool stran, pač tukaj lepo vse je na eni strani lepo razloženo, tako da fajn za pogled.
+
+00:30:02.300 --> 00:30:04.119
+<v Nejc Žorga Dulmin>In cool storitev.
+
+00:30:04.119 --> 00:30:04.619
+<v Nejc Žorga Dulmin>Ja.
+
+00:30:04.180 --> 00:30:05.139
+<v Alan Rener>Seveda.
+
+00:30:05.139 --> 00:30:11.440
+<v Alan Rener>Pa koliko malo tukaj pravijo te številke hude?
+
+00:30:11.440 --> 00:30:19.933
+<v Alan Rener>To je 100 milijonov gigabajtov podatkov na približno 40 tisoč.
+
+00:30:19.933 --> 00:30:21.440
+<v Alan Rener>Impresivno.
+
+00:30:22.940 --> 00:30:23.623
+<v Nejc Žorga Dulmin>Ogromno.
+
+00:30:23.623 --> 00:30:28.660
+<v Nejc Žorga Dulmin>Dobro zgledajo tudi ta rdeča ohišja, ki jih imajo za diske.
+
+00:30:29.340 --> 00:30:32.347
+<v Alan Rener>Hej, oni bi mogli biti naš sponsor.
+
+00:30:32.347 --> 00:30:33.980
+<v Alan Rener>Bi jih priporočali.
+
+00:30:35.020 --> 00:30:35.927
+<v Mark Bizilj>V spustile.
+
+00:30:35.927 --> 00:30:40.213
+<v Mark Bizilj>Tej, jih tudi če niso, jih priporočamo tudi če niso.
+
+00:30:40.213 --> 00:30:40.713
+<v Mark Bizilj>Ja.
+
+00:30:40.213 --> 00:30:41.458
+<v Nejc Žorga Dulmin>To pa itak je.
+
+00:30:41.458 --> 00:30:42.895
+<v Nejc Žorga Dulmin>Vse priporočamo.
+
+00:30:42.895 --> 00:30:45.320
+<v Nejc Žorga Dulmin>No, ne vse, ampak vse, vse.
+
+00:30:45.800 --> 00:30:47.180
+<v Mark Bizilj>Vse, kar nam je všeč.
+
+00:30:47.080 --> 00:30:48.093
+<v Nejc Žorga Dulmin>Tako je.
+
+00:30:48.093 --> 00:30:51.006
+<v Nejc Žorga Dulmin>In tudi, če ni sponzor.
+
+00:30:51.006 --> 00:31:00.504
+<v Nejc Žorga Dulmin>Torej, ja, Windows 10 pride enkrat, ampak to ni glih tema za nas se mi zdi.
+
+00:31:00.504 --> 00:31:16.081
+<v Nejc Žorga Dulmin>Microsoft ima en dogodek, ampak kolega Jan in Uroš z podcasta Upgrade sta to obdelala, tako da vas pošiljamo za ta section.
+
+00:31:16.081 --> 00:31:19.500
+<v Nejc Žorga Dulmin>Next, Chrome update za iOS.
+
+00:31:19.440 --> 00:31:21.100
+<v Mark Bizilj>Smo že obdelali.
+
+00:31:21.700 --> 00:31:22.200
+<v Nejc Žorga Dulmin>Next!
+
+00:31:22.103 --> 00:31:23.879
+<v Nejc Žorga Dulmin>A, no, ta je pa lušna.
+
+00:31:23.879 --> 00:31:25.089
+<v Nejc Žorga Dulmin>Be My Eyes app.
+
+00:31:25.089 --> 00:31:26.138
+<v Nejc Žorga Dulmin>Cool koncept.
+
+00:31:26.138 --> 00:31:26.703
+<v Nejc Žorga Dulmin>Je, ne?
+
+00:31:26.703 --> 00:31:27.268
+<v Nejc Žorga Dulmin>In app.
+
+00:31:27.268 --> 00:31:33.804
+<v Nejc Žorga Dulmin>Jaz sem glih namestil, ampak se še nisem prijavil, da ne bom zdaj le kaj govoril.
+
+00:31:33.804 --> 00:31:35.660
+<v Nejc Žorga Dulmin>A je kdo od vaju probu?
+
+00:31:35.660 --> 00:31:37.100
+<v Alan Rener>Aha, še ne.
+
+00:31:37.100 --> 00:31:42.240
+<v Nejc Žorga Dulmin>No, daj, Mark, povej, zakaj gre in kako si probal.
+
+00:31:42.700 --> 00:31:49.464
+<v Mark Bizilj>Ok, nekdo se je spomnil to, ne spomnim se, treba imeti nekdo s Finske.
+
+00:31:49.464 --> 00:31:53.619
+<v Mark Bizilj>V glavnem, to je za slepe, za pomoč slepim.
+
+00:31:53.619 --> 00:32:01.059
+<v Mark Bizilj>In sicer, če si slep, večino ljudi, ki je slepih, ni dejansko totalno slepih.
+
+00:32:01.059 --> 00:32:02.412
+<v Mark Bizilj>Ja, v glavnem.
+
+00:32:02.412 --> 00:32:03.958
+<v Mark Bizilj>Ja, so različne.
+
+00:32:03.958 --> 00:32:06.663
+<v Mark Bizilj>Oziroma slepih, da bo vidno.
+
+00:32:06.663 --> 00:32:07.163
+<v Mark Bizilj>No.
+
+00:32:06.953 --> 00:32:14.104
+<v Mark Bizilj>Ampak to pomeni, da pred mano ni nekoga, ampak približen je neka svetloba.
+
+00:32:14.104 --> 00:32:17.196
+<v Mark Bizilj>Ne moreš neč, da bi kaj prebral.
+
+00:32:17.196 --> 00:32:20.288
+<v Mark Bizilj>In Be My Eyes app je v bistvu...
+
+00:32:20.288 --> 00:32:32.849
+<v Mark Bizilj>Pač, če imaš nek tako mali problem, recimo, pač ti primer, ki ga oni dajo, ki je tako super, kdaj je nek rok nečesa mleka pretekl?
+
+00:32:32.849 --> 00:32:47.343
+<v Mark Bizilj>Ali pa pač neke take, ne vem, kjera konzerva, ono, jaz sem tle pred sabo tri konzerve, ali neki fižol, ali neki, ne vem, curry, ali pa ne vem kaj, ne.
+
+00:32:47.343 --> 00:32:58.648
+<v Mark Bizilj>In za vse take stvari pač moraš nekoga poklicati, ga vprašati, ono, za eno sekundo, ej, kaj je to, in ti on pove, ne.
+
+00:32:58.648 --> 00:33:02.320
+<v Mark Bizilj>Ali pa zadnja, kjera barve, to mogoče.
+
+00:33:02.320 --> 00:33:03.315
+<v Alan Rener>Ja, kul je to.
+
+00:33:03.315 --> 00:33:06.940
+<v Alan Rener>Evo, to si bomo naštimali, ne zvoj smo skozi klico.
+
+00:33:07.740 --> 00:33:20.642
+<v Mark Bizilj>In tisto, kar je, pač namesto sprašuješ sosede pa prijatelje, ne, je ta app, ki v bistvu poveže naključne slepi ljudi z ljudi, ki so se javljali, da jim bojo pomagali.
+
+00:33:20.642 --> 00:33:25.123
+<v Mark Bizilj>In pač vse, kar je, da naredi pač hiter video chat, pač...
+
+00:33:25.123 --> 00:33:33.544
+<v Mark Bizilj>Oseba, ki se javi vidi čez kamero, slepo osebo in slepo oseba vpraša svoje vprašanje in tisto, ki vidi, pove.
+
+00:33:33.544 --> 00:33:39.570
+<v Mark Bizilj>In to je v bistvu cel koncept, super simple, app je tudi super simple in dela.
+
+00:33:39.570 --> 00:33:42.274
+<v Mark Bizilj>Za slepe je celo app voice enabled.
+
+00:33:42.274 --> 00:33:47.451
+<v Mark Bizilj>Najprej se počkeš in rečeš, jaz sem slep ali pa jaz bi rad pomagal.
+
+00:33:47.451 --> 00:33:50.618
+<v Mark Bizilj>In jaz sem si izbral, jaz bi rad pomagal.
+
+00:33:50.618 --> 00:33:53.554
+<v Mark Bizilj>In potem izbereš, kjer je jezike znaš.
+
+00:33:53.554 --> 00:33:57.108
+<v Mark Bizilj>Tako da jaz imam do slovenščino in angliščino.
+
+00:33:57.108 --> 00:33:59.503
+<v Mark Bizilj>Za angliščino je zelo trenutno.
+
+00:33:59.503 --> 00:34:07.770
+<v Mark Bizilj>Včasih, ko sem snemal, je približno 80 tisoč ljudi se javlj in instaliral app in rekel, da bi radi pomagal.
+
+00:34:07.770 --> 00:34:13.873
+<v Mark Bizilj>Po celem svetu in približno 8 tisoč ali 6 tisoč, 7 tisoč nekaj tako slepih ldi.
+
+00:34:13.873 --> 00:34:25.539
+<v Mark Bizilj>Tako da v bistvu je ful več, mislim, kar je v redu, zato ker pač jaz ne vem, imam zdaj že ena štiri dni inštalirano in nisem še niti enega klica dobil.
+
+00:34:25.539 --> 00:34:36.123
+<v Mark Bizilj>Tako da ni to, da bo stalno nekdo klical vsake pet minut, razen če bo to razred slovo bolj popularno, ampak pač v glavnem in pač rečeš...
+
+00:34:36.123 --> 00:34:39.059
+<v Mark Bizilj>Načeloma reči, da znaš samo slovensko.
+
+00:34:39.059 --> 00:34:44.467
+<v Mark Bizilj>Kar hočem reči, je to, da ta app lahko dejansko tudi Slovencem pomaga.
+
+00:34:44.467 --> 00:34:49.334
+<v Mark Bizilj>Ljudje, ki ne znajo toliko angliško, sicer ne vem kako je z ...
+
+00:34:49.334 --> 00:34:53.120
+<v Mark Bizilj>To s slepim delom interfejsa, ki je vsaj govorni.
+
+00:34:53.120 --> 00:34:53.661
+<v Mark Bizilj>Ja, ja.
+
+00:34:53.661 --> 00:35:03.473
+<v Mark Bizilj>Ampak načeloma pač definitivno v appu lahko izbereš, jaz znam samo slovensko, poveži me samo z ljudmi, ki znajo tudi slovensko.
+
+00:35:03.473 --> 00:35:03.973
+<v Mark Bizilj>Ne?
+
+00:35:03.704 --> 00:35:07.490
+<v Mark Bizilj>Tako da ni samo angliška stvar, no to hočem reči.
+
+00:35:07.200 --> 00:35:10.025
+<v Nejc Žorga Dulmin>Ja, to je nice, da lahko izbereš.
+
+00:35:10.025 --> 00:35:16.960
+<v Nejc Žorga Dulmin>V bistvu ni tako čisto vse en, kako se mi zmenimo, samo da se ve, kdo koga kliče.
+
+00:35:17.200 --> 00:35:19.928
+<v Mark Bizilj>Da se ve, kjer je jezik.
+
+00:35:19.928 --> 00:35:29.248
+<v Mark Bizilj>Na koncu klica lahko ocenaš, in če daš nekomu slabo oceno, ga bana ven iz sistema.
+
+00:35:29.248 --> 00:35:32.317
+<v Mark Bizilj>Je potencijal za troljanje.
+
+00:35:32.317 --> 00:35:35.500
+<v Mark Bizilj>To je Chatroulette za slepe.
+
+00:35:39.980 --> 00:35:41.620
+<v Nejc Žorga Dulmin>Ja, mislim.
+
+00:35:41.700 --> 00:35:54.978
+<v Mark Bizilj>Če tako očiglješ na najbolj tak sarkastičen, grozen način, tako da je definitivno velik potencial, da to je bila ta prva stvar, ki se jaz pomislim.
+
+00:35:54.978 --> 00:35:58.410
+<v Mark Bizilj>Ampak z enim gumbom lahko banaš ljudi.
+
+00:35:58.410 --> 00:36:06.720
+<v Mark Bizilj>To je tako dobra ideja in tako dober cause, da se je še zmeram splača, čeprav biti prijazni.
+
+00:36:08.080 --> 00:36:09.306
+<v Nejc Žorga Dulmin>Ja, strinjam.
+
+00:36:09.306 --> 00:36:11.475
+<v Nejc Žorga Dulmin>Ne, the best, the best.
+
+00:36:11.475 --> 00:36:27.320
+<v Nejc Žorga Dulmin>Pa zapol, pokoj, najprej, ko sem videl naslov novice, mi je bilo tako, kva, kaj, kva to pomeni, pa pa tako razlaga in tako, pismo, to je pa, kako da to že prej ni bilo.
+
+00:36:27.260 --> 00:36:29.327
+<v Mark Bizilj>Ja, sej, toki simple, ne?
+
+00:36:29.327 --> 00:36:29.827
+<v Mark Bizilj>Čist.
+
+00:36:30.200 --> 00:36:33.761
+<v Nejc Žorga Dulmin>Čist, vse za to, res the best.
+
+00:36:33.761 --> 00:36:36.254
+<v Nejc Žorga Dulmin>Pol dober, pol dober.
+
+00:36:36.254 --> 00:36:39.340
+<v Nejc Žorga Dulmin>Najslabša gesla leta 2014.
+
+00:36:42.540 --> 00:36:43.440
+<v Mark Bizilj>Ja.
+
+00:36:43.980 --> 00:36:45.234
+<v Nejc Žorga Dulmin>Yes, torej.
+
+00:36:45.234 --> 00:36:45.918
+<v Nejc Žorga Dulmin>Geslo.
+
+00:36:45.918 --> 00:36:46.418
+<v Nejc Žorga Dulmin>Ja.
+
+00:36:46.260 --> 00:36:50.375
+<v Alan Rener>Kaj v slovenščini bi bilo, geslo 1, 2, 3.
+
+00:36:50.375 --> 00:36:51.580
+<v Alan Rener>Ga že vidim.
+
+00:36:51.580 --> 00:36:53.280
+<v Nejc Žorga Dulmin>Ja, a ne vem.
+
+00:36:53.540 --> 00:36:55.240
+<v Alan Rener>Ne vem, ne, ugibam.
+
+00:36:55.240 --> 00:36:57.000
+<v Mark Bizilj>Ne, na prvo mesto je 1, 2, 3, 4, 5, 6.
+
+00:36:56.700 --> 00:37:07.911
+<v Nejc Žorga Dulmin>Ja, potem je password, potem imaš spet 1945, 1958, na petem je QWERTY, potem to se mi utrga, da na osme mesto je dejansko baseball.
+
+00:37:07.911 --> 00:37:09.280
+<v Nejc Žorga Dulmin>To pomeni, da...
+
+00:37:09.280 --> 00:37:12.540
+<v Mark Bizilj>Tisto, kaj je meni fulgaz zanimivo, je, da je baseball pred futbolom.
+
+00:37:12.940 --> 00:37:14.079
+<v Nejc Žorga Dulmin>Za kva v Ameriki?
+
+00:37:14.079 --> 00:37:16.960
+<v Nejc Žorga Dulmin>Sej to je tako verjetno bolj ameriška baza.
+
+00:37:17.040 --> 00:37:19.973
+<v Mark Bizilj>Ja, futbol je tudi ameriški futbol, ne?
+
+00:37:19.973 --> 00:37:20.800
+<v Mark Bizilj>Sej, pač...
+
+00:37:21.700 --> 00:37:26.800
+<v Nejc Žorga Dulmin>Ja, sure, ampak se ne vem, kaj je tam bolj, vse oboje moram oči.
+
+00:37:26.800 --> 00:37:29.794
+<v Mark Bizilj>Ali pa še ena taka, ki bi še bolj všeč, na 21.
+
+00:37:29.794 --> 00:37:31.226
+<v Mark Bizilj>mestu Superman, na 24.
+
+00:37:31.226 --> 00:37:32.268
+<v Mark Bizilj>mestu pa Batman.
+
+00:37:32.268 --> 00:37:33.960
+<v Mark Bizilj>Superman vodi pred Batman.
+
+00:37:34.200 --> 00:37:38.897
+<v Nejc Žorga Dulmin>Ne, drugače, tudi meni je zblazno čudno tale 9, Dragon.
+
+00:37:38.897 --> 00:37:43.423
+<v Nejc Žorga Dulmin>Mislim, kako je lahko toliko Dragonov, da pride na 9.
+
+00:37:43.423 --> 00:37:43.936
+<v Nejc Žorga Dulmin>mesto?
+
+00:37:43.936 --> 00:37:45.900
+<v Nejc Žorga Dulmin>Kaj mi je čisto random.
+
+00:37:45.900 --> 00:37:48.820
+<v Mark Bizilj>Jaz jih gledam, pač kaj so njihovi dejansko viri.
+
+00:37:50.200 --> 00:37:50.993
+<v Nejc Žorga Dulmin>Kaj so viri?
+
+00:37:50.993 --> 00:37:51.984
+<v Nejc Žorga Dulmin>Nikjer ne piše.
+
+00:37:51.984 --> 00:37:53.240
+<v Nejc Žorga Dulmin>Aj, kažno kitajsko.
+
+00:37:53.920 --> 00:37:58.980
+<v Mark Bizilj>Ne, a veš, pač, a so to nejmi zadobi, pač iz teh raznih hekov, ko so bili...
+
+00:37:58.980 --> 00:38:03.180
+<v Nejc Žorga Dulmin>Ja, se piše, kao, 25 most hacked passwords.
+
+00:38:03.700 --> 00:38:08.740
+<v Mark Bizilj>Ja, to mi vemo, ampak iz katerih baz gesel so to ven dobili.
+
+00:38:08.860 --> 00:38:11.020
+<v Nejc Žorga Dulmin>Ja, nimam vira.
+
+00:38:12.100 --> 00:38:17.500
+<v Mark Bizilj>Ja, sej, ker tudi, če greš na vir, ki je v članku, je samo do prve njihove strani.
+
+00:38:17.200 --> 00:38:20.026
+<v Nejc Žorga Dulmin>Ja, ampak noro, mislim, čist noro.
+
+00:38:20.026 --> 00:38:24.680
+<v Nejc Žorga Dulmin>Mustang, abc123, let me in, Monkey, Monkey je dvanajsti.
+
+00:38:24.680 --> 00:38:26.780
+<v Mark Bizilj>Monkey, Monkey je to najboljše.
+
+00:38:26.780 --> 00:38:28.080
+<v Alan Rener>Ne bi bil Monkey višji kdaj?
+
+00:38:28.640 --> 00:38:31.340
+<v Mark Bizilj>Možno, ampak zmeram je tle nek je Monkey.
+
+00:38:32.700 --> 00:38:49.260
+<v Nejc Žorga Dulmin>Je pa piše, da od leta 2013, 1, 2, 3, 4, 5, 6, še vedno je ta prvo in se ni spremenil in password ta drugi in se ni spremenil, ampak 1, 2, 3, 4, 5 je šel pa gor za sedemnaest mest na tretje mesto.
+
+00:38:49.260 --> 00:38:56.320
+<v Alan Rener>To so tako, aha, mi pa jih bomo zafrknili, bomo dali brez šestke, ne bojo nikoli prišli.
+
+00:38:56.620 --> 00:39:11.898
+<v Mark Bizilj>To je zdaj to, če je vir pač so strani, recimo, ne vem, kakšni komentarji na kakšni javni strani, so gesla dost drugačna, kot če je vir, ne vem, banka ali pa nekaj, ne.
+
+00:39:11.898 --> 00:39:15.900
+<v Mark Bizilj>Ali pa, ne vem, pač zato tukaj na žal snimo.
+
+00:39:17.960 --> 00:39:19.400
+<v Nejc Žorga Dulmin>Normalnih, nekaj.
+
+00:39:18.700 --> 00:39:24.576
+<v Mark Bizilj>Ja, ali pa, je, še zmeram, da vem, no, 1, 2, 3, 4, 5, 6, ploh.
+
+00:39:24.576 --> 00:39:28.840
+<v Mark Bizilj>Očitno, ne vem, lej, meni se to zdi pač noro.
+
+00:39:28.640 --> 00:39:29.849
+<v Nejc Žorga Dulmin>Ja, meni tudi.
+
+00:39:29.849 --> 00:39:30.798
+<v Nejc Žorga Dulmin>Čisto noro.
+
+00:39:30.798 --> 00:39:40.380
+<v Nejc Žorga Dulmin>Pa v bistvu, lej, kako strani očitno podpira samo pet mestna gesla, a ne, če je 1, 2, 3, 4, 5 na tretjem mestu.
+
+00:39:41.460 --> 00:39:43.867
+<v Mark Bizilj>A misliš, da je to zaradi pet mestnih gesel?
+
+00:39:43.867 --> 00:39:45.180
+<v Mark Bizilj>Ponavadi so osem mestna.
+
+00:39:45.200 --> 00:39:49.720
+<v Nejc Žorga Dulmin>Ja že, ampak očitno je dovoljeno pet mestno, a ne?
+
+00:39:49.720 --> 00:39:56.920
+<v Mark Bizilj>Ja, dvoj, mislim, da so pa, ja, mislim, aha, razumem, da je dovoljeno tudi pet, ne da je to limit, ampak v smislu, da je tudi to dovoljeno.
+
+00:39:56.920 --> 00:40:01.527
+<v Nejc Žorga Dulmin>Ja, da je običajno kao najmanj osem, ne, tlej imaš pa sam do pet.
+
+00:40:01.527 --> 00:40:02.027
+<v Nejc Žorga Dulmin>Ja.
+
+00:40:01.739 --> 00:40:03.440
+<v Nejc Žorga Dulmin>In še to poveš tri vlke.
+
+00:40:02.960 --> 00:40:09.280
+<v Mark Bizilj>To so pa strani, ki imajo pač bazo podatkov, ki gre sam noter, pa ni neč hašeno, pa tako.
+
+00:40:10.660 --> 00:40:13.060
+<v Nejc Žorga Dulmin>Ja, a, grozno.
+
+00:40:13.200 --> 00:40:25.260
+<v Mark Bizilj>Pa kdo mislim, od ljudi, ki jih jaz poznam, no, pač večino ljudi ima gesla, ne vem, ali neki zvezi z, ne vem, ali...
+
+00:40:25.260 --> 00:40:26.960
+<v Nejc Žorga Dulmin>Neki osebnega, ne, neki.
+
+00:40:26.700 --> 00:40:33.916
+<v Mark Bizilj>Ja, ampak je tako ono ful očitenga, ne vem, ime moje firme je moje geslo.
+
+00:40:33.916 --> 00:40:37.771
+<v Mark Bizilj>To vem vsaj štiri like, ima tako geslo.
+
+00:40:37.771 --> 00:40:44.789
+<v Mark Bizilj>Al pa, ne vem, pač, maja, al pa, ne vem, moja mati ima geslo po hribih.
+
+00:40:44.789 --> 00:40:48.940
+<v Mark Bizilj>In to se sama spomnila brez mojega vpliva.
+
+00:40:49.240 --> 00:40:52.100
+<v Nejc Žorga Dulmin>Ja, je bil vpliv, sam ne veš, ne veš.
+
+00:40:51.700 --> 00:40:55.368
+<v Mark Bizilj>Ne, to je zarad službe, ker pač na RTV-u imajo ful.
+
+00:40:55.368 --> 00:41:02.561
+<v Mark Bizilj>Pač oni morajo vsake tri tedne ali dva tedna menjati gesla in morajo imeti velike, male in številke.
+
+00:41:02.561 --> 00:41:05.294
+<v Mark Bizilj>In morajo jih menjati vsake tri tedne.
+
+00:41:05.294 --> 00:41:07.165
+<v Mark Bizilj>In pač to je ono noro, ne?
+
+00:41:07.165 --> 00:41:11.840
+<v Mark Bizilj>Pa preverja, da ne moreš jih zaporedoma pač istih ponavljati, ne?
+
+00:41:11.840 --> 00:41:12.760
+<v Nejc Žorga Dulmin>Ja, ja, še to.
+
+00:41:13.200 --> 00:41:21.089
+<v Mark Bizilj>Ja, tako da pač oni, vsem, RTV službenci so kar zverzirani, kar se tiče varnih gesel.
+
+00:41:21.089 --> 00:41:21.589
+<v Mark Bizilj>Gut.
+
+00:41:21.940 --> 00:41:23.200
+<v Alan Rener>To je dobro.
+
+00:41:23.200 --> 00:41:26.671
+<v Mark Bizilj>Pozitivno, počasi naredijo nek sistem.
+
+00:41:26.671 --> 00:41:32.243
+<v Mark Bizilj>Prvi mesec se geslo začne na A in potem ima ena ena na koncu.
+
+00:41:32.243 --> 00:41:37.359
+<v Mark Bizilj>Drugi mesec se geslo začne na B in ima dva dva na koncu.
+
+00:41:37.359 --> 00:41:43.022
+<v Mark Bizilj>Ko moraš tako menjati skozi, se mi zdi, da zmišljaš nek način.
+
+00:41:43.022 --> 00:41:44.392
+<v Mark Bizilj>Nek pač sistem.
+
+00:41:44.392 --> 00:41:48.320
+<v Mark Bizilj>To je še zmeraj boljš kot 1, 2, 3, 4, 5, 6.
+
+00:41:48.200 --> 00:41:49.680
+<v Nejc Žorga Dulmin>Itak, itak.
+
+00:41:51.760 --> 00:41:54.880
+<v Alan Rener>Sony bi se mogli učiti od RTV-ja, kako se.
+
+00:41:55.520 --> 00:41:59.500
+<v Mark Bizilj>Se njihove gesla so v redu, sam so jih imel v Word dokumentu napisati.
+
+00:41:59.500 --> 00:42:00.980
+<v Alan Rener>Ja, ne bi smeli not napisati.
+
+00:42:02.700 --> 00:42:04.340
+<v Nejc Žorga Dulmin>Ne možeš na Word.
+
+00:42:04.640 --> 00:42:07.380
+<v Mark Bizilj>Mislim, sej ni bil Word, je bil Excel, to je ful boljš.
+
+00:42:07.320 --> 00:42:10.920
+<v Nejc Žorga Dulmin>Ja, a ja, to je pa čisto drug svet.
+
+00:42:10.700 --> 00:42:17.698
+<v Alan Rener>Pa vsaj je, unji Excel bi ga zaklenili, se ne vem, koliko bi pomagalo, ampak vsaj malo.
+
+00:42:17.698 --> 00:42:21.640
+<v Alan Rener>In potem daš v Word to dokument, gajas laso vodo.
+
+00:42:22.960 --> 00:42:24.088
+<v Nejc Žorga Dulmin>Ampak 25.
+
+00:42:24.088 --> 00:42:25.969
+<v Nejc Žorga Dulmin>mesto je zakon.
+
+00:42:25.969 --> 00:42:29.480
+<v Nejc Žorga Dulmin>Trust no one s številko ena.
+
+00:42:29.760 --> 00:42:32.460
+<v Mark Bizilj>No fancy, to je ziher heker.
+
+00:42:32.700 --> 00:42:34.392
+<v Nejc Žorga Dulmin>Ja, ok, sem 20.
+
+00:42:34.392 --> 00:42:38.000
+<v Nejc Žorga Dulmin>mesto, joj, vse ti prve so čist.
+
+00:42:38.000 --> 00:42:42.511
+<v Nejc Žorga Dulmin>Ok, no, mi smo na 1Password in LastPass.
+
+00:42:42.511 --> 00:42:50.968
+<v Nejc Žorga Dulmin>Aha, mega, pri Mega, so pa izdali end-to-end encrypted audio in video klic.
+
+00:42:50.968 --> 00:42:57.960
+<v Nejc Žorga Dulmin>In jaz se samo slabo spoznam, tako da povedite mi, kaj dogaja.
+
+00:42:58.200 --> 00:43:06.746
+<v Alan Rener>To je bolj kot ne samo tako za zanimivost, lahko če komu zbežalo.
+
+00:43:06.746 --> 00:43:13.320
+<v Alan Rener>Pač Mega, to je naslednica Megauploada od Kim.com.
+
+00:43:13.140 --> 00:43:17.940
+<v Mark Bizilj>Od Kim.com, ki je ta nor internetni miljonar.
+
+00:43:17.940 --> 00:43:22.900
+<v Alan Rener>Tukaj da to je, pač naredi nek audio in video chat šifriran.
+
+00:43:22.600 --> 00:43:24.160
+<v Mark Bizilj>Pač Skype killer.
+
+00:43:25.200 --> 00:43:31.160
+<v Alan Rener>Ne vem, je v beti, nisem še probal, tako kot zanimivost, da obstaja z vnoj.
+
+00:43:32.640 --> 00:43:35.517
+<v Mark Bizilj>Ja, sej, spleten je, kar je kul, ne?
+
+00:43:35.517 --> 00:43:41.989
+<v Mark Bizilj>Koliko reči dela prek WebRTC, kar je pač ono, da ne rabiš niti fleša ali kaj, ne?
+
+00:43:41.989 --> 00:43:43.986
+<v Mark Bizilj>Jaz ga tudi sem uporabil.
+
+00:43:43.986 --> 00:43:49.420
+<v Mark Bizilj>Ampak pač odpreš mega stran, se loginaš notri in imaš to pač zadevo.
+
+00:43:49.420 --> 00:43:51.560
+<v Alan Rener>A ne, moraš iti na beto stran.
+
+00:43:51.700 --> 00:43:56.385
+<v Mark Bizilj>Ja, in se lahko četa s drugimi mega uporabniki.
+
+00:43:56.385 --> 00:43:58.279
+<v Mark Bizilj>Mislim, ne vem, no.
+
+00:43:58.279 --> 00:44:08.049
+<v Mark Bizilj>Jaz pač zdaj, če bi hotel pač varno kriptirano povezavo, ne bi zaupal ničemur, kar ni open source.
+
+00:44:08.049 --> 00:44:12.534
+<v Mark Bizilj>Pa ni pač dokazano, da dejansko je varno, ne.
+
+00:44:12.534 --> 00:44:23.500
+<v Mark Bizilj>V svetu, ko zdaj živimo, pač tudi če ti nek nori spletni milijonar, reče zaupaj mi, to je zihar varno ni dost.
+
+00:44:29.200 --> 00:44:33.000
+<v Alan Rener>Ja, v glavnem beta stran je mega.nz.
+
+00:44:34.340 --> 00:44:38.940
+<v Nejc Žorga Dulmin>Sej to je tukaj, kjer je ta portal, ki imaš zame za file?
+
+00:44:38.940 --> 00:44:42.200
+<v Alan Rener>Ne, portal je na mega.co.nz.
+
+00:44:42.200 --> 00:44:43.579
+<v Mark Bizilj>Aha, točno.
+
+00:44:43.579 --> 00:44:44.080
+<v Mark Bizilj>Res?
+
+00:44:44.020 --> 00:44:45.930
+<v Alan Rener>Ja, on je brez co, je beta.
+
+00:44:45.930 --> 00:44:48.760
+<v Alan Rener>To sem ugotovil, zdaj, ko sem to gledal.
+
+00:44:48.760 --> 00:44:56.040
+<v Nejc Žorga Dulmin>Ok, to je res, ampak jaz tukaj vidim samo to, tukaj imam select files to upload or drag...
+
+00:44:55.700 --> 00:44:56.280
+<v Mark Bizilj>Drag, drop.
+
+00:44:56.280 --> 00:44:57.440
+<v Mark Bizilj>Ja, moraš še loginati.
+
+00:44:57.560 --> 00:44:59.560
+<v Nejc Žorga Dulmin>Aha, pa pa pridem do...
+
+00:44:59.300 --> 00:45:01.613
+<v Mark Bizilj>Morš narediti račun.
+
+00:45:01.613 --> 00:45:02.113
+<v Mark Bizilj>Ja.
+
+00:45:02.260 --> 00:45:05.919
+<v Nejc Žorga Dulmin>O, zgleda, da bo treba forgot password.
+
+00:45:05.919 --> 00:45:06.419
+<v Nejc Žorga Dulmin>Ja.
+
+00:45:07.980 --> 00:45:13.305
+<v Alan Rener>Ampak dobro, jaz recimo, kar se mega tiče, ok, tudi nimam nekega ful zaupanja.
+
+00:45:13.305 --> 00:45:19.380
+<v Alan Rener>Ampak ne vem, 50 giga je zastonj, pa imam enih par stvari gor spravljenih za vsak slučaj.
+
+00:45:19.700 --> 00:45:25.373
+<v Mark Bizilj>Tako, v osnovi njihov sistem zanimiv pa pač dela, ne?
+
+00:45:25.373 --> 00:45:25.873
+<v Mark Bizilj>Ja.
+
+00:45:25.694 --> 00:45:27.300
+<v Mark Bizilj>Sam ne vem, no.
+
+00:45:27.700 --> 00:45:29.580
+<v Alan Rener>Sam ne marim Safarijo.
+
+00:45:31.960 --> 00:45:36.539
+<v Mark Bizilj>Oziroma, ja, ne vem, če sem kdaj stvarjev uporabljal.
+
+00:45:36.539 --> 00:45:46.820
+<v Mark Bizilj>Ti downloadaš v browser, v cache od browserja, kriptiran en fail in potem ga browser na računalniku lokalno dekriptira.
+
+00:45:46.820 --> 00:45:49.412
+<v Mark Bizilj>Oni so sebe zavarovali pred...
+
+00:45:49.412 --> 00:45:51.140
+<v Mark Bizilj>Da bi vedel vsebino.
+
+00:45:50.480 --> 00:45:50.980
+<v Nejc Žorga Dulmin>Vedno.
+
+00:45:51.200 --> 00:45:59.220
+<v Mark Bizilj>Ja, pač oni nikako ne morejo vedeti vsebine in zato jih pač se s tem zavarovali pred tožbami, ne, načeloma.
+
+00:46:01.480 --> 00:46:09.800
+<v Alan Rener>Ja, pa tudi jih ne morejo od njih če prisiliti, dajo kakšne ključe, da to pogledajo.
+
+00:46:11.700 --> 00:46:13.140
+<v Nejc Žorga Dulmin>To je cool.
+
+00:46:13.680 --> 00:46:15.651
+<v Mark Bizilj>No sej, ne vem, no men...
+
+00:46:15.651 --> 00:46:17.306
+<v Mark Bizilj>Sej vem, kjim ga ide.
+
+00:46:17.306 --> 00:46:22.903
+<v Mark Bizilj>Software od nekoga, ki je po vseh definicijah zelo velik kriminalc, ne?
+
+00:46:22.903 --> 00:46:28.657
+<v Mark Bizilj>Ki je zaslovel s tem, da je kradel avte in bančne kartice in tako naprej.
+
+00:46:28.657 --> 00:46:33.466
+<v Mark Bizilj>Pač, ne vem, no jaz se ne počutim ful dobro tega uporabljati.
+
+00:46:33.466 --> 00:46:35.200
+<v Mark Bizilj>Tudi če je ful v redu.
+
+00:46:34.860 --> 00:46:36.064
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:46:36.064 --> 00:46:37.096
+<v Nejc Žorga Dulmin>Tirol.
+
+00:46:37.096 --> 00:46:38.128
+<v Nejc Žorga Dulmin>Tirol.
+
+00:46:38.128 --> 00:46:39.160
+<v Nejc Žorga Dulmin>Tirol.
+
+00:46:38.700 --> 00:46:42.320
+<v Mark Bizilj>Po mojem ime mu je kim.com, to tudi ne smem pozabiti.
+
+00:46:42.320 --> 00:46:52.220
+<v Nejc Žorga Dulmin>Ja, se sem spomnil, ne vem kaj je imel ta mega launch, kaj je tam, kaj je bilo, helikopteri, vse živo je najel za tist show.
+
+00:46:52.080 --> 00:46:55.356
+<v Mark Bizilj>Ja, v svojem dvorcu.
+
+00:46:55.356 --> 00:46:55.856
+<v Mark Bizilj>Ja.
+
+00:46:55.848 --> 00:46:58.960
+<v Mark Bizilj>Ah, ti žive, zakon.
+
+00:46:58.700 --> 00:47:00.035
+<v Nejc Žorga Dulmin>Čist je noro.
+
+00:47:00.035 --> 00:47:03.628
+<v Nejc Žorga Dulmin>To je res dec zdražirano, ne moreš.
+
+00:47:03.628 --> 00:47:04.757
+<v Nejc Žorga Dulmin>Noro, noro.
+
+00:47:04.757 --> 00:47:14.202
+<v Nejc Žorga Dulmin>No, pa pa imamo priporočila še za zaključek, že verjetno jih nismo meli en čas kot običajno.
+
+00:47:14.202 --> 00:47:16.460
+<v Nejc Žorga Dulmin>Mark, kaj imaš za nas?
+
+00:47:17.400 --> 00:47:18.320
+<v Mark Bizilj>Knjigo.
+
+00:47:19.080 --> 00:47:20.480
+<v Nejc Žorga Dulmin>Kaj je ta knjiga?
+
+00:47:20.700 --> 00:47:27.312
+<v Mark Bizilj>No place to hide, kot smo že imeli danes ene par stvari, je o NSA in Edwardu Snowdenu.
+
+00:47:27.312 --> 00:47:31.925
+<v Mark Bizilj>To je knjiga od Glenna Greenwalda, ki je prav čisto novinar.
+
+00:47:31.925 --> 00:47:36.614
+<v Mark Bizilj>ki je en iz dveh novinarjev, ki sta pomagala Snowdenu videti.
+
+00:47:36.614 --> 00:47:50.914
+<v Mark Bizilj>Snowden je že samo od sebe ušel in on je ta dva, v glavnem Glenn Greenwald je ta prvi novinar, ki ga je Snowden kontaktiral, da ima on en kup dokumentov, pa bi rad, da svet izve za njih.
+
+00:47:50.914 --> 00:47:58.525
+<v Mark Bizilj>In pač knjiga je tako lepo strnjena stvar, večina ta pomembnih stvari, ki smo jih do zdaj izvedeli.
+
+00:47:58.525 --> 00:48:00.140
+<v Mark Bizilj>Lepo vse v enem kosu.
+
+00:48:00.140 --> 00:48:02.984
+<v Mark Bizilj>Najprej gre pač, kako je Greenwald...
+
+00:48:02.984 --> 00:48:19.744
+<v Mark Bizilj>Kako ga je Snowden sedem mesecev kontaktiral in mu vsake par tednev postavil mail, da mu bo on furo en kup dokumentov, ampak samo če inštalira PGP na svoj računalnik in Greenwaldu se to ni dal narediti oziroma ni znal.
+
+00:48:19.744 --> 00:48:26.894
+<v Mark Bizilj>Čeprav mu je Snowden naredil screencast, cel tutorial razložen v nulo, kako pač vse narediti.
+
+00:48:26.894 --> 00:48:29.354
+<v Mark Bizilj>In se pač najprej mu je napisal.
+
+00:48:29.354 --> 00:48:33.506
+<v Mark Bizilj>In tudi, prišli smo do srednje mesece, pa ni bilo nič.
+
+00:48:33.506 --> 00:48:40.887
+<v Mark Bizilj>Potem so mi naredili screencast, pač vse en gumb, tist gumb, tretjeg gumb, še zmeram ni naredil.
+
+00:48:40.887 --> 00:48:54.725
+<v Mark Bizilj>In tada, pored jaz, ko kontaktiral drugo novinarko, ki je Laura Poitras, če kdo gledal kakšen on keynote, ki sem ga dal pred parimi epizodami iz CCC-ja, pač ona ženska, tam je ona.
+
+00:48:54.725 --> 00:48:57.800
+<v Mark Bizilj>Laura Poitras je, pač dela dokumentarce.
+
+00:48:57.800 --> 00:48:59.876
+<v Mark Bizilj>jaz, ne, režiserka, recimo.
+
+00:48:59.876 --> 00:49:24.632
+<v Mark Bizilj>Vglavnem, pač ona dva sta odpotovala v Hong Kong in tam pač srečala Snowdna na prvič, ne, in Laura je pač dejansko takoj, ko sta ga srečala, je ona snemala vse, kar se dogaja, ne, in tudi ta dokumentarč, ki se imenuje Citizenfour, ki je v bistvu, ki je dokumentarč cel njihov prvo srečanje, je pač ono tako iz prve minute.
+
+00:49:24.632 --> 00:49:44.390
+<v Mark Bizilj>In je pač ful zanimivo, da pač, ono, videš, kaj se je točno dogajalo v sobi, pač je taka, ne vem, taka stvar, ono, neš nov svet, kjer se je pač neko pomembno dogajanje, nisam nekdo enkrat napisal nekaj, kar se je spomnil, ne, pa ko je dejansko živ posnetek.
+
+00:49:45.150 --> 00:49:54.318
+<v Mark Bizilj>V glavnem knjiga je o tem in potem je strnen NSA's greatest hits stvari.
+
+00:49:54.318 --> 00:49:56.227
+<v Mark Bizilj>Tako da ja, to.
+
+00:49:56.227 --> 00:49:58.010
+<v Mark Bizilj>Koliko knjiga.
+
+00:49:58.490 --> 00:49:59.276
+<v Nejc Žorga Dulmin>Right on.
+
+00:49:59.276 --> 00:50:03.730
+<v Nejc Žorga Dulmin>No jaz pa ne bi priporočil knjige, ampak guacamole.
+
+00:50:04.410 --> 00:50:05.990
+<v Mark Bizilj>Saj, kaj guacamole?
+
+00:50:05.700 --> 00:50:07.532
+<v Nejc Žorga Dulmin>Mark, naj te razložim.
+
+00:50:07.532 --> 00:50:11.780
+<v Nejc Žorga Dulmin>To je fantastična stvar in zelo simpel za narediti.
+
+00:50:11.780 --> 00:50:21.691
+<v Nejc Žorga Dulmin>Vzameš eno avokado, en velik paradižnik, eno, ne vem, normalno čebulo ali pa tudi malo večjo, če želiš malo več čebule.
+
+00:50:21.691 --> 00:50:25.439
+<v Nejc Žorga Dulmin>Daš tako malo na večje kose, rukneš v mikser.
+
+00:50:25.439 --> 00:50:30.519
+<v Nejc Žorga Dulmin>Samo rukneš v mikser, še ne miksaš, ker moraš začimbe dodati.
+
+00:50:30.519 --> 00:50:33.018
+<v Nejc Žorga Dulmin>Stisneš pol limone, daš noter.
+
+00:50:33.018 --> 00:50:41.679
+<v Nejc Žorga Dulmin>Najbolj, da to narediš zelo hitro, da rukneš čez avokado, da ne oksidira in bo ohran tisto zeleno barvo.
+
+00:50:41.679 --> 00:50:42.929
+<v Nejc Žorga Dulmin>da ni vasarjal.
+
+00:50:42.929 --> 00:50:47.093
+<v Nejc Žorga Dulmin>Oziroma, če boš ful hit miksal, bo to tudi v redu.
+
+00:50:47.093 --> 00:50:48.925
+<v Nejc Žorga Dulmin>Zdaj pa še par začimb.
+
+00:50:48.925 --> 00:50:58.087
+<v Nejc Žorga Dulmin>Koriandr, nujno, vzameš koriandr, ta cel koriandr, ne pa tega, ki je zmlet, ki je ful nima nobene dobre arome.
+
+00:50:58.087 --> 00:51:04.000
+<v Nejc Žorga Dulmin>Vzameš tega, vzameš možnar, sem prav rekel, terilnik, streš, ne, streš.
+
+00:51:04.200 --> 00:51:06.680
+<v Mark Bizilj>Veš, se zdi, da se ti zmišljuješ neke besede.
+
+00:51:06.680 --> 00:51:08.320
+<v Alan Rener>Ne, ne, se ne zmišljuje.
+
+00:51:08.320 --> 00:51:11.340
+<v Mark Bizilj>Ok, jaz nobeno v teh besed še nisem slišal.
+
+00:51:11.340 --> 00:51:22.640
+<v Nejc Žorga Dulmin>Vzameš, a veš, tisto težko posodo in tisto težko palco in potem streš zadeve skupaj.
+
+00:51:22.700 --> 00:51:23.347
+<v Mark Bizilj>Gnetaš.
+
+00:51:23.347 --> 00:51:27.873
+<v Mark Bizilj>Ha, streš ni začimba, streš je ukaz, ok, razumem.
+
+00:51:27.873 --> 00:51:28.520
+<v Mark Bizilj>Ja, ja.
+
+00:51:28.520 --> 00:51:30.360
+<v Alan Rener>Te jagje, zlako.
+
+00:51:30.360 --> 00:51:34.960
+<v Mark Bizilj>Se delaš, da si menih in, ja.
+
+00:51:34.700 --> 00:51:39.841
+<v Nejc Žorga Dulmin>Ja, in lepo streš, torej koriandr, tako, ne vem, kako koriandr.
+
+00:51:39.841 --> 00:51:46.124
+<v Nejc Žorga Dulmin>Dva, kaj dva centimetra koriandra, ok, toliko na tres, približen nekaj tazga.
+
+00:51:46.124 --> 00:51:51.592
+<v Nejc Žorga Dulmin>T, t, t, lepo rukneš not v mikser, k ostalim zadevam, malo posoliš.
+
+00:51:51.592 --> 00:51:57.059
+<v Nejc Žorga Dulmin>Jaz imam rade malo pekoče, tako da ruknem še malo kajenskega popra.
+
+00:51:57.059 --> 00:52:02.200
+<v Nejc Žorga Dulmin>ali pač drugo začimbo bo po želji, če hočeš, da malo bolj peče.
+
+00:52:02.200 --> 00:52:05.056
+<v Nejc Žorga Dulmin>Zdaj mislim, da to smo vse pokrili.
+
+00:52:05.056 --> 00:52:20.887
+<v Nejc Žorga Dulmin>Pokriješ mikser, če ne bo vse letel, užgeš do one točke, da je tako rečemo smooth, ampak ne ful smooth, češ, da je tisto čisto tako Kremast, ampak malo prej ustaviš, da je še kakšen košček vmes.
+
+00:52:20.887 --> 00:52:24.232
+<v Nejc Žorga Dulmin>Tako, in dobiš eno tako kul zeleno pasto.
+
+00:52:24.232 --> 00:52:29.210
+<v Nejc Žorga Dulmin>No, ne preveč pastasto, pa se pravim, mora biti košček noter.
+
+00:52:29.210 --> 00:52:36.554
+<v Nejc Žorga Dulmin>Po pa vzameš kislo smetano, rukneš eno žlico kislo smetano noter, pa pol na roke premešaš.
+
+00:52:36.554 --> 00:52:47.571
+<v Nejc Žorga Dulmin>In kislo smetano daš naknadno, ne prej, ker se mikse, da pol ne rata to tako ful neki fluffy, zato daš pol na roke tisto smetano noter.
+
+00:52:47.571 --> 00:52:48.071
+<v Nejc Žorga Dulmin>In...
+
+00:52:47.979 --> 00:52:57.037
+<v Nejc Žorga Dulmin>Pa vzameš svoj priljubljen tortilja čips in to grickaš kot gospod med tem, ki gledaš svojo najljubšo TV serijo.
+
+00:52:57.037 --> 00:52:59.321
+<v Nejc Žorga Dulmin>In to je zelo, zelo f dober.
+
+00:52:59.321 --> 00:53:01.035
+<v Nejc Žorga Dulmin>Res, to je tok dober.
+
+00:53:01.035 --> 00:53:13.602
+<v Nejc Žorga Dulmin>Oziroma lahko porabeš v tortilji recimo, če hočeš, če rolaš tortilja, pa rukneš z njim še kakšen pšanc, pa še kakšne druge sir recimo, a to zrolaš skupaj.
+
+00:53:13.602 --> 00:53:14.418
+<v Nejc Žorga Dulmin>Ful dober.
+
+00:53:14.418 --> 00:53:21.680
+<v Nejc Žorga Dulmin>V glavnem gvaka, kot rečemo v hiši po domače, boš gvako naredil, je ful, ful dobra stvar.
+
+00:53:21.680 --> 00:53:28.861
+<v Nejc Žorga Dulmin>To je bila prva stvar, ki sem mogel v shopping iti za naju z Majo, tako deset let nazaj.
+
+00:53:28.861 --> 00:53:38.980
+<v Nejc Žorga Dulmin>In ja, pa še namig dneva, kako kupuješ avokado, običajno glih zrelega, tazga, da je ta prav je težko dobiti, ker ne vem pač.
+
+00:53:39.350 --> 00:53:47.750
+<v Nejc Žorga Dulmin>a veš, glih, glih, verjetno tisto okno je dost kratko, glavno, ko pride roba, v trgovini običajno je vse trd.
+
+00:53:47.750 --> 00:53:49.853
+<v Mark Bizilj>Ali trd, ali pa še tak zdrizast.
+
+00:53:49.853 --> 00:53:50.353
+<v Mark Bizilj>Ja.
+
+00:53:49.853 --> 00:53:57.826
+<v Nejc Žorga Dulmin>Ja, v glavnem če idealno je tako, da kaj ga primeš, pa malo stisneš, da ti tako majčken prst udre, glih malo.
+
+00:53:57.826 --> 00:53:58.795
+<v Nejc Žorga Dulmin>Tisti je kul.
+
+00:53:58.795 --> 00:54:11.768
+<v Nejc Žorga Dulmin>Če je pa ful trd, pač pa nimaš druge zbire, pač ga vzameš, daj vzem ga doma in potem ga parkiraj doma lepo med jabolka, ker jabolka vdajo neke fajn encime in potem hitreje...
+
+00:54:11.768 --> 00:54:15.123
+<v Nejc Žorga Dulmin>Avokado dozori in je premehak in je vse kula.
+
+00:54:15.123 --> 00:54:28.766
+<v Nejc Žorga Dulmin>Za ekstra special pohitritev ga pa lahko malo tako obutnaš, ker tudi udarci pospeši zorenje, ali pa daš par jabolk, pa daš vse skupaj v vrečko, da ga še bolj zalijaš s tistimi encimi.
+
+00:54:28.766 --> 00:54:36.370
+<v Nejc Žorga Dulmin>Ampak glavno jaz dam samo ta med jabčke, ene tri jabčke okrog in potem dva dneva, tri in pa je fertig.
+
+00:54:36.370 --> 00:54:37.339
+<v Nejc Žorga Dulmin>Po pa akcija.
+
+00:54:37.339 --> 00:54:43.080
+<v Nejc Žorga Dulmin>Ok, done, to so naši kuharski nasveti in Alan, povej nam, kaj imaš ti za nas?
+
+00:54:43.080 --> 00:54:44.941
+<v Alan Rener>Ej, nekaj sem našel.
+
+00:54:44.941 --> 00:54:52.292
+<v Alan Rener>Mark mi je dal idejo, ki je rekel knjiga in jaz bom tudi eno knjigo priporočal.
+
+00:54:52.292 --> 00:54:56.945
+<v Alan Rener>In sicer roman od Umberta Eca, Foucaultovo nihalo.
+
+00:54:56.945 --> 00:55:01.411
+<v Alan Rener>Upam, da jaz tega nisem že prej kdaj priporočal.
+
+00:55:01.411 --> 00:55:02.714
+<v Alan Rener>Mislim, da ne.
+
+00:55:02.714 --> 00:55:03.738
+<v Alan Rener>Mislim, ne.
+
+00:55:03.738 --> 00:55:06.064
+<v Alan Rener>Zakaj me je spomnil Mark?
+
+00:55:06.064 --> 00:55:15.183
+<v Alan Rener>Govori o tem novinarju in o dejanskih zarotah, ki se dogajajo v zadnjih, o špioniranju in podobno.
+
+00:55:15.183 --> 00:55:16.579
+<v Alan Rener>No je ta roman.
+
+00:55:16.579 --> 00:55:29.792
+<v Alan Rener>Se dogaja točno v zarotah, ne v teh, ampak v tistih okultnih zarotah, templjarji, rožnokrižarji, prostozidarji, iluminati in podobna druština.
+
+00:55:29.792 --> 00:55:33.142
+<v Alan Rener>Slišal sem enkrat, ne vem od koga...
+
+00:55:33.142 --> 00:55:36.771
+<v Alan Rener>Kako je v enem stavku označil ta roman?
+
+00:55:36.771 --> 00:55:40.400
+<v Alan Rener>To je Davinčeva šifra za intelektualce.
+
+00:55:44.370 --> 00:55:51.189
+<v Alan Rener>Tematika je zelo podobna, pač omenil sem tisto društino, kaj se dogaja.
+
+00:55:51.189 --> 00:56:06.556
+<v Alan Rener>Dogajanja je malo, je več, to je pač Eco roman, ki veliko govori in našteva in hodi iz enega zgodovinskega obdobja drugega in ti vse na dolgo in široko razlaga.
+
+00:56:06.556 --> 00:56:14.911
+<v Alan Rener>Ampak je zelo dobro napisano, prepletene te razne ideologije, ideje, te okultne zadeve.
+
+00:56:14.911 --> 00:56:32.967
+<v Alan Rener>V bistvu knjige je pa o tem, da se eni štirje na eni italijanski založbi odločijo, da bojo izdajali okultne knjige in si izmislijo svojo teorijo zarote, ki jo potem v teh knjigah izdajajo.
+
+00:56:32.967 --> 00:56:43.916
+<v Alan Rener>Oni ne verjamijo v to, v bistvu hecajo, ampak iz tega hecanja nastanejo neke določene posledice in to je ta roman.
+
+00:56:43.916 --> 00:56:51.504
+<v Alan Rener>Seveda vam ne smem povedati, kakšne so posledice, ker bi to bil en tak kvarnik.
+
+00:56:51.504 --> 00:57:01.300
+<v Alan Rener>Ampak ja, če vas zanimajo teorije zarot, pa tako zelo bogato opisane razne stvari, Foucaultovo nihalo.
+
+00:57:02.100 --> 00:57:03.080
+<v Nejc Žorga Dulmin>Odlično.
+
+00:57:03.200 --> 00:57:05.440
+<v Alan Rener>Ja, pa na Biblosu.
+
+00:57:05.440 --> 00:57:07.247
+<v Mark Bizilj>Nepovezano vprašanje.
+
+00:57:07.247 --> 00:57:07.747
+<v Mark Bizilj>Ja.
+
+00:57:07.505 --> 00:57:10.860
+<v Mark Bizilj>Kvarnik je slovenska beseda za spoiler.
+
+00:57:11.060 --> 00:57:14.140
+<v Alan Rener>Enkrat sem ga na Twitterju pri Maji prebral.
+
+00:57:14.260 --> 00:57:15.723
+<v Mark Bizilj>A, si super.
+
+00:57:15.723 --> 00:57:16.820
+<v Mark Bizilj>Super je.
+
+00:57:16.460 --> 00:57:18.720
+<v Nejc Žorga Dulmin>Danes smo se veliko naučili.
+
+00:57:18.720 --> 00:57:19.220
+<v Nejc Žorga Dulmin>Ja.
+
+00:57:18.962 --> 00:57:26.873
+<v Nejc Žorga Dulmin>Ej, odlično, po vseh tehničnih težavah vse en lahko rečem, da dajmo zapakirati uspešno posneto 86.
+
+00:57:26.873 --> 00:57:27.519
+<v Nejc Žorga Dulmin>epizodo.
+
+00:57:27.519 --> 00:57:29.053
+<v Nejc Žorga Dulmin>Hvala Mark in Alan.
+
+00:57:29.053 --> 00:57:32.120
+<v Nejc Žorga Dulmin>Alan, povej nam, kje te lahko najdemo?
+
+00:57:32.620 --> 00:57:36.460
+<v Alan Rener>Na Twitterju še vedno, areneran in do nadaljnega.
+
+00:57:38.180 --> 00:57:40.200
+<v Nejc Žorga Dulmin>Super, in gospod Mark?
+
+00:57:40.740 --> 00:57:42.680
+<v Mark Bizilj>Ja, na Twitterju, ja.
+
+00:57:46.460 --> 00:57:47.019
+<v Nejc Žorga Dulmin>Odlično.
+
+00:57:47.019 --> 00:57:47.519
+<v Nejc Žorga Dulmin>Bizmar.
+
+00:57:47.508 --> 00:57:48.556
+<v Nejc Žorga Dulmin>Bizmar, v redu.
+
+00:57:48.556 --> 00:57:52.189
+<v Nejc Žorga Dulmin>Moje ime je pa Nejc na Twitterju, tudi na Twitterju.
+
+00:57:52.189 --> 00:57:54.284
+<v Nejc Žorga Dulmin>Me najdete pod vzdevkom NejcD.
+
+00:57:54.284 --> 00:58:00.991
+<v Nejc Žorga Dulmin>Sicer se ukvarjam z e-izobraževanjem, razvijam e-tečaje, imam pa tudi eno cool spletno učilnico.
+
+00:58:00.991 --> 00:58:03.716
+<v Nejc Žorga Dulmin>Več o tem pa lahko izveste na licej.si.
+
+00:58:03.716 --> 00:58:16.081
+<v Nejc Žorga Dulmin>Vse, kar smo danes omenili, lahko najdete na bitnipogovori.si poševnica 86 ali na vaši priljubljeni napravi, verjetno tudi v podcast app na iPhone, kjer bi zapiski mogli delati.
+
+00:58:16.081 --> 00:58:22.369
+<v Nejc Žorga Dulmin>Sicer me nam lahko težite na Twitterju pod bitnipogovori, e-pošte bitnipogovori@gmail.com.
+
+00:58:22.369 --> 00:58:26.700
+<v Nejc Žorga Dulmin>Tako da uživajte, lepo se imejte do naslednjič in lep pozdrav!
+
+00:58:26.810 --> 00:58:28.350
+<v Alan Rener>Na svidanje!
+
+00:58:28.200 --> 00:58:29.600
+<v Mark Bizilj>Hadejo!
+
+00:58:43.160 --> 00:58:46.540
+<v Nejc Žorga Dulmin>A sem jaz že priporočal guacamole?
+
+00:58:46.540 --> 00:58:47.040
+<v Nejc Žorga Dulmin>Ne.
+
+00:58:46.838 --> 00:58:49.920
+<v Nejc Žorga Dulmin>Ok, se mi je to zazdelo, da ne.
+
+00:58:49.640 --> 00:58:51.960
+<v Mark Bizilj>Tak sumam, da to ni app.
+
+00:58:53.840 --> 00:58:55.313
+<v Nejc Žorga Dulmin>Good, good.
+
+00:58:55.313 --> 00:58:56.920
+<v Nejc Žorga Dulmin>Dobro sumaš.

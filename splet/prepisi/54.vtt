@@ -1,0 +1,1254 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.200 --> 00:00:06.141
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v 54.
+
+00:00:06.141 --> 00:00:08.184
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:08.184 --> 00:00:09.082
+<v Nejc Žorga Dulmin>Danes je 5.
+
+00:00:09.082 --> 00:00:09.981
+<v Nejc Žorga Dulmin>marec 2014.
+
+00:00:09.981 --> 00:00:12.432
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin.
+
+00:00:12.432 --> 00:00:25.423
+<v Nejc Žorga Dulmin>Pred nekaj dnevi pa smo se z Alanom in Markom imeli priložnost pogovarjati z razvijalcem odličnega appa Carrot, torej Carrot To-Do, Carrot Alarm in Carrot Fit.
+
+00:00:25.423 --> 00:00:31.060
+<v Nejc Žorga Dulmin>Te appe smo tudi večkrat omenili, sam pogovor pa poteka v angliščini.
+
+00:00:32.700 --> 00:00:39.329
+<v Nejc Žorga Dulmin>And now I would like to welcome creator and maker of Carrot app, Brian Mueller.
+
+00:00:39.329 --> 00:00:40.420
+<v Nejc Žorga Dulmin>Hello, Brian.
+
+00:00:40.760 --> 00:00:42.000
+<v Brian Mueller>Hello, guys.
+
+00:00:42.200 --> 00:00:44.184
+<v Nejc Žorga Dulmin>Great having you on.
+
+00:00:44.184 --> 00:00:54.800
+<v Nejc Žorga Dulmin>So now you have three carrot fans on Skype, and we have to pick your brain on how everything came together.
+
+00:00:54.800 --> 00:00:59.067
+<v Nejc Žorga Dulmin>And I would like to start at the beginning.
+
+00:00:59.067 --> 00:01:07.500
+<v Nejc Žorga Dulmin>I read or heard on a podcast that you actually was planning to become a screenwriter.
+
+00:01:07.500 --> 00:01:14.047
+<v Brian Mueller>I was actually all set to go to the American Film Institute out in Los Angeles.
+
+00:01:14.047 --> 00:01:22.998
+<v Brian Mueller>And right before I was about to go and get an apartment in California, I met who would later become my wife.
+
+00:01:22.998 --> 00:01:27.639
+<v Brian Mueller>And I decided, against my family's wishes, to stay here.
+
+00:01:27.639 --> 00:01:31.120
+<v Brian Mueller>And luckily, we didn't end up breaking up.
+
+00:01:31.120 --> 00:01:36.673
+<v Brian Mueller>We ended up getting married and decided to get a quote-unquote job.
+
+00:01:36.673 --> 00:01:41.480
+<v Brian Mueller>So yeah, that's what I was originally going to do, though.
+
+00:01:42.040 --> 00:01:46.920
+<v Nejc Žorga Dulmin>Okay, so you quit the real job, which congratulations.
+
+00:01:46.920 --> 00:01:52.614
+<v Nejc Žorga Dulmin>I think this is the first week that you are on your own, right?
+
+00:01:52.614 --> 00:01:54.512
+<v Nejc Žorga Dulmin>Yeah, that's correct.
+
+00:01:54.512 --> 00:02:01.200
+<v Nejc Žorga Dulmin>And how did the transition from screenwriting to being a developer happen?
+
+00:02:02.260 --> 00:02:12.028
+<v Brian Mueller>Well, what happened after I decided to stay here is I got a job at a nonprofit healthcare research institute as a medical writer.
+
+00:02:12.028 --> 00:02:15.057
+<v Brian Mueller>doing that and posting to their website.
+
+00:02:15.057 --> 00:02:22.857
+<v Brian Mueller>And while I was doing that, I went and got my business degree part time in the afternoons and at night.
+
+00:02:22.857 --> 00:02:27.779
+<v Brian Mueller>And while I was doing that, that took about two and a half years.
+
+00:02:27.779 --> 00:02:35.654
+<v Brian Mueller>Towards the end of that, I was trying to figure out what I was going to do next with my business degree.
+
+00:02:35.654 --> 00:02:39.138
+<v Brian Mueller>And I'd always been interested in iPhone apps.
+
+00:02:39.138 --> 00:02:52.162
+<v Brian Mueller>So I thought I thought that I would try and create one, and I had no programming experience, so I thought that I would contact a programmer and get them to build it for me.
+
+00:02:52.162 --> 00:02:57.160
+<v Brian Mueller>And before I did that, I just bought a book on iPhone programming.
+
+00:03:20.200 --> 00:03:30.020
+<v Nejc Žorga Dulmin>But when you decided to start learning about iPhone apps, was there already an idea of a to-do app in your head?
+
+00:03:30.020 --> 00:03:35.697
+<v Brian Mueller>Yeah, I'd always wanted to build a to-do list because all the, I had probably like...
+
+00:03:35.697 --> 00:03:42.911
+<v Brian Mueller>Half a dozen or a dozen to-do lists on my iPhone, and they were all really complicated and difficult to use.
+
+00:03:42.911 --> 00:03:48.521
+<v Brian Mueller>And then the other thing was that none of them had any incentive to keep using them.
+
+00:03:48.521 --> 00:03:54.399
+<v Brian Mueller>I'd download them, play around with them for a bit, and then promptly forget about them.
+
+00:03:54.399 --> 00:03:59.008
+<v Brian Mueller>Because they had no reason for me to keep coming back and using them.
+
+00:03:59.008 --> 00:04:11.164
+<v Brian Mueller>So what I really wanted to do was build a to-do list that gave you a reason to keep coming back and using it instead of just a regular app that just sat there and never prompted you.
+
+00:04:11.164 --> 00:04:16.240
+<v Brian Mueller>So I just really wanted to provide that extra motivation to get things done.
+
+00:04:17.200 --> 00:04:23.162
+<v Nejc Žorga Dulmin>And how, I guess, this idea probably evolved.
+
+00:04:23.162 --> 00:04:28.858
+<v Nejc Žorga Dulmin>It didn't come up all the pieces of carrot.
+
+00:04:28.858 --> 00:04:29.653
+<v Nejc Žorga Dulmin>Right.
+
+00:04:29.653 --> 00:04:33.760
+<v Nejc Žorga Dulmin>So how did that process happen?
+
+00:04:33.760 --> 00:04:45.020
+<v Brian Mueller>Well, when I was trying to think of a way to actually keep people interested in coming back, my thoughts kept going to gamification.
+
+00:04:45.020 --> 00:04:52.015
+<v Brian Mueller>And there had been, at that point, a couple other apps that had used gamification.
+
+00:04:52.015 --> 00:05:01.740
+<v Brian Mueller>Foursquare, for example, would give you points for checking in at different places and badges and stuff like that.
+
+00:05:01.740 --> 00:05:03.701
+<v Brian Mueller>And I'd never really...
+
+00:05:03.701 --> 00:05:14.791
+<v Brian Mueller>When I, I'm a big gamer and when I play games, I'm not really interested in points or levels or high scores or anything like that.
+
+00:05:14.791 --> 00:05:21.189
+<v Brian Mueller>I'd always been interested in the story and the writing and the characters.
+
+00:05:21.189 --> 00:05:26.051
+<v Brian Mueller>That's what always kept me coming back and playing games.
+
+00:05:26.051 --> 00:05:34.411
+<v Brian Mueller>And so Once I hit upon that idea, that's when the idea for Carrot really started to come together.
+
+00:05:34.411 --> 00:05:43.453
+<v Brian Mueller>I wanted to create a gamification app that actually told a story and had a character and had good writing.
+
+00:05:43.453 --> 00:05:53.604
+<v Brian Mueller>And that was what would keep you coming back instead of being motivated by getting a high score or something like that.
+
+00:05:53.604 --> 00:05:57.784
+<v Brian Mueller>And so the character sort of grew up out of that.
+
+00:05:57.784 --> 00:06:09.982
+<v Brian Mueller>I'd always been I'm really into like killer robots and my whole family has a sort of sarcastic, snarky personality and relationship between us.
+
+00:06:09.982 --> 00:06:13.224
+<v Brian Mueller>We're always making fun of each other.
+
+00:06:13.224 --> 00:06:19.707
+<v Brian Mueller>And so the dialogue and the personality for Carrot sort of grew out of that.
+
+00:06:19.707 --> 00:06:27.640
+<v Brian Mueller>It's sort of like a combination of my mom, my sister and my wife, all of their personalities.
+
+00:06:28.200 --> 00:06:30.191
+<v Nejc Žorga Dulmin>It's about the gamification.
+
+00:06:30.191 --> 00:06:36.020
+<v Nejc Žorga Dulmin>So I guess you were familiar with the concept before you were starting developing.
+
+00:06:37.600 --> 00:06:42.148
+<v Brian Mueller>Yeah, I'd been familiar with apps like Foursquare, for example.
+
+00:06:42.148 --> 00:06:45.324
+<v Brian Mueller>And there's a bunch of like reward programs.
+
+00:06:45.324 --> 00:06:51.676
+<v Brian Mueller>Like if you get a credit card, you get a certain number of points every time you use it.
+
+00:06:51.676 --> 00:06:53.048
+<v Brian Mueller>That kind of stuff.
+
+00:06:53.048 --> 00:07:02.071
+<v Brian Mueller>Stack Overflow, for example, has a good gamification system built in where you get points for answering questions and voting.
+
+00:07:02.071 --> 00:07:09.651
+<v Brian Mueller>And if you have a popular question on the site, then you get points each time you get an upvote on there.
+
+00:07:09.651 --> 00:07:13.044
+<v Brian Mueller>Reddit has a great gamification system as well.
+
+00:07:13.044 --> 00:07:19.901
+<v Brian Mueller>But they're all more based on points and badges and that kind of stuff and motivating you by...
+
+00:07:19.901 --> 00:07:31.740
+<v Brian Mueller>Getting a high score and it's sort of just like a prestige factor rather than any kind of story or character that you're trying to develop and get further along on.
+
+00:07:31.700 --> 00:07:32.950
+<v Nejc Žorga Dulmin>Yeah, yeah, yeah.
+
+00:07:32.950 --> 00:07:37.362
+<v Nejc Žorga Dulmin>It's not really a carrot like it's, I think it's more stick.
+
+00:07:37.362 --> 00:07:40.303
+<v Nejc Žorga Dulmin>Your has more of a story, like you said.
+
+00:07:40.303 --> 00:07:40.803
+<v Nejc Žorga Dulmin>Right.
+
+00:07:40.744 --> 00:07:51.258
+<v Nejc Žorga Dulmin>About I on the on the podcast you had in October, you said that when you implemented unlocking functionalities that you And which people loved.
+
+00:07:51.258 --> 00:07:58.831
+<v Nejc Žorga Dulmin>And but you have you were afraid that the people weren't going to love it, that it was going to be bad.
+
+00:07:58.831 --> 00:08:06.993
+<v Nejc Žorga Dulmin>But I was really confused by that answer, because I was thinking like, of course, you knew it would be awesome.
+
+00:08:06.993 --> 00:08:09.198
+<v Nejc Žorga Dulmin>That's why you implemented it.
+
+00:08:09.198 --> 00:08:12.360
+<v Nejc Žorga Dulmin>So why did you think it was gonna go badly?
+
+00:08:13.870 --> 00:08:22.082
+<v Brian Mueller>Well, I mean, I have a, I guess, an interesting sense of humor, and I don't know how well that translates to other people.
+
+00:08:22.082 --> 00:08:26.659
+<v Brian Mueller>I'm always worried that other people don't actually think I'm funny.
+
+00:08:26.659 --> 00:08:35.274
+<v Brian Mueller>So whenever I'm actually writing like all the dialogue and coming up with these ideas, I have no idea how well it's going to do.
+
+00:08:35.274 --> 00:08:38.101
+<v Brian Mueller>But so far, people have really enjoyed it.
+
+00:08:38.101 --> 00:08:40.390
+<v Brian Mueller>So that's definitely nice to hear.
+
+00:08:40.700 --> 00:08:46.853
+<v Nejc Žorga Dulmin>You said that the sentences or the attitude comes from your family.
+
+00:08:46.853 --> 00:08:54.200
+<v Nejc Žorga Dulmin>Are there any sentences that your mom recognized herself or something like that?
+
+00:08:56.040 --> 00:09:06.349
+<v Brian Mueller>With my wife, she's always threatening to burn people's houses down when they make her mad.
+
+00:09:06.349 --> 00:09:13.600
+<v Brian Mueller>So, some of that kind of dialogue definitely comes from my wife.
+
+00:09:14.700 --> 00:09:15.287
+<v Nejc Žorga Dulmin>Great.
+
+00:09:15.287 --> 00:09:30.751
+<v Nejc Žorga Dulmin>I believe that every time a carrot, the first time that it appeared and then the later versions of the app, I think we always had some updates on our podcast.
+
+00:09:30.751 --> 00:09:37.700
+<v Nejc Žorga Dulmin>And now I think it's Carrot To-Do has been out for about a year, right?
+
+00:09:37.840 --> 00:09:40.118
+<v Brian Mueller>Yeah, a little over a year.
+
+00:09:40.118 --> 00:09:44.000
+<v Brian Mueller>It came out, I think, on January 21st of 2013.
+
+00:09:44.700 --> 00:09:53.275
+<v Nejc Žorga Dulmin>And, like, I, of course, I'm not the only one, a lot of people have now achieved many, many, many levels.
+
+00:09:53.275 --> 00:09:57.522
+<v Nejc Žorga Dulmin>And they, of course, there's nothing left to unlock.
+
+00:09:57.522 --> 00:09:58.175
+<v Nejc Žorga Dulmin>Are you?
+
+00:09:58.175 --> 00:10:07.240
+<v Nejc Žorga Dulmin>Is there going to be an update, you know, to to re motivate you if you're sort of came out of that carrot zone?
+
+00:10:07.640 --> 00:10:09.082
+<v Brian Mueller>Yeah, definitely.
+
+00:10:09.082 --> 00:10:17.906
+<v Brian Mueller>I'm working on a really big update to Carrot To-Do that is going to be a pretty big redesign to the app.
+
+00:10:17.906 --> 00:10:21.555
+<v Brian Mueller>And I'm definitely really excited about it.
+
+00:10:21.555 --> 00:10:32.839
+<v Brian Mueller>Carrot To-Do was originally designed over a year ago, back when I basically had no experience design doing any kind of mobile design.
+
+00:10:32.839 --> 00:10:39.288
+<v Brian Mueller>So it's sort of taken everything everything I've learned over the past year.
+
+00:10:39.288 --> 00:10:47.179
+<v Brian Mueller>and reapplying it and updating the look and feel of the app to make it, I hope, a lot better.
+
+00:10:47.179 --> 00:10:52.100
+<v Brian Mueller>And definitely looking at redoing the whole reward system.
+
+00:10:52.100 --> 00:11:05.760
+<v Brian Mueller>And in addition to adding a bunch of stuff like multiple list support, for example, I'm looking at redoing the reward system to add a bunch of different rewards.
+
+00:11:30.200 --> 00:11:33.170
+<v Brian Mueller>And that was going to be it.
+
+00:11:33.170 --> 00:11:53.215
+<v Brian Mueller>But based on user feedback and coming up with the idea for the unlockables, I realized that this was a really cool way of rewarding people, making the to-do list a better app as you use it.
+
+00:11:53.215 --> 00:11:55.866
+<v Brian Mueller>I really liked that idea.
+
+00:11:55.866 --> 00:12:05.412
+<v Brian Mueller>But when I was implementing the unlockables, the way I did it was I tied it to your level.
+
+00:12:05.412 --> 00:12:12.412
+<v Brian Mueller>So once you hit level eight, you unlock the ability to edit tasks.
+
+00:12:12.412 --> 00:12:17.078
+<v Brian Mueller>When you hit level 18, you unlock reminders.
+
+00:12:17.078 --> 00:12:24.608
+<v Brian Mueller>And that was great when there were only a couple different unlockables.
+
+00:12:24.608 --> 00:12:46.457
+<v Brian Mueller>But as I've added on to it, and with all the features that I want to add on to it, it's become a lot harder because, for example, with the reminders, you have to wait all the way to Level 18 to unlock them.
+
+00:12:46.457 --> 00:12:53.775
+<v Brian Mueller>And a lot of people want to be able to use reminders much earlier on.
+
+00:12:53.775 --> 00:13:00.987
+<v Brian Mueller>That's a long time to wait for such a basic feature to a to-do list.
+
+00:13:00.987 --> 00:13:11.380
+<v Brian Mueller>And then the repeating tasks, repeating reminders was one of the last unlockables that I added on.
+
+00:13:11.380 --> 00:13:15.092
+<v Brian Mueller>And that's all the way at level 28.
+
+00:13:15.092 --> 00:13:17.426
+<v Brian Mueller>So that's really late.
+
+00:13:17.426 --> 00:13:20.608
+<v Brian Mueller>And the first 30 or so levels.
+
+00:13:20.608 --> 00:13:39.380
+<v Brian Mueller>The unlockables from your level and instead implementing a currency that you earn as you level up and as you complete tasks and maybe in other ways as well to let you buy those.
+
+00:14:00.300 --> 00:14:01.520
+<v Brian Mueller>Yeah, yeah.
+
+00:14:01.520 --> 00:14:07.170
+<v Nejc Žorga Dulmin>So they can do whatever they want according to their priorities.
+
+00:14:07.170 --> 00:14:07.700
+<v Nejc Žorga Dulmin>Right.
+
+00:14:07.380 --> 00:14:07.880
+<v Brian Mueller>Right.
+
+00:14:07.828 --> 00:14:15.212
+<v Brian Mueller>I mean, some people might want multiple lists right away or they might not care about them so much.
+
+00:14:15.212 --> 00:14:22.894
+<v Brian Mueller>I'd like to give people more freedom to use the to-do list to customize it the way they want to use it.
+
+00:14:22.894 --> 00:14:23.640
+<v Brian Mueller>Could you…
+
+00:14:23.140 --> 00:14:29.120
+<v Nejc Žorga Dulmin>perhaps give us an estimation when the big update is coming?
+
+00:14:29.700 --> 00:14:34.571
+<v Brian Mueller>I'm hoping to get that done in the next three months or so.
+
+00:14:34.571 --> 00:14:36.387
+<v Brian Mueller>It's still a ways off.
+
+00:14:36.387 --> 00:14:42.249
+<v Brian Mueller>I'm working on a big update to Carrot Fit that I want to get out first.
+
+00:14:42.249 --> 00:14:43.900
+<v Brian Mueller>That will include...
+
+00:14:43.900 --> 00:14:50.669
+<v Brian Mueller>In addition to the weight tracker that it has now, I'm adding in workout routines.
+
+00:14:50.669 --> 00:14:53.476
+<v Brian Mueller>That is what I'm working on first.
+
+00:14:53.476 --> 00:14:55.870
+<v Brian Mueller>I'm pretty far along on that.
+
+00:14:55.870 --> 00:15:02.640
+<v Brian Mueller>Then once that's done, I want to go back to the to-do list and do that big update.
+
+00:15:03.180 --> 00:15:03.680
+<v Nejc Žorga Dulmin>Great.
+
+00:15:03.674 --> 00:15:05.814
+<v Nejc Žorga Dulmin>Can't wait for the update.
+
+00:15:05.814 --> 00:15:08.860
+<v Nejc Žorga Dulmin>Also, the fit thing sounds fantastic.
+
+00:15:09.260 --> 00:15:09.760
+<v Brian Mueller>Yeah.
+
+00:15:09.599 --> 00:15:11.973
+<v Brian Mueller>The to-do update, though, I have...
+
+00:15:11.973 --> 00:15:14.551
+<v Brian Mueller>I've done quite a bit of work on that.
+
+00:15:14.551 --> 00:15:20.860
+<v Brian Mueller>I've done almost all of the design work on it, for example, and I've done some of the coding.
+
+00:15:20.860 --> 00:15:24.184
+<v Brian Mueller>I was doing that in the middle of working on Fit.
+
+00:15:24.184 --> 00:15:25.744
+<v Brian Mueller>So it's partially done.
+
+00:15:25.744 --> 00:15:27.440
+<v Brian Mueller>I'm not starting at zero.
+
+00:15:27.960 --> 00:15:31.718
+<v Nejc Žorga Dulmin>I think Alarm, when did Alarm come out?
+
+00:15:31.718 --> 00:15:35.380
+<v Nejc Žorga Dulmin>In autumn, somewhere in autumn, right?
+
+00:15:35.220 --> 00:15:37.080
+<v Brian Mueller>Yeah, that was in the middle of August.
+
+00:15:37.200 --> 00:15:38.951
+<v Nejc Žorga Dulmin>Ah, so it's summer.
+
+00:15:38.951 --> 00:15:49.645
+<v Nejc Žorga Dulmin>And when did you, I guess there was a point after the Carrot To-Do came out and you saw the feedback from the users.
+
+00:15:49.645 --> 00:15:53.793
+<v Nejc Žorga Dulmin>I guess that was the point when you tried to.
+
+00:15:53.793 --> 00:16:05.500
+<v Nejc Žorga Dulmin>Did you spread this Carrot persona to other venues, or did you figure that this could be useful in many areas at the beginning?
+
+00:16:06.170 --> 00:16:43.292
+<v Brian Mueller>I think the idea came up soon after Carrot came out, and I saw that it was starting to become a success, that the personality and the game system that I used in Carrot To-Do would translate over really well to other, I guess, habit forming kind of apps.
+
+00:16:43.292 --> 00:16:54.150
+<v Brian Mueller>So like with the alarm clock, people don't like, just like with the to do.
+
+00:16:54.200 --> 00:16:57.225
+<v Nejc Žorga Dulmin>So the carrot alarm was born.
+
+00:16:57.225 --> 00:16:57.725
+<v Nejc Žorga Dulmin>Yes.
+
+00:16:57.642 --> 00:17:03.691
+<v Nejc Žorga Dulmin>And what about deciding what the next step is going to be?
+
+00:17:03.691 --> 00:17:06.820
+<v Nejc Žorga Dulmin>Why did you go with the alarm?
+
+00:17:07.540 --> 00:17:09.909
+<v Brian Mueller>I don't know.
+
+00:17:09.909 --> 00:17:19.567
+<v Brian Mueller>I think it was just the best idea I had at that time.
+
+00:17:19.567 --> 00:17:21.207
+<v Brian Mueller>I didn't.
+
+00:17:21.207 --> 00:17:26.309
+<v Brian Mueller>That was probably the first.
+
+00:17:26.309 --> 00:17:45.260
+<v Brian Mueller>The tack that I've been taking with the app so far is building apps that I would want to use personally.
+
+00:17:46.180 --> 00:18:01.024
+<v Nejc Žorga Dulmin>I think that's the best approach because then I think you really can polish it and also fix the things that probably not only you think that are buggy or annoying.
+
+00:18:01.024 --> 00:18:01.753
+<v Nejc Žorga Dulmin>Exactly.
+
+00:18:01.753 --> 00:18:11.133
+<v Nejc Žorga Dulmin>And now we have to stop here at the carrot alarm and give you two anecdotes because they are fantastic.
+
+00:18:11.133 --> 00:18:17.326
+<v Nejc Žorga Dulmin>So from currently I'm not using it because my alarm clock is a baby.
+
+00:18:17.326 --> 00:18:25.340
+<v Nejc Žorga Dulmin>But Alan has a story about how he used the carrot alarm for the first and the last time.
+
+00:18:26.700 --> 00:18:33.267
+<v Mark Bizilj>Yeah, well, it was not actually last time because I tried it in secret.
+
+00:18:33.267 --> 00:18:40.019
+<v Mark Bizilj>I didn't tell anybody a few more times, but the first time was the worst.
+
+00:18:40.019 --> 00:18:49.269
+<v Mark Bizilj>So I downloaded the app and I didn't pay attention to the instructions at the beginning, how to use.
+
+00:18:49.269 --> 00:18:50.564
+<v Mark Bizilj>Uh, the alarm.
+
+00:18:50.564 --> 00:18:58.796
+<v Mark Bizilj>So what I must really do to stop it or, uh, what it will do to me if I don't do it right.
+
+00:18:58.796 --> 00:19:00.646
+<v Mark Bizilj>So I was just, okay.
+
+00:19:00.646 --> 00:19:01.146
+<v Mark Bizilj>Okay.
+
+00:19:01.108 --> 00:19:01.756
+<v Mark Bizilj>I know.
+
+00:19:01.756 --> 00:19:02.866
+<v Mark Bizilj>I know this.
+
+00:19:02.866 --> 00:19:06.011
+<v Mark Bizilj>Why are you annoying me with this?
+
+00:19:06.011 --> 00:19:07.768
+<v Mark Bizilj>And in the morning.
+
+00:19:07.768 --> 00:19:17.480
+<v Mark Bizilj>The thing started, I don't remember where, I think it started screaming or some terrible noise from hell.
+
+00:19:17.480 --> 00:19:19.607
+<v Mark Bizilj>And I couldn't stop it.
+
+00:19:19.607 --> 00:19:22.752
+<v Mark Bizilj>I tried it one way, the other way.
+
+00:19:22.752 --> 00:19:26.360
+<v Mark Bizilj>I think maybe I stopped it for a while.
+
+00:19:26.360 --> 00:19:34.037
+<v Mark Bizilj>I actually triggered the snooze and then it come back again and I couldn't stop it.
+
+00:19:34.037 --> 00:19:38.384
+<v Mark Bizilj>And I almost throw my, my iPhone into the wall.
+
+00:19:38.384 --> 00:19:43.379
+<v Mark Bizilj>So I was so, I don't know, afraid, not afraid, scared.
+
+00:19:43.379 --> 00:19:51.333
+<v Mark Bizilj>And because it was very loud and I didn't know what was going on, but I liked the app.
+
+00:19:51.333 --> 00:19:58.271
+<v Mark Bizilj>So I tried it a few more times, as I said, in secret, just a few weeks ago.
+
+00:19:58.271 --> 00:20:03.820
+<v Mark Bizilj>I was waking up in the night because it was doing something.
+
+00:20:03.820 --> 00:20:05.023
+<v Mark Bizilj>I don't know.
+
+00:20:05.023 --> 00:20:10.850
+<v Mark Bizilj>Is it doing something also in the middle of the night, the app?
+
+00:20:11.780 --> 00:20:14.533
+<v Brian Mueller>Well, it shouldn't be doing anything in the middle of the night.
+
+00:20:14.533 --> 00:20:15.780
+<v Brian Mueller>I don't know exactly, though.
+
+00:20:16.200 --> 00:20:31.630
+<v Mark Bizilj>It's not maybe something like, I don't know, maybe I was just maybe subconsciously because I used the app again and I was traumatized.
+
+00:20:31.630 --> 00:20:33.127
+<v Mark Bizilj>I don't know.
+
+00:20:33.127 --> 00:20:35.660
+<v Mark Bizilj>I just couldn't sleep.
+
+00:20:39.100 --> 00:20:44.660
+<v Nejc Žorga Dulmin>I remember when Alan told this story, we were cracking up here on the podcast.
+
+00:20:44.740 --> 00:20:45.900
+<v Brian Mueller>That's funny.
+
+00:20:47.040 --> 00:20:48.400
+<v Nejc Žorga Dulmin>And Mark.
+
+00:20:49.000 --> 00:20:51.829
+<v Mark Bizilj>Yeah, actually, I have a question first.
+
+00:20:51.829 --> 00:20:56.780
+<v Mark Bizilj>What made you think, oh, I know, I'm going to add a voice to this app?
+
+00:20:58.340 --> 00:21:00.996
+<v Brian Mueller>Well, that was actually one of the...
+
+00:21:00.996 --> 00:21:15.137
+<v Brian Mueller>This is the things that I'd always wanted to do with the app, and I just couldn't think of any way to actually do it because there's so much dialogue that Carrot has in the to-do list, for example.
+
+00:21:15.137 --> 00:21:20.520
+<v Brian Mueller>So I just couldn't think of any way to do it with the to-do list because...
+
+00:21:20.520 --> 00:21:26.335
+<v Brian Mueller>And basically my only option was to record sound files and add them into the app.
+
+00:21:26.335 --> 00:21:30.713
+<v Brian Mueller>And it just seemed like one, it would be a ton of work to do.
+
+00:21:30.713 --> 00:21:38.035
+<v Brian Mueller>And then the other is that there wouldn't be enough space on your phone to hold all those audio files.
+
+00:21:38.035 --> 00:21:42.055
+<v Brian Mueller>So I held off on it for a long time with the to-do list.
+
+00:21:42.055 --> 00:21:45.500
+<v Brian Mueller>And then with the alarm clock, it seemed like...
+
+00:22:12.700 --> 00:22:22.100
+<v Brian Mueller>Just fit a couple or a handful of sound or audio files in there with her speaking instead of trying to voice all of her dialogue.
+
+00:22:22.200 --> 00:22:27.720
+<v Mark Bizilj>Yeah, it's really bizarre when she wakes you up and talks to you.
+
+00:22:27.720 --> 00:22:28.229
+<v Mark Bizilj>It is.
+
+00:22:28.229 --> 00:22:43.005
+<v Mark Bizilj>But anyway, yeah, I'm someone who used to set three alarm clocks on my phone like a half hour before I had to wake up and then 10 minutes before and then five minutes before.
+
+00:22:43.005 --> 00:22:49.119
+<v Mark Bizilj>I used to snooze them all and then I would wake like half an hour after.
+
+00:22:49.119 --> 00:22:52.685
+<v Mark Bizilj>I had to wake up and then carrot happened.
+
+00:22:52.685 --> 00:22:58.120
+<v Mark Bizilj>And basically, I think I never overslept more than five minutes.
+
+00:22:58.600 --> 00:23:00.037
+<v Brian Mueller>That's fantastic.
+
+00:23:00.037 --> 00:23:00.537
+<v Brian Mueller>Yeah.
+
+00:23:00.200 --> 00:23:11.286
+<v Mark Bizilj>Yeah, so I like the to-do app, but usually, you know, I got to like level 60, I think.
+
+00:23:11.286 --> 00:23:15.926
+<v Mark Bizilj>But I needed a bit more power to it.
+
+00:23:15.926 --> 00:23:20.566
+<v Mark Bizilj>But the alarm app is just fantastic.
+
+00:23:20.566 --> 00:23:22.500
+<v Mark Bizilj>I mean, really.
+
+00:23:23.920 --> 00:23:26.678
+<v Brian Mueller>I'm glad to hear that.
+
+00:23:26.678 --> 00:23:29.811
+<v Brian Mueller>Yeah, I use it every day.
+
+00:23:29.811 --> 00:23:34.825
+<v Brian Mueller>That's a funny thing is a lot of people.
+
+00:23:34.825 --> 00:23:46.984
+<v Brian Mueller>And the alarm clock, for example, my analytics show that they skew much more heavily towards men.
+
+00:23:46.984 --> 00:23:52.875
+<v Brian Mueller>But with the Fit app, it's going the other way.
+
+00:23:52.875 --> 00:24:01.398
+<v Brian Mueller>And that's being used much more by women, which sort of makes sense.
+
+00:24:01.398 --> 00:24:18.320
+<v Brian Mueller>But yeah, I'm glad to get such different apps out there and sort of broaden the user base that way and appeal to a much wider audience.
+
+00:24:19.200 --> 00:24:20.602
+<v Mark Bizilj>One more thing.
+
+00:24:20.602 --> 00:24:24.061
+<v Mark Bizilj>There's one of the punishment alarms.
+
+00:24:24.061 --> 00:24:27.520
+<v Mark Bizilj>I think it's called Fax or something.
+
+00:24:27.520 --> 00:24:34.345
+<v Mark Bizilj>That one, I thought the world was coming to an end when it first sounded.
+
+00:24:34.345 --> 00:24:35.560
+<v Mark Bizilj>I had trauma.
+
+00:24:37.940 --> 00:24:38.956
+<v Brian Mueller>That's funny.
+
+00:24:38.956 --> 00:24:43.880
+<v Brian Mueller>It's definitely fun for me coming up with the different alarms.
+
+00:24:45.200 --> 00:24:51.606
+<v Mark Bizilj>So that's the one that kind of sounds like a dial-up modem or something.
+
+00:24:51.606 --> 00:24:52.140
+<v Mark Bizilj>Right.
+
+00:24:52.140 --> 00:24:57.300
+<v Mark Bizilj>Just really don't want that at full volume in the morning.
+
+00:24:57.300 --> 00:25:01.620
+<v Brian Mueller>Yeah, it's good motivation to not hit the snooze button.
+
+00:25:01.700 --> 00:25:02.940
+<v Mark Bizilj>It is.
+
+00:25:03.180 --> 00:25:08.160
+<v Nejc Žorga Dulmin>Mark, as you explained to us, you literally jumped out of bed.
+
+00:25:08.080 --> 00:25:14.037
+<v Mark Bizilj>Yeah, actually, I thought there was an earthquake or something.
+
+00:25:14.037 --> 00:25:20.940
+<v Mark Bizilj>Or like, you know, the alert sirens or something like we're under attack.
+
+00:25:22.300 --> 00:25:23.480
+<v Brian Mueller>That's funny.
+
+00:25:23.480 --> 00:25:23.980
+<v Mark Bizilj>Yeah.
+
+00:25:23.857 --> 00:25:33.280
+<v Mark Bizilj>The difference in alarms is really what's the best thing because every day it's a bit different and you don't get used to it.
+
+00:25:34.000 --> 00:25:34.500
+<v Brian Mueller>Right.
+
+00:25:34.385 --> 00:25:40.540
+<v Brian Mueller>Yeah, that's the problem that I've always had with alarm clocks is that you just get used to it.
+
+00:26:04.840 --> 00:26:07.900
+<v Nejc Žorga Dulmin>Any more of the alarm, perhaps, from you guys?
+
+00:26:07.700 --> 00:26:15.473
+<v Mark Bizilj>No, I think we got our drama out.
+
+00:26:15.473 --> 00:26:16.180
+<v Mark Bizilj>So,
+
+00:26:17.840 --> 00:26:21.318
+<v Nejc Žorga Dulmin>and the third app was CarrotFit.
+
+00:26:21.318 --> 00:26:23.600
+<v Nejc Žorga Dulmin>So, what's the story?
+
+00:26:25.400 --> 00:26:36.967
+<v Brian Mueller>Well, with CarrotFit, I'd always been interested, I've always been really into running and physical fitness in general.
+
+00:26:36.967 --> 00:26:50.574
+<v Brian Mueller>and It's sort of, carrots sort of seem like the perfect fit for a fitness app, someone to yell at you and keep you motivated to lose weight.
+
+00:26:50.574 --> 00:26:54.462
+<v Brian Mueller>And that's basically how the whole idea.
+
+00:26:54.462 --> 00:27:00.974
+<v Brian Mueller>I'm going to talk about how I got started with the Alarm Clock app.
+
+00:27:00.974 --> 00:27:07.584
+<v Brian Mueller>I just wanted to get something out there before the end of the year.
+
+00:27:07.584 --> 00:27:21.289
+<v Brian Mueller>And I had built part of a weight tracker into it that was going to be sort of like one screen, one tiny part of the seven-minute workout app.
+
+00:27:21.289 --> 00:27:26.732
+<v Brian Mueller>And I just got the idea to expand that into its own app.
+
+00:27:26.732 --> 00:27:31.397
+<v Brian Mueller>I'd always been a fan of TapBots' WeightBot app.
+
+00:27:31.397 --> 00:27:31.897
+<v Brian Mueller>Yeah.
+
+00:27:31.883 --> 00:27:32.383
+<v Brian Mueller>So.
+
+00:27:32.175 --> 00:27:37.229
+<v Brian Mueller>So I wanted to do a unique take on a weight tracker.
+
+00:27:37.229 --> 00:27:52.003
+<v Brian Mueller>And I just really like the idea of having this judgmental weight tracker that would cheer you on if you lose weight, but yell at you if you gain weight.
+
+00:27:52.003 --> 00:28:07.555
+<v Brian Mueller>And I really like the idea of having this character that I had developed as your avatar for the workout app, throwing that in there to sort of stand in for you.
+
+00:28:07.555 --> 00:28:11.249
+<v Brian Mueller>As your avatar during these weigh-ins.
+
+00:28:11.249 --> 00:28:17.080
+<v Brian Mueller>And so the whole idea for that sort of just gelled together.
+
+00:28:17.080 --> 00:28:21.746
+<v Brian Mueller>And I was able to build it in less than a month.
+
+00:28:21.746 --> 00:28:27.967
+<v Brian Mueller>So I got that done in end of November and beginning of December.
+
+00:28:27.967 --> 00:28:36.520
+<v Brian Mueller>And then my family went away on vacation over Christmas and New Year's to South America.
+
+00:28:36.200 --> 00:28:39.191
+<v Brian Mueller>We went to the Galapagos and Machu Picchu.
+
+00:28:39.191 --> 00:28:43.963
+<v Brian Mueller>So that sort of interrupted me right as I was finishing up the app.
+
+00:28:43.963 --> 00:28:48.522
+<v Brian Mueller>So when I came back, it took a little while to get back into it.
+
+00:28:48.522 --> 00:28:51.869
+<v Brian Mueller>But then I finished it up and got it out there.
+
+00:28:51.869 --> 00:28:59.348
+<v Brian Mueller>And it was very much a 1.0 version of the app, sort of like a minimum viable product to get it out there.
+
+00:28:59.348 --> 00:29:13.023
+<v Brian Mueller>And see if people would be interested in a carrot fitness app, knowing that just like with the to do list and the alarm clock, that I would be adding on to it significantly in future versions.
+
+00:29:13.023 --> 00:29:32.894
+<v Brian Mueller>And that's what I'm doing now with the fitness modules, adding Right now I'm working on a couple different workouts for the app, and then I'm going to be adding stuff like a meal tracker and a step counter and a run tracker, all that kind of stuff into the app in future updates.
+
+00:29:32.894 --> 00:29:38.094
+<v Brian Mueller>So I'm definitely very excited about where this app can go in the future.
+
+00:29:38.094 --> 00:29:41.370
+<v Brian Mueller>This is basically just scratching the surface.
+
+00:29:41.700 --> 00:29:53.800
+<v Nejc Žorga Dulmin>So I guess all the tempo that was needed to push the 1.0 out was the reason for the metric system and the missing decimals.
+
+00:29:54.840 --> 00:29:59.347
+<v Brian Mueller>Yeah, that's probably part of it.
+
+00:29:59.347 --> 00:30:03.717
+<v Brian Mueller>I don't know how I managed that.
+
+00:30:03.717 --> 00:30:13.550
+<v Brian Mueller>I only tested the metric system in the UK and under the UK's geographic.
+
+00:30:13.550 --> 00:30:17.920
+<v Brian Mueller>So that was definitely annoying.
+
+00:30:24.200 --> 00:30:31.970
+<v Nejc Žorga Dulmin>And you mentioned these upgrades with the running tracker and similar stuff.
+
+00:30:31.970 --> 00:30:41.580
+<v Nejc Žorga Dulmin>Is that something that the app would actually track or the user would like to say, I did this?
+
+00:30:42.200 --> 00:30:46.258
+<v Brian Mueller>Yeah, they'd have to input it, depending on the module.
+
+00:30:46.258 --> 00:30:50.463
+<v Brian Mueller>So like for the meal tracker, you would have to enter in.
+
+00:30:50.463 --> 00:30:54.152
+<v Brian Mueller>I'm not sure exactly how I'm going to do that yet.
+
+00:30:54.152 --> 00:31:04.703
+<v Brian Mueller>Like there's a bunch of calorie counter apps out there that have these huge food databases, and you tell it specifically what you ate that day.
+
+00:31:04.703 --> 00:31:19.532
+<v Brian Mueller>For each item of food you ate, I don't know if I'm going to do that or try and simplify it significantly and just have you put in whether or not you ate well or you ate a bunch of junk food, basically.
+
+00:31:19.532 --> 00:31:23.147
+<v Brian Mueller>So I might simplify that to make it a lot easier.
+
+00:31:23.147 --> 00:31:28.164
+<v Brian Mueller>With the run tracker, I might enable that to track your run via GPS.
+
+00:31:28.164 --> 00:31:29.566
+<v Brian Mueller>So that would be...
+
+00:31:29.566 --> 00:31:32.960
+<v Brian Mueller>Not manual, it will all be done automatically.
+
+00:31:34.180 --> 00:31:37.617
+<v Nejc Žorga Dulmin>So yeah, well, it depends on the task.
+
+00:31:37.617 --> 00:31:38.160
+<v Nejc Žorga Dulmin>Right.
+
+00:31:38.320 --> 00:31:50.040
+<v Mark Bizilj>All the calorie tracking apps are basically useless, like in Slovenia or somewhere, because we don't have the same brand, so you can't really search for anything.
+
+00:31:50.140 --> 00:31:51.780
+<v Nejc Žorga Dulmin>That's always a problem, yeah.
+
+00:31:51.700 --> 00:31:54.559
+<v Mark Bizilj>And I agree, it's really tough.
+
+00:31:54.559 --> 00:32:07.840
+<v Mark Bizilj>The best solution I saw was, it was like a crowdsourcing thing when you shot a picture of your food and then other people rated its healthiness.
+
+00:32:07.840 --> 00:32:10.084
+<v Brian Mueller>That's an interesting idea.
+
+00:32:10.084 --> 00:32:10.584
+<v Brian Mueller>Yeah.
+
+00:32:10.200 --> 00:32:14.840
+<v Mark Bizilj>Yeah, but that's way out of the scope of this.
+
+00:32:14.840 --> 00:32:17.966
+<v Mark Bizilj>And the app went away, I think.
+
+00:32:17.966 --> 00:32:19.076
+<v Mark Bizilj>Oh, really?
+
+00:32:19.076 --> 00:32:19.580
+<v Mark Bizilj>Yeah.
+
+00:32:20.880 --> 00:32:32.640
+<v Nejc Žorga Dulmin>When you were explaining the meal thing, for me, the simplified version sounded a lot more Carroty to me, like the complicated one.
+
+00:32:33.020 --> 00:32:33.820
+<v Brian Mueller>Right, yeah.
+
+00:32:33.820 --> 00:32:38.620
+<v Brian Mueller>And I've always tried to think of ways to make things easier for people.
+
+00:33:05.200 --> 00:33:07.761
+<v Nejc Žorga Dulmin>Yeah, it's demotivational, I think.
+
+00:33:07.761 --> 00:33:08.261
+<v Nejc Žorga Dulmin>Right.
+
+00:33:08.680 --> 00:33:09.180
+<v Brian Mueller>Right.
+
+00:33:09.177 --> 00:33:22.590
+<v Brian Mueller>So if you were just able to say, I ate well today or I ate poorly, that would be much easier for you to enter in and it wouldn't be a big pain point for the user.
+
+00:33:22.590 --> 00:33:26.068
+<v Brian Mueller>And yeah, I'm definitely liking that idea.
+
+00:33:26.068 --> 00:33:29.380
+<v Brian Mueller>So I'm definitely going to explore that.
+
+00:33:29.700 --> 00:33:43.723
+<v Nejc Žorga Dulmin>I was, now when you were explaining about developing and stuff, I was thinking that if you are going to make more apps, there is less and less time to work on each app.
+
+00:33:43.723 --> 00:33:44.224
+<v Nejc Žorga Dulmin>Right.
+
+00:33:44.224 --> 00:33:52.320
+<v Nejc Žorga Dulmin>So are you going to then, I don't know, what are your thoughts about the future and this problem?
+
+00:33:53.200 --> 00:33:57.867
+<v Brian Mueller>Well, it's definitely something that I have thought a lot about.
+
+00:33:57.867 --> 00:34:01.805
+<v Brian Mueller>And I did go full time on working on Carrot this week.
+
+00:34:01.805 --> 00:34:07.858
+<v Brian Mueller>So that'll definitely free me up to work on it more and get more updates out there.
+
+00:34:07.858 --> 00:34:15.953
+<v Brian Mueller>So I'm just going to have to see how it goes this year and maybe potentially hire other people to help with it.
+
+00:34:15.953 --> 00:34:21.932
+<v Brian Mueller>or Or scale it back and focus on only one or two of the apps instead of all three.
+
+00:34:21.932 --> 00:34:27.256
+<v Brian Mueller>It's definitely up in the air still exactly how I'm going to handle that.
+
+00:34:27.256 --> 00:34:35.351
+<v Brian Mueller>But I'm definitely committed to doing updates to the to-do list and the alarm clock in addition to the Fit app.
+
+00:34:35.351 --> 00:34:40.820
+<v Brian Mueller>Because there's still a bunch of stuff that I want to do for those as well.
+
+00:34:40.700 --> 00:34:41.476
+<v Nejc Žorga Dulmin>Great.
+
+00:34:41.476 --> 00:34:50.140
+<v Nejc Žorga Dulmin>And could you perhaps share with us what's next in the carrot saga?
+
+00:34:51.520 --> 00:35:01.398
+<v Brian Mueller>Well, I mean, I've built these three productivity-focused apps so far that have all had a ton of game elements built into them.
+
+00:35:01.398 --> 00:35:05.365
+<v Brian Mueller>I think the ultimate goal is to make a carrot game.
+
+00:35:05.365 --> 00:35:15.477
+<v Brian Mueller>The first three apps have all been productivity-focused apps, but they've all included a bunch of different game elements in them.
+
+00:35:15.477 --> 00:35:24.188
+<v Brian Mueller>And so I think it would be really cool to eventually do an actual game that has Carrot as the central character.
+
+00:35:24.188 --> 00:35:32.978
+<v Brian Mueller>I think I've come up with a couple different cool ideas so far, and I'm definitely excited to eventually do that.
+
+00:35:32.978 --> 00:35:35.544
+<v Brian Mueller>But unfortunately, my plate is...
+
+00:35:35.544 --> 00:35:36.400
+<v Brian Mueller>Yeah, makes
+
+00:35:43.100 --> 00:35:45.140
+<v Nejc Žorga Dulmin>sense.
+
+00:35:45.200 --> 00:35:49.583
+<v Mark Bizilj>Yeah, and you actually have another app, don't you?
+
+00:35:49.583 --> 00:35:53.450
+<v Mark Bizilj>I mean, which is not Carrot branded, I guess.
+
+00:35:53.450 --> 00:35:54.567
+<v Mark Bizilj>Right, Recur.
+
+00:35:54.567 --> 00:35:55.067
+<v Mark Bizilj>Yeah.
+
+00:35:54.996 --> 00:36:00.582
+<v Mark Bizilj>So you're not really limiting, or I'm going to guess it this way.
+
+00:36:00.582 --> 00:36:08.660
+<v Mark Bizilj>Are you limiting yourself to Carrot apps, or maybe are you thinking about something else also?
+
+00:36:08.660 --> 00:36:13.262
+<v Brian Mueller>Right now, I'm definitely focused on Carrot.
+
+00:36:13.262 --> 00:36:24.870
+<v Brian Mueller>I had an app that I had used previously that had similar functionality, but hadn't been updated in over a year.
+
+00:36:24.870 --> 00:36:28.949
+<v Brian Mueller>So it didn't have like retina graphics.
+
+00:36:28.949 --> 00:36:36.792
+<v Brian Mueller>It didn't have a, it hadn't been updated for the iPhone 5's bigger display.
+
+00:36:36.792 --> 00:36:43.276
+<v Brian Mueller>So I basically just created an updated version of, of the app.
+
+00:36:43.276 --> 00:36:57.918
+<v Brian Mueller>I had been using before, and it was sort of just a learning experience to teach myself Core Data and some of the new iOS 7 programming APIs.
+
+00:36:57.918 --> 00:37:02.205
+<v Brian Mueller>So I just decided to end up releasing it.
+
+00:37:02.205 --> 00:37:06.598
+<v Brian Mueller>It only took about a week for me to build.
+
+00:37:06.598 --> 00:37:08.585
+<v Brian Mueller>So yeah, that's it.
+
+00:37:08.585 --> 00:37:14.023
+<v Brian Mueller>That's the one non-Carrot app that I have right now.
+
+00:37:14.023 --> 00:37:30.442
+<v Brian Mueller>But I don't see myself adding others in the foreseeable future unless it's something, again, that's like Recur that only took me about a week or so to build.
+
+00:37:30.442 --> 00:37:37.240
+<v Brian Mueller>I'm not going to devote significant time to other apps right now.
+
+00:37:37.700 --> 00:37:43.971
+<v Nejc Žorga Dulmin>Now, you saw Carrot was released in January last year.
+
+00:37:43.971 --> 00:37:52.680
+<v Nejc Žorga Dulmin>So you started reading the Big Nerd Ranch book in what, December, November?
+
+00:37:53.870 --> 00:37:59.708
+<v Brian Mueller>Yeah, that would have been sometime in probably the end of November.
+
+00:37:59.708 --> 00:38:04.945
+<v Brian Mueller>So yeah, it took me about a month to design and build Carrot.
+
+00:38:04.945 --> 00:38:19.110
+<v Brian Mueller>It was almost exactly a month between when I started on it, when I made the first Photoshop file with the layout for the app, and when it showed up on the App Store.
+
+00:38:19.700 --> 00:38:30.934
+<v Nejc Žorga Dulmin>So do you have any, I don't know, tips or guidelines for the non-programmers that wish to program something for the iPhone?
+
+00:38:30.934 --> 00:38:40.250
+<v Nejc Žorga Dulmin>Because I think your example is quite extraordinary how you managed to do that with a book in a month.
+
+00:38:40.250 --> 00:38:41.803
+<v Nejc Žorga Dulmin>I'm quite amazed.
+
+00:38:41.803 --> 00:38:47.100
+<v Nejc Žorga Dulmin>But is this something that you would suggest others to do?
+
+00:38:47.700 --> 00:38:51.270
+<v Brian Mueller>I mean, yeah, definitely.
+
+00:38:51.270 --> 00:38:56.839
+<v Brian Mueller>If I can do it, then anybody can do it.
+
+00:38:56.839 --> 00:39:02.552
+<v Brian Mueller>I don't think that I'm anything special.
+
+00:39:02.552 --> 00:39:21.687
+<v Brian Mueller>And I think that the reason that Carrot has been so successful is because of because it's so different from every other app out there.
+
+00:39:21.687 --> 00:39:36.682
+<v Brian Mueller>There aren't any other to do lists or alarm clocks or fitness apps that have like this central character.
+
+00:39:36.682 --> 00:39:40.823
+<v Brian Mueller>it's so unique and different.
+
+00:39:40.823 --> 00:39:49.820
+<v Brian Mueller>And I think that that is what has made it so successful so far.
+
+00:39:49.820 --> 00:39:50.747
+<v Nejc Žorga Dulmin>Definitely.
+
+00:39:50.747 --> 00:39:51.247
+<v Nejc Žorga Dulmin>Okay.
+
+00:39:51.169 --> 00:40:01.200
+<v Nejc Žorga Dulmin>And then just the final geeky thing, three apps that you use the most on the iPhone or love the most, not carrot stuff.
+
+00:40:01.200 --> 00:40:03.113
+<v Brian Mueller>Not carrot apps.
+
+00:40:03.113 --> 00:40:03.613
+<v Brian Mueller>No.
+
+00:40:03.472 --> 00:40:08.733
+<v Brian Mueller>Well, I am, do they have to be regular apps?
+
+00:40:08.733 --> 00:40:12.200
+<v Brian Mueller>Or can they be games as well?
+
+00:40:12.540 --> 00:40:13.380
+<v Nejc Žorga Dulmin>Anything.
+
+00:40:13.480 --> 00:40:14.111
+<v Brian Mueller>Anything?
+
+00:40:14.111 --> 00:40:14.611
+<v Brian Mueller>Yeah.
+
+00:40:14.461 --> 00:40:17.475
+<v Brian Mueller>We'll start with Dark Sky, the weather app.
+
+00:40:17.475 --> 00:40:20.840
+<v Brian Mueller>I don't know if you guys are familiar with that.
+
+00:40:20.540 --> 00:40:23.970
+<v Nejc Žorga Dulmin>Yeah, we are familiar with it and don't have it here.
+
+00:40:23.970 --> 00:40:26.300
+<v Nejc Žorga Dulmin>Or just we have some approximations.
+
+00:40:26.180 --> 00:40:31.760
+<v Mark Bizilj>Yeah, we have weather IO, but we don't have the up to the minute reporting.
+
+00:40:31.760 --> 00:40:36.641
+<v Brian Mueller>Oh, it's only based in, it only works for US users?
+
+00:40:36.641 --> 00:40:37.141
+<v Brian Mueller>Yeah.
+
+00:40:36.700 --> 00:40:40.300
+<v Mark Bizilj>Yeah, US and parts of Canada and UK, I think.
+
+00:40:40.300 --> 00:40:40.800
+<v Mark Bizilj>Okay.
+
+00:40:40.700 --> 00:40:43.420
+<v Mark Bizilj>Just not the right radar coverage.
+
+00:40:43.420 --> 00:40:43.920
+<v Mark Bizilj>Right.
+
+00:40:43.940 --> 00:40:46.048
+<v Brian Mueller>Yeah, that's unfortunate.
+
+00:40:46.048 --> 00:40:48.914
+<v Brian Mueller>Yeah, I just really love Dark Sky.
+
+00:40:48.914 --> 00:40:56.334
+<v Brian Mueller>The app itself is, the updated app itself is beautiful and works as a great weather app.
+
+00:40:56.334 --> 00:40:59.116
+<v Brian Mueller>But I just always thought that...
+
+00:40:59.116 --> 00:41:11.763
+<v Brian Mueller>It was amazing to be getting push notifications that it's going to start raining in 15 minutes or snowing in 15 minutes, and then it actually happens.
+
+00:41:11.763 --> 00:41:17.664
+<v Brian Mueller>It just feels so futuristic compared to a lot of other apps out there.
+
+00:41:17.664 --> 00:41:21.037
+<v Brian Mueller>Yes, Dark Sky is definitely one of them.
+
+00:41:21.037 --> 00:41:22.386
+<v Brian Mueller>I love Tweetbot.
+
+00:41:22.386 --> 00:41:27.444
+<v Brian Mueller>I'm basically in that all the time, and I love what they do.
+
+00:41:27.444 --> 00:41:30.142
+<v Brian Mueller>I did with their iOS 7 redesign.
+
+00:41:30.142 --> 00:41:36.128
+<v Brian Mueller>It's just a great, playful, and bouncy interface, and I really love it.
+
+00:41:36.128 --> 00:41:41.693
+<v Brian Mueller>Fantastical is another great iOS 7 update that I use all the time.
+
+00:41:41.693 --> 00:41:48.353
+<v Brian Mueller>And then in terms of games, Threes is phenomenal, and I love all the character.
+
+00:41:48.353 --> 00:41:54.087
+<v Brian Mueller>They built into such a simple, basically like card number card game.
+
+00:41:54.087 --> 00:42:00.326
+<v Brian Mueller>I like all the character that they built into each of the different cards.
+
+00:42:00.326 --> 00:42:09.768
+<v Brian Mueller>It's something that I definitely appreciate in terms of all the character that I've tried to build into my apps.
+
+00:42:09.768 --> 00:42:15.080
+<v Brian Mueller>And I know that that is something that's not really easy to do.
+
+00:42:15.700 --> 00:42:21.400
+<v Nejc Žorga Dulmin>Okay, Brian, thank you very much for taking the time to talk to us.
+
+00:42:21.380 --> 00:42:21.977
+<v Brian Mueller>No problem.
+
+00:42:21.977 --> 00:42:23.280
+<v Brian Mueller>Thanks for having me on.
+
+00:42:23.240 --> 00:42:26.260
+<v Nejc Žorga Dulmin>And all the best with Carrot in the future.
+
+00:42:26.360 --> 00:42:27.180
+<v Brian Mueller>Great.

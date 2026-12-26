@@ -1,0 +1,1587 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.200 --> 00:00:08.877
+<v Nejc Žorga Dulmin>Dobar dan in lepo pozdravljeni v dvanajsto epizodu Bitnih pogovorov.
+
+00:00:08.877 --> 00:00:09.796
+<v Nejc Žorga Dulmin>Danes je 5.
+
+00:00:09.796 --> 00:00:10.965
+<v Nejc Žorga Dulmin>decembra 2012.
+
+00:00:10.965 --> 00:00:17.394
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, z mano pa sta še Tilen Travnik in Mark Bizilj.
+
+00:00:17.394 --> 00:00:17.894
+<v Nejc Žorga Dulmin>Živjo!
+
+00:00:17.894 --> 00:00:20.065
+<v Nejc Žorga Dulmin>Živjo, lepo pozdrav obema.
+
+00:00:20.065 --> 00:00:22.820
+<v Nejc Žorga Dulmin>Danes imamo na tapeti Inbox Zero.
+
+00:00:22.820 --> 00:00:29.500
+<v Nejc Žorga Dulmin>Preden se pa lotimo tega en shoutout, oziroma ne vem, glasen vzklik po slovensk.
+
+00:00:29.500 --> 00:00:45.196
+<v Nejc Žorga Dulmin>ki ima vzdevek Lucky Bandit in nam je pustil en zelo prijazen review v iTunes, tako da Lucky Bandit hvala, fajn je bilo prebrati, malo za motivacijo, pa tako da vemo, da smo na dobri poti.
+
+00:00:45.196 --> 00:00:55.215
+<v Nejc Žorga Dulmin>Zdaj pa kar Inbox Zero, pa bi jaz za uvod en citat od Merlina Manna prebral, za kaj pri Inbox Zero pravzaprav sploh gre.
+
+00:00:55.215 --> 00:01:02.312
+<v Nejc Žorga Dulmin>Gre za to, da nazaj v svoje roke vzamete e-pošto, svojo pozornost in svoje življenje.
+
+00:01:02.312 --> 00:01:03.815
+<v Nejc Žorga Dulmin>Kaj je tisti Zero?
+
+00:01:03.815 --> 00:01:12.748
+<v Nejc Žorga Dulmin>Ne gre za število sporočil v e-poštnem predalu, gre za količino vaše pozornosti v tistem e-poštnem predalu.
+
+00:01:12.748 --> 00:01:16.171
+<v Nejc Žorga Dulmin>Predvsem takrat, ko ne želite, da je tam.
+
+00:01:16.171 --> 00:01:17.006
+<v Nejc Žorga Dulmin>Za to gre.
+
+00:01:17.006 --> 00:01:18.760
+<v Nejc Žorga Dulmin>Evo, skladišče imamo.
+
+00:01:18.760 --> 00:01:19.260
+<v Nejc Žorga Dulmin>Ja.
+
+00:01:19.820 --> 00:01:42.520
+<v Tilen Travnik>Ja, jaz sem si drznil ta tagline, mislim ta citat skrajšati ali pa prevest še, povzeti še odstavek pod tem citatom in pač ja, jaz se tudi držim tega, da to ni šport, to ni lov na nulo, ampak je dejansko, kako se zorganizirati, da boš pač maile imel pod kontrolo.
+
+00:01:43.200 --> 00:01:51.879
+<v Nejc Žorga Dulmin>Ja, ker danes nekak se mi zdi, da zdaj, koliko rečemo, ene 15 let je mail rastu kot nek način komunikacije.
+
+00:01:51.879 --> 00:02:16.374
+<v Nejc Žorga Dulmin>Pravzaprav nobeni nimajo recept, kako se z njim ukvarjati, ker nekako se je razvijal skupaj s tem, kar smo ga uporabljali, ampak se je pa kako ga obvladvat, če imamo pa veliko sporočil in je mogoče to tudi ena od pomembnih naših komunikacij, to pa se mi zdi tisto, kar ta inbox zero nam lahko da potem.
+
+00:02:16.374 --> 00:02:16.874
+<v Nejc Žorga Dulmin>Tako.
+
+00:02:17.850 --> 00:02:23.770
+<v Tilen Travnik>Najprej tako malo, da se malo pobenčmarkamo, koliko mail-ov dobite na dan v poprečju?
+
+00:02:23.700 --> 00:02:26.160
+<v Nejc Žorga Dulmin>Ja, Mark?
+
+00:02:26.860 --> 00:02:33.440
+<v Mark Bizilj>Ne toliko veliko, recimo v najhujšem primeru recimo do deset tam nekje.
+
+00:02:33.930 --> 00:02:34.690
+<v Tilen Travnik>Ok.
+
+00:02:34.940 --> 00:02:44.940
+<v Nejc Žorga Dulmin>Jaz imam pa tudi rečmo ene deset službenih, pa tudi do ene deset, torej na osebnem mailu.
+
+00:02:44.940 --> 00:02:50.660
+<v Tilen Travnik>Ok, jaz sem privat na deset službeno, pa če govorimo worst case, je sloh tudi dvesto.
+
+00:02:51.200 --> 00:02:53.526
+<v Nejc Žorga Dulmin>Uf, ta je pa huda, ja.
+
+00:02:53.526 --> 00:02:59.023
+<v Nejc Žorga Dulmin>Ja in gotov nisi edini Tilen, ne, velik takih ljudi.
+
+00:02:59.023 --> 00:02:59.523
+<v Nejc Žorga Dulmin>Ja,
+
+00:03:00.440 --> 00:03:12.964
+<v Tilen Travnik>gremo kar po moje za začetek, no, se pravi, malo težko zagrabam to temo, ki bi se jo lotil, ne.
+
+00:03:12.964 --> 00:03:13.464
+<v Tilen Travnik>Ja.
+
+00:03:13.200 --> 00:03:27.074
+<v Nejc Žorga Dulmin>Tudi jaz sem iste misli, mogoče bi začel na konc, da Inbox Zero, že tako kot po imenu, ima tisto Zero noter, pač prazen predal, število prejetih sporočil je enako nič.
+
+00:03:27.074 --> 00:03:30.397
+<v Nejc Žorga Dulmin>Cilj je, da imaš prazen e-poštni predal.
+
+00:03:30.397 --> 00:03:38.040
+<v Nejc Žorga Dulmin>Zdaj pa bi mi šli po korakeh, kako do tega priti, kakšni so te postopki, kakšni so pristopi.
+
+00:03:38.200 --> 00:03:47.274
+<v Tilen Travnik>Zdaj tako, najbolj radikalen in konc koncu meni tudi všečen pristop je tako imenovan email bankruptcy.
+
+00:03:47.274 --> 00:03:49.053
+<v Tilen Travnik>A ste to že slišala?
+
+00:03:49.053 --> 00:03:54.035
+<v Tilen Travnik>Gre za koncept, da v bistvu nastavaš vacation responder.
+
+00:03:54.035 --> 00:04:05.689
+<v Tilen Travnik>In vanj napišeš, zdravo, razglašam svoj e-mail bankruptcy, noben mail, ki ste mi ga poslali do danes, ne bom prebral niti odgovoru.
+
+00:04:05.689 --> 00:04:10.848
+<v Tilen Travnik>Zato mi prosim pošljate vse, kar od mene rabite še enkrat.
+
+00:04:10.848 --> 00:04:14.140
+<v Tilen Travnik>In potem preprosto zbrišeš vse maile.
+
+00:04:15.070 --> 00:04:16.298
+<v Nejc Žorga Dulmin>Ja, to je dobro.
+
+00:04:16.298 --> 00:04:21.746
+<v Nejc Žorga Dulmin>Takrat sfiltririš vse tiste, ki so bili v bistvu taki, ne res pomembni.
+
+00:04:21.746 --> 00:04:22.246
+<v Nejc Žorga Dulmin>Tako.
+
+00:04:22.270 --> 00:04:23.590
+<v Tilen Travnik>To je recimo...
+
+00:04:23.700 --> 00:04:26.420
+<v Mark Bizilj>Prizvojiš lih velik prijateljev s tem, ampak...
+
+00:04:26.420 --> 00:04:29.542
+<v Tilen Travnik>Ti, a veš, da nisem čisto siguran, da temu ni tako, no.
+
+00:04:29.542 --> 00:04:37.660
+<v Tilen Travnik>Po moje, da če bi več ljudi to naredili, bi se prijateljstvo dejansko izboljšalo, ker bi se marsikater profesionalni odnos zboljšal, tako da...
+
+00:04:37.660 --> 00:04:39.280
+<v Mark Bizilj>To pa vrejt narez, ja.
+
+00:04:39.700 --> 00:04:43.864
+<v Nejc Žorga Dulmin>Jaz sem po, ta tvoj je res tak, zelo na hard, ne.
+
+00:04:43.864 --> 00:05:07.660
+<v Nejc Žorga Dulmin>Sem pa slišal enega podobnega, ki je pa tako, da imaš isto auto-reply in auto-replyjaš nekje do dveh popovdne, v auto-replyju pa je sporočilo, da e-poštna sporočila gledaš od druge do četrte ure, tako da do takrat ne bo odgovora in prosim pač počakajte, pa bom takrat odpisal, ne.
+
+00:05:08.530 --> 00:05:09.392
+<v Tilen Travnik>Ok, to je to.
+
+00:05:09.392 --> 00:05:11.910
+<v Tilen Travnik>V bistvu imaš pa lahko skos vklopljen.
+
+00:05:12.730 --> 00:05:13.829
+<v Nejc Žorga Dulmin>Ja, res je, ja.
+
+00:05:13.829 --> 00:05:18.810
+<v Nejc Žorga Dulmin>Mogoče takrat med drugo pa četrto, da imaš izklopljen, da glih ne...
+
+00:05:18.810 --> 00:05:23.170
+<v Tilen Travnik>Malo, malo, malo imaš pol težave s timezone in pa to, ampak, lej, bi se dalo rešiti.
+
+00:05:23.530 --> 00:05:26.390
+<v Nejc Žorga Dulmin>Ja, no, pač, odvisno od narave dela.
+
+00:05:27.110 --> 00:05:32.230
+<v Tilen Travnik>Ok, od radikalnih, menj radikalne zadeve.
+
+00:05:32.700 --> 00:05:35.810
+<v Nejc Žorga Dulmin>Manj radikalne, inbox zero.
+
+00:05:35.810 --> 00:05:38.460
+<v Nejc Žorga Dulmin>Al so še kakšne vmesne.
+
+00:05:38.200 --> 00:05:42.958
+<v Tilen Travnik>Ne, v bistvu ne, ampak tudi tako po mojih izkušnjah.
+
+00:05:42.958 --> 00:05:49.363
+<v Tilen Travnik>Recimo jaz sem Inbox Zero naredil iz največ recimo 600 mailov na nula.
+
+00:05:49.363 --> 00:05:52.382
+<v Tilen Travnik>To recimo, ko sem ga delal prvič.
+
+00:05:52.382 --> 00:06:05.374
+<v Tilen Travnik>Izkušnja je bila tako dost osvobajoča, ampak je pa par tehnik, recimo, ko če bi jih takrat poznal, bi bil dost prej gotov, kukor sem bil teži.
+
+00:06:05.374 --> 00:06:21.661
+<v Tilen Travnik>In recimo ena izmed tehnik je bila to, da pač spofiltriraš ven ves, oziroma najdeš in zbrišeš ves, bom rekel, junk mail oziroma mail, za katerega veš, da ti ga ni treba prebrati.
+
+00:06:21.661 --> 00:06:25.961
+<v Tilen Travnik>Ti bi mogoče zanimali, ampak veš, da ga ne boš.
+
+00:06:25.961 --> 00:06:29.895
+<v Tilen Travnik>Recimo zanimivi newsletri, ki si jih dobil.
+
+00:06:29.895 --> 00:06:31.634
+<v Tilen Travnik>Pač delajo navlako.
+
+00:06:31.634 --> 00:06:34.379
+<v Tilen Travnik>Valda, te stvari izfiltri, ne?
+
+00:06:34.379 --> 00:06:39.960
+<v Tilen Travnik>A filtrirate vid v te stvari ali jih berete pa brišete sprot?
+
+00:06:40.200 --> 00:06:58.841
+<v Nejc Žorga Dulmin>Jaz imam posebej narejen filtr za te newsletterje pa grupone, zato ker tega je bilo zadnje čase ful velik in sem si mogel spremeniti, drugače je bilo preveč, zutri sploh nisem imel reda, nisem vedel kaj je pomembno in popa tisto pogledam kasnej.
+
+00:06:58.841 --> 00:07:01.200
+<v Nejc Žorga Dulmin>Tako da inbox je v glavnem res.
+
+00:07:01.200 --> 00:07:03.700
+<v Tilen Travnik>Zanimivo, jaz sem tudi to uvedel pred kratkim.
+
+00:07:04.200 --> 00:07:12.029
+<v Nejc Žorga Dulmin>Ja, saj, meni, odkar so teli gruponi, pa sem se dost na te, pač naročil na te novice in je bilo prevečno.
+
+00:07:12.029 --> 00:07:20.157
+<v Nejc Žorga Dulmin>Zutri sem prvi dvej smejil, a potem vmes je bil en pomemben, ker sem ga lahko spalil in je šlo to v svoj koš.
+
+00:07:20.157 --> 00:07:29.851
+<v Nejc Žorga Dulmin>Pa pa pogledam tudi mogoče enkrat na dva dneva, sploh ne vsak dan, saj se itak dost ponavljajo stvari, recimo, ni toliko pomembno.
+
+00:07:29.851 --> 00:07:30.820
+<v Nejc Žorga Dulmin>Mark, filtri?
+
+00:07:42.750 --> 00:07:50.112
+<v Mark Bizilj>Naši predstavljanji so izmenjeni od nas.
+
+00:07:50.112 --> 00:07:52.137
+<v Mark Bizilj>Tako da ja.
+
+00:07:52.137 --> 00:08:06.124
+<v Mark Bizilj>Ampak načeloma za me to še ni tako velik problem, da bi šel v filtre delati.
+
+00:08:06.124 --> 00:08:12.750
+<v Mark Bizilj>Tako da na roke poglijam, arhiviram.
+
+00:08:12.750 --> 00:08:22.308
+<v Tilen Travnik>Jaz sem nazadnje res kompleksen filtr sistem postavljal za časa po moje prvih Thunderbirdov.
+
+00:08:22.308 --> 00:08:26.049
+<v Tilen Travnik>Pol pa zdaj pa sem to nekako pustil.
+
+00:08:26.049 --> 00:08:30.620
+<v Tilen Travnik>Niti, bom rekel, nisem neki mojster filtrov.
+
+00:08:31.200 --> 00:08:41.440
+<v Nejc Žorga Dulmin>A gremo kar konkretno na to Inbox Zero metodologijo in kaj narediti, ko pride mail oziroma ga odpremo v poštni nabiralnik?
+
+00:08:41.540 --> 00:08:44.500
+<v Tilen Travnik>Najprej, kolikrat ga odpremo, recimo.
+
+00:08:44.500 --> 00:08:47.060
+<v Tilen Travnik>To mi tudi naredimo mini-anketo.
+
+00:08:47.700 --> 00:08:49.218
+<v Nejc Žorga Dulmin>A ja, mini anketa.
+
+00:08:49.218 --> 00:08:53.941
+<v Nejc Žorga Dulmin>Jaz imam skos odprt in kar oba hkrati, služben in domač.
+
+00:08:53.941 --> 00:08:56.724
+<v Nejc Žorga Dulmin>Ampak mislim, bom rekel, da si...
+
+00:08:56.724 --> 00:09:04.483
+<v Nejc Žorga Dulmin>Recimo, da toliko vladam, da me ne zmot, kaj novga pride in tako in vem, kaj narediti s tem.
+
+00:09:04.483 --> 00:09:10.555
+<v Nejc Žorga Dulmin>Mislim, vse sem rekel, mailov nimam velik, tako da si lahko to prvoščim.
+
+00:09:10.555 --> 00:09:14.940
+<v Nejc Žorga Dulmin>Ker če bi mi skozi letavl, to bi bil pol že problem.
+
+00:09:14.940 --> 00:09:15.952
+<v Nejc Žorga Dulmin>Notifikacij?
+
+00:09:15.952 --> 00:09:16.452
+<v Nejc Žorga Dulmin>So...
+
+00:09:16.374 --> 00:09:24.639
+<v Nejc Žorga Dulmin>V službi ne, mislim, stvari imamo v gmailu, tako da nimam neč desktop nekih stvari, ki bi skakale.
+
+00:09:24.639 --> 00:09:33.663
+<v Nejc Žorga Dulmin>Ampak seveda mi pa telefon povena, vsaj zdaj, ko se z gmail novim appom igram, zdaj spet notifikacije imam.
+
+00:09:33.663 --> 00:09:45.048
+<v Nejc Žorga Dulmin>Ampak v bistvu notifikacije mi niso tako pomembni, ker imam tako skozi odprti in vsake tok kliknem zaviha, kaj vidim, če je kaj novega.
+
+00:09:45.048 --> 00:09:51.120
+<v Nejc Žorga Dulmin>Ampak večino dneva je kar lepo piše, da je prazen in to je mi zelo všeč.
+
+00:09:52.290 --> 00:09:52.790
+<v Tilen Travnik>Kul.
+
+00:09:52.676 --> 00:10:05.130
+<v Tilen Travnik>Meni se zadnje čase dogaja, da dejansko fizično sem za kompjutrom v službi samo zjutraj pol ure in preden grem iz službe pol ure.
+
+00:10:05.130 --> 00:10:12.853
+<v Tilen Travnik>In takrat mi favicon lepo nariše gor številko, ne vem, 20+, to najbolj sovražam.
+
+00:10:12.853 --> 00:10:22.410
+<v Tilen Travnik>Govorim o tem števcu, ki je na Gmailu, maš lahko na faviconu števc, koliko imaš neprebranih mailov.
+
+00:10:22.410 --> 00:10:24.710
+<v Nejc Žorga Dulmin>To imam, ja, to bi mi vpredil.
+
+00:10:25.480 --> 00:10:33.687
+<v Tilen Travnik>In enako na telefonu, kjer pa nimam nobenih vibriranj ali pa soundov, samo pač pokaže se.
+
+00:10:33.687 --> 00:10:37.837
+<v Tilen Travnik>Tako da to je v bistvu moj način spremljanja.
+
+00:10:37.837 --> 00:10:42.540
+<v Tilen Travnik>Kakršen kol, bip, pa to bi bil pa zame distraction.
+
+00:10:44.000 --> 00:10:47.750
+<v Nejc Žorga Dulmin>Mark, ti mislim, da imaš čist posod notifikacije.
+
+00:10:47.750 --> 00:10:48.250
+<v Nejc Žorga Dulmin>Ja.
+
+00:10:55.700 --> 00:11:11.275
+<v Mark Bizilj>60% pa vem, ampak zmeram, dobim notifikacijo na telefonu, ko ga imam skozi sabo, tako da načeloma to.
+
+00:11:11.275 --> 00:11:19.139
+<v Mark Bizilj>Ampak tudi pač pogledam, vidim kaj je, če ni nujno.
+
+00:11:19.139 --> 00:11:28.700
+<v Mark Bizilj>Ne bom še skozi pošte odpirati, sam zato, ker je nekaj prišlo.
+
+00:11:30.370 --> 00:11:33.013
+<v Nejc Žorga Dulmin>Kaj potem naredimo, ko pride?
+
+00:11:33.013 --> 00:11:36.750
+<v Nejc Žorga Dulmin>Zdaj pa kaj narediti, ko pride ena pošta?
+
+00:11:36.630 --> 00:11:38.950
+<v Tilen Travnik>Ne, kaj narediti, ko je prijet 20?
+
+00:11:40.740 --> 00:11:44.218
+<v Nejc Žorga Dulmin>Tako, ne, mislim, da ena po dvejst je dost podoben.
+
+00:11:44.218 --> 00:11:49.060
+<v Nejc Žorga Dulmin>Mislim, da ena po tem, dvesto po gor, pa pa stop, pa pa že problem, ja.
+
+00:11:48.740 --> 00:11:50.863
+<v Tilen Travnik>To je res, ja, to je res.
+
+00:11:50.863 --> 00:11:51.712
+<v Tilen Travnik>To je res.
+
+00:11:51.712 --> 00:11:56.042
+<v Tilen Travnik>Da vzamemo najprej ta primer, ki jih je dvesto, no.
+
+00:11:56.042 --> 00:12:07.420
+<v Tilen Travnik>Ker mislim, da bo največ ljudi se znajdel v tej situaciji, vsaj od ljudi, ki jih imam jest okoli sebe, imajo vsi 1560 mailov v inboxu.
+
+00:12:07.700 --> 00:12:11.290
+<v Nejc Žorga Dulmin>Ja, oziroma imajo inbox all, ne je zero.
+
+00:12:11.290 --> 00:12:27.445
+<v Nejc Žorga Dulmin>Ta all je men tak, da pridem do kakšnega, pa vidim, da imam zaslovno outlook, pa tako mailov, da je tist drsnik že tako en piksel velik, ne, kaj ga tako stisne, ker je tako mailov.
+
+00:12:27.445 --> 00:12:40.010
+<v Nejc Žorga Dulmin>O, mene kar strese, to je čist preveč, tako imam feeling, o, ko tist pogledam, se mi zdi, toliko enih informacij, čist preveč, hočem prazen.
+
+00:12:40.010 --> 00:12:45.215
+<v Nejc Žorga Dulmin>Preveč informacij, ne bo pred mojimi očmi, če ni pomembno.
+
+00:12:45.215 --> 00:13:00.831
+<v Nejc Žorga Dulmin>Drugač pa, jaz bi rekel, da če nekdo začne z Inbox Zero in lahko mogoče eno bližnjico tako kratek, majhno golfijo skoro uporabi, vse maile, označi in jih premakne v eno mapo.
+
+00:13:00.831 --> 00:13:04.780
+<v Nejc Žorga Dulmin>In v bistvu je prš na inbox zero v trenutku.
+
+00:13:04.780 --> 00:13:15.640
+<v Nejc Žorga Dulmin>Pol, pol gre pa on v tisto mapo in samo pogleda, recimo, ne vem, zadnjih sto, ker pa pa že prideš do tem, do neke take...
+
+00:13:36.700 --> 00:13:41.532
+<v Tilen Travnik>Jaz imam eno drugo, en drug šortkat, ki se mi zdi boljši.
+
+00:13:41.532 --> 00:13:45.686
+<v Tilen Travnik>S tem premikanjem imam jaz tako malo slabe vesti.
+
+00:13:45.686 --> 00:13:58.911
+<v Tilen Travnik>Moj approach za to je, če je številka večja od 20, kot smo rekli, da pač preprosto naredim search in si pustim prikazati samo maile, v katerih sem jaz v To.
+
+00:13:58.911 --> 00:14:00.776
+<v Tilen Travnik>Ne v CC, ali pa v BCC.
+
+00:14:00.776 --> 00:14:10.440
+<v Tilen Travnik>Ponavadi tudi precej izreducira število in potem vse une maile preprosto arhiveram in se isto ne ukvarjam z njimi.
+
+00:14:12.050 --> 00:14:14.290
+<v Nejc Žorga Dulmin>Kaj pa, na CC jo ne prebereš?
+
+00:14:14.250 --> 00:14:15.070
+<v Tilen Travnik>Recimo, ja.
+
+00:14:15.070 --> 00:14:16.487
+<v Tilen Travnik>Pa tako kot ti, ne.
+
+00:14:16.487 --> 00:14:19.545
+<v Tilen Travnik>Če bom kaj rabil, bom šo že pogledat, ne.
+
+00:14:19.545 --> 00:14:24.690
+<v Tilen Travnik>Ampak načeloma CC pomeni, da ni potrebno na ta mail odgovarjati tebi.
+
+00:14:25.370 --> 00:14:27.970
+<v Nejc Žorga Dulmin>Odgovarjati, ne, ampak kaj pa poznat vsebino?
+
+00:14:28.700 --> 00:14:39.397
+<v Tilen Travnik>Ok, veliko, ampak moja izkušnja je, da največkrat je vsebino lahko zveš na bolj enostaven in učinkovit način.
+
+00:14:39.397 --> 00:14:46.366
+<v Tilen Travnik>Mogoče naslednjič rečeš, a me lahko osvežite spomin glede tega in tega.
+
+00:14:46.366 --> 00:14:46.866
+<v Tilen Travnik>Ja,
+
+00:14:49.000 --> 00:14:50.840
+<v Nejc Žorga Dulmin>to je varianta, ja.
+
+00:14:50.700 --> 00:14:55.452
+<v Tilen Travnik>Ja, no ampak pač to sta šortka, tako kar si sam rekel, ne.
+
+00:14:55.452 --> 00:14:57.337
+<v Tilen Travnik>Nisem ful pristaš tega.
+
+00:14:57.337 --> 00:15:04.219
+<v Tilen Travnik>Jaz imam potem še eno tehniko, ki me spravi v dobro voljo, ko se lotevam mailov, ne.
+
+00:15:04.219 --> 00:15:30.602
+<v Tilen Travnik>In to je to, da se grem cherry picking, se pravi, da imam tiste znanje, 20-ih, 30-ih emailov pred sabo in jih v nasprotju z navodili Inbox Zera ne grem rešovati od najstarejšega proti najbolj svežemu, ampak grem zbirati tiste, ki so mi najlepši, najbolj pri srcu, se najbolj počutim okrog njih in une ta težke pustim za...
+
+00:15:30.602 --> 00:15:31.995
+<v Tilen Travnik>Bolj proti koncu.
+
+00:15:31.995 --> 00:15:50.020
+<v Tilen Travnik>To ti da neko energijo, zato ker na ta način recimo spucaš eno trtino ali pa eno polovico mail-ov in unita težkih ti potem ostanejo in tistih se pa potem greš loteti od spodej navzgor, ali pa odvisno kakšen sorting imaš.
+
+00:15:50.300 --> 00:15:52.840
+<v Nejc Žorga Dulmin>Kaj pa bi rekel, da je težek mail?
+
+00:15:53.420 --> 00:15:59.840
+<v Tilen Travnik>Meni osebno je težek mail tisti, ki ga je velik za prebrat.
+
+00:16:00.200 --> 00:16:02.840
+<v Nejc Žorga Dulmin>Aha, da je prav, količina.
+
+00:16:02.600 --> 00:16:23.697
+<v Tilen Travnik>Da je recimo dolg mail, za katerega bom mogel, ne vem, da bom sestavil odgovor, odpreti ali pa odpreti saj še dve nove aplikacije in pridobiti neke podatke iz njih ali pa iti.
+
+00:16:23.697 --> 00:16:43.830
+<v Tilen Travnik>Malo težje je odgovoriti, ker če veš vse, kar rabiš vedeti, zato da odgovoriš, potem je to stvar pisanje in z nekimi pravili pisanja, ki se jih držim, je to preprosto.
+
+00:16:43.830 --> 00:16:50.220
+<v Tilen Travnik>Jaz redko napišem mail, ki je daljši od treh stavkov.
+
+00:16:51.880 --> 00:16:53.040
+<v Nejc Žorga Dulmin>Poznam to, ja.
+
+00:16:53.200 --> 00:16:56.764
+<v Tilen Travnik>Najpomembnejši stavk dam na prvo mesto.
+
+00:16:56.764 --> 00:17:03.434
+<v Tilen Travnik>Ponavadi narediti moramo to in potem reasoning v naslednjih dveh stavkih.
+
+00:17:03.434 --> 00:17:04.439
+<v Tilen Travnik>Ja, direkt.
+
+00:17:04.439 --> 00:17:05.536
+<v Tilen Travnik>In to je to.
+
+00:17:05.536 --> 00:17:08.460
+<v Tilen Travnik>Tako da meni so težki maili uni.
+
+00:17:08.700 --> 00:17:11.431
+<v Nejc Žorga Dulmin>Ja, unije, z več odstavki.
+
+00:17:11.431 --> 00:17:11.956
+<v Nejc Žorga Dulmin>Tako.
+
+00:17:11.956 --> 00:17:13.636
+<v Nejc Žorga Dulmin>Pa leke vrstice.
+
+00:17:13.636 --> 00:17:25.713
+<v Nejc Žorga Dulmin>Mislim, da moramo zdaj kar, ker smo že kar en dober uvod naredili, pošten uvod, kar konkretno, praktično se lotiti.
+
+00:17:25.713 --> 00:17:40.311
+<v Nejc Žorga Dulmin>Podobno kot pr GTD-u, ko moramo prepoznati, kaj je kakšen Kaj je najprej, isto, sprocesirati, kaj ta mail je, a moramo kaj narediti z njim.
+
+00:17:40.311 --> 00:17:44.827
+<v Nejc Žorga Dulmin>Tle je dost tak, dost simple vprašanje, ne.
+
+00:17:44.827 --> 00:17:49.133
+<v Nejc Žorga Dulmin>Pride mail, kaj zdaj, kaj moraš narediti.
+
+00:17:49.133 --> 00:17:52.809
+<v Nejc Žorga Dulmin>In nekako v osnovi so tri variante.
+
+00:17:52.809 --> 00:17:58.900
+<v Nejc Žorga Dulmin>Ali moraš odgovoriti, ali ga arhiviraš, ali ga pa zbrišeš.
+
+00:17:59.700 --> 00:18:02.020
+<v Tilen Travnik>Jaz sem ful za brisanje.
+
+00:18:02.240 --> 00:18:12.198
+<v Nejc Žorga Dulmin>Ja, ma to je da be, brisanje, ne se bat brisati, brisati je super.
+
+00:18:12.198 --> 00:18:28.191
+<v Nejc Žorga Dulmin>Mogoče pa vmes če kaj na, ne recimo, če je kaj na dokument zraven, moraš pač mogoče kaj narediti s tistim.
+
+00:18:28.191 --> 00:18:48.258
+<v Nejc Žorga Dulmin>Kar tih itakih ni tok, ne, tako da en, dva na enkrat in večinoma, ko pridem, ali takoj odgovorim, ali takoj arhiviram, ali pa brišem.
+
+00:18:48.258 --> 00:18:53.840
+<v Nejc Žorga Dulmin>Tako da ga hitro odstranim z predala.
+
+00:18:54.980 --> 00:18:57.258
+<v Tilen Travnik>Meni to ne rata.
+
+00:18:57.258 --> 00:19:15.056
+<v Tilen Travnik>Meni se pač, recimo tako kot danes, zutri pol ure pred računalnikom in preden sem šel iz službe, vmes se pa nabral 50 mailov.
+
+00:19:15.056 --> 00:19:32.712
+<v Tilen Travnik>Dobar, recimo, da moram odgovoriti na deset od teh 50, ampak vse, na deset mailov odgovoriti ni dve minuti, je pač malo del.
+
+00:19:32.712 --> 00:19:34.990
+<v Tilen Travnik>Dvakrat trikrat.
+
+00:19:43.200 --> 00:19:49.084
+<v Nejc Žorga Dulmin>Ampak je nek feeling osvoboditve, ki zapreš ti zavihek v mailu, a ni?
+
+00:19:49.084 --> 00:19:49.852
+<v Nejc Žorga Dulmin>Mhm, mhm.
+
+00:19:49.852 --> 00:19:51.557
+<v Nejc Žorga Dulmin>Mislim v Chromu, no?
+
+00:19:51.557 --> 00:19:52.751
+<v Nejc Žorga Dulmin>Ja, apsolutno.
+
+00:19:52.751 --> 00:19:57.100
+<v Nejc Žorga Dulmin>Res tako, wow, maila ni, jaz tloh story delam zdaj.
+
+00:19:57.200 --> 00:20:23.440
+<v Tilen Travnik>Ja, ena prednost GTD-a, to se malo povezuje, ampak kaj smo govorili o GTD-u je to, da ti neko nalogo pretvoriš iz e-mail aplikacije v to-do aplikacijo, si dejansko kupeš to moč osvoboditve, ker dejansko mail lahko zapreš in pač ti task ti pa ostane tam noter, ki ga moraš narest.
+
+00:20:23.700 --> 00:20:41.420
+<v Nejc Žorga Dulmin>Ja, ja, to se je meni dost, ker recimo sem imel mogoče kakšne take utrgane tedne in sem ene deset mailov pustil notri kakšen teden, pa pa kasneje, ne, ko sem se lotil, sem rekel, zdaj pa dost, to pa tko pa ne more zgledati moj inbox in sem šel skoz.
+
+00:20:41.420 --> 00:20:53.162
+<v Nejc Žorga Dulmin>In tako, mogoče ena trtina so bile neki taski, ki sem pa sam jih prepisal v ustrezne projekte, jih arhiviral ali pa zbrisal maile, odvisno od koliko je bil pomemben.
+
+00:20:53.162 --> 00:20:53.945
+<v Nejc Žorga Dulmin>Pol, ene...
+
+00:20:53.945 --> 00:21:06.541
+<v Nejc Žorga Dulmin>In dostkrat se zgodi, da, ko greš za nazaj gledati, pol stvari ali pa četrtina stvari so že stvari, ki spoh niso več aktualne, ker itak si toliko zadi, da sploh ni več pomembno.
+
+00:21:06.541 --> 00:21:12.092
+<v Nejc Žorga Dulmin>In tako si zamud tisti časovni okvir, kar koli bi z tisti mailom mogel delati.
+
+00:21:12.092 --> 00:21:16.860
+<v Nejc Žorga Dulmin>In potem se samo arhivira ali pa zbriše, torej, z drugimi besedami.
+
+00:21:16.860 --> 00:21:19.778
+<v Nejc Žorga Dulmin>Fino je, ker ni treba neč z njimi delati.
+
+00:21:19.778 --> 00:21:25.329
+<v Nejc Žorga Dulmin>Pole pa mogoče še kakšen dokument, ki je vmes, pa ga shranim v ustrezen arhiv.
+
+00:21:25.329 --> 00:21:27.250
+<v Nejc Žorga Dulmin>In sem skos, ne, tako da...
+
+00:21:27.050 --> 00:21:29.095
+<v Tilen Travnik>Kaj govorimo o arhivih?
+
+00:21:29.095 --> 00:21:32.830
+<v Tilen Travnik>V eni mapi, v več mapah, mini anketa spet?
+
+00:21:32.670 --> 00:21:34.924
+<v Nejc Žorga Dulmin>Ja, ja, sej ta je dobra.
+
+00:21:34.924 --> 00:21:38.210
+<v Nejc Žorga Dulmin>Mark, koliko imaš filtrev v gmailu?
+
+00:21:39.470 --> 00:21:57.343
+<v Mark Bizilj>Ene 30, ampak...
+
+00:21:57.343 --> 00:22:09.630
+<v Mark Bizilj>Uuu, slepo.
+
+00:22:08.700 --> 00:22:09.969
+<v Tilen Travnik>Ne, pa ni.
+
+00:22:09.969 --> 00:22:12.760
+<v Tilen Travnik>Lahko pa nestaš leble.
+
+00:22:12.460 --> 00:22:14.020
+<v Mark Bizilj>Aha, lahko jih še nestaš, ja.
+
+00:22:13.720 --> 00:22:17.212
+<v Nejc Žorga Dulmin>A, pardon, leble, to sem hotel reči.
+
+00:22:17.212 --> 00:22:21.480
+<v Nejc Žorga Dulmin>Torej, lahko narediš hčerinske leble oznake.
+
+00:22:21.700 --> 00:22:25.213
+<v Tilen Travnik>Jaz sem to vse opustil, te lejble.
+
+00:22:25.213 --> 00:22:26.143
+<v Tilen Travnik>Tudi jaz.
+
+00:22:26.143 --> 00:22:28.313
+<v Tilen Travnik>Imam samo dva lejble.
+
+00:22:28.313 --> 00:22:40.817
+<v Tilen Travnik>Eden lejbel je žena in to so lejbli, pač to je lejbel za mail, ki pride od moja žena, ki so ponavad nadpoprečno pomembni.
+
+00:22:40.817 --> 00:22:42.883
+<v Tilen Travnik>In drug lejbel je...
+
+00:22:42.883 --> 00:23:00.450
+<v Tilen Travnik>So pa pač mail, ki je priletil iz enega prav starega mail akaunta, ki ga še vedno vlečem s popom v svoj Gmail in pač zaradi ne vem kašnih razlogov imam tudi tist po tega.
+
+00:23:00.450 --> 00:23:02.000
+<v Tilen Travnik>Ampak to je to.
+
+00:23:02.000 --> 00:23:07.270
+<v Tilen Travnik>Dva lebla in samo inbox pa archive, pa pač deleted.
+
+00:23:07.270 --> 00:23:13.160
+<v Tilen Travnik>Ampak to ne štejemo v strukturo folderjev za arhiviranje.
+
+00:23:13.700 --> 00:23:26.567
+<v Nejc Žorga Dulmin>Jaz imam v službi isto en mail, mislim ena ta label je za tudi za nek splošen email, ki pač prihaja v moj inbox služben, tako da on je po sebi.
+
+00:23:26.567 --> 00:23:38.353
+<v Nejc Žorga Dulmin>Kar pač vem, da ni to zame, ampak je nek splošen mail, ker običajno so bolj newsletteri pa take stvari tam, ker niso tako pomembni.
+
+00:23:38.353 --> 00:23:45.642
+<v Nejc Žorga Dulmin>Pol pa še na osebnem je pa samo tist, če ostane, za tele grupone pa newsletterje.
+
+00:23:45.642 --> 00:23:46.721
+<v Nejc Žorga Dulmin>In to je to.
+
+00:23:46.721 --> 00:23:51.580
+<v Nejc Žorga Dulmin>In ostalih, jaz se ne predstavljam, zakaj bih imel 30.
+
+00:23:52.200 --> 00:23:58.517
+<v Mark Bizilj>Ne, si, lih tko en, ki ga imaš dodatnega, ki se mi zdi uporaben, ta je čisto ročen, je licence.
+
+00:23:58.517 --> 00:24:02.773
+<v Mark Bizilj>Vse licence za programe, ki jih dobim po mailu, vržim tja noter.
+
+00:24:02.773 --> 00:24:03.273
+<v Mark Bizilj>Ok.
+
+00:24:02.973 --> 00:24:15.740
+<v Mark Bizilj>Ta, drugač pa ja, neki, tega si se ne uporabljam, več sem imel, da mi je forwardirali, kam pač, jaz si isto dve pošte, eno za, recimo, to profesionalno, službeno, ne vem kaj, in eno za osebno.
+
+00:24:15.740 --> 00:24:21.060
+<v Mark Bizilj>Da mi forwardirajo, čeprav sem to izklopil, tako da ne imam več zakaj tle noter.
+
+00:24:21.060 --> 00:24:23.640
+<v Nejc Žorga Dulmin>Zdaj vse zbrišiš.
+
+00:24:23.640 --> 00:24:24.319
+<v Mark Bizilj>Ja, sej.
+
+00:24:24.319 --> 00:24:27.628
+<v Mark Bizilj>Bim mogel tudi gmail pa narediti spori.
+
+00:24:27.628 --> 00:24:28.392
+<v Mark Bizilj>Pogledam.
+
+00:24:28.392 --> 00:24:38.489
+<v Mark Bizilj>Ne, drugo, eno imam tistih mojih 30 je zato, da ne bi filtrirali nadležno pošto, ki mi jo pošiljajo prijatelji in je...
+
+00:24:38.489 --> 00:24:46.380
+<v Mark Bizilj>So pač vici in take stvari, tako da menjko ob keywordu, ki je temptira, filtrirati te zadeve.
+
+00:24:46.380 --> 00:24:48.280
+<v Tilen Travnik>Morš zamenjati prijatelje pa.
+
+00:24:48.200 --> 00:24:52.286
+<v Mark Bizilj>Ja, sej, več ali mnje je ta stvar več ali mnje prazna.
+
+00:24:52.286 --> 00:24:58.263
+<v Mark Bizilj>To so bile stvari, ki sem jih naštimil, ne vem, četiri leta nazaj ali pa nekje.
+
+00:24:58.263 --> 00:25:03.333
+<v Mark Bizilj>Zdaj sem že nekako navadil prijatelje, da mi niti ne pošiljajo več.
+
+00:25:03.333 --> 00:25:09.840
+<v Mark Bizilj>In to je nekako to, tako da jaz v bistvu imam tudi tri, četiri tege, več jih pa nimam.
+
+00:25:11.700 --> 00:25:25.640
+<v Nejc Žorga Dulmin>Trenutno je, da ti lahko več lejblov daš na eno sporočilo, ne da lejbl predstavlja mapo.
+
+00:25:25.640 --> 00:25:28.980
+<v Mark Bizilj>Ja, si, tudi ti lejbli niso mape, so tagi.
+
+00:25:28.980 --> 00:25:31.420
+<v Nejc Žorga Dulmin>Ja, tako je, so značke na nekaj.
+
+00:25:31.120 --> 00:25:32.580
+<v Tilen Travnik>Razen v IMAP-u.
+
+00:25:33.240 --> 00:25:35.280
+<v Mark Bizilj>Ja, dober.
+
+00:25:35.700 --> 00:25:54.446
+<v Nejc Žorga Dulmin>Ja, ja, tam tist je svoj razred, ampak na splošno je to velik plus, če se že to greš, pa pač v nekih omejenih količinah, ker problem se mi pa zdi, ker nekateri to zelo vestno pospravljajo, ampak to potem delajo v Outlooku s tistimi mapami.
+
+00:25:54.446 --> 00:26:03.937
+<v Nejc Žorga Dulmin>In tiste mape so pač mape, lahko imaš samo eno, ne moraš imeti tako, kaj pri labelih, kaj so značke, pa gre na sporočilo.
+
+00:26:03.937 --> 00:26:14.448
+<v Nejc Žorga Dulmin>In tukaj je vedno problem, zdaj, kam boš spravil mail od kolegice, ki govori o projektu X, a pod projekt X, a pod mapo od te kolegice.
+
+00:26:14.448 --> 00:26:17.820
+<v Nejc Žorga Dulmin>Al po datumu, ali po osebi, ali po vsebini.
+
+00:26:17.820 --> 00:26:20.252
+<v Nejc Žorga Dulmin>In to je cela zmeda potem tako.
+
+00:26:20.252 --> 00:26:26.762
+<v Nejc Žorga Dulmin>In vse, kar naredijo tiste mape, se meni zdi, da samo otežujejo, da boš kaj najdel.
+
+00:26:26.762 --> 00:26:33.900
+<v Nejc Žorga Dulmin>Potem se greš neko noro brskanje po mapah, kam sem to dal, a mogoče tle, a mogoče tudi tam.
+
+00:26:35.200 --> 00:26:45.400
+<v Tilen Travnik>Pa še kar toliko časa vložiš v to, se ti potem naredi neka paranoična obsedenost z bekapiranjem arhiva mailov.
+
+00:26:45.400 --> 00:26:54.952
+<v Tilen Travnik>Mislim, pač tudi jaz sem imel leta 2003 do 2005 vse maile, shranjeni še danes, so na nekem CD-ju nekje.
+
+00:26:54.952 --> 00:27:10.716
+<v Tilen Travnik>Ampak trenutno je pa tako, da preprosto, tudi če bi vsako leto enkrat zbrisal vse maile, ki jih imam, bi zelo, zelo, zelo malo stvari bilo potrebno od nekoga spet dobiti.
+
+00:27:10.716 --> 00:27:16.280
+<v Tilen Travnik>Majli se mi zdi, da so ful zgubili na neki pravni vrednosti.
+
+00:27:16.700 --> 00:27:36.011
+<v Nejc Žorga Dulmin>Pri roki, da bi še kaj potreboval in po moj, po mesecu dveh nisem niti enkrat več rabil tistih arhivov.
+
+00:27:36.011 --> 00:27:45.386
+<v Nejc Žorga Dulmin>In ne vem, če se je potem mogoče čez leto zgodilo.
+
+00:27:45.386 --> 00:28:17.258
+<v Nejc Žorga Dulmin>Se mi zdi, da nikoli, nikoli ni bilo tistega, da bi jaz rekel, o, kje pa je tist dva giga velik fail, kjer imam jaz backup tistih mailov, da pogledam nekje za en projekt.
+
+00:28:17.258 --> 00:28:18.946
+<v Nejc Žorga Dulmin>Nač, nač.
+
+00:28:18.946 --> 00:28:20.258
+<v Nejc Žorga Dulmin>In res.
+
+00:28:20.258 --> 00:28:31.320
+<v Nejc Žorga Dulmin>Trenutno je, da je to zelo zelo zelo So recimo neke izjeme.
+
+00:28:31.320 --> 00:28:46.040
+<v Tilen Travnik>Recimo, če prašaš pravnika, ti bo rekel, da če te nekdo pošlje, ne vem, primopredajni zapisnik po mailu, da je to pravno zavezujoč dokument, ki ga potem ti lahko recimo kdaj rabaš ob kakšnih komplikacijah.
+
+00:28:46.100 --> 00:28:48.960
+<v Nejc Žorga Dulmin>Ja, sej ne pravim, da pa je treba vse maile brisati.
+
+00:28:50.200 --> 00:28:56.005
+<v Tilen Travnik>Tega je toliko malo, pa relativno hitro zastara.
+
+00:28:56.005 --> 00:29:05.318
+<v Tilen Travnik>Tudi primopredajni zapisnik je pol leta po koncu projekta irelevantna zadeva.
+
+00:29:05.318 --> 00:29:13.180
+<v Tilen Travnik>Meni je arhiveranje ne predstavlja nobenega pametnega smisla več.
+
+00:29:15.700 --> 00:29:29.650
+<v Nejc Žorga Dulmin>Ja, mislim sploh, zdaj v času gmaila pa googla pa 10 giga prostora, jaz imam gorše, ne vem, kako imam za 7, 10, 20 procentov, pa je veliko mailov, ampak vem kaj brisati, sploh.
+
+00:29:29.650 --> 00:29:38.369
+<v Nejc Žorga Dulmin>Če so neke velike priponke zravene, za katere vem, da če bom vsako tako priponko spravo, bom tako vse zasedel.
+
+00:29:38.369 --> 00:29:46.295
+<v Nejc Žorga Dulmin>Pa še prej, prej, ko smo še o mapah govorili, pa arhiviranje, v gmailu imaš odličen search, odličen.
+
+00:29:46.295 --> 00:29:48.911
+<v Nejc Žorga Dulmin>Ne rabeš nobene mape imeti za to.
+
+00:29:48.911 --> 00:29:53.033
+<v Nejc Žorga Dulmin>In edin gumb, ki mora biti tvoj prijatelj, je arhiv.
+
+00:29:53.033 --> 00:29:54.380
+<v Nejc Žorga Dulmin>Pa seveda, briši.
+
+00:30:18.200 --> 00:30:23.281
+<v Nejc Žorga Dulmin>Ej, Tilen, pošlji še en mail, da ga arhiviram.
+
+00:30:23.281 --> 00:30:25.933
+<v Nejc Žorga Dulmin>Aha, se sem dal bojenga.
+
+00:30:25.933 --> 00:30:30.020
+<v Nejc Žorga Dulmin>Čak, ta, ta, ta, a, a ne, a je reply.
+
+00:30:30.040 --> 00:30:33.320
+<v Tilen Travnik>Ja, ja, a ali pa r je reply.
+
+00:30:33.480 --> 00:30:34.702
+<v Nejc Žorga Dulmin>A, ok, hvala.
+
+00:30:34.702 --> 00:30:39.120
+<v Nejc Žorga Dulmin>Torej, e je za arhiviranje, e je vaš prijatelj.
+
+00:31:12.700 --> 00:31:19.729
+<v Tilen Travnik>Jaz sem dokončno prešaltal na Gmail, ko sem se pač naučil keyboard shortcut.
+
+00:31:19.729 --> 00:31:31.753
+<v Tilen Travnik>Ker preprosto hitrost, s katero pohandlam maile, je primerljiva samo še hitrostjo, s katero to naredim na svojem Android telefonu.
+
+00:31:31.753 --> 00:31:33.880
+<v Tilen Travnik>Ker je zanimiva zgodba.
+
+00:31:34.580 --> 00:31:36.214
+<v Nejc Žorga Dulmin>Jo boš delil?
+
+00:31:36.214 --> 00:31:37.220
+<v Nejc Žorga Dulmin>Zabavno.
+
+00:31:37.200 --> 00:31:40.696
+<v Tilen Travnik>Lahko zdaj, lahko pol, kakorkoli.
+
+00:31:40.696 --> 00:31:42.921
+<v Tilen Travnik>Pa mogoče dajmo zdaj.
+
+00:31:42.921 --> 00:31:49.383
+<v Tilen Travnik>Jaz sem ful navdušenec Gmail aplikacije na Android telefonih.
+
+00:31:49.383 --> 00:31:58.600
+<v Tilen Travnik>Sploh od verzije, se pravi Gingerbread Plus, to je bil kaj bil pol, Ice Cream Sandwich.
+
+00:31:59.540 --> 00:32:02.100
+<v Nejc Žorga Dulmin>Gingerbread je bil mislim da 2.3.
+
+00:32:02.200 --> 00:32:12.357
+<v Tilen Travnik>Dva šest ali pa dva, no kakorkoli, od verzije tri naprej, ne, štiri, pardon, štiri nič je bil Ice Cream Sandwich.
+
+00:32:12.357 --> 00:32:20.448
+<v Tilen Travnik>Sploh pa zdaj, zadnjih štirinajst dni, ko je prišla ven verzija iz 4.2, je Gmail postal...
+
+00:32:20.448 --> 00:32:40.583
+<v Tilen Travnik>Res, res hitro orodje, s katerim jaz, če bi imel 200 mailov za zrihtat, bi verjetno se danes lotil rihtanje teh mailov najprej na telefonu in potem tist seznamček, ki bi mi ustal, bi se ga lotil še potem v dejansko v Gmailu.
+
+00:32:40.583 --> 00:32:50.920
+<v Tilen Travnik>Ker imaš swipe left to archive, swipe right to delete in take fore, tako da je čist noro in sem totalen privrženec.
+
+00:32:51.700 --> 00:32:56.581
+<v Nejc Žorga Dulmin>Ta swipe je cool, to je tudi v Sparrowu na iPhoneu.
+
+00:32:56.581 --> 00:32:57.081
+<v Nejc Žorga Dulmin>Cool.
+
+00:32:57.059 --> 00:32:59.260
+<v Nejc Žorga Dulmin>Kar ponuje neki stvari.
+
+00:32:59.700 --> 00:33:01.041
+<v Tilen Travnik>Tako da to je to.
+
+00:33:01.041 --> 00:33:08.853
+<v Tilen Travnik>Imam še en nasvet, kar smo prej omenjali, arhiveranje in velik mailov in 10 giga prostora v Gmailu.
+
+00:33:08.853 --> 00:33:26.685
+<v Tilen Travnik>Ne vem, če se je komu od vaju že zgodilo, ampak recimo moje ženi se je zgodilo to, da je na svojem Gmailu privatnem pač izmanjkal prostora, ker pač hrani vse slike od vseh prijateljic, vseh rojstnih dnev, otrok in tako naprej.
+
+00:33:26.685 --> 00:33:31.577
+<v Tilen Travnik>V Gmailu, ne, in obstaja zelo, zelo, zelo dobro rešitev za to.
+
+00:33:31.577 --> 00:33:36.785
+<v Tilen Travnik>Reče se ji findbiggmail.com ali pa findbigmail.com, nekaj od tega.
+
+00:33:36.785 --> 00:33:39.073
+<v Tilen Travnik>Skratka, poišče findbiggmail.
+
+00:33:39.073 --> 00:33:45.464
+<v Tilen Travnik>Autoriziraš dostop te spletne aplikacije do tvojega Gmaila in ti naredi tri tege.
+
+00:33:45.464 --> 00:33:50.041
+<v Tilen Travnik>Bigger than 10 mega, bigger than 5 mega, bigger than mega.
+
+00:33:50.041 --> 00:33:52.960
+<v Tilen Travnik>In potem samo zbrišaš tiste največje.
+
+00:33:52.700 --> 00:33:54.460
+<v Nejc Žorga Dulmin>A, lepa.
+
+00:33:54.460 --> 00:33:56.480
+<v Tilen Travnik>Tako da je to kar cool.
+
+00:33:57.520 --> 00:34:10.236
+<v Nejc Žorga Dulmin>Drugače, če pa hočeš samo iskat priponke, torej maile, ki imajo priponkov v mailu, imaš pa tudi simple, samo napišeš has, dvopič attachment, vse ti že sam predlaga.
+
+00:34:10.236 --> 00:34:18.688
+<v Nejc Žorga Dulmin>Torej, has attachment, enter in ti van vrže vse maile, ki imajo priponke zraven, kar tudi lahko hitro pomaga.
+
+00:34:18.688 --> 00:34:34.040
+<v Nejc Žorga Dulmin>Jaz sem imel še, torej, jaz sem se pa prejšnji teden lotil svojega osebnega maila, kjer mi je že dolg časa ležal nekaj, torej, nepospravljenih mailov, oziroma nisem se odločil, kaj z njimi narediti.
+
+00:34:34.850 --> 00:34:38.190
+<v Tilen Travnik>Številko napisano je, lahko povemo, ali ni za v javnost?
+
+00:34:37.700 --> 00:34:41.423
+<v Nejc Žorga Dulmin>Ne, ne, bom povedal, ker sam da naredim uvod.
+
+00:34:41.423 --> 00:34:52.840
+<v Nejc Žorga Dulmin>Tam sem jaz, sem imel ves čas, koliko se je dal ta Inbox Zero pristop, torej vsak mail sem koj briso arhiviral, razen da katere, ki sem...
+
+00:34:52.840 --> 00:34:56.480
+<v Nejc Žorga Dulmin>Nisem se tako odločil, kaj narediti z njimi.
+
+00:34:56.480 --> 00:35:01.195
+<v Nejc Žorga Dulmin>Te mailje so se pač nabirali in na koncu jih je bilo 230.
+
+00:35:01.195 --> 00:35:10.213
+<v Nejc Žorga Dulmin>In potem sem vsak dan v tem tednu šel skozi in jih pospravljal, pa zraven zapisoval, kaj sem z njimi naredil.
+
+00:35:10.213 --> 00:35:12.281
+<v Nejc Žorga Dulmin>In je bilo takole nekako.
+
+00:35:12.281 --> 00:35:15.591
+<v Nejc Žorga Dulmin>Približen 60% teh mailjev sem arhiviral.
+
+00:35:15.591 --> 00:35:31.227
+<v Nejc Žorga Dulmin>Zdaj, dostkrat se je zgodilo, da sem kakšne dokumente ven potegnil ali pa se jih posredoval na Evernote ali pa vmes so bile neke slike, ki jih mi je nekdo poslal, pa jih še nisem pospravil.
+
+00:35:31.227 --> 00:35:32.468
+<v Nejc Žorga Dulmin>To je bilo 60%.
+
+00:35:32.468 --> 00:35:38.259
+<v Nejc Žorga Dulmin>Po 40% je bilo pa sam za v koš, za zbrisat, tam torej okoli 90 mailov.
+
+00:35:38.259 --> 00:35:45.870
+<v Nejc Žorga Dulmin>Imel sem še zapisan, da sem na štiri od teh še odgovoril, z neko noro zamudo, ampak je bilo.
+
+00:35:45.870 --> 00:35:51.413
+<v Nejc Žorga Dulmin>Mislim, da je tudi Mark tep, tam za en člank še, to je druga stvar.
+
+00:35:51.413 --> 00:35:58.859
+<v Nejc Žorga Dulmin>In zelo fajn je bilo pa videti, ker bolj, ko sem šel, sem šel pa od ta novih do ta starih.
+
+00:35:58.859 --> 00:36:07.545
+<v Nejc Žorga Dulmin>Bolj, ko sem šel na to stare, več je bilo tega, da sem sam brisoval, arhiviral in skor nič z njimi delal.
+
+00:36:07.545 --> 00:36:15.074
+<v Nejc Žorga Dulmin>Ker je bilo že tako staro, da sem vedel, da to je pa že mimo in pravzaprav čist nepomembno.
+
+00:36:15.074 --> 00:36:19.127
+<v Nejc Žorga Dulmin>In pravzaprav, kot rečejo, vsak začetek je težak.
+
+00:36:19.127 --> 00:36:22.768
+<v Nejc Žorga Dulmin>Ko sem enkrat, ne vem, 20, 30, 50 naredil...
+
+00:36:22.768 --> 00:36:25.415
+<v Nejc Žorga Dulmin>Pol je šlo kar hiter, kar hiter.
+
+00:36:25.415 --> 00:36:29.634
+<v Nejc Žorga Dulmin>Torej 230 mailov, 60% arhiviranih in 40% zbrisanih.
+
+00:36:29.634 --> 00:36:36.501
+<v Nejc Žorga Dulmin>In zdaj, ko sem prišel čisto do konca, je bilo tako dobro videti prazen inbox, res.
+
+00:36:36.501 --> 00:36:37.990
+<v Nejc Žorga Dulmin>Srce mi je zapelo.
+
+00:36:38.700 --> 00:36:46.714
+<v Tilen Travnik>Te messagi, ki so v inboxu, potem, ko prideš v inbox zero, so kar vzpodbudni.
+
+00:36:46.714 --> 00:36:50.044
+<v Tilen Travnik>V več klientih sem že to upazil.
+
+00:36:50.044 --> 00:36:55.040
+<v Tilen Travnik>Ne vem, če sta bila pozorna, ampak kar prijetno.
+
+00:36:56.160 --> 00:36:57.460
+<v Nejc Žorga Dulmin>Pozorna na kaj?
+
+00:36:57.480 --> 00:37:02.560
+<v Tilen Travnik>Na to, kaj ti kakšen klient reče, ko prideš do nule.
+
+00:37:02.700 --> 00:37:21.728
+<v Nejc Žorga Dulmin>A, ja, ja, ja, glih dan sem, če, zdaj na iPhone je glih včeraj prišla, je bil, torej, prenovljen Gmail app za iOS, dva pika nič in čakaj, da citiram.
+
+00:37:21.728 --> 00:37:26.836
+<v Nejc Žorga Dulmin>Tle en sonček pa piše, you have no mail.
+
+00:37:26.836 --> 00:37:30.284
+<v Nejc Žorga Dulmin>Aha, to ima pa Sparrow, ja.
+
+00:37:30.284 --> 00:37:45.609
+<v Nejc Žorga Dulmin>Jaz imam tukaj še eno točko, sem si zapisal, kaj narediti z maili, ki jih potrebuješ na dosegu roke, tako v narakovajih.
+
+00:37:45.609 --> 00:38:01.700
+<v Nejc Žorga Dulmin>Nekaj, ki je tako še malo stoji, pa v bistvu nimaš kaj z njimi delati, sam moraš jih imeti na voljo, če bi jih slučajno rabil.
+
+00:38:28.500 --> 00:38:45.387
+<v Nejc Žorga Dulmin>Nema neke hude akcije na tist mail.
+
+00:38:45.387 --> 00:39:19.160
+<v Nejc Žorga Dulmin>Je samo neka korrespondence, neki se dogaja, neki se stvari premikajo.
+
+00:39:20.370 --> 00:39:34.822
+<v Tilen Travnik>Jaz spravim v takih primerih v bistvu se držati tistga two-minute rule, two-minute rule iz GTD-a, ki pravi odgovori na vsak mail, ki lahko odgovoriš v dveh minutah odgovor.
+
+00:39:34.822 --> 00:39:50.283
+<v Tilen Travnik>In moj pristop je tle, mislim, ne uspevam in vedno bom čisto iskren, ampak trudim se k temu, da če nimam informacije, ki jo je ta človek zaprosil, pač napišem to, da nimam informacije.
+
+00:39:50.283 --> 00:39:52.216
+<v Tilen Travnik>In potem ponavad traja.
+
+00:39:52.216 --> 00:40:02.635
+<v Tilen Travnik>Dlje časa, da un človek napiše, ok, hvala, ne, kukor to, da jaz dobim informacijo in potem se glih izide, če me razumeš, ne.
+
+00:40:02.635 --> 00:40:12.550
+<v Tilen Travnik>Un napiše, ok, hvala, največkrat potem, ki jaz imam tisto informacijo, ki jo moram odpisati in potem pač samo odpišem.
+
+00:40:13.260 --> 00:40:21.477
+<v Nejc Žorga Dulmin>Sej, lahko pa da ti sploh, lahko pa da ti, ko odgovoriš, da pač nimaš odgovora, on ne odpiše, ne.
+
+00:40:21.477 --> 00:40:26.475
+<v Nejc Žorga Dulmin>Torej, na nek način si ti, ti on potem ne hodi več v inbox.
+
+00:40:26.475 --> 00:40:35.454
+<v Nejc Žorga Dulmin>Medtem, ko če ne bi odpisal, bi pa on lahko še ene malo poslal in rekel, ej, kaj je s tem, a to še dogaja.
+
+00:40:35.454 --> 00:40:38.419
+<v Nejc Žorga Dulmin>Tako da to, to se mi zdi dober, ja.
+
+00:40:38.419 --> 00:40:39.520
+<v Nejc Žorga Dulmin>Bom uporabil.
+
+00:40:39.700 --> 00:40:44.683
+<v Tilen Travnik>Pa še občutek daješ odzivnosti, ne?
+
+00:40:44.683 --> 00:40:53.511
+<v Tilen Travnik>Ne odzivnosti, ampak tako, da ti ni mar, mislim, da ti je mar.
+
+00:40:53.511 --> 00:40:54.507
+<v Tilen Travnik>Ja, ja.
+
+00:40:54.507 --> 00:41:20.420
+<v Tilen Travnik>Ja, jaz imam še eno tako pravilo za držanje inbox zero je to in če imam kakšen mail, ki ima thread, v katerem so več kot štiri maili, vzam v roke telefon in zadevo rešim po telefonu.
+
+00:41:21.340 --> 00:41:24.405
+<v Nejc Žorga Dulmin>Torej, da telefoniraš, da imaš pogovor, ne?
+
+00:41:24.405 --> 00:41:25.260
+<v Nejc Žorga Dulmin>Ja, tako je.
+
+00:41:25.260 --> 00:41:28.220
+<v Tilen Travnik>Če je re, re, re, re, potem kličem.
+
+00:41:28.200 --> 00:41:33.260
+<v Nejc Žorga Dulmin>Ja, se strinjam, ker ni mail za vsako stvar, moraš vedeti, da je ga porabiti.
+
+00:41:33.260 --> 00:41:35.160
+<v Tilen Travnik>Tako je, tako da...
+
+00:41:35.660 --> 00:41:45.320
+<v Nejc Žorga Dulmin>Ja, ne, ne, pa tisto, ki se odgovarja potem na odstavk, pa on odgovori na tvoj odstavk, pa na tri druge, pa je barve rdeče, pa barve zelene, pa joj, da je nekaj.
+
+00:41:45.200 --> 00:41:51.270
+<v Tilen Travnik>Spet, da me ne bo kdo zdaj držal za besedo, jaz to delam best effort.
+
+00:41:51.270 --> 00:42:01.300
+<v Tilen Travnik>Ne uspevam jih v popolnosti, tako da, ne vem, draga Saša, s tabo sem se še vedno z barvami dopisal in tako naprej.
+
+00:42:03.040 --> 00:42:08.524
+<v Nejc Žorga Dulmin>Edin včasih je res problem, včasih moraš odpisati, ker hočeš, da je stvar dokumentirana.
+
+00:42:08.524 --> 00:42:09.024
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:42:18.120 --> 00:42:19.560
+<v Tilen Travnik>pa razepišo šumel.
+
+00:42:19.560 --> 00:42:20.060
+<v Tilen Travnik>Ja.
+
+00:42:19.560 --> 00:42:20.279
+<v Nejc Žorga Dulmin>je tisto.
+
+00:42:20.279 --> 00:42:29.807
+<v Nejc Žorga Dulmin>Se mi zdi dost problem v mail kulturi, da folk pošila ccaje ljudem, katerim ni potrebno, da vejo nekatere stvari.
+
+00:42:29.807 --> 00:42:36.046
+<v Nejc Žorga Dulmin>Pa ne, da ne govorim ni to na vbesis, ampak ne jih motiti, če ni potrebno.
+
+00:42:36.046 --> 00:42:48.103
+<v Nejc Žorga Dulmin>Zelo ne maram, da sem v ccaju nekega maila, kjer se dva nekaj pogovarjata in potem jaz to dobim in se sprašujem, hmm, kaj pa ne jaz zdaj s tem?
+
+00:42:48.103 --> 00:42:52.741
+<v Nejc Žorga Dulmin>In potem je že skoraj na tem, da moram jaz to vprašati.
+
+00:42:52.741 --> 00:42:54.258
+<v Nejc Žorga Dulmin>Okej, kaj pa zdaj?
+
+00:42:54.258 --> 00:42:56.029
+<v Nejc Žorga Dulmin>A moram kaj narediti?
+
+00:42:56.029 --> 00:43:02.268
+<v Nejc Žorga Dulmin>Se mi zdi zelo pomembno, da poveš, da je jasno, kam gre tista informacija.
+
+00:43:02.268 --> 00:43:22.420
+<v Nejc Žorga Dulmin>Ne, da so ljudje v ccaju kar tako in jim jemljaš pozornost s tem, ki so dobili mail, ali pa še celo tako, da ne vejo, kaj s tem delati in je potem še več komplikacij zaradi tega, da so dobili dodatno informacijo, ki ni bila jasno napisana.
+
+00:43:22.700 --> 00:43:42.691
+<v Tilen Travnik>Ja, jaz se strinjam s tabo, pri čemer jaz še ene maile veliko bolj sovražam kot maile, v katerih sem nepotrebno cc-jan in to so maili, v katerih sem bodisi prejemnik špecanja, bodisi zašpecani.
+
+00:43:42.691 --> 00:43:46.938
+<v Tilen Travnik>A veš, to je tisto, da ccjaš nadrejenega.
+
+00:43:46.938 --> 00:43:53.982
+<v Tilen Travnik>Češ, dej to nared, drugač bom ccjel in potem dej, zdaj bom pa ccjel.
+
+00:43:53.982 --> 00:44:01.440
+<v Tilen Travnik>To mi je tako totalno, totalno, ne sodi mi to v kulturo nekega podjetja.
+
+00:44:01.700 --> 00:44:08.588
+<v Nejc Žorga Dulmin>Ja, mislim, to se je treba pač zmenti normalno, na štiri oči, ne prek maila.
+
+00:44:08.588 --> 00:44:11.851
+<v Nejc Žorga Dulmin>Jaz imam še tole, glede arhiviranja.
+
+00:44:11.851 --> 00:44:18.285
+<v Nejc Žorga Dulmin>Jaz imam zelo, zelo rad v gmailu funkcijo, ki se reče Send and Archive.
+
+00:44:18.285 --> 00:44:21.548
+<v Nejc Žorga Dulmin>To mi je najboljši gumb, ki obstaja.
+
+00:44:21.548 --> 00:44:29.071
+<v Nejc Žorga Dulmin>Torej vsakič, ko odgovorim na mail, se ta mail in moj odgovor avtomatično arhivira.
+
+00:44:29.071 --> 00:44:32.877
+<v Nejc Žorga Dulmin>Ni mi treba pošiljati in potem arhivirati.
+
+00:44:32.877 --> 00:44:36.230
+<v Nejc Žorga Dulmin>In enako tudi omogoča Sparrow na iOS.
+
+00:44:36.230 --> 00:44:38.224
+<v Nejc Žorga Dulmin>A imate to vklopljeno?
+
+00:44:38.224 --> 00:44:39.040
+<v Nejc Žorga Dulmin>Jaz imam.
+
+00:44:39.200 --> 00:44:39.922
+<v Mark Bizilj>Jaz nimam.
+
+00:44:39.922 --> 00:44:40.428
+<v Mark Bizilj>Ne vem.
+
+00:44:40.428 --> 00:44:42.594
+<v Mark Bizilj>Čisto zato, da ponavad ne vem.
+
+00:44:42.594 --> 00:44:48.083
+<v Mark Bizilj>Ko odgovorim, rad še enkrat pogledam, preverim se in potem na rok arhiveram.
+
+00:44:48.083 --> 00:44:51.260
+<v Mark Bizilj>Vem, da obstaja, ampak nisem vklopil nikoli.
+
+00:44:51.260 --> 00:44:55.360
+<v Tilen Travnik>Ampak a pa imaš kaj, undo send na ful dolg časa, naštiman?
+
+00:44:55.600 --> 00:44:56.100
+<v Mark Bizilj>Nimam.
+
+00:44:55.979 --> 00:45:07.031
+<v Mark Bizilj>Se niti ne to, mislim, mislim, jaz dejite, ki tak pred kakšnim letom sem čisto nehal uporabljat spletno stran od Gmaila, do takrat sem jo skozi uporabljal, ne vem, koliko let.
+
+00:45:07.031 --> 00:45:11.515
+<v Mark Bizilj>Po pa sem preklopil na Sparrow in zdaj večinoma sem Sparrow uporabljam.
+
+00:45:11.515 --> 00:45:20.231
+<v Mark Bizilj>Tako da, ampak, ne vem, čisto nekaj tazga, ker sem že gledal, sem imel nekaj tazga, tudi prižgano, pa ko sem dal to, se mi je zdel tako...
+
+00:45:20.231 --> 00:45:24.652
+<v Mark Bizilj>Ne vem, da je šlo izven moje moči, da potem, ko sem poslal, je zginil.
+
+00:45:24.652 --> 00:45:26.673
+<v Mark Bizilj>Ne vem, nekaj se mi zdel narobe.
+
+00:45:26.673 --> 00:45:28.378
+<v Mark Bizilj>Sej vem, čist nelogično je.
+
+00:45:28.378 --> 00:45:32.799
+<v Mark Bizilj>Ampak ja, rad imam, da pošljem, še enkrat pogledam in potem arhiveram.
+
+00:45:32.799 --> 00:45:33.620
+<v Mark Bizilj>Ne vem zakaj.
+
+00:45:34.200 --> 00:45:43.240
+<v Tilen Travnik>Verjetno v življenju nis ful obrazcev papirnatih izpolnil, ker ti se tudi ko dobiš pošto, izpolniš obrazec, nazaj zapakiraš in potem zgine.
+
+00:45:50.200 --> 00:46:02.116
+<v Nejc Žorga Dulmin>Ej, še nekaj s tistim, kdo bi, včasih se s kom pogovarjamo o Inbox Zero, pa tisti, na drugi strani ima pa pač pristop vse v inboxu, no matter what.
+
+00:46:02.116 --> 00:46:12.410
+<v Nejc Žorga Dulmin>In on pač argument je včasih je, lej, ti imaš prazen, jaz imam pa pač vse, ne, tiste, ki so prebrani, tisti so narejeni, ampak.
+
+00:46:12.410 --> 00:46:14.031
+<v Nejc Žorga Dulmin>Jaz vem, da ni tako.
+
+00:46:14.031 --> 00:46:21.489
+<v Nejc Žorga Dulmin>In tudi se mi zdi problem, ker, ali veš, jaz, ko ga arhiviram, vem, da je konc s tem mailom.
+
+00:46:21.489 --> 00:46:29.189
+<v Nejc Žorga Dulmin>Pa tudi mogoče, če sem ga prebral, pa ga še nisem potem arhiviral, pa sem ga kasneje arhiviral.
+
+00:46:29.189 --> 00:46:31.053
+<v Nejc Žorga Dulmin>Zdaj pa tam, če imaš...
+
+00:46:31.053 --> 00:46:38.592
+<v Nejc Žorga Dulmin>Če imaš ta pristop, da vsak prebranje je kar narejen, se mi zdi, da se boš ko izmotil enkrat.
+
+00:46:38.592 --> 00:46:45.563
+<v Nejc Žorga Dulmin>Nekaj boš prebral, boš rekel, a bom jaz to kasnej naredil in kako boš zdaj to označil?
+
+00:46:45.563 --> 00:46:49.940
+<v Nejc Žorga Dulmin>Boš tam flagal te maile ali posebi nekaj tega dodajal?
+
+00:46:50.200 --> 00:46:54.208
+<v Tilen Travnik>Jaz za ta vedenjski vzor skrivim Outlook Express.
+
+00:46:54.208 --> 00:46:55.026
+<v Tilen Travnik>Veš zakaj?
+
+00:46:55.026 --> 00:47:01.079
+<v Tilen Travnik>Ker je mel defolten čas, da je mail postav prebran, pet sekund nastavljen.
+
+00:47:01.079 --> 00:47:03.860
+<v Tilen Travnik>In potem se je folk na to navadil.
+
+00:47:03.860 --> 00:47:07.840
+<v Nejc Žorga Dulmin>To sem jaz čisto pozabil, da je to postajal.
+
+00:47:07.700 --> 00:47:10.089
+<v Tilen Travnik>Ja, ampak to je obstajalo.
+
+00:47:10.089 --> 00:47:24.880
+<v Tilen Travnik>Ta prva stvar, ki sem vedno naredil, ki sem vsake dva meseca na novo instaliral Windowsa 98, je bilo to, da sem v Outlook Express dal Mark as Read After na nulo.
+
+00:47:26.860 --> 00:47:28.540
+<v Nejc Žorga Dulmin>Tako je te programo.
+
+00:47:28.700 --> 00:47:38.800
+<v Tilen Travnik>Ker sem že takrat uporabljal mapce, ne, ker sem bil power user za štiri mejle na mesec, ne.
+
+00:47:38.800 --> 00:47:39.300
+<v Tilen Travnik>Jep.
+
+00:47:39.244 --> 00:47:48.900
+<v Tilen Travnik>Ampak ljudje so se takrat navadali uporabljati to read pa unread kot, bom rekel, način.
+
+00:47:48.900 --> 00:47:53.680
+<v Nejc Žorga Dulmin>Kot je že skoraj kot to do seznami in to se mi zdi narobe, ne.
+
+00:47:53.680 --> 00:47:54.220
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:47:54.200 --> 00:48:06.901
+<v Mark Bizilj>Jaz sem do kakšnega leta pa pol nazaj tako funkcioniral, da tisto, kar je bilo pač nujno, pa nisem mogel takrat narediti, sem pač dal unread in me je čakal do naslednjič.
+
+00:48:06.901 --> 00:48:10.637
+<v Mark Bizilj>Po sem se enkrat spravil in celo stvar zarhiviral.
+
+00:48:10.637 --> 00:48:11.160
+<v Mark Bizilj>Pa kaj?
+
+00:48:11.700 --> 00:48:18.742
+<v Nejc Žorga Dulmin>No, ampak ta je še dobra, ker ti si vsaj en red dal, pa si vedel, da moraš nekaj s tem narediti.
+
+00:48:18.742 --> 00:48:30.111
+<v Nejc Žorga Dulmin>Ampak meni se zdi, da če vidim tam en inbox, ki ima tisoč prebranih mailov in nič drugega ni zraven, meni ne gre v glavo, kako pač veš, kaj si kaj naredil.
+
+00:48:30.111 --> 00:48:37.300
+<v Nejc Žorga Dulmin>Tle se mi ne zdi noben drug pristop, toliko praktičen in toliko pregleden, kot da imaš inbox zero.
+
+00:48:37.700 --> 00:48:43.720
+<v Tilen Travnik>Tisoč prebranih je vse en boljš kot 2000 prebranih pa 786 neprebranih.
+
+00:48:44.780 --> 00:48:45.998
+<v Nejc Žorga Dulmin>Verjetno, no.
+
+00:48:45.998 --> 00:48:49.278
+<v Nejc Žorga Dulmin>Sam mislim, ja, komand A, e, dobro.
+
+00:48:49.278 --> 00:48:58.180
+<v Nejc Žorga Dulmin>No, imamo še kakšne misli za Inbox Zero, ker drugač bomo mogli kar skočiti na naša priporočila.
+
+00:48:59.520 --> 00:49:01.693
+<v Tilen Travnik>Misli za Inbox Zero.
+
+00:49:01.693 --> 00:49:03.540
+<v Tilen Travnik>Ne, to je kar to.
+
+00:49:04.280 --> 00:49:07.929
+<v Nejc Žorga Dulmin>Odgovori, arhiviraj, briši in pogoziraj.
+
+00:49:07.929 --> 00:49:09.936
+<v Nejc Žorga Dulmin>To bo v petih besedah.
+
+00:49:09.936 --> 00:49:13.403
+<v Nejc Žorga Dulmin>Ja, nač, pa jim bo kar na priporočila.
+
+00:49:13.403 --> 00:49:16.140
+<v Nejc Žorga Dulmin>Mark, kaj si za nas pripravil?
+
+00:49:16.200 --> 00:49:21.950
+<v Mark Bizilj>Imam eno iPhone aplikacijo, ki je išla pred kratkim ta teden.
+
+00:49:21.950 --> 00:49:32.886
+<v Mark Bizilj>Imenuje se Fantastical, je manjši brat ali pa mogoče celo večji brat Mac aplikacije, ki se isto imenuje Fantastical.
+
+00:49:32.886 --> 00:49:47.875
+<v Mark Bizilj>In ti je mogoče, v bistvu je nekaj zamenjava za običen koledar na iPhoneu, ki je po mojem mnenju, kot smo že eno parkrat govorili, dokaj slaba in neučinkovita.
+
+00:49:47.875 --> 00:49:59.659
+<v Mark Bizilj>Mislim, spokojno za gledanje je super, za dodajanje stvari pa ni lih, ne vem kaj, kjer je pač en kup korakov, da nekaj dodaš.
+
+00:49:59.659 --> 00:50:05.032
+<v Mark Bizilj>In kar ti je Fantastical, mogoče, da če hočeš, oziroma...
+
+00:50:05.032 --> 00:50:05.692
+<v Mark Bizilj>Ja, no.
+
+00:50:05.692 --> 00:50:11.159
+<v Mark Bizilj>Ti omogoča, da lahko, kaj bi rekel, z stavkom dodaš nekaj.
+
+00:50:11.159 --> 00:50:23.038
+<v Mark Bizilj>Torej namesto zdaj spolniš še en kup okenčkov napišeš, seveda samo v angličini, ampak načeloma lahko tudi tako na pol, ne vem.
+
+00:50:23.038 --> 00:50:25.300
+<v Mark Bizilj>Sestanek tomorrow 15.16.
+
+00:50:46.700 --> 00:50:53.740
+<v Tilen Travnik>Še vedno se pa zmoti, če napišeš sestanek jutri z Jure in Ana.
+
+00:50:54.200 --> 00:50:58.677
+<v Mark Bizilj>Ja, pač stvari moraš dodati v angliščini, da razume kaj hočeš.
+
+00:50:58.677 --> 00:51:03.515
+<v Mark Bizilj>Ampak če napišeš sestanek jutri Jure and Ana, to mora bo pa v redu.
+
+00:51:03.515 --> 00:51:11.675
+<v Mark Bizilj>Lahko tudi rečeš, no jim, after ten days, lahko rečeš in a month, lahko rečeš repeat every Saturday ali pa nekje.
+
+00:51:11.675 --> 00:51:13.191
+<v Mark Bizilj>Vse te stvari razume.
+
+00:51:13.191 --> 00:51:16.007
+<v Mark Bizilj>Kar je kar v redu, pa pač lokacijo itd.
+
+00:51:16.007 --> 00:51:38.392
+<v Mark Bizilj>To, v glavnem, plus aplikacija je taka luškana, po defaultu ti da tako pregled tedna, ne vem, tak zanimljiv sistem se ga mogoče ga ima, ampak po mojem je najboljša funkcija tega, da lahko na hitrcu dodaš neki noter z relativnim stavkom, čeprav v Sloveniji ne funkcionira tako dobro, ampak še zmeram kar v redu.
+
+00:51:38.392 --> 00:51:39.620
+<v Mark Bizilj>Ok, gremo naprej.
+
+00:51:39.700 --> 00:51:41.334
+<v Tilen Travnik>A lahko podvprašanje?
+
+00:51:41.334 --> 00:51:41.834
+<v Tilen Travnik>Ja.
+
+00:51:41.567 --> 00:51:42.267
+<v Tilen Travnik>Kar, kar.
+
+00:51:42.267 --> 00:51:50.280
+<v Tilen Travnik>A se ga da nastaviti tako, da se ne navezuje na sistemski koledar, se pravi Apple-ov koledarček na iOS?
+
+00:51:50.000 --> 00:51:54.475
+<v Mark Bizilj>Ne, vse, nekako vsi Apple, vsi koledari so navezani na sistemski koledar.
+
+00:51:54.475 --> 00:52:05.446
+<v Mark Bizilj>Mislim, do zdaj še nisem nobenga videl, ki je bil prav ločen, zato ker je v bistvu, ne vem, meni je to ful velika prednost, da se vse avtomatsko sinhronizira in se ni treba s tem.
+
+00:52:05.446 --> 00:52:07.040
+<v Mark Bizilj>Pa kljubi si pa naštimo...
+
+00:52:21.110 --> 00:52:26.530
+<v Nejc Žorga Dulmin>Tilen, tebe sem hotev vprašati, zakaj si vprašal to, kaj pa imaš v misli?
+
+00:52:26.700 --> 00:52:45.479
+<v Tilen Travnik>V mislih imam to, da sem si nastavil Fantastical na Macu, pač zdaj, s tem lepim retina zaslonom, je pač Fantastical ena od aplikacij, ki je bila optimized for retina in sem pač rekel, ok, dejmo to sprobat.
+
+00:52:45.479 --> 00:52:49.143
+<v Tilen Travnik>In je res cool, tukaj se čisto inestabo.
+
+00:52:49.143 --> 00:52:56.288
+<v Tilen Travnik>Težava imam pa samo v tem, pa sej se sem jaz zdaj že odpravil, to, da nekak...
+
+00:52:56.288 --> 00:53:05.449
+<v Tilen Travnik>Je uspel Fantastical se prijaviti na vse koledarje, do katerih imam dostop v našem službenem Gmailu.
+
+00:53:05.449 --> 00:53:14.793
+<v Tilen Travnik>Se pravi, vsi sodelavci, ki so načeloma, njihove koledarje lahko vidim, če jih hočem, jih lahko vidim.
+
+00:53:14.793 --> 00:53:20.380
+<v Tilen Travnik>Koledar je pač ve, da mora mi kazati samo mene pa sejno sobo.
+
+00:53:20.380 --> 00:53:25.236
+<v Tilen Travnik>Fantastical se je odločil, da me bo prijavil na vseh.
+
+00:53:25.236 --> 00:53:37.785
+<v Tilen Travnik>Zutri, ko sem odprl računalnik 10 do 9, ko so ponavad kakšni sestanki, usulo tako 16-17 notifikacij od eventov od vseh možnih sodelavcev.
+
+00:53:37.785 --> 00:53:40.717
+<v Tilen Travnik>Na začetku mi je bilo tako cool.
+
+00:53:40.717 --> 00:53:44.381
+<v Tilen Travnik>To je pa dobro, saj vem, kaj vsi delajo.
+
+00:53:44.381 --> 00:53:48.320
+<v Tilen Travnik>Ampak pa sem ugotovil, da je pomaljno teče.
+
+00:53:49.070 --> 00:53:53.190
+<v Mark Bizilj>V nastavitah od obeh dveh aplikacij lahko poklikaš ali pa odklikaš.
+
+00:53:54.530 --> 00:53:57.330
+<v Tilen Travnik>Zdaj, ko si govoril, sem to tudi odpravil.
+
+00:53:58.490 --> 00:54:08.090
+<v Mark Bizilj>Meni so se tudi na na začetku podvojale stvari, kam neki v Google Apps, neki v Gmailu in potem imam neki šerano med sabo.
+
+00:54:09.200 --> 00:54:11.560
+<v Nejc Žorga Dulmin>Ok, Tilen.
+
+00:54:11.460 --> 00:54:22.876
+<v Tilen Travnik>Moj tip je izhaja iz epizode šest, ali kdaj smo meli GTD, ko sem se odločil, da bom poskusil Evernote narediti moj GTD tool of choice.
+
+00:54:22.876 --> 00:54:23.558
+<v Tilen Travnik>A, najs.
+
+00:54:23.558 --> 00:54:35.997
+<v Tilen Travnik>Ta tranzicija je nekje na polovici, kar pomeni, da še vedno se nisem lotil in naredil captureja, sem pa postavil sistem, ki mislim, da bo deloval.
+
+00:54:35.997 --> 00:54:48.606
+<v Tilen Travnik>Največjo zaslugo pri postavitvi tega sistema ima pa funkcija, ki sicer obstajala že tudi prej, ampak jaz sem jo opazil šele zdaj v prenovi Evernota.
+
+00:54:48.606 --> 00:54:51.758
+<v Tilen Travnik>Verzija 5 je prišla v prejšnji teden.
+
+00:54:51.758 --> 00:54:54.229
+<v Tilen Travnik>Save searchi so bili že prej.
+
+00:54:54.229 --> 00:54:57.722
+<v Tilen Travnik>Lahko si nastavaš nek search in ga saveš.
+
+00:54:57.722 --> 00:55:07.520
+<v Tilen Travnik>Ampak, če greste v search, imate spodaj drop-down, ki piše Add search option in če kliknete, lahko rečete Contents.
+
+00:55:30.900 --> 00:56:08.112
+<v Tilen Travnik>Tako da lahko na zelo hiter pregled, v bistvu dva klika stran si od tega, da zapreš kater kol to do, v katerem kol notu, kar je pa približen enak hiter, kot kar recimo na nekem Thingsu ali pa na nekem Google Tasku, kjer v bistvu moraš preklopiti kontekst ali pa seznam to dojev, pa klikam dan.
+
+00:56:08.112 --> 00:56:11.034
+<v Tilen Travnik>In to se mi ful dopade.
+
+00:56:11.034 --> 00:56:21.956
+<v Tilen Travnik>Še to dodam, ta druga s temi povezana je pa tudi to, da je opcija emailed to Evernote.
+
+00:56:21.956 --> 00:56:45.960
+<v Tilen Travnik>Tako da tranzicijo iz mojih priljubljenih Google Taskov sem pa rešil tako, da če nekaj forwardam v Evernote, ga potem takoj saved search ujame in ga pač na tak način dobim v nek to do list.
+
+00:56:46.200 --> 00:56:50.881
+<v Nejc Žorga Dulmin>Aha, v, ja, tako ujameš vse tudi, kaj so mailani, ne?
+
+00:56:50.881 --> 00:56:51.587
+<v Nejc Žorga Dulmin>Tako je.
+
+00:56:51.587 --> 00:56:52.382
+<v Nejc Žorga Dulmin>Ja, lepa.
+
+00:56:52.382 --> 00:56:56.091
+<v Nejc Žorga Dulmin>No, moje pa ena praktična bližnica za Mac.
+
+00:56:56.091 --> 00:56:57.151
+<v Nejc Žorga Dulmin>Računalnike?
+
+00:56:57.151 --> 00:57:12.783
+<v Nejc Žorga Dulmin>Torej tle v ta zgorni vrstici, ki imamo od F1 do F12, so neki funkcionalni gumbi, recimo za svetlost zaslona, za glasnost zvočnikov, za svetlost tipk, za mission control, pa še.
+
+00:57:12.783 --> 00:57:15.962
+<v Nejc Žorga Dulmin>Ok, ja, pa tiste kontrole za iTunes.
+
+00:57:15.962 --> 00:57:25.765
+<v Nejc Žorga Dulmin>No, in če držiš tipko Alt in pritisneš kakšno od teh tipk, se ti odpre njihova nastavitev v System Preferences.
+
+00:57:25.765 --> 00:57:32.565
+<v Nejc Žorga Dulmin>Torej Alt pa F1 in F2, kjer imamo svetlost zaslona, odpre nastavitve zaslona.
+
+00:57:32.565 --> 00:57:40.867
+<v Nejc Žorga Dulmin>Tam za zvočnike odpre nastavitev za zvok, mission control odpre nastavitev za mission control.
+
+00:57:40.867 --> 00:57:48.727
+<v Nejc Žorga Dulmin>In so super praktične bližnice, da hiter prideš do teh nastavitev, če jih pač potrebuješ.
+
+00:57:48.727 --> 00:57:50.670
+<v Nejc Žorga Dulmin>Tilen, si probal zdaj?
+
+00:57:50.990 --> 00:57:53.490
+<v Tilen Travnik>Sem, ampak meni ne odpre tega.
+
+00:57:53.490 --> 00:57:57.950
+<v Nejc Žorga Dulmin>Traja mogoče kakšno sekundo, ampak...
+
+00:57:57.950 --> 00:57:59.334
+<v Tilen Travnik>Alt pa volume.
+
+00:57:59.334 --> 00:58:04.773
+<v Tilen Travnik>Ja, izjema pri tem je regulacija osvetlitev tipkovnice.
+
+00:58:04.773 --> 00:58:05.273
+<v Tilen Travnik>Ja.
+
+00:58:05.940 --> 00:58:16.562
+<v Nejc Žorga Dulmin>Nič, no pol je pa za zvok, mission control, pa svetlost zaslona.
+
+00:58:16.562 --> 00:58:29.342
+<v Nejc Žorga Dulmin>To je vedno, bližnjice je vedno praktično vedeti, tako da ni važno kakšna je.
+
+00:58:29.342 --> 00:58:30.504
+<v Nejc Žorga Dulmin>Res je.
+
+00:58:30.504 --> 00:58:36.147
+<v Nejc Žorga Dulmin>Okej, odlično, bomo zapakirali 12.
+
+00:58:36.147 --> 00:58:37.475
+<v Nejc Žorga Dulmin>epizodo.
+
+00:58:37.475 --> 00:58:41.459
+<v Nejc Žorga Dulmin>Hvala Mark, hvala Tilen.
+
+00:58:41.459 --> 00:58:45.940
+<v Nejc Žorga Dulmin>Mark, kje te lahko najdemo?
+
+00:58:45.840 --> 00:59:01.480
+<v Mark Bizilj>Tilen, kje si ti?
+
+00:59:01.480 --> 00:59:06.520
+<v Tilen Travnik>Jaz sem pa na telefonski številki NIT4 na 822832.
+
+00:59:06.760 --> 00:59:07.591
+<v Nejc Žorga Dulmin>A res?
+
+00:59:07.591 --> 00:59:08.145
+<v Nejc Žorga Dulmin>Res.
+
+00:59:08.145 --> 00:59:10.500
+<v Nejc Žorga Dulmin>Mislim, čist res?
+
+00:59:10.200 --> 00:59:13.024
+<v Tilen Travnik>Ja, lahko me pokličite, če me kaj rabite.
+
+00:59:13.024 --> 00:59:13.920
+<v Tilen Travnik>Ni taj nekaj.
+
+00:59:35.050 --> 00:59:39.325
+<v Nejc Žorga Dulmin>Naslednjič bomo govorili o Microsoft Surface in Windows 8.
+
+00:59:39.325 --> 00:59:44.928
+<v Nejc Žorga Dulmin>To bo gotovo zanimivo, tako da lepo se imejte do naslednjič in lepo pozdrav.
+
+00:59:44.928 --> 00:59:45.428
+<v Nejc Žorga Dulmin>Živjo!
+
+00:59:45.200 --> 00:59:46.260
+<v Tilen Travnik>Čau!

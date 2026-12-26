@@ -1,0 +1,1353 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:00.200 --> 00:00:03.360
+<v Alan Rener>Potem prej ni mel Docs in Sheets posebne aplikacije.
+
+00:00:03.360 --> 00:00:06.440
+<v Mark Bizilj>Ne, vse je bilo tudi za iOS.
+
+00:00:06.440 --> 00:00:09.040
+<v Alan Rener>Vse je bilo za iOS, govorimo.
+
+00:00:14.100 --> 00:00:18.664
+<v Mark Bizilj>Dobar dan in lepo pozdravljeni v šestdeseti epizodi Bitnih pogovorov.
+
+00:00:18.664 --> 00:00:19.391
+<v Mark Bizilj>Danes je 3.
+
+00:00:19.391 --> 00:00:19.987
+<v Mark Bizilj>maj 2014.
+
+00:00:19.987 --> 00:00:23.360
+<v Mark Bizilj>Moje ime je Mark Bizilj in z mano še je Alan Rener.
+
+00:00:23.080 --> 00:00:24.500
+<v Alan Rener>Lepo pozdravljeni.
+
+00:00:24.500 --> 00:00:28.420
+<v Mark Bizilj>In pozdravljen tudi naša namišljena poslušalka Suzana.
+
+00:00:28.200 --> 00:00:29.313
+<v Alan Rener>Čau, Suzana.
+
+00:00:29.313 --> 00:00:31.260
+<v Alan Rener>Maj verjetno je niti.
+
+00:00:31.220 --> 00:00:43.573
+<v Mark Bizilj>V glavnem, mogoče ste že opazili, smo spet brez Nejca, ker je dobil veliko denarno nagrado od nigerijskega princa in se je odločil, da ne bo več delal podcastov.
+
+00:00:43.573 --> 00:00:48.560
+<v Mark Bizilj>Čeprav najverjetne se bo drug teden premislil, ampak bomo videli.
+
+00:00:48.920 --> 00:00:50.180
+<v Alan Rener>Nikoli ne veš.
+
+00:00:50.200 --> 00:00:54.942
+<v Mark Bizilj>Ja, no, na začetku gremo malo na novice in Facebook.
+
+00:00:54.942 --> 00:00:57.860
+<v Mark Bizilj>Začnimo s Facebookom, je imel...
+
+00:00:57.860 --> 00:01:01.340
+<v Alan Rener>Ja, najboljše začeti s Facebookom.
+
+00:01:01.700 --> 00:01:16.990
+<v Mark Bizilj>Facebook je mel konferenco namenjeno za razvijalce F8, kjer so en kup nekih malih raznih tehnologij predstavljali, zato ker Facebook, kot smo že rekli, se spremenjajo v neko platformo in to že nekaj časa, v bistvu, ful svojih projektov.
+
+00:01:16.990 --> 00:01:29.170
+<v Mark Bizilj>dajo ven kot open source projekte in predstavljajo se en kup malih stvari, boljšo analitiko za reklame, en kup stvari zvezi z reklami, potem možnost, da lahko v aplikacije ugnezdiš všečke.
+
+00:01:29.170 --> 00:02:06.100
+<v Mark Bizilj>oziroma še bolj kot si zdaj z nekim novim ne vem čem tisto kar je meni bolj izpostavljajo je da so open source Pop, ki je framework ne vem ko se tem reče po slovensko na katerem je zgrajen Facebook Paper ena izmed boljših iOS aplikacij v smislu kako je narejena in kako se animira tako naprej zato ker facebook je pred kratkim no v bistvu ne pred kratkim in že dve leti nazaj kupo Push Pop Press Ki je ena skupina ljudi, ki so delali, ki so nekako, kako bi rekel, najboljši v animiranih uporabniških vmesnikih, v interaktivnih animiranih zabavnih uporabniških vmesnikih.
+
+00:02:18.990 --> 00:02:23.805
+<v Mark Bizilj>In oni so tiste, kaj že Facebook Home pa te zadeve tudi naredili.
+
+00:02:23.805 --> 00:02:26.990
+<v Mark Bizilj>In zdaj so pač tudi na zadnjo stvari Paper.
+
+00:02:27.200 --> 00:02:28.721
+<v Alan Rener>ki ga pri nas še ni.
+
+00:02:28.721 --> 00:02:29.330
+<v Alan Rener>A ga ni?
+
+00:02:29.330 --> 00:02:31.232
+<v Alan Rener>Ne vem, mislim, da ga ni.
+
+00:02:31.232 --> 00:02:35.263
+<v Alan Rener>Vsaj takrat, ko je prišel ven, sem gledal, če bi bil.
+
+00:02:35.263 --> 00:02:36.100
+<v Alan Rener>Ga ni bilo.
+
+00:02:36.160 --> 00:02:56.851
+<v Mark Bizilj>Aha, no, jaz ne uporabljam Facebooka, ampak to mi je všeč, mi je dozelo, razvijalci vzamejo en kup te platforme in gradijo druge aplikacije na njih in je vse open source in je zelo fajn, ker pač en kup animacij v iOS so si se zave, sedem so zdaj dosti bolj dinamične, ampak prilop pač Hvala lepa.
+
+00:02:56.851 --> 00:02:58.879
+<v Mark Bizilj>Klikneš zadevo in se animira.
+
+00:02:58.879 --> 00:03:09.923
+<v Mark Bizilj>In dosti se v kakšnih aplikacijah recimo zgodi, da nekaj posvajpneš in potem, ko spustiš stvar s prstom, nima tistega res občutka teže, kakrga bi mogel imeti.
+
+00:03:09.923 --> 00:03:15.795
+<v Mark Bizilj>Ali pa moraš počakati, da se ena animacija dokonča, preden lahko še nekaj pritisneš.
+
+00:03:15.795 --> 00:03:20.758
+<v Mark Bizilj>In oni so res naredili nek framework, na katerem lahko vse te stvari...
+
+00:03:20.758 --> 00:03:39.492
+<v Mark Bizilj>Ful dobro deluje, da so animacije res fluidne, da s to hitrostjo, kukor nekaj premakneš, da tudi, ko spustiš, se še zmeram deluje in potem se tako s fedrasto, pač kukor da je na fedru, zamaje in v vsem vmesnem času lahko stvar še zmeram pritisneš, kar je zelo redkost.
+
+00:03:39.492 --> 00:03:49.628
+<v Mark Bizilj>In tako naprej, ogledam, če kakšen razvijalec posluša, je v zapiskih povezava do videa, ki so šli, čez vse zadeve in je res zanimljivo pogledati.
+
+00:03:49.628 --> 00:03:54.731
+<v Mark Bizilj>Pa pa še eno stvar so predstavili, to je anonimno logiranje v aplikacije.
+
+00:03:54.731 --> 00:03:56.129
+<v Mark Bizilj>To mi je dokaj všeč.
+
+00:03:56.129 --> 00:03:58.436
+<v Mark Bizilj>To se mi je zdelo, da ti bo všeč.
+
+00:03:58.436 --> 00:04:02.141
+<v Mark Bizilj>Dosta aplikacij ima eno stvar, sign in with Facebook.
+
+00:04:02.141 --> 00:04:24.021
+<v Mark Bizilj>Jaz recimo dost krat, sicer ne za Facebook, ker načeloma nimam računa, ampak od Google dost krat to uporabljam, ker je pač neka aplikacija, ki nisem čisto zihar, če se mi da iti, čez vse korake, ki bom verjetno samo enkrat v življenju zdaj uporabo, zato da jim sprobovali pa nekje, pa greš pa sign in with Google.
+
+00:04:24.021 --> 00:04:25.069
+<v Mark Bizilj>In bla bla, ne?
+
+00:04:25.069 --> 00:04:28.634
+<v Mark Bizilj>In lih tko sign in with Facebook, isto funkcionira.
+
+00:04:28.634 --> 00:04:39.120
+<v Mark Bizilj>Edin, pač s tem ti daš en kup svojih, čeprav tebi ni treba nič napisati, ti še zmeram daš v aplikaciji potencialno en kup svojih osebnih podatkov, ne?
+
+00:04:39.120 --> 00:04:43.047
+<v Mark Bizilj>Sicer ti pač napiše, kaj točen daš in potem se strinjaš, ne?
+
+00:04:43.047 --> 00:04:49.330
+<v Mark Bizilj>Ampak s tem anonimnim logiranjem, pa v bistvu to narediš, da ta aplikacija, v katero si hočeš...
+
+00:04:49.330 --> 00:04:53.519
+<v Mark Bizilj>Prijaviti lahko zmeram preveri, da si ti ti, brez da ve, kdo si.
+
+00:04:53.519 --> 00:04:54.631
+<v Mark Bizilj>Kar je dokaj kul.
+
+00:04:54.631 --> 00:04:59.540
+<v Mark Bizilj>Tako da pač za neko testno obdobje aplikacije ali pa kaj tazga je to super.
+
+00:04:59.540 --> 00:05:07.927
+<v Alan Rener>Ja, pa zgolj, če samo želiš probati aplikacijo ali pa jo uporabljati, da bi se vedelo, da jo ti uporabljaš.
+
+00:05:07.927 --> 00:05:09.260
+<v Alan Rener>Pač anonimno, ja.
+
+00:05:09.340 --> 00:05:15.660
+<v Mark Bizilj>No in ko že govorimo o posodobitvah, Alan, Google je tudi nekaj posodobil, ne?
+
+00:05:16.200 --> 00:05:18.418
+<v Alan Rener>Ja, in sicer Google Drive.
+
+00:05:18.418 --> 00:05:24.475
+<v Alan Rener>Če se ne motim, prej ni mel Docs in Sheets posebne aplikacije, je tako?
+
+00:05:24.475 --> 00:05:25.840
+<v Alan Rener>Je bilo vse v...
+
+00:05:25.840 --> 00:05:27.200
+<v Mark Bizilj>Tudi za iOS.
+
+00:05:27.200 --> 00:05:28.985
+<v Alan Rener>Ja, za iOS govorimo.
+
+00:05:28.985 --> 00:05:39.874
+<v Alan Rener>Vse je bilo v Google Drive, pač na eno tisti skupni točki, ko si pač dostopal do Google Drive, kot pove že ime aplikacije.
+
+00:05:39.874 --> 00:05:43.087
+<v Alan Rener>Koliko sem opazil, še zmeraj deluje.
+
+00:05:43.087 --> 00:05:56.563
+<v Alan Rener>Po starem lahko iz Google Drive odpreš recimo dokument ali pa razpredelnico, ampak sedaj so dodali še posebno aplikacijo za dokumente in razpredelnice.
+
+00:05:56.563 --> 00:06:11.290
+<v Alan Rener>Koliko sem videl, recimo čisto ozko za osebno uporabo, koliko jaz uporabljam to zadevo, ker v bistvu v Google Drive imam samo dokumente, nimam kakšnih drugih fajlov.
+
+00:06:11.290 --> 00:06:19.411
+<v Alan Rener>Recimo samo aplikacija Google Docs mi praktično bo nadomestila Google Drive, ker je dovolj.
+
+00:06:19.411 --> 00:06:36.190
+<v Alan Rener>Se odpre in notri so vsi dokumenti, se lahko jih ureja in še lepše se jih vidi, so pač povečane črke malo bolj prirejene za zaslon, ker v Google Drive-u, ko si odprl dokumenti, je zgledal.
+
+00:06:36.190 --> 00:06:41.545
+<v Alan Rener>pač ko en miniaturni A4, pač A4, se ni videlo nič, nekrasno.
+
+00:06:41.545 --> 00:06:47.079
+<v Alan Rener>Zdaj pa lepo odpre in lahko urejaš normalno, tudi na telefonu.
+
+00:06:47.079 --> 00:06:49.310
+<v Alan Rener>Kaj bolj tehničnega pa...
+
+00:06:49.700 --> 00:06:50.708
+<v Mark Bizilj>ne bi vedel.
+
+00:06:50.708 --> 00:07:01.123
+<v Mark Bizilj>Ja, sej ni neč pretehničnega, sam da zdaj eno aplikacijo so razčlenili na tri, raztrgali na tri aplikacije, oziroma štetice.
+
+00:07:01.123 --> 00:07:20.861
+<v Mark Bizilj>Pač torej Google Drive, ki je kot pregledovalnik in potem Docs, ki je urejevalnik za dokumente, Sheets, ki je urejevalnik za razpredelnice in kmalu pride tudi nekako se bo imelo, ampak tistke, kakor PowerPoint, sploh nekako se imenuje.
+
+00:07:20.861 --> 00:07:23.968
+<v Mark Bizilj>Jaz tudi rek, presentations verjetno.
+
+00:07:23.968 --> 00:07:25.312
+<v Mark Bizilj>Nekako, prezent.
+
+00:07:25.312 --> 00:07:27.160
+<v Mark Bizilj>Demo pogledat, create.
+
+00:07:27.160 --> 00:07:29.060
+<v Alan Rener>Ja, zna bit presentations.
+
+00:07:29.060 --> 00:07:35.583
+<v Mark Bizilj>Presentations, ja, tako da, vglavnem, enkrat skozi čas pride še presentations aplikacija.
+
+00:07:35.583 --> 00:07:45.037
+<v Mark Bizilj>Je to zelo očeno in malo so jih spremenili, kako si rekel, ampak načeloma isto, sam da je zdaj pač v kosih, ne mislimo eno Apple.
+
+00:07:45.037 --> 00:07:51.120
+<v Mark Bizilj>Je to bolj slabš, ne vem, razen ta mogoče vzame malo več placa na telefonu, recimo?
+
+00:07:51.180 --> 00:08:01.300
+<v Alan Rener>vse ne vem, sej pravim, če uporabljaš drive samo za Google-ove dokumente ali pa razpredelnice, mu ni drive niti ni več toliko pomemben.
+
+00:08:01.700 --> 00:08:08.207
+<v Mark Bizilj>No in še ena stvar, še ena posodobitev je bila taka mala posodobitev MacBook Air-a.
+
+00:08:08.207 --> 00:08:14.636
+<v Mark Bizilj>Dodali so nove procesorje, no pač novejšo izdajo, ki so za 100 MHz hitrejših, wow.
+
+00:08:14.636 --> 00:08:24.280
+<v Mark Bizilj>In tist, ker je bolj pomembno, zmanjšal so ceno za 100 dolarjev, zelo predvidevam, da za 100 EUR, čeprav nisem čisto zihar.
+
+00:08:24.280 --> 00:08:26.980
+<v Alan Rener>Ma ja, se lahko približno rečemo, da je to.
+
+00:08:26.700 --> 00:08:27.273
+<v Mark Bizilj>nekje.
+
+00:08:27.273 --> 00:08:27.942
+<v Mark Bizilj>Recimo.
+
+00:08:27.942 --> 00:08:33.290
+<v Mark Bizilj>Čeprav ti ogiban bo potem tako izmanjšal so za 25 evrov.
+
+00:08:33.290 --> 00:08:35.200
+<v Mark Bizilj>Ne, zato kar pač ne.
+
+00:08:35.200 --> 00:08:37.620
+<v Alan Rener>Ja, zaradi razlogov.
+
+00:08:38.940 --> 00:08:41.838
+<v Mark Bizilj>Pozdravljeni, tukaj Mark iz prihodnosti.
+
+00:08:41.838 --> 00:08:46.258
+<v Mark Bizilj>Samo potrjujem, da so se cene res znižale za okoli 100 evrov.
+
+00:08:46.258 --> 00:08:52.707
+<v Mark Bizilj>V glavnem, ja no, cenejši MacBooki so zmeram dobra stvar, v Sloveniji so še zmeram dragi.
+
+00:08:52.707 --> 00:08:55.750
+<v Mark Bizilj>No ja no, zdaj pa na temo današnje oddaje.
+
+00:08:55.750 --> 00:08:56.547
+<v Mark Bizilj>Je, je, je.
+
+00:08:56.547 --> 00:08:57.924
+<v Mark Bizilj>In ta tema je pi...
+
+00:08:57.924 --> 00:08:58.721
+<v Mark Bizilj>Kot zadnič.
+
+00:08:58.721 --> 00:09:00.460
+<v Mark Bizilj>Ja, je bilo zadnič tema?
+
+00:09:00.460 --> 00:09:04.845
+<v Alan Rener>Ja, mi dva svojmer, nož pol ure novice, potem pa 20 minut teme.
+
+00:09:04.845 --> 00:09:05.680
+<v Alan Rener>A ja, točno.
+
+00:09:06.180 --> 00:09:08.560
+<v Mark Bizilj>Zdaj mogoče malo več kot 20 minut.
+
+00:09:08.560 --> 00:09:10.320
+<v Alan Rener>Ja, zdaj bo lahko več.
+
+00:09:11.460 --> 00:09:13.360
+<v Mark Bizilj>Torej, tema je PGP.
+
+00:09:14.400 --> 00:09:14.900
+<v Alan Rener>PGP.
+
+00:09:14.797 --> 00:09:17.380
+<v Alan Rener>Ok, kaj pomeni ta kratica?
+
+00:09:17.200 --> 00:09:19.423
+<v Mark Bizilj>Pomeni pretty good privacy.
+
+00:09:19.423 --> 00:09:19.923
+<v Mark Bizilj>Mo.
+
+00:09:19.670 --> 00:09:22.882
+<v Mark Bizilj>Ja, no, kar v bistvu ne pove ful velik.
+
+00:09:22.882 --> 00:09:33.916
+<v Mark Bizilj>In potem, zato, ker zakaj bi bile stvari bolj zmedene, imaš PGP, potem imaš OpenPGP in potem seveda imaš še GPG, kar je sploh logično.
+
+00:09:33.916 --> 00:09:47.503
+<v Mark Bizilj>Zato ker, ok, pač prva stvar, PGP je tak robusten, širok sistem za kriptiranje stvari in datotek in tako naprej, čeprav se večinoma uporablja za kriptiranje e-pošte.
+
+00:09:47.503 --> 00:09:50.797
+<v Mark Bizilj>PGP je izumil Phil Zimmermann leta 1991.
+
+00:09:50.797 --> 00:10:13.113
+<v Mark Bizilj>Stoji za pretty good privacy in to je sistem, kako kriptirati stvari, temelji na en kup drugih iznajdbah in shemah kriptografije, ki jih en kup drugih ljudi izumel, tako da pač vsa kriptografija nekako temelji ena na drugi na tretji, tako da to je samo še en tak princip.
+
+00:10:13.113 --> 00:10:30.077
+<v Mark Bizilj>In pač začelo se kot PGP, potem je to nastala firma oziroma še zmeram firma, ki je kupila en kup firm, zdaj mi zdi se je lastnik Symantec, ampak on je nekak, kar deluje pač software, korporacijski software.
+
+00:10:30.077 --> 00:10:43.005
+<v Mark Bizilj>In potem imaš OpenPGP, ki je zadeva, ki skrbi za standardnost tega, da vsi programi isto stvar odprejo in da je odprta in da nima patentov čez to, ker pač...
+
+00:10:43.005 --> 00:10:47.205
+<v Mark Bizilj>Čez čez so bili mali boji z patenti in tako naprej.
+
+00:10:47.205 --> 00:10:59.309
+<v Mark Bizilj>In potem ima še GNU Privacy Guard, ki je še ena implementacija tega istega odprtokodnega zadeva in zadeve in kukor je OpenPGP nekak, kako bi rekel.
+
+00:10:59.309 --> 00:11:10.426
+<v Mark Bizilj>Serija pravil, kako morajo stvari delati, je GNU Privacy Guard GPG, je koda in orodja, s katerimi lahko razvijalci naredijo aplikacije.
+
+00:11:10.426 --> 00:11:18.084
+<v Mark Bizilj>Torej, OpenPGP so pravila in GPG so dejanske lego kocke, s katerimi lahko narediš aplikacijo.
+
+00:11:18.084 --> 00:11:21.790
+<v Mark Bizilj>Zdaj, pač zmišljati svojo novo kriptografijo.
+
+00:11:22.100 --> 00:11:23.221
+<v Mark Bizilj>Ni dobra stvar.
+
+00:11:23.221 --> 00:11:33.460
+<v Mark Bizilj>In če že obstaja nekaj, ki je preverjeno in obstoječe in je tako, da lahko samo uporabaš, potem pa če še rajš uporabi, ker ponavad boljš.
+
+00:11:33.460 --> 00:11:38.660
+<v Alan Rener>Se pravi OpenPGP je protokol tisto, pa potem...
+
+00:11:38.700 --> 00:11:42.939
+<v Mark Bizilj>OpenPGP je skupina nečesa, ki skrbi za protokol.
+
+00:11:42.939 --> 00:11:52.918
+<v Mark Bizilj>V glavnem, rekli bomo PGP, ampak večino ljudi bi se uporabljali GPG, kdo uporabljajo sigar, ampak whatever imena.
+
+00:11:52.918 --> 00:11:55.921
+<v Mark Bizilj>Torej, to deluje z javnimi ključi.
+
+00:11:55.921 --> 00:11:57.775
+<v Mark Bizilj>In privatnimi ključi.
+
+00:11:57.775 --> 00:12:12.347
+<v Mark Bizilj>Torej, to je asimetrična kriptografija, to smo že nekrat hotli razložiti, pa v detaljih je to zelo težko razložiti, v osnovi je pa zelo lahko, ampak nekako saj jest.
+
+00:12:12.347 --> 00:12:22.768
+<v Mark Bizilj>In nikoli nisem bil zadovoljen z osnovo, ampak ne znam, po pravici povem, ne znam razložiti v detaljih, tako da bi še.
+
+00:12:22.768 --> 00:12:29.832
+<v Mark Bizilj>Vsakič, ko jaz vse preberam, mam v glavi za pol minute, aha, tako dela, razumem.
+
+00:12:29.832 --> 00:12:33.100
+<v Mark Bizilj>In potem gre in potem ne razumem več.
+
+00:12:34.040 --> 00:12:36.980
+<v Alan Rener>Se meni se dogaja isto.
+
+00:12:36.700 --> 00:12:44.981
+<v Mark Bizilj>V zapiskih je link do videa, ki je osnovno smilj doh in zelo, zelo dobro in enostavno razloži zadevo.
+
+00:12:44.981 --> 00:12:49.081
+<v Mark Bizilj>Najprej zelo abstraktno in potem bolj matematično.
+
+00:12:49.081 --> 00:12:57.608
+<v Mark Bizilj>Tako da skozi čas je skozi bolj kompliciran, ampak vsaj od začetka bo 100% ljudi razumel, kaj se dogaja.
+
+00:12:57.608 --> 00:13:02.200
+<v Mark Bizilj>Tako da, Alan, ki lahko naši poslušalci najdejo zapiske?
+
+00:13:02.200 --> 00:13:15.580
+<v Alan Rener>Imamo spletno stran bitnipogovori.si in zapiski te odaje bojo na bitnipogovori.si poševnica 6 nič kot 60, ker 60 epizoda.
+
+00:13:15.660 --> 00:13:17.320
+<v Mark Bizilj>No, dobro.
+
+00:13:17.080 --> 00:13:19.803
+<v Alan Rener>Tam bo večina stvari, ki jih bomo omenjali.
+
+00:13:19.803 --> 00:13:22.020
+<v Alan Rener>Mogoče ne vse, ker veliko govorimo.
+
+00:13:21.700 --> 00:13:22.507
+<v Mark Bizilj>To je res.
+
+00:13:22.507 --> 00:13:26.540
+<v Mark Bizilj>V glavnem, temelji na tem, da imaš dva ključa, ne?
+
+00:13:26.540 --> 00:13:28.719
+<v Mark Bizilj>En je privaten, en je javn.
+
+00:13:28.719 --> 00:13:34.608
+<v Mark Bizilj>Torej, javni ključi morajo biti dosegljivi vsem uporabnikom tega sistema.
+
+00:13:34.608 --> 00:13:40.900
+<v Mark Bizilj>Zato, ker jaz, če nimam tvojega javnega ključa, ne moram te poslati sporočila.
+
+00:13:40.900 --> 00:13:46.386
+<v Mark Bizilj>In če ti nimaš mojega javnega ključa, ti ne moreš poslati sporočila.
+
+00:13:46.386 --> 00:13:53.888
+<v Mark Bizilj>Ampak, mislim, če je sporočilo zaklenjeno z mojim javnim ključom in tvojim privatnim ključom.
+
+00:13:53.888 --> 00:14:02.843
+<v Mark Bizilj>ga lahko jest, odklenem s tvojim javnim ključom in s mojim privatnim ključom, brez da imam tvoj privatni ključ.
+
+00:14:02.843 --> 00:14:09.216
+<v Mark Bizilj>Torej, čez nekako magično ne grejo vsi podatki, ampak še zmeram lahko odkleneš.
+
+00:14:09.216 --> 00:14:16.880
+<v Mark Bizilj>Torej, če je nekdo na sredini najel in se pač prestreza vse podatke, ne more pač dobiti ključa.
+
+00:14:17.200 --> 00:14:20.820
+<v Alan Rener>Dobiš samo šum, neke čudne znake.
+
+00:14:20.540 --> 00:14:21.319
+<v Mark Bizilj>Točno to.
+
+00:14:21.319 --> 00:14:30.315
+<v Mark Bizilj>Tako da vsi to že uporabljate, če kdor koli kdaj šel na stran HTTPS, je stran zavarovana s tem sistemom.
+
+00:14:30.315 --> 00:14:32.219
+<v Mark Bizilj>Tako da, ja, pač dela.
+
+00:14:32.219 --> 00:14:39.139
+<v Mark Bizilj>Pač certifikati, spletni certifikati so, kot bi rekel, bolj uradna verzija tega.
+
+00:14:39.139 --> 00:14:50.299
+<v Mark Bizilj>Sta nekak ta dva sistema, pač certifikati, ki so recimo bolj uradni, bolj strukturerani, pač raboš iti v certifikatno avtoriteto.
+
+00:14:50.299 --> 00:15:00.593
+<v Mark Bizilj>Da ti oni podpišejo in potem imajo oni register vseh ljudi, ki so to naredili in ti moraš nekaj plačati in tako naprej.
+
+00:15:00.593 --> 00:15:15.040
+<v Mark Bizilj>In potem je PGP, ki lahko vsak lahko naredi ključ in potem ga pač deliti, koliko kar ga hoče in pač ni neke posebne autoritete, ampak pač to ima dobro in slabe stvari.
+
+00:15:15.960 --> 00:15:20.060
+<v Alan Rener>Se pravi, v ozadju ni neke autoritete, ki jamči, da si to res ti.
+
+00:15:19.700 --> 00:15:25.212
+<v Mark Bizilj>Ja, čeprav je način, kako jamčiš, kako drugi ljudi jamčijo zatem.
+
+00:15:25.212 --> 00:15:34.371
+<v Mark Bizilj>Sistem se imenuje Web of Trust in sicer, če so stvari pravilno implementirane po PGP sistemu, potem lahko...
+
+00:15:34.371 --> 00:15:43.021
+<v Mark Bizilj>Javne ključe drugih ljudi ti podpišeš in s tem, ko jih podpišeš, lahko rečeš, kako ti poznaš to osebo.
+
+00:15:43.021 --> 00:15:45.141
+<v Mark Bizilj>In imaš pač tri možnosti.
+
+00:15:45.141 --> 00:15:56.080
+<v Mark Bizilj>Ne poznam te osebe, malo poznam, ne vem več točno, kaj so možnosti, ali pa pač sem stoprocentno siguran, da je to ta prava oseba.
+
+00:15:56.030 --> 00:15:58.370
+<v Alan Rener>Aha, to sem lih gledal pred oddajo.
+
+00:15:58.700 --> 00:16:05.467
+<v Mark Bizilj>In s tem, ko več ljudi podpiše tvoj ključ, tvoj ključ nekako dobi boljšo autoriteto v tem sistemu.
+
+00:16:05.467 --> 00:16:15.755
+<v Mark Bizilj>Zato, ker še ta druga stvar, ki je zelo pomembna, pač je to, da preden, jaz lahko te pošljem prvi mail, jaz najprej rabim od tebe dobiti javni ključ.
+
+00:16:15.755 --> 00:16:31.152
+<v Mark Bizilj>In zdaj to lahko naredimo tako low-tech, da pač jaz teb v obično mailu napišem, ej, pošli mi tvoj javni ključ, ti bom nekaj nujnega za povedat, nekaj skrivenega za povedat in potem jim pač pošliš tist zgledat, koliko pač...
+
+00:16:31.152 --> 00:16:39.576
+<v Mark Bizilj>Tako se piše pa začetek javnega ključa in potem je ene pet vrstic naključnih znakov in potem piše konc javnega ključa pač.
+
+00:16:39.576 --> 00:16:47.033
+<v Mark Bizilj>In ti to lahko meni pošlješ, jaz potem to importiram v moj PGP sistem in potem jaz lahko te pošiljam zadeve.
+
+00:16:47.033 --> 00:16:53.040
+<v Mark Bizilj>In v bistveni cilju tu jaz te pošljem moj javni ključ, zato ti lahko odpreš mojo pošto.
+
+00:16:55.200 --> 00:17:08.100
+<v Alan Rener>Zdaj eno vprašanje tukaj vmes, ne vem, mogoče nisi povel vsega do konca, ma kaj če sta recimo dva naslovnika, če jaz hočem tebi pa Nejcu poslat kriptirano sporočilo?
+
+00:17:08.200 --> 00:17:10.692
+<v Mark Bizilj>V bistvu pošlješ dve pošte, ne?
+
+00:17:10.692 --> 00:17:13.665
+<v Mark Bizilj>Ne moreš, pač rabeš dva javna ključa.
+
+00:17:13.665 --> 00:17:14.469
+<v Mark Bizilj>Ja, sveda.
+
+00:17:14.469 --> 00:17:27.248
+<v Mark Bizilj>Mislim, še zmeram lahko gledaš, kot da si v vsako pošto pošlješ eni osebi na enkrat, samo tvoj mail sistem skrbi za to, da zgleda, kot da si jo več ljudem, ne?
+
+00:17:27.248 --> 00:17:30.543
+<v Mark Bizilj>A pa, ja, pač rabeš dva javna ključa, ne?
+
+00:17:30.543 --> 00:17:31.990
+<v Mark Bizilj>V glavnem, zdaj...
+
+00:17:31.990 --> 00:17:51.440
+<v Mark Bizilj>Obstaja tudi sistem serverjev v temu web of trustu, ki v bistvu, torej ti te svoje javne ključe lahko javno objavaš na razne serverje, ker ena parih je in pač ne vem, MIT ima enega, pač razne univerze pa take javne ustanove imajo te serverje.
+
+00:17:51.440 --> 00:18:01.888
+<v Mark Bizilj>In ti svoj ključ pač ta gor obeseš in potem klienti za PGP, ki so narejeni po PGP standardu, vejo, kam iti pogledati za te ključe.
+
+00:18:01.888 --> 00:18:20.856
+<v Mark Bizilj>Tako da večinoma, če pač, kaj jaz upišem v mojo pošto, ne vem, pač (e-naslov), gre moja pošta pogledati na ta strežnik, a ima javni ključ za ta email in če ga ima, ga potegne dol in potem jaz vidim tam, da je ključavenca na mojej pošti.
+
+00:18:20.856 --> 00:18:27.446
+<v Mark Bizilj>Če je vse prav narejeno, je v bistvu zelo transparentno, ni treba skor ne skrbeti.
+
+00:18:27.446 --> 00:18:44.565
+<v Mark Bizilj>Ja, mislim, pač če imaš dobro implementacijo, zgleda, ja, je avtomatsko in zgleda, kako pač spoh ne videš, da je bilo kakšno kriptirano, samo videš tam encrypted in to je to in pošiljaš, sprejemaš in vse kar dela.
+
+00:18:44.565 --> 00:18:48.182
+<v Mark Bizilj>Tako da to je, če imaš v redu implementirano.
+
+00:18:48.182 --> 00:18:54.612
+<v Mark Bizilj>Če pa nimaš toliko zelo v redu, pa pa en kup ročnega dela, česar bomo še prišli.
+
+00:18:54.612 --> 00:18:57.103
+<v Mark Bizilj>No, pa imaš še eno možnost, ne?
+
+00:18:57.103 --> 00:18:59.916
+<v Mark Bizilj>Je to, da podpišeš svoje sporočilo.
+
+00:18:59.916 --> 00:19:06.025
+<v Mark Bizilj>Recimo, da jaz nekaj tebi pošljem, ker sicer ni potrebno, da je skrivno, ne?
+
+00:19:06.025 --> 00:19:11.088
+<v Mark Bizilj>Ja, zato ker pač e-pošta je tako, kot da bi poslal razglednico.
+
+00:19:11.088 --> 00:19:14.464
+<v Mark Bizilj>Tudi če imaš gmail, pa vidiš, da je HTTPS.
+
+00:19:14.464 --> 00:19:20.170
+<v Mark Bizilj>V gmailu, če pošleš iz gmaila na gmail, je dejansko celca enkriptirana.
+
+00:19:19.880 --> 00:19:25.007
+<v Mark Bizilj>Če pošleš iz gmaila na hotmail.com ali nekaj, normalen sistem.
+
+00:19:25.007 --> 00:19:30.960
+<v Mark Bizilj>Poštnih, kako grejo pošte iz enega strežnika, drugega ni nič kriptirano.
+
+00:19:30.960 --> 00:19:39.312
+<v Mark Bizilj>Če je kdorkoli vmes tu, lahko vidi vse, kar piše tam notri in vidi vse, kar je pripeto zraven in vse.
+
+00:19:39.312 --> 00:19:50.393
+<v Mark Bizilj>Oziroma, mislim, si tudi v bistvu e-pošto lahko jest, podatki, kdo je poslo, pa kam je šlo, so vse samo heder, pač je heder v e-pošti.
+
+00:19:50.393 --> 00:19:53.369
+<v Mark Bizilj>Tega sicer ne videš, ampak je pač...
+
+00:19:53.369 --> 00:19:55.933
+<v Mark Bizilj>Tako kot na koverti naslov, ne?
+
+00:19:55.933 --> 00:19:58.331
+<v Mark Bizilj>Ali pa na razglednici naslov.
+
+00:19:58.331 --> 00:20:04.863
+<v Mark Bizilj>Ampak jaz komod lahko napišem razglednico, pa se na njej podpišem gor nejc, ne?
+
+00:20:04.863 --> 00:20:08.915
+<v Mark Bizilj>Pošlem te, pa bo zgledal, kot je prišla od Nejca.
+
+00:20:08.915 --> 00:20:17.846
+<v Mark Bizilj>Lih tko lahko poštno pošto, pa se podpišem gor Nejc, pa jo pošlem te, pa bo zgledal, kot je prišla od Nejca.
+
+00:20:17.846 --> 00:20:24.957
+<v Mark Bizilj>Sicer, če škol Nejcu poslovno zajbo, Nejc je rekel, kva hudiča, ne, način nisem pisal.
+
+00:20:24.957 --> 00:20:26.280
+<v Mark Bizilj>Ampak da se, ne?
+
+00:20:26.180 --> 00:20:30.000
+<v Alan Rener>Mimogrede, tudi eni spami so taki, ko prihajajo ravno na tak način.
+
+00:20:29.700 --> 00:20:33.248
+<v Mark Bizilj>Ja, ker vidiš, da je prišlo od tebe in ti ne veš jaz.
+
+00:20:33.248 --> 00:20:33.783
+<v Mark Bizilj>Ja, vse.
+
+00:20:33.783 --> 00:20:40.411
+<v Mark Bizilj>V glavnem, ker pač tu vse je samo en podatek, ki ga sicer tvoj e-poštni klijent sam napiše gor, ne?
+
+00:20:40.411 --> 00:20:48.042
+<v Mark Bizilj>Ampak komod pa lahko greš ti v, mislim, ne v kodo, ampak pač posebni klijenti so, ker lahko to malo spremeneš, ne?
+
+00:20:48.042 --> 00:20:55.807
+<v Mark Bizilj>No in zato tega mogoče hočeš, ko bi rekel, certificirati, da je to res prišlo od tebe, plus, pač ta podpis v bistvu.
+
+00:20:55.807 --> 00:21:03.840
+<v Mark Bizilj>Vsa vsebina tvoje pošte je tudi podpisana, torej če je ena črka kjerkoli v pošti spremenjena, podpis ne funkcionira več.
+
+00:21:15.700 --> 00:21:25.186
+<v Alan Rener>To je mogoče, če ste naročeni na kašne elektronske račune, da imajo ena podjetja, dajo jo tudi to že zraven zdaj.
+
+00:21:25.186 --> 00:21:36.939
+<v Alan Rener>In če je vaš odjemalec že naštiman, da to lepo sprejme, vidite samo tam nekaj eno kljukico ali nek znak, da ima en certifikat zraven in vam.
+
+00:21:36.939 --> 00:21:38.702
+<v Alan Rener>Napiše, da je v redu.
+
+00:21:38.702 --> 00:21:44.830
+<v Alan Rener>Če pa gledate to samo tako na srovo, recimo v Gmailu so pa neke priponke.
+
+00:21:44.830 --> 00:21:46.173
+<v Alan Rener>Mene se zdi ASC.
+
+00:21:46.173 --> 00:21:47.433
+<v Alan Rener>Ja, ali pa, ja.
+
+00:21:47.433 --> 00:21:48.440
+<v Alan Rener>Tisto je to.
+
+00:21:48.700 --> 00:21:50.074
+<v Mark Bizilj>Tisto je to, ja.
+
+00:21:50.074 --> 00:22:03.380
+<v Mark Bizilj>Potem je še ta drug sistem, ker je pač PGP, ki deluje s temi samonarejenimi privatnimi javnimi ključi in potem je še S-MIME, ki je pa deluje z certifikati.
+
+00:22:03.380 --> 00:22:08.680
+<v Alan Rener>In to je v bistvu to, kar sem jaz par sekund nazaj govoril.
+
+00:22:08.700 --> 00:22:09.314
+<v Mark Bizilj>To je to.
+
+00:22:09.314 --> 00:22:26.091
+<v Mark Bizilj>In pač ti lahko od države oziroma od pošte dobiš certifikat, če je kdo kdaj kakšne davke preko spletnih obrazcev pošiljal kam, vej kako to zgleda, torej ti dobiš nek certifikat in potem z njim podpišeš, pač to je točno to, podpišeš svoj davčni...
+
+00:22:26.091 --> 00:22:26.591
+<v Mark Bizilj>Ne vem.
+
+00:22:26.568 --> 00:22:34.616
+<v Mark Bizilj>Pač karkoli dobiš, kar moraš postati, podpišeš in s tem overiš, da si to ti naredil in da so vsi podatki res ta pravi.
+
+00:22:34.616 --> 00:22:51.120
+<v Mark Bizilj>In pač to isto stvar lahko narediti s pošto, pač s tem S-MIME-om in če ima kdo že certifikat od recimo pošte ali države ali česar koliko, ki ga uporablja za davke ali kaj podobnega, ga lahko uporablja tudi za kjero koli pošto, koliko pošilja.
+
+00:22:51.700 --> 00:23:00.220
+<v Alan Rener>Morajo pa pač pošljati malce, da lahko te zadeve noti, kar bomo tudi verjetno še povedali.
+
+00:23:00.140 --> 00:23:00.883
+<v Mark Bizilj>Točno to.
+
+00:23:00.883 --> 00:23:04.513
+<v Mark Bizilj>In to tudi državne zadeve dosto uporabljajo.
+
+00:23:04.513 --> 00:23:16.561
+<v Mark Bizilj>Moja recimo osebna izkušnja, sem nekaj zavarovanj urejal in me pač prosil, če moram po e-pošti pošljati osebno izkaznico in zdravstveno izkaznico.
+
+00:23:16.561 --> 00:23:38.511
+<v Mark Bizilj>In sem mislil, ne, ne bi trebali pošiljati slike mojih osebnih dokumentov v pošti, se vem, da verjetno ne bo nič, ampak ne, a slučajno, pač ti, ki si zavarovalničar in tako delaš z osebnimi podatki ljudi, mogoče veš kaj, PGP ali pa ta S-MIME ali pa kakoli tazga, ne.
+
+00:23:38.511 --> 00:23:42.719
+<v Mark Bizilj>Pošlj mi to, jaz skozi delam, to je normalno pošlj.
+
+00:23:42.719 --> 00:23:58.645
+<v Mark Bizilj>Tako da, kompromis je bil to, da sem mu poslal kriptiran PDF in potem mu po SMS-u posebi poslal geslo, kar ne lih perfektno, ampak so vsaj dve različne komunikacije, ki nista povezane med sabo.
+
+00:23:58.645 --> 00:23:59.800
+<v Mark Bizilj>Vse enaka, ja.
+
+00:24:00.700 --> 00:24:01.900
+<v Alan Rener>To je groza.
+
+00:24:01.900 --> 00:24:07.356
+<v Mark Bizilj>Sicer, pa le on to verjeti, ne vem, pač, dov nekam in, pa kako, pač.
+
+00:24:07.356 --> 00:24:07.917
+<v Mark Bizilj>Si vse.
+
+00:24:07.917 --> 00:24:15.860
+<v Mark Bizilj>Ja, no, tako da, pač, to so, recimo, če hočeš dokumenti, v kolikor pošilja, ti pa ga pa zelo fajno.
+
+00:24:15.860 --> 00:24:19.711
+<v Mark Bizilj>To čaka, če bom slučajno kdaj v življenju rabil.
+
+00:24:19.711 --> 00:24:31.987
+<v Mark Bizilj>Tudi ko enkrat vse naštimaš, je prosojno, vsaj če naštimaš na tak način, ko sva jaz pa ti naštimala, je prosojno, v bistvu pač sploh ne videš, da je tam.
+
+00:24:31.987 --> 00:24:40.090
+<v Mark Bizilj>Nič ne moti, nič ne treba posebej in če ima kdo vklopljeno, kar samo gre, nič ne treba niti vklopati.
+
+00:24:40.090 --> 00:24:46.910
+<v Mark Bizilj>Sem jaz na tako mene, da je kaj automatsko vse vklopljeno, če že ima kdo javni ključ.
+
+00:24:46.910 --> 00:24:48.434
+<v Mark Bizilj>In, in ja, in dela.
+
+00:24:48.434 --> 00:24:57.500
+<v Mark Bizilj>Še en, pač, spet, tukaj je pač ta stvar, zakaj rabiš so to varnost, ne, ampak pač se tukaj je fajn imeti, ne vem.
+
+00:24:57.500 --> 00:25:01.936
+<v Alan Rener>Ne, ne, treba imeti, treba se, nikoli ne veš, kdo posluša.
+
+00:25:01.936 --> 00:25:09.355
+<v Alan Rener>Samo kaj, ki jo nimaš kom pošiljati, jaz se recimo kriptirano konkretno lahko samo tebi trenutno.
+
+00:25:09.355 --> 00:25:11.420
+<v Alan Rener>Trenutno, mogoče bo še kdo.
+
+00:25:11.200 --> 00:25:17.479
+<v Mark Bizilj>Ja, mislim, ena par aplikacij, zadev, ko jih imam, je njihov suport, ima dejansko PGP vklopljen.
+
+00:25:17.479 --> 00:25:19.180
+<v Mark Bizilj>To sem bil kar presenečen.
+
+00:25:19.560 --> 00:25:26.579
+<v Alan Rener>Jaz sem imel težave, že ko sem samo certifikato dal zraven, pač, da je podpisano, da je to res moja pošta.
+
+00:25:26.579 --> 00:25:27.969
+<v Alan Rener>Aha, ja, podpise, ja.
+
+00:25:27.969 --> 00:25:33.200
+<v Alan Rener>In ko sem, no, kaj mi to pošiljaš neke čudne, na ono je certifikato, no, lejči.
+
+00:25:33.200 --> 00:25:36.180
+<v Alan Rener>Ne, ne, ne mi to pošiljati, okej, ne bom več.
+
+00:25:36.200 --> 00:25:37.233
+<v Mark Bizilj>Vem, vem, vem.
+
+00:25:37.233 --> 00:25:45.205
+<v Mark Bizilj>Po standardu je tako, da dodajo tukaj zraven, kakšni klienti pa tudi pač na koncu pošte dajo kot črke noter.
+
+00:25:45.205 --> 00:25:48.675
+<v Mark Bizilj>Čeprav pač po standardu mora biti tukaj posebi.
+
+00:25:48.675 --> 00:25:55.687
+<v Mark Bizilj>No in pač tisti je podpis in če je aplikacija ve, kaj narediti z njim, potem lahko pač preveri.
+
+00:25:55.687 --> 00:25:57.385
+<v Mark Bizilj>Drugače pa pač dobiš...
+
+00:25:57.385 --> 00:25:59.821
+<v Mark Bizilj>Še nek fajl zraven neko priponko.
+
+00:25:59.821 --> 00:26:04.397
+<v Mark Bizilj>Jaz sem njih razmišljal, da bi podpis delov, kva hudiča je to.
+
+00:26:04.397 --> 00:26:12.960
+<v Mark Bizilj>V glavnem, zdaj, ko smo šli čez vso teorijo, pa imamo, kako to dejansko narediti z aplikacijami in raznimi zadevami.
+
+00:26:13.200 --> 00:26:17.661
+<v Alan Rener>Tako je, sem te hotel vprašati in povedam praktično zdaj.
+
+00:26:17.661 --> 00:26:23.218
+<v Alan Rener>Ok, jaz hočem zdaj imeti pošto in gremo zdaj govoriti najprej o GPG-ju.
+
+00:26:23.218 --> 00:26:23.766
+<v Alan Rener>PGP-ju.
+
+00:26:23.766 --> 00:26:26.975
+<v Alan Rener>Se pravi, pustimo certifikat, bomo potem.
+
+00:26:26.975 --> 00:26:31.280
+<v Alan Rener>PGP, kako si jaz naštimam, če hočem to imeti zdaj gore?
+
+00:26:31.200 --> 00:26:32.128
+<v Mark Bizilj>Kaj moram?
+
+00:26:32.128 --> 00:26:33.057
+<v Mark Bizilj>Kaj rabim?
+
+00:26:33.057 --> 00:26:33.892
+<v Mark Bizilj>Ja, Appi.
+
+00:26:33.892 --> 00:26:36.121
+<v Mark Bizilj>Torej, imaš več načinov.
+
+00:26:36.121 --> 00:26:45.591
+<v Mark Bizilj>Zdaj, ful boljš dela, če imaš lokalni odjemalniki pošte, torej, če ne uporabljaš preko spletne strani.
+
+00:26:45.591 --> 00:26:46.519
+<v Mark Bizilj>Ala Gmail.
+
+00:26:46.519 --> 00:26:57.289
+<v Mark Bizilj>Ampak, če uporabljaš preko spletne strani, potem imaš tudi ta prv, menuje se Mailvelope, dela na Chromu in Firefoxu.
+
+00:26:57.289 --> 00:27:00.538
+<v Mark Bizilj>Torej na vseh zadevah več ali manj.
+
+00:27:00.538 --> 00:27:04.995
+<v Mark Bizilj>In sicer integrira se v Gmail, Yahoo in Outlook.
+
+00:27:04.995 --> 00:27:06.480
+<v Mark Bizilj>Nekdani Hotmail.
+
+00:27:06.480 --> 00:27:12.422
+<v Mark Bizilj>Če ima kdo slučajen še Hotmail račun, sram te bodi, ampak dobro.
+
+00:27:12.422 --> 00:27:20.964
+<v Mark Bizilj>No in, tu je nekak ta najmanj elegantna rešitev, zato ker se nekak da nad vmesnik od Gmaila.
+
+00:27:20.964 --> 00:27:28.020
+<v Mark Bizilj>No prva stvar, ki moraš narediti, je pač narediti svoj privatni javni ključ.
+
+00:27:28.200 --> 00:27:30.020
+<v Alan Rener>In kje je spravljen?
+
+00:27:30.920 --> 00:27:34.023
+<v Mark Bizilj>Spravi se v samem temu pluginu.
+
+00:27:34.023 --> 00:27:38.327
+<v Mark Bizilj>Tako da priporočam, da ga tudi back-upiraš.
+
+00:27:38.327 --> 00:27:42.532
+<v Mark Bizilj>Mogoče še ena stvar, kaj pa vam to pomeni.
+
+00:27:42.532 --> 00:27:46.436
+<v Mark Bizilj>Če zgubiš privatni ključ, si ga zgubil.
+
+00:27:46.436 --> 00:27:50.740
+<v Mark Bizilj>In je to to in pa moraš narediti nov ključ.
+
+00:27:52.640 --> 00:27:56.140
+<v Alan Rener>Ampak starih mailov ne boš mogel več odpreti z novim ključem.
+
+00:27:56.200 --> 00:28:00.340
+<v Mark Bizilj>Ja, in pač ta star javni ključ nekje tava okoli in medelji.
+
+00:28:00.340 --> 00:28:07.638
+<v Mark Bizilj>Ključe lahko narediš, da pretečejo po nekem času, tako da to je pametno, pač ne, da daš tri leta recimo.
+
+00:28:07.638 --> 00:28:12.620
+<v Mark Bizilj>Plus lahko narediš posebne ključe, ki lahko prekličejo starejše ključe.
+
+00:28:12.620 --> 00:28:20.900
+<v Mark Bizilj>Mislim pač, se da celo komplicirano hierarhijo stvari narediti, ki jo ne bomo zdaj omenjali, ker hočemo tako intramet.
+
+00:28:20.940 --> 00:28:23.020
+<v Alan Rener>Pa revokiraš ga.
+
+00:28:22.700 --> 00:28:28.640
+<v Mark Bizilj>Naredi svoj javni privatni ključ, mu dodeliš geslo, zato da si malo varen.
+
+00:28:30.380 --> 00:28:33.200
+<v Alan Rener>Privatni ključ, sem reku javni in privatni.
+
+00:28:33.200 --> 00:28:34.860
+<v Mark Bizilj>Mislim, javni in privatni, narediš oba.
+
+00:28:34.860 --> 00:28:36.680
+<v Alan Rener>Aha, ja, ja, narediš oba.
+
+00:28:36.680 --> 00:28:40.587
+<v Mark Bizilj>V tem Mailvelopu in potem pač rečeš pošlji pošto, ne?
+
+00:28:40.587 --> 00:28:41.398
+<v Mark Bizilj>Neki osebi.
+
+00:28:41.398 --> 00:28:53.191
+<v Mark Bizilj>In potem v bistvu Mailvelope je, se ti odpre kot nov compose window, pač čez un compose window se ti še en compose window odpre, ne vem, kako bi drugače opisal.
+
+00:28:53.191 --> 00:29:01.668
+<v Mark Bizilj>In potem tja not napišeš pač naslov od tiste osebe, pa njihov javni ključ, če ga imaš pač, bi kopij, pejstoš noter.
+
+00:29:01.668 --> 00:29:08.450
+<v Mark Bizilj>Ne vem, če Mailvelope poviso zna sam najdet, nisem čist pripričan, čeprav se mi zdi, da zna.
+
+00:29:08.450 --> 00:29:13.683
+<v Mark Bizilj>To potem pa čitjano napiše svoje sporočilo in daš kriptiraj in potem...
+
+00:29:13.683 --> 00:29:21.570
+<v Mark Bizilj>V Gmail pač namest tvojega lepega pač normalnega sporočila samo vidiš pač črke, črke, črke naključni znaki.
+
+00:29:21.570 --> 00:29:24.445
+<v Mark Bizilj>In potem to pošleš in je pač PGP pošta.
+
+00:29:24.445 --> 00:29:26.951
+<v Mark Bizilj>In ko dobiš eno pošto, imaš pač...
+
+00:29:26.951 --> 00:29:39.482
+<v Mark Bizilj>Isto, dobiš najprej samo znake v Gmailu in pa imaš tako ob strani tako ključavenca, klikneš na njo in potem to stvar Mailvelope odpre in ti pokaže, kaj dejansko not piše.
+
+00:29:39.482 --> 00:29:51.571
+<v Mark Bizilj>Tako da ni neka super integracija, nekako tako je skoraj kot ker bi copy-paste-o v en drug app, potem stvari pa pa copy-paste-o nazaj, s tem da je pač to dela samo.
+
+00:29:51.571 --> 00:29:56.952
+<v Mark Bizilj>Ni najboljšo, ampak da se preživeti za neke nujne primere, ni pa nevidno.
+
+00:29:56.952 --> 00:30:14.200
+<v Mark Bizilj>Govorice so, da Gmail dela na tem, da bojo PGP dejansko ugradili v svoj klient, da bo nevidno, da bo delal v ozadju in če boš pač, tako kot smo prej opisali, če nekdo bo Gmail, boš sam poslal in, bo kar avtomatsko že vse enkriptirano.
+
+00:30:14.350 --> 00:30:16.970
+<v Alan Rener>Ampak samo med Gmail računi.
+
+00:30:16.700 --> 00:30:17.895
+<v Mark Bizilj>Med vsemi računi.
+
+00:30:17.895 --> 00:30:21.267
+<v Mark Bizilj>Med vsemi računi avtomatsko, ampak tudi drugimi.
+
+00:30:21.267 --> 00:30:26.818
+<v Mark Bizilj>Če bo zaznal, da ima ta druga oseba javn ključ nekje, bo avtomatsko poslal PGP.
+
+00:30:26.818 --> 00:30:31.807
+<v Mark Bizilj>To so govorice, nič še ni javno bilo naznanjeno ali nakazano v to smer.
+
+00:30:31.807 --> 00:30:38.693
+<v Mark Bizilj>považ recimo tudi kaže Hushmail pa ene par teh drugih spletni mail zadev, ki ti pač omogočajo Pgp?
+
+00:30:38.693 --> 00:30:48.530
+<v Mark Bizilj>S tem, da pri vseh teh moraš gledati, da najboljša varnost je, da v bistvu, da se vsa enkripcija in dekripcija dogaja na tvojem računalniku.
+
+00:30:48.530 --> 00:31:01.389
+<v Mark Bizilj>Torej recimo Mailvelope, pač vse, kar Gmail vidi, so oni naključni znaki in potem na tvojem računalniku Mailvelope vzame ti naključne znake in jih dekriptira in ti pokaže, kaj si dob.
+
+00:31:01.389 --> 00:31:05.535
+<v Mark Bizilj>Tako da Gmail, pač vse, kar Gmail vidi, so naključni znaki.
+
+00:31:05.535 --> 00:31:21.204
+<v Mark Bizilj>Za te stvari, če hočeš biti bolj varen, je najbolj, da se vse enkripcija, dekripcija dogaja na tvojem računalniku, zato ker, če se dogaja pri njih, so lahko oni primorani, da pogledajo, kaj se dogaja, ta cajt, ki se dogaja.
+
+00:31:21.204 --> 00:31:33.781
+<v Mark Bizilj>Tudi, če imajo oni shranjeno kriptirano, ko oni te pokažo, se prej res ne more dekriptirati in načeloma so lahko primorani, da prestrežejo te podatke, ta cajt, ki so dekriptirani.
+
+00:31:33.781 --> 00:31:37.014
+<v Mark Bizilj>Če se pa to vse pri tebi dogaja, se pa pač je.
+
+00:31:37.014 --> 00:31:41.370
+<v Mark Bizilj>je varnost na tvojih kolenih, ramenih, ramenih, velikokolenih.
+
+00:31:41.940 --> 00:31:47.380
+<v Alan Rener>Ja, sej, to je bilo to zdaj z tem Lavabit, je bila lih ta zgodba.
+
+00:31:47.200 --> 00:31:55.520
+<v Mark Bizilj>Ja, oni niso imeli PGP, oni so pač imeli samo, da pač vsa pošta na strežniku je bila shranjena, kriptirana, to je to.
+
+00:31:55.660 --> 00:31:58.360
+<v Alan Rener>No, sej, pač dobro, ni bil PGP, ampak...
+
+00:31:58.700 --> 00:31:59.262
+<v Mark Bizilj>zgodko.
+
+00:31:59.262 --> 00:32:01.591
+<v Mark Bizilj>Gmail ima isti nivo varnosti.
+
+00:32:01.591 --> 00:32:07.374
+<v Mark Bizilj>Vsa pošta na strežniku je kriptirana, vsa pošta med Gmail je kriptirana.
+
+00:32:07.374 --> 00:32:11.711
+<v Mark Bizilj>Mislim, pač ni kriptirana, je pač zavarovana z SSL-om.
+
+00:32:11.711 --> 00:32:14.442
+<v Mark Bizilj>Pr Lavabitu je bila pa kriptirana.
+
+00:32:14.442 --> 00:32:19.020
+<v Mark Bizilj>Ampak takoj, ko si jo poslal iz pr Lavabita, ni bila več.
+
+00:32:19.020 --> 00:32:22.233
+<v Mark Bizilj>Ali pa če si hotu kaj, pa vem, pogledat.
+
+00:32:22.233 --> 00:32:25.606
+<v Mark Bizilj>Ker so vse dogajale na njihovih strežniki.
+
+00:32:25.606 --> 00:32:33.959
+<v Mark Bizilj>Zdaj, zato ker pač mail sam po sebi ne omogoča neke posebne zadeve, ne, za kriptiranje in dekriptiranje.
+
+00:32:33.959 --> 00:32:38.938
+<v Mark Bizilj>Gremo zdaj naprej na aplikacije, ki so pač na računalniku, ne.
+
+00:32:38.938 --> 00:32:39.438
+<v Mark Bizilj>Ja.
+
+00:32:39.179 --> 00:32:42.553
+<v Mark Bizilj>In to je za Mac se imenuje neki GPG Tools.
+
+00:32:42.553 --> 00:32:50.986
+<v Mark Bizilj>Ki je ena izmed najboljših, kako bi rekel, plug-inov za Mac operacijski sistem, ki se je kdaj koli videl.
+
+00:32:50.986 --> 00:32:55.484
+<v Mark Bizilj>Zastonj je, ti to stvar inštaliraš in potem ti PGP dela.
+
+00:32:55.484 --> 00:33:04.720
+<v Mark Bizilj>Tako, nevidno se, sicer pač edina stvar, ker je, da moraš uporabljati mail od Apple, ne, kar je svoja lastna stvar.
+
+00:33:05.000 --> 00:33:09.980
+<v Alan Rener>Ja, sej če zamižiš, če zamižiš, ne, no, ko je znosen.
+
+00:33:11.280 --> 00:33:12.979
+<v Mark Bizilj>Tako da se da preživeti.
+
+00:33:12.979 --> 00:33:28.486
+<v Mark Bizilj>Mislim, večji problem tudi, da mail na Applu dosti krat pozabi, da je mail klient in da se zna pogovarjati s Google-om in pozabi, da je kakšno pošto pogledat, pa ga moraš malo ugasniti in prižgati, da še le dobiš pošto.
+
+00:33:28.486 --> 00:33:29.902
+<v Mark Bizilj>To je večji problem.
+
+00:33:29.902 --> 00:33:57.092
+<v Mark Bizilj>ampak dobro, no, pač če je to slaba stvar, je dobra stvar, da pač GPG Tools dela z mailom, pač nevidno ne, ko ga enkrat inštaliraš, zgleda, kako bi bil z kostom isto naredi svoje ključe, da da da in potem, pač, kaj jaz dam Alan Rener, ugotovi aha, on ma pač, ma svoj ključ deljen na strežniku In že takoj vidim, da je tam ključavenca in kar napišem njega, mu je avtomatsko kriptirano.
+
+00:33:57.092 --> 00:34:04.810
+<v Mark Bizilj>Kar dobim od njega je avtomatsko dekriptirano in sporočilo zgleda normalno, samo vidim tam na vrhu encrypted.
+
+00:34:04.810 --> 00:34:07.217
+<v Mark Bizilj>In če je podpisano in tako naprej.
+
+00:34:07.217 --> 00:34:08.917
+<v Mark Bizilj>Čist je nevidno in dela.
+
+00:34:08.917 --> 00:34:10.050
+<v Mark Bizilj>Res je fajn, no.
+
+00:34:10.050 --> 00:34:21.591
+<v Mark Bizilj>Edina stvar, ki je mogoče zapaziti, je pač, da če je neka velika posodobitev sistema, je treba potem počakati, da se PGP Tools, GPG Tools posodobi zraven tega, ne.
+
+00:34:21.591 --> 00:34:27.256
+<v Mark Bizilj>Pa če kaj, recimo, ko so šli na, pač, iz Liona na Mavericks, pa to, ne, zrma iz.
+
+00:34:27.256 --> 00:34:33.345
+<v Mark Bizilj>Na Mavericks so ful spremenili pošto in so rabili ne vem, tri tedne, da so update-ali.
+
+00:34:33.345 --> 00:34:41.700
+<v Mark Bizilj>Pač mogoče je to ena stvar, ampak, pač kukaj je open source rodje, je spletna stran in vse stvari so zelo mekaste, no.
+
+00:34:41.700 --> 00:34:42.200
+<v Mark Bizilj>Prav.
+
+00:34:42.054 --> 00:34:46.161
+<v Mark Bizilj>Ena izmed bolj mekastih stvari, kar se tiče open source-a.
+
+00:34:46.161 --> 00:34:49.347
+<v Mark Bizilj>Pač res, stoprocentno priporočam in je super.
+
+00:34:49.347 --> 00:34:53.171
+<v Mark Bizilj>Potem, ekvivalent tega za Windowse se imenuje Gpg4win.
+
+00:34:53.171 --> 00:34:58.481
+<v Mark Bizilj>In je ista stvar, sam za Windowse, deluje z Outlookom in Outlook Expressom.
+
+00:34:58.481 --> 00:35:02.234
+<v Mark Bizilj>Funkcionalno je čisto isti, sam da je pa za Windowse.
+
+00:35:02.234 --> 00:35:17.670
+<v Mark Bizilj>Ne vem kako dobro dela, ker ga nisem probal, ampak če ne bi bilo oblikovanje in to spletna strana drugačno bi jaz rekel, da so jih isti ljudje naredili, ker so res vsa okna, razen to, da so Windows, ta so zelo podobna.
+
+00:35:17.370 --> 00:35:20.070
+<v Mark Bizilj>Tako da verjetno je vse to po nekih standardih.
+
+00:35:20.070 --> 00:35:21.870
+<v Alan Rener>Ja, pa razgleda čisto.
+
+00:35:21.700 --> 00:35:35.720
+<v Mark Bizilj>Do potem je za Linux, celo to sem šel pogledat, obstaja Claws kot kremplji mail, ki je mail klient, ki ima noter PGP v grejen.
+
+00:35:35.720 --> 00:35:40.720
+<v Alan Rener>Ej, ta Claws Mail, dober je, to sem jaz uporabljal, ko sem bil na Linuxu, prav tega.
+
+00:35:40.700 --> 00:35:41.600
+<v Mark Bizilj>Aha, super.
+
+00:35:41.600 --> 00:35:42.880
+<v Alan Rener>Zveš, wow, lej ga.
+
+00:35:42.880 --> 00:35:45.914
+<v Mark Bizilj>Ja, jaz sem pač gledal in jih je ful, ne?
+
+00:35:45.914 --> 00:35:46.414
+<v Mark Bizilj>Ja.
+
+00:35:46.136 --> 00:35:50.281
+<v Mark Bizilj>A pa krizi so taki, ta je meni zgledan najbolj normalen.
+
+00:35:50.281 --> 00:35:55.906
+<v Mark Bizilj>Krizi pač tist Linux KDE, imam neke opravke z njimi, ima tudi tega šleranga.
+
+00:35:55.906 --> 00:36:05.675
+<v Mark Bizilj>To, pa pa če imaš Thunderbird, ki ga sicer so nehali aktivno ful razvijati, ampak še zmeram dela, je plugin, ki se imenuje Enigmail.
+
+00:36:05.675 --> 00:36:06.175
+<v Mark Bizilj>Je.
+
+00:36:05.897 --> 00:36:09.672
+<v Mark Bizilj>Plugin za Thunderbird, tako da v Thunderbirdu dela.
+
+00:36:09.672 --> 00:36:13.446
+<v Mark Bizilj>Zdaj pa velik problem PGP-ja so pa mobilne naprave.
+
+00:36:13.446 --> 00:36:16.925
+<v Mark Bizilj>Zato ker mail itak ni taka super, kot bi rekel.
+
+00:36:16.925 --> 00:36:27.434
+<v Mark Bizilj>Svar, ki je super ful razvijajo, oziroma tisti, ki jojo, so pač ful bolj, vsi se fokusirajo na inbox zero in tako zadeve, ne to k zonavarnost.
+
+00:36:27.434 --> 00:36:31.801
+<v Mark Bizilj>Tako da ni nekih posebnih dobrih klientov, kar je žalostno.
+
+00:36:31.801 --> 00:36:43.568
+<v Mark Bizilj>Pač to najboljši, ki sem jih najdel, so za iOS je IPGMail, ki pač ima vse funkcionalnosti, ni lih, ne vem, kak lepstvo, ki konca je bila taka, ampak dela in...
+
+00:36:43.568 --> 00:37:00.812
+<v Mark Bizilj>Pač je zelo osnoven mail klient, ne, pač nimaš nobenih pošt, notification, ne, neč, ampak jaz bi pa uporabl nek normalen klient in ko dobiš pač PGP pošto, pač jo moraš posled, bi pa longo odparl in pa pogledal, kaj se je zgodilo, ne.
+
+00:37:00.812 --> 00:37:12.950
+<v Mark Bizilj>Jaz sicer na mobilni napravi nimam PGP-ja, spodno štimam ga in pač če kaj tazga dobim, grem na računalnih pogledati, ker do zdaj pač sem dobil deset takih pošt, ne.
+
+00:37:12.700 --> 00:37:16.220
+<v Alan Rener>Sej vidiš takoj, če je, ker je itak šum.
+
+00:37:16.520 --> 00:37:18.960
+<v Mark Bizilj>Jaz bi tukaj hotel malo več napredka.
+
+00:37:18.960 --> 00:37:20.320
+<v Alan Rener>Ja, bi bilo fajn, ja.
+
+00:37:20.320 --> 00:37:25.517
+<v Mark Bizilj>Upam, da v prihodnosti se bo tukaj več uporabljal.
+
+00:37:25.517 --> 00:37:35.393
+<v Mark Bizilj>Zdaj, pač PGP je ni perfektni sistem, ampak je nekak ta najbolj odprt slash dober, ki ga imamo.
+
+00:37:35.393 --> 00:37:38.407
+<v Mark Bizilj>To za Android sem najdel K-9.
+
+00:37:38.407 --> 00:37:41.941
+<v Mark Bizilj>ki je generičen pes, ki spomni Dr.
+
+00:37:41.941 --> 00:37:42.773
+<v Mark Bizilj>Who pes.
+
+00:37:42.773 --> 00:37:43.812
+<v Mark Bizilj>Je bil Dr.
+
+00:37:43.812 --> 00:37:44.644
+<v Mark Bizilj>Who pes?
+
+00:37:44.644 --> 00:37:45.684
+<v Mark Bizilj>Je bil Dr.
+
+00:37:45.684 --> 00:37:46.184
+<v Mark Bizilj>Who?
+
+00:37:46.099 --> 00:37:52.960
+<v Mark Bizilj>To ali pa Battlestar Galactica, zdaj sem skupaj ene par geek točk.
+
+00:37:53.560 --> 00:37:56.160
+<v Alan Rener>Ja, jaz bom raj tiho, da jih šestne.
+
+00:37:56.200 --> 00:38:03.866
+<v Mark Bizilj>Ok, eno ali drugo, mogoče so celo imeli oboji včasih robotskega psa, ampak ne vem, kjer se imelo kaj naj.
+
+00:38:03.866 --> 00:38:11.020
+<v Mark Bizilj>To je pač klient za Android, ki mi je od vseh izgledov najboljši in po ocenah deluje dobro in vse.
+
+00:38:11.020 --> 00:38:19.854
+<v Mark Bizilj>In tudi spet ni veliko za reč, ni ne vem kaj, ni ta najboljši klient za pošto še zdaleč, ampak pač dela, pa ga pa z njim.
+
+00:38:19.854 --> 00:38:31.023
+<v Mark Bizilj>In potem še ena zanimiva stvar, eno spletno orodje, ki se imenuje Encrypt.to, ki pa je taka zanimiva stvar in mi ni čisto jasno, ko deluje, ampak deluje.
+
+00:38:31.023 --> 00:38:40.733
+<v Mark Bizilj>In sicer, če jaz, ki že imam javne ključe na netu, pa ti, ki imaš že javne ključe na netu, oziroma lahko pač tudi javne ključe noter.
+
+00:38:40.733 --> 00:38:48.326
+<v Mark Bizilj>Napišeš, pa če daš notri v to zadevo, ampak torej ti lahko brez klienta pošlješ pošto, ki je kriptirano.
+
+00:38:48.326 --> 00:38:53.582
+<v Mark Bizilj>Samo z javnim ključom tvojega prejemnika lahko pošlješ kriptirano pošto.
+
+00:38:53.582 --> 00:38:54.385
+<v Mark Bizilj>V bistvu...
+
+00:38:54.385 --> 00:38:55.261
+<v Mark Bizilj>Kar je noro.
+
+00:38:55.261 --> 00:38:55.761
+<v Mark Bizilj>Ja.
+
+00:38:55.261 --> 00:39:15.382
+<v Alan Rener>V bistvu na spletni strani to zgleda mogoče malo čak konfuzno, predstavite tisto okence na sredi in piše encrypt.to, tu se pomagate, tam notri piše your email, ampak ta your email ni vaš, je poštni naslov, ampak od tistega.
+
+00:39:15.382 --> 00:39:28.324
+<v Alan Rener>Prejemnika, tako da morate prejemnikov e-mail notri napisati in potem v naslednjem koraku pač dopišete svoj e-mail, tako da si lahko poslušali.
+
+00:39:28.324 --> 00:39:29.320
+<v Alan Rener>Encrypt to.
+
+00:39:29.320 --> 00:39:41.920
+<v Mark Bizilj>In če jaz pač encrypt.to in potem pač napišem notri (e-naslov), bo pač najdel javni ključ na strežniku, ne, ene izmed novih strežnikov, ki so vsi sinhronizirani med sabo.
+
+00:39:41.700 --> 00:39:57.660
+<v Alan Rener>Ja in potem lahko še klikneš, imaš tukaj ta fingerprint od ključa, klikneš gor in ti gre na naslov, pa piše prav, da je res od moj, alanrener, (e-naslov), self sign.
+
+00:39:57.700 --> 00:40:09.500
+<v Mark Bizilj>Napišeš sporočilo, lahko celo atačaš dokument, potem imaš tudi neke plačljive verzije, kjer lahko atačaš večje dokumente in tako naprej in pošleš in oseba sprejme in je kriptirano.
+
+00:40:09.500 --> 00:40:19.267
+<v Mark Bizilj>Edina stvar, ki je tukaj zelo pomembna, je kriptirano, ampak ni podpisano, ker pomeni, da jaz lahko tukaj napišem, jaz Alan Rener lahko tukaj pošlem.
+
+00:40:19.267 --> 00:40:22.283
+<v Mark Bizilj>In kot moj naslov, da ima lahko karkoli noter.
+
+00:40:22.283 --> 00:40:24.577
+<v Mark Bizilj>Ne treba, da je Mark lahko karkoli.
+
+00:40:24.577 --> 00:40:33.230
+<v Mark Bizilj>Tako da, pač to je samo kriptirana pošta, ki jo lahko samo Alan odpre, ni pa te druge komponente, ki je preverjanje moje identitete.
+
+00:40:33.230 --> 00:41:00.960
+<v Mark Bizilj>Pač v bistvu to je samo enosmerna pošta recimo, torej pač ti si srtem, da še lahko svoje naslov noter, ampak tvoje naslov je v bistvu ni pomemben, zato ker pač je samo predvideno, da je prišlo iz tistega naslova, ker res lahko kot moj naslov, da ima komod lahko Nejcov naslov noter, pa bo teb še zmeram poslan in boš ti še zmeram lahko odprl, ampak ne bo pa podpisano z Nejcovim ključom, čeprav Nejc se mi zdi nima ključem.
+
+00:41:01.200 --> 00:41:05.533
+<v Alan Rener>V bistvu ga je verjetno tako levni princ nigerijski zafrknul.
+
+00:41:05.533 --> 00:41:06.740
+<v Alan Rener>Bila kajšna fora.
+
+00:41:07.200 --> 00:41:22.835
+<v Mark Bizilj>Tako da ja, ampak če recimo moreš nekomu nujno neko skrivnost poslati in si na mobilni napravi, lahko greš sem in na hitrco pošleš neko skrivnost, brez da rabiš nekakav klient in tako naprej.
+
+00:41:22.835 --> 00:41:32.903
+<v Mark Bizilj>Še ena stvar, ki je tako varnostna zadeva, če se jaz delam, da sem nejc, bo nejc potem, če jaz pošljem tebi kriptiran mail.
+
+00:41:32.903 --> 00:41:41.662
+<v Mark Bizilj>In pod mojo identiteto napišem, da sem Nejc, bo poslal mail tebi, ki bo kriptiran in ga boš lahko ti odprl.
+
+00:41:41.662 --> 00:41:51.239
+<v Mark Bizilj>In Nejcu bo poslalo pošto, da je bila v njegovem imenu poslana pošta, tako da bo Nejc zvedel, da je nekdo to naredil.
+
+00:41:51.239 --> 00:42:04.254
+<v Mark Bizilj>Sicer se da priklikov tega, ko bi rekel, koga malo zavest, ampak ta oseba, katero se pretvarjaš, da si je še zmero obveščena o tem, da si se pretvarjal, da si.
+
+00:42:04.254 --> 00:42:04.991
+<v Mark Bizilj>Da, tako.
+
+00:42:04.991 --> 00:42:06.546
+<v Mark Bizilj>Kar je dobra stvar.
+
+00:42:06.546 --> 00:42:26.846
+<v Mark Bizilj>Čeprav, čeprav v un mail verjetno daš namest Nejc D, daš nejc s, pa Alan na hitrco pogleda nejc, a ja, sej to je ta prav, ne, pa potem nejc ne gre nikamor itd., ne, pač pa lahko se, da se, če je prejemnik ni pozoren, pa se da okol tega prideti, ne.
+
+00:42:26.846 --> 00:42:33.149
+<v Mark Bizilj>Tako da to je mogoče še ena stvar za neki nujne primere in to je dokaj fancy.
+
+00:42:33.149 --> 00:42:34.704
+<v Mark Bizilj>In encrypt pika to.
+
+00:42:34.704 --> 00:42:35.204
+<v Mark Bizilj>Ok.
+
+00:42:34.950 --> 00:42:36.693
+<v Alan Rener>Ja, preden končamo.
+
+00:42:36.693 --> 00:42:39.995
+<v Alan Rener>Čakaj, kaj si nas hotel še narediti?
+
+00:42:39.995 --> 00:42:44.948
+<v Alan Rener>V živo ti bom podpisal zdaj tvoj, se bom certificiral.
+
+00:42:44.948 --> 00:42:47.791
+<v Alan Rener>Zdaj, kot neka huda autoriteta.
+
+00:42:47.791 --> 00:42:48.800
+<v Alan Rener>Kdaj hočeš?
+
+00:42:48.520 --> 00:42:54.051
+<v Mark Bizilj>Ampak pač ti veš, da sem jaz ta prav, tako da ti si zelo pristojen.
+
+00:42:54.051 --> 00:42:54.876
+<v Mark Bizilj>Pristojen?
+
+00:42:54.876 --> 00:42:56.032
+<v Mark Bizilj>Ja, pristojen.
+
+00:42:56.032 --> 00:43:00.820
+<v Mark Bizilj>Imaš to moč, da lahko to narediš z neko veliko autoriteto.
+
+00:43:00.820 --> 00:43:01.480
+<v Mark Bizilj>Ja, sej.
+
+00:43:01.200 --> 00:43:04.878
+<v Alan Rener>Sej se to bom dal, I have done very careful checking.
+
+00:43:04.878 --> 00:43:05.780
+<v Alan Rener>Ok, generate.
+
+00:43:05.780 --> 00:43:08.140
+<v Alan Rener>Zdaj naj bi bilo narejeno, ne vem.
+
+00:43:07.820 --> 00:43:10.109
+<v Mark Bizilj>To je to, uhu, sem overjen.
+
+00:43:10.109 --> 00:43:11.380
+<v Mark Bizilj>Zastranjala na.
+
+00:43:12.760 --> 00:43:13.288
+<v Alan Rener>Evo.
+
+00:43:13.288 --> 00:43:16.453
+<v Alan Rener>Častna beseda, da si ti.
+
+00:43:16.453 --> 00:43:17.640
+<v Alan Rener>To je to.
+
+00:43:17.620 --> 00:43:23.006
+<v Mark Bizilj>No sej, in pač več ali li, kaj to naredi, bolj je stvar ta prava, ne.
+
+00:43:23.006 --> 00:43:28.080
+<v Mark Bizilj>Se mi zdi, da lahko zapakeramo današnjo epizodo Bitnih pogovorov.
+
+00:43:27.780 --> 00:43:28.880
+<v Alan Rener>Lahko, se strinjam.
+
+00:43:29.200 --> 00:43:31.740
+<v Mark Bizilj>Alan, ki te lahko najdemo?
+
+00:43:31.740 --> 00:43:46.812
+<v Alan Rener>Ja, torej tukaj na Google+, ker se to zdaj dogaja v živo, me lahko najdete na www.https.google.com, poševnica U, poševnica nič, poševnica plus Alan Rener.
+
+00:43:46.812 --> 00:43:51.020
+<v Alan Rener>Ne delam nič tukaj, ampak me lahko najdete.
+
+00:43:51.700 --> 00:44:00.160
+<v Mark Bizilj>Glejste ga lahko pogledati, kako se Google Plus sameva in ga lahko malo ogledate.
+
+00:44:00.160 --> 00:44:02.540
+<v Alan Rener>Al pa na Twitterju, areneran.
+
+00:44:02.700 --> 00:44:14.482
+<v Mark Bizilj>Moje ime je pa Mark, na Twitterju me lahko najdete pod vzdevkom Bizmar, sicer se pa ukvarjam z animacijo in vizualnimi efekti, tako da če rabite kar koli zvezi s tem, kliknete mene.
+
+00:44:14.482 --> 00:44:23.856
+<v Mark Bizilj>Vse, kar smo danes omenili, najdete na bitnipogovori.si poševnica 60, na Twitterju smo pod bitnipogovori, e-pošta pa je bitnipogovori@gmail.com.
+
+00:44:23.856 --> 00:44:26.720
+<v Mark Bizilj>Lepo se imejte do naslednjič in lep pozdrav!
+
+00:44:26.420 --> 00:44:27.460
+<v Alan Rener>Adio!
+
+00:44:29.700 --> 00:44:48.880
+<v Mark Bizilj>Hvala za pozornost.

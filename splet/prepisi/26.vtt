@@ -1,0 +1,783 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:06.180 --> 00:00:22.139
+<v Nejc Žorga Dulmin>Prav tako tehnični direktor študentske založbe, gospod Marko Hercog.
+
+00:00:22.139 --> 00:00:26.833
+<v Nejc Žorga Dulmin>Marko, pozdravljeni.
+
+00:00:26.833 --> 00:00:29.650
+<v Nejc Žorga Dulmin>Lep pozdrav.
+
+00:00:29.650 --> 00:00:37.160
+<v Nejc Žorga Dulmin>Hvala, da ste se nam pridružili.
+
+00:00:36.830 --> 00:00:37.990
+<v Marko Hercog>Veseljen.
+
+00:00:39.210 --> 00:00:54.090
+<v Nejc Žorga Dulmin>Zdaj, trenutno je projekt Biblos Lib še v testni fazi, ampak bi vas vprašal najprej za začetek, kako se je začel o sami ideji, kdaj ste začeli o tem razmišljati in potem na stvari graditi.
+
+00:00:53.700 --> 00:00:56.613
+<v Marko Hercog>Sama ideja je stara kar nekaj časa.
+
+00:00:56.613 --> 00:01:01.358
+<v Marko Hercog>Mi na založbi se nekako aktivno ukvarjamo z e-literaturo.
+
+00:01:01.358 --> 00:01:04.687
+<v Marko Hercog>Že tam prvi zametki segajo ob dva deset.
+
+00:01:04.687 --> 00:01:34.236
+<v Marko Hercog>Pa ideja o samem portalu pa se je začela pojavljati, rečemo, eno leto in pol nazaj in od takrat naprej se je precej aktivno razvijala, kar pomeni, da smo najprej se kar dost pogovarjali tudi z enimi pobudniki, ki so že začeli z enim izvajanjem tega projekta, ampak smo potem verjeli, da v bistvu v tisto smer bo zelo težko se vse skupaj odvijalo in smo...
+
+00:01:34.236 --> 00:01:51.550
+<v Marko Hercog>Potem nekako se odločili, da kaj glede na to, da ni bilo nekaj konkretne pobude za eno skupno akcijo s strani založnikov, smo se potem dejansko odločili, da gremo sami v cel projekt, se pravi, da smo nekje...
+
+00:01:51.550 --> 00:02:00.289
+<v Marko Hercog>Eno leto nazaj res zasnovali arhitektura in jo potem skozi dialoge z enim kupom ljudi počasi dograjovali.
+
+00:02:00.289 --> 00:02:14.190
+<v Marko Hercog>Tako da v bistvu ta sistem, ki ga mi zdaj testiramo, je plod enega kupa izkušenj, pogovorov, predvsem pa tudi že nekega določenega testiranja na enih drugih projekteh.
+
+00:02:14.200 --> 00:02:19.406
+<v Nejc Žorga Dulmin>Zdaj ta faza trenutno bo trajala do 30.
+
+00:02:19.406 --> 00:02:20.340
+<v Nejc Žorga Dulmin>junija.
+
+00:02:20.060 --> 00:02:21.740
+<v Marko Hercog>Ja, res je.
+
+00:02:21.740 --> 00:02:35.220
+<v Nejc Žorga Dulmin>Bilo je ene par informacij v čistem začetku, namreč sam začetek je bil v ene par faz razdeljen po tem, ko je nekako šlo vse skupaj iz tega internega testiranja.
+
+00:02:35.120 --> 00:02:53.471
+<v Marko Hercog>Najprej v bistvu se je portal odprl za založnike, da so lahko začeli nalagati gor material, na kar smo v bistvu celo zadevo predstavili, malo bolj rečemo temu iz tehničnega vidika in uporabniškega vidika knjižnicam.
+
+00:02:53.471 --> 00:03:03.713
+<v Marko Hercog>Potem smo dali knjižnicam nekaj časa na voljo, da se sami igrajo s tem, predvsem, da se osebje izobrazi z uporabljanjem.
+
+00:03:03.713 --> 00:03:15.407
+<v Marko Hercog>Predvsem naš glavni namen je bil, da v bistvu mi njih izobrazimo, da bodo oni naprej lahko potem podajali te izkušnje na same uporabnike.
+
+00:03:15.407 --> 00:03:46.732
+<v Marko Hercog>Ko so knjižničari oziroma pač to strokovno osebje knjižnic testirali, smo dali izposojo na en dan, ravno zaradi tega, da se je dejansko videlo, kaj se zgodi s datotekami, ko knjiga poteče in da so lahko delali izposoje, ker če ga v tistem obdobju imeli 14 dni, praktično oni ne bi mogli simulirati dejanske izposoje, kaj se potem zgodi z knjigo na različnih napravah.
+
+00:03:46.732 --> 00:04:04.741
+<v Marko Hercog>Na kak način to bravco razložiti in vse stvari, ki so potem prišle zraven za njih, ker velika večina njih se je prvič srečala sploh z elektronskim gradivom na tak način, kot je tukaj bilo vse skupaj zastavljeno.
+
+00:04:04.741 --> 00:04:08.241
+<v Marko Hercog>Tako da potem, po rečmo enem dvajsetem...
+
+00:04:08.241 --> 00:04:13.789
+<v Marko Hercog>V marcu pa smo v bistvu mi predstavili ta čas izposoje na 14 dni.
+
+00:04:13.789 --> 00:04:20.702
+<v Marko Hercog>Zdajle v tem času testiranja bo ta čas, mislim, da je ostal neizpremenjen 14 dni.
+
+00:04:20.702 --> 00:04:27.701
+<v Marko Hercog>Potem bomo pa videli naprej, ker v bistvu mi zdaj imamo neke vrste redne srečanja.
+
+00:04:27.701 --> 00:04:43.150
+<v Marko Hercog>Testnimi knjižnicami in pač bomo potem na podlagi samih izkušenj in na podlagi enih statističnih podatkov se testiranja določili dejansko ali bo to mogoče samo 10 dni ali bo 14 dni.
+
+00:04:43.150 --> 00:04:56.380
+<v Marko Hercog>To bo testiranje pokazalo, to je tudi eden od namenov testiranja, da vidimo, če to obdobje, 14 dni je res primerno za to, kar smo si mi zadali vsem skupaj.
+
+00:04:56.700 --> 00:05:09.200
+<v Nejc Žorga Dulmin>Zdaj pri izposoji je tako, da po 14 dneh knjiga se zbriše z naprave ali zgine, ker to imate vi povezan skupaj z Adobe ID-em, ne?
+
+00:05:09.200 --> 00:05:16.623
+<v Marko Hercog>V bistvu je tak, da datoteka je manj oterograjen, če samo ključ zraven pač ostalih preverja.
+
+00:05:16.623 --> 00:05:27.515
+<v Marko Hercog>Je vse skupaj v povezavi z Adobe ID-jem, ki v bistvu tudi skrbi za to, da ni zlorabe, ker Adobe ID predvsem pazi na samo uro v sistemu.
+
+00:05:27.515 --> 00:05:39.860
+<v Marko Hercog>In dokaj hitro predvsem negativno reagira na to, če naprava ni časovno sklajena, tudi kar se samega časovnega pasa pa tega tiče zna imet nekaj problemov.
+
+00:05:39.860 --> 00:05:46.315
+<v Marko Hercog>Drugače je pa tako, da v bistvu fizično se sama datoteka zaklene po izteku tega.
+
+00:05:46.315 --> 00:05:56.481
+<v Marko Hercog>Obdobje izposoje, kar pomeni, da dejansko ostane na napravi od uporabnika, ampak uporabnik potem več ne more dostopati do nje.
+
+00:05:56.481 --> 00:06:01.080
+<v Marko Hercog>Edina razlika so ti bralniki, ki smo jih mi čisto ekstra.
+
+00:06:27.200 --> 00:06:36.500
+<v Nejc Žorga Dulmin>Pri teh licencah za te knjige, je to potem, kar se knjižnice tiče, isto kot bi kupila pet analognih knjig?
+
+00:06:36.200 --> 00:06:55.829
+<v Marko Hercog>Ja, v bistvu sistem v knjižnicah je trenutno mogoče še malenkost odprt, ampak načeloma naj bi se v sistem vključile vse slovenske splošne knjižnice v paketu in neke vrste poslovni model predvideva to, da bodo oni v štartu.
+
+00:06:55.829 --> 00:07:04.406
+<v Marko Hercog>Z tem, da se bodo vključili v sistem, dostopali do celotnega nabora, ki bo noter v samem sistemu.
+
+00:07:04.406 --> 00:07:09.092
+<v Marko Hercog>Se pravi, celoten katalog v enem izvodu vsake knjige.
+
+00:07:09.092 --> 00:07:17.757
+<v Marko Hercog>Kar bodo pa hoteli več, tisto bodo potem morali preko enih drugih modelov ali najeti ali dokupiti.
+
+00:07:17.757 --> 00:07:24.300
+<v Marko Hercog>To je pač odvisno od tega, kakšne bodo se pokazali potrebe same knjižnice.
+
+00:07:24.200 --> 00:07:34.880
+<v Nejc Žorga Dulmin>Lahko pričakujemo, da bomo potem res digitalno knjižnico z toliko širokem izborom vsebin, kot v knjižnici, v katero vkorakamo.
+
+00:07:35.200 --> 00:07:52.600
+<v Marko Hercog>Načeloma imamo, čeprav v bistvu mi zdaj precej intenzivno pritiskamo na založnike, ker je tudi pri njih potrebno narediti nek poriv dobesedno, ker nekateri še niso najbolj prepričani v tole in v bistvu mi zdaj delamo.
+
+00:08:44.550 --> 00:08:46.923
+<v Marko Hercog>Popolnoma ni česar v tem obdobju.
+
+00:08:46.923 --> 00:08:54.330
+<v Marko Hercog>Potem se bodo stvari spremenile, ampak zdaj so pri nekaterih še najboljši tudi zadržki na tem področju.
+
+00:08:54.230 --> 00:08:58.834
+<v Nejc Žorga Dulmin>Zdaj, ko vsakeč rečete založnik, mislite na slovenske, ne?
+
+00:08:58.834 --> 00:08:59.390
+<v Nejc Žorga Dulmin>Seveda.
+
+00:08:59.200 --> 00:09:20.963
+<v Marko Hercog>Ja, predvsem mislimo v štartu na slovenske založnike, ker tudi tole je portal, ki je namenjen primarno slovenski knjigi, ker pač je situacija v svetu z ta velikimi igravci takšna, da v bistvu jih je zelo malo, kjer v bistvu se sploh da slovensko knjigo plasirati.
+
+00:09:20.963 --> 00:09:22.867
+<v Marko Hercog>Pa še tam so, rečemo...
+
+00:09:22.867 --> 00:09:28.080
+<v Marko Hercog>Pogoji dokaj ne zanimivi ali za uporabnika ali pa za založnika.
+
+00:09:28.230 --> 00:09:40.134
+<v Nejc Žorga Dulmin>Ja, saj, tudi zato smo tlele, vsi, ki delamo na tem podcastu, smo navdušeni, da se nekaj v tej smeri odvija v smeri slovenskega jezika in digitalnih knjig.
+
+00:09:40.134 --> 00:09:47.890
+<v Nejc Žorga Dulmin>Tale začetna faza, imate mogoče že kakšno statistiko, koliko uporabnikov se je prijavilo s COBISS ID?
+
+00:09:48.700 --> 00:09:56.808
+<v Marko Hercog>V bistvu naša statistika je zdaj v tem trenutku, mi vidimo, da je aktivnih okoli šest tisoč uporabnikov.
+
+00:09:56.808 --> 00:10:04.214
+<v Marko Hercog>Ta ena groba statistika kaže, da več ali manj cel čas visi gor v povprečju okoli dvajset ljudi.
+
+00:10:04.214 --> 00:10:07.255
+<v Marko Hercog>Zdaj samih števil, ki izposoješ, nimam.
+
+00:10:07.255 --> 00:10:08.269
+<v Marko Hercog>Mislim, da...
+
+00:10:08.269 --> 00:10:14.194
+<v Marko Hercog>Te knjige, ki so bile najbolj izposojene, so tam nekje okoli 150 izposojene.
+
+00:10:14.194 --> 00:10:18.404
+<v Marko Hercog>Mislim, da je tista, ki je največkrat bila izposojena.
+
+00:10:18.404 --> 00:10:30.020
+<v Marko Hercog>Potem pa je, ne vem, na drugem mestu je knjiga, ki ima nekaj čez 100, potem tretje mesto ena, ki ima malenkost manj kot 90 izposojene in tako naprej.
+
+00:10:54.850 --> 00:10:58.296
+<v Marko Hercog>Desktop aplikacija, kar je enostavno na PC.
+
+00:10:58.296 --> 00:11:01.661
+<v Marko Hercog>Kar je v bistvu proti našim pričakovanjem?
+
+00:11:01.661 --> 00:11:06.870
+<v Marko Hercog>Smo vseeno pričakovali malinko več mobilnih naprav v vsem skupaj.
+
+00:11:06.870 --> 00:11:17.730
+<v Nejc Žorga Dulmin>Ja, ampak to je tudi zdaj mogoče še dokler ne bojo, vem, da mobilne aplikacije še prilagajate in mogoče, kaj bo ta faza končana, da se to malo spremeni.
+
+00:11:17.700 --> 00:11:24.384
+<v Marko Hercog>Ja, upajmo da, ker nimamo nekega res uradnega podatka, koliko je mobilnih napravo v Sloveniji.
+
+00:11:24.384 --> 00:11:32.776
+<v Marko Hercog>Vidimo, da ima ogromno ljudi Kindle, zato ker je ogromno vprašanje na temo, kako spraviti knjigo iz Biblosa na Kindle.
+
+00:11:32.776 --> 00:11:59.727
+<v Marko Hercog>Po naših izkušnjah je tudi kar nekaj kobotov, kar pa vidimo, da bralcem več ali manj že kar uspeva na Kobo spraviti knjigo, čeprav morajo skozi Adobe Digital Edition vse skupaj narediti, ker Kobo načeloma ima sicer nek experimentalen browser, ampak ni še to čist tist pravi način, čeprav je pa res, da v bistvu uporabljamo enak sistem, kot ga Kobo uporablja, kar se zaščite tiče.
+
+00:11:59.727 --> 00:12:01.860
+<v Marko Hercog>In je vse skupaj kompatibilno.
+
+00:12:02.160 --> 00:12:16.260
+<v Nejc Žorga Dulmin>Na strani vem, da imate napisan, da na Kindle pač se ne da dati, ampak čisto tako, če je kdo noro tehničen, je možno spraviti ali bi se mogel potem že lotit tega, da v bistvu kreka samo knjigo?
+
+00:12:16.200 --> 00:12:31.310
+<v Marko Hercog>Ja, jaz mislim, da brez nekega krekanja ne bi šlo, ker glavni problem je v tem, da vseeno more naprava podpirati Adobe ID in Kindle je pač ena od naprav, redki naprav, ki nima podpore za Adobe ID in to je glavni problem.
+
+00:12:31.310 --> 00:12:39.071
+<v Marko Hercog>Zraven tega sveda tudi v bistvu, da mi primarno delamo v ePub formatu, ki ga pa Kindle ne podpira na noben način.
+
+00:12:39.071 --> 00:12:50.060
+<v Marko Hercog>Se pravi, da bi najprej moral nekdo skrekati zaščito, potem bi moral vse skupaj še konvertirati v mobi format in potem bi si lahko vse skupaj naložil na Kindle.
+
+00:12:50.770 --> 00:12:59.370
+<v Nejc Žorga Dulmin>Tale Adobe ID omogoča, da knjigo, ko se jo sposodimo, beremo recimo na dveh mobilnih napravah, krati.
+
+00:12:59.200 --> 00:13:03.810
+<v Marko Hercog>Ne, Adobe ID omogoča, da knjigo beremo na petih napravah.
+
+00:13:03.810 --> 00:13:09.067
+<v Marko Hercog>Se pravi, mi lahko naenkrat z enim Adobe ID asociramo pet naprav.
+
+00:13:09.067 --> 00:13:11.413
+<v Marko Hercog>Šeste nam potem več ne pusti.
+
+00:13:11.413 --> 00:13:21.280
+<v Marko Hercog>Kar pomeni v bistvu, da vsako knjigo, ki si jo nekdo sposodi, si jo dejansko lahko prenese na svojih pet naprav različnih.
+
+00:13:21.200 --> 00:13:24.652
+<v Nejc Žorga Dulmin>No sej to, ker pač to je me žena takoj vprašala.
+
+00:13:24.652 --> 00:13:29.830
+<v Nejc Žorga Dulmin>Vsak ima svoj iPhone, pa še en Kindle, zdaj pa lahko isto knjigo bereva.
+
+00:13:29.830 --> 00:13:31.700
+<v Nejc Žorga Dulmin>To je bilo tako vprašanje.
+
+00:13:31.200 --> 00:13:33.023
+<v Marko Hercog>Ja, seveda se je lahko.
+
+00:13:33.023 --> 00:13:56.960
+<v Marko Hercog>Pač pomeni, da je v bistvu vsako napravo treba za isti Adobe ID asocirati, sokar potem, ko se knjiga enkrat odpre, je v njej zapisano, oziroma je v medobiju zapisano, s katerim ID-jem se je odprla in ono mogoče potem odpiranje zgolj še na ta način z napravami, ki so asocirane z tem prvim Adobe ID-jem.
+
+00:13:57.200 --> 00:14:01.600
+<v Nejc Žorga Dulmin>Zdaj, iz tega sklepam, da pomeni, da mora biti naprava vedno povezana v internet.
+
+00:14:01.680 --> 00:14:09.049
+<v Marko Hercog>Ne, ne, zato ker to preverjanje Adobe ID je ena precej kompleksna zadeva.
+
+00:14:09.049 --> 00:14:18.639
+<v Marko Hercog>In pač vi, ko enkrat stvar prenesete dol, oziroma pač ko asocirate napravo, vsakič, ko se bo...
+
+00:14:18.639 --> 00:14:34.588
+<v Marko Hercog>Načeloma, na računalnik se datoteke ne da prenesti, zato ker prenese se zgolj lahko ta ACSM datoteka, ki pa je v bistvu nekaj vrste samo pot do same datoteke.
+
+00:14:34.588 --> 00:14:41.351
+<v Marko Hercog>Datoteko je pa treba odpreti z programom, ki podpira vse to skupaj.
+
+00:14:41.351 --> 00:14:48.216
+<v Marko Hercog>Fizično se ne da datoteke, rečemo save as nekam na desktop, ampak...
+
+00:14:48.216 --> 00:15:08.909
+<v Marko Hercog>Na PC-ju ali pa na Mac-u je treba iti v Adobe Digital Edition, ki je ta, ki zna potem prebrati to ACSM datoteko, ki je tista, ki potem poskrbi za to, da se prenese dejanska datoteka knjige na samo napravo.
+
+00:15:08.909 --> 00:15:42.120
+<v Marko Hercog>Zdaj pa na mobilnih napravah oziroma na tablicah to poteka lahko že na našim očem precej skrito, zato ker one že poznajo to relacijo in izvedejo prenos, brez da bi mi sploh videli, da se je vmes še ena datoteka prenesla, ki je v bistvu neke vrste trigger za vse skupaj in je sprožila dejansko nalaganje šele tiste prave datoteke.
+
+00:15:42.700 --> 00:15:45.902
+<v Nejc Žorga Dulmin>Ja, sej, ravno to se mi je zgodilo na Macu.
+
+00:15:45.902 --> 00:15:53.944
+<v Nejc Žorga Dulmin>Shranil sem tisto datoteko, pač z Biblosa in potem pač kliknul gore in se je odprl v Adobe Digital Editions.
+
+00:15:53.944 --> 00:15:58.040
+<v Nejc Žorga Dulmin>Jaz nisem vedel, da je potem še enkrat on potegnul dol.
+
+00:15:58.200 --> 00:16:14.300
+<v Marko Hercog>Takrat, ko je se odprl ta ACSM, fajl, on je bil tisti, ki je potem pokazal pot do klauda oziroma do tega repozitorija, kjer so knjige dejansko shranjene in šele takrat se je ona zakodirala in prenesla dol naprej.
+
+00:16:14.480 --> 00:16:19.720
+<v Nejc Žorga Dulmin>Ja, potem pa enkrat, ko imaš odprto, lahko greš dol z interneta.
+
+00:16:19.700 --> 00:16:23.768
+<v Marko Hercog>To je tudi namen tega, da je v offline-u mi beremo.
+
+00:16:23.768 --> 00:16:46.340
+<v Marko Hercog>Pri nami je bil primarni način, da vseeno je to, pač na vsake toliko je treba iti koram, ampak drugače pa ne, ker obstajajo sistemi, ki imajo nudijo boljšo zaščito, ampak cena tega je, da ne delajo drugače kot samo online, kar pa se nam zdi za samega uporabnika popolnoma neuporabno.
+
+00:16:47.660 --> 00:16:49.597
+<v Nejc Žorga Dulmin>Glede cen, po tistem 30.
+
+00:16:49.597 --> 00:16:59.360
+<v Nejc Žorga Dulmin>juniju, a bo pri Biblosu kakšen poseben cenik ali to ostane še vedno vse v okviru iste članarine, ki jo imaš v knjižnici?
+
+00:16:59.200 --> 00:17:02.527
+<v Marko Hercog>Za enkrat knjižnice ne razmišljajo o tem.
+
+00:17:02.527 --> 00:17:09.669
+<v Marko Hercog>So se pojavljajo v nekaterih knjižnicah ene razmišljanje na to temu, ampak za enkrat ne.
+
+00:17:09.669 --> 00:17:16.080
+<v Marko Hercog>Pravijo, da bo v bistvu ostalo vse skupaj v okviru tega, kar se članarjem tiče.
+
+00:17:16.020 --> 00:17:17.127
+<v Nejc Žorga Dulmin>To je super.
+
+00:17:17.127 --> 00:17:22.753
+<v Nejc Žorga Dulmin>Napisan imate tam, da iOS app še čaka odobritev strani Apple.
+
+00:17:22.753 --> 00:17:25.520
+<v Nejc Žorga Dulmin>Je to še vedno v istem stanju?
+
+00:17:25.700 --> 00:17:37.869
+<v Marko Hercog>V bistvu se premikajo zadeve, ampak Apple je na Androidu ni problemov, zato ker oni v bistvu zelo malo preverjajo vse skupaj.
+
+00:17:37.869 --> 00:17:51.109
+<v Marko Hercog>Na iOS-u pa še imamo ene določene probleme, zato ker hočemo vse eno spraviti skozi čisto izposojo in se pravi izposojo skozi aplikacijo.
+
+00:17:51.109 --> 00:17:56.366
+<v Marko Hercog>In so še trenutno eni problemi z dostopom do kataloga.
+
+00:17:56.366 --> 00:18:13.793
+<v Marko Hercog>Na naših testnih napravah, pa na demo predstavitev, že ta aplikacija teče že kar nekaj časa, ampak nekaj stvari še moremo z njimi uskladiti oziroma še nekaj ping-ponga na to temo.
+
+00:18:13.793 --> 00:18:26.254
+<v Marko Hercog>Jaz mislim, da se eno, ker vidim, da se tudi v Apple-ovem ekosistemu naprave in aplikacije veliko bolje obnašajo kot v Androidu.
+
+00:18:26.254 --> 00:18:41.149
+<v Marko Hercog>Tudi kar se okolja tiče, vidimo, da je vse skupaj dosti bolj stabilno, kar se aplikacije tiče, ker Android aplikacija prva je bila zelo, zelo nestabilna.
+
+00:18:41.149 --> 00:18:44.654
+<v Marko Hercog>Zdaj, ravno pred kratkim smo dali...
+
+00:18:44.654 --> 00:18:50.203
+<v Marko Hercog>Ja, mislimo, da zdaj že lahko rečemo, da bo to šlo skozi.
+
+00:18:50.203 --> 00:19:03.638
+<v Marko Hercog>Prodaje ne bo omogočala, ker rečemo, Android aplikacija bo omogočala tudi prodajo, se pravi, da se bo dalo in kupiti in izposoditi knjigo.
+
+00:19:03.638 --> 00:19:13.178
+<v Marko Hercog>Pri Applu pa to nažalost ni mogoče, ker v bistvu že sama izposoja jim je neke vrste, rečemo, tako.
+
+00:19:13.178 --> 00:19:17.656
+<v Marko Hercog>Nekaj, kar oni niso najbolj navdušeni nad tem.
+
+00:19:17.656 --> 00:19:28.560
+<v Marko Hercog>Zato, ker gre za produkte, ki prihajajo izven njihovega ekosistema in oni od tega finančno nimajo popolnoma nič.
+
+00:19:28.750 --> 00:19:33.710
+<v Nejc Žorga Dulmin>Ja, to pomeni, da bi pač nakup bi mogli delati izven Apple, ne, drugače gre 30%.
+
+00:19:34.700 --> 00:19:40.944
+<v Marko Hercog>V bistvu, ne, nakup bi bil možen zgolj skozi njihovo iBooks trgovino, čisto nič drugega.
+
+00:19:40.944 --> 00:19:49.600
+<v Marko Hercog>Se pravi, da bi vse knjige mogli biti naložene v iBooks, kar pa seveda ni zdaj neka opcija tukaj v tem, v kar se mi gremo.
+
+00:19:49.280 --> 00:19:50.700
+<v Nejc Žorga Dulmin>Ja, seveda, ja.
+
+00:19:51.200 --> 00:20:04.669
+<v Mark Bizilj>A je tehnično mogoče knjigo predčasno vrniti, recimo, da mi ni všeč ali sem jo prebral pred potekom teh 14 dni, oziroma pač koliko bo roke sposoje.
+
+00:20:04.669 --> 00:20:06.960
+<v Mark Bizilj>Je to možno ali bo treba?
+
+00:20:49.700 --> 00:20:54.317
+<v Marko Hercog>To je ena od stvari, ki jih moramo s knjižnicami še uskladiti.
+
+00:20:54.317 --> 00:21:06.752
+<v Marko Hercog>Načeloma smo se za enkrat za štirinajst dogovorili, ampak to je pač testno obdobje tisto, ki bo pokazalo, ali bodo te stvari mogoče varirale od knjižnice do knjižnice.
+
+00:21:06.752 --> 00:21:10.921
+<v Marko Hercog>Načeloma mi bomo knjižnicam dali to možnost, da lahko...
+
+00:21:10.921 --> 00:21:16.208
+<v Marko Hercog>To vrstno stvar določijo same, tako da zaenkrat ostajajo na štirinajst.
+
+00:21:16.208 --> 00:21:20.080
+<v Marko Hercog>Se pa zna zgodit, da bo katera omejila tudi na manj.
+
+00:21:21.650 --> 00:21:25.606
+<v Mark Bizilj>Kaj pa bo mogoče te knjige kdaj kupiti?
+
+00:21:25.606 --> 00:21:33.010
+<v Mark Bizilj>Ne mogoče nujno znotraj tega sistema, vem, da Biblos ni namenjen prodaji.
+
+00:21:33.700 --> 00:21:40.882
+<v Marko Hercog>Načeloma je tako, da Biblos s prvim sedmim začne delati tudi kot normalna spletna knjigarna.
+
+00:21:40.882 --> 00:21:56.808
+<v Marko Hercog>V tem trenutku za nas je, kar se samega testiranja tiče, najbolj kritičen sistem izposoja, ker samim sistemom prodaje imamo že ogromno izkušenj od prej in vse, kar moramo tukaj urediti, so ene malenkosti.
+
+00:21:56.808 --> 00:22:07.894
+<v Marko Hercog>Zato, ker to v bistvu ni povezano z enim tolkim kupom problemov in skripti in povezovanja vsega ostalega skupaj, kot pri sami izposoji knjige.
+
+00:22:07.894 --> 00:22:20.541
+<v Marko Hercog>Tako da s prvim sedmem bo Biblos zaživel kot Biblos Lib, ki bo dejansko mišljen kot spletna knjižnica in normalen Biblos, ki pa bo v bistvu kot spletna knjigarna.
+
+00:22:20.541 --> 00:22:46.460
+<v Marko Hercog>In se tudi se zna zgoditi, da bodo knjige, ki bodo v knjigarni, ne bodo pa v knjižnici, predvsem zaradi samih pravic, ker načeloma obstajajo možnosti, oziroma kar se pravic tiče, predvsem kar se tuje literature tiče, se zna zgoditi, da nekateri založniki ne bodo imeli pravic za izposojo oziroma da bo imeli pravice samo za prodajo.
+
+00:22:46.200 --> 00:22:55.020
+<v Nejc Žorga Dulmin>Pa to potem v tej knjigarni bo še vedno samo Adobe ID ali je to v kakšni drugi formati tudi na voljo?
+
+00:22:54.820 --> 00:22:57.965
+<v Marko Hercog>Ne, v bistvu na enak način bo šlo kot tole.
+
+00:22:57.965 --> 00:23:05.500
+<v Marko Hercog>Čisto enak princip s tem, da pri sposoji ima knjigo eno časovno zanko vgrajeno, pri prodaji pa tega ni.
+
+00:23:06.200 --> 00:23:10.584
+<v Mark Bizilj>Imamo še eno vprašanje, to je seveda bolj za knjižnice.
+
+00:23:10.584 --> 00:23:18.235
+<v Mark Bizilj>A je, ker je to povezano s COBISS-om, a se tudi v COBISS-u da kakšno statistiko voditi izposoje?
+
+00:23:18.235 --> 00:23:22.220
+<v Mark Bizilj>Ali to je samo na vašem koncu, koliko je izposoji?
+
+00:23:24.480 --> 00:23:39.722
+<v Marko Hercog>Tule, tule v bistvu, mi smo že v štartu zasnovali sistem na tak način, da ga povežemo s COBISS-om, koliko se le da in tule, moram reči, da smo z IZUM-om oziroma še vedno zelo dobro sodelujemo.
+
+00:23:39.722 --> 00:23:42.818
+<v Marko Hercog>namreč mi imamo cel sistem povezan v...
+
+00:23:42.818 --> 00:23:47.899
+<v Marko Hercog>Z kompletnimi stvarmi, ki jih rabi knjižnica za svoje delovanje.
+
+00:23:47.899 --> 00:23:56.155
+<v Marko Hercog>Se pravi, po eni strani mi dostopamo do uporabniških podatkov, preko čega omogočimo uporabniku, da se...
+
+00:23:56.155 --> 00:24:12.428
+<v Marko Hercog>Čisto normalno logirajo v Biblos s svojimi podatki za vstop v mojo knjižnico, kar je v bistvu on-time sistem, kar ravno pomeni zdaj v času testiranja ne pritožbe, ki se nekateri niso mogli prijaviti noter.
+
+00:24:12.428 --> 00:24:29.258
+<v Marko Hercog>Potem smo začeli preverjati številke in dobimo nazaj odgovor od IZUM-a, da ne vem, enemu uporabniku, je potekla članarina, eden je imel zamudnino in je v bistvu pač tako, da če je neka blokada na ravni knjižnice.
+
+00:24:29.258 --> 00:24:33.465
+<v Marko Hercog>Pomeni, da tudi tukaj v Biblosu je to takoj prisotno.
+
+00:24:33.465 --> 00:24:42.039
+<v Marko Hercog>Po drugi strani pa v bistvu mi zdaj ravno testiramo povezave, kar se same statistike in vsega ostalega tiče.
+
+00:24:42.039 --> 00:24:48.231
+<v Marko Hercog>Namreč vso poslovanje, vse transakcije bomo mi pošiljali tudi v COBISS sistem.
+
+00:24:48.231 --> 00:24:51.406
+<v Marko Hercog>Se pravi, da bo knjižnica imela vedno...
+
+00:24:51.406 --> 00:25:09.268
+<v Marko Hercog>Realno stanje svojega gradiva vidno tudi preko COBISS-sistema, kar pomeni tudi, da uporabniki, ki bodo iskali knjige preko COBISS-sistema, bodo videli in elektronsko gradivo, ki je na voljo in fizično gradivo, ki je na voljo.
+
+00:25:09.268 --> 00:25:10.776
+<v Marko Hercog>Tako da bo možno...
+
+00:25:10.776 --> 00:25:16.651
+<v Marko Hercog>Čisto normalno poslovanje s tem, da v bistvu mi smo ta E del zgolj dodali.
+
+00:25:16.651 --> 00:25:27.288
+<v Marko Hercog>Knjižnica bo še vedno vse te svoje statistike, ki jih morajo konc leta delati in kar pritiče vsemu temu skupaj, delala tako kot sedaj.
+
+00:25:27.288 --> 00:25:36.100
+<v Marko Hercog>Ta naš del pa bo v bistvu se samo še dodatno zgeneriral, ampak na ravni COBISS-ovih servisov, ne na naši ravni.
+
+00:25:35.910 --> 00:25:44.983
+<v Marko Hercog>Mi bomo seveda imeli en kup drugih statistik, ki pa bodo predvsem šle na temo obnašanja uporabnikov in bralnih navad in takih stvari.
+
+00:25:44.983 --> 00:25:52.010
+<v Marko Hercog>Dočim, kar se pa pač teh, rečemo, temo službenih statistik tiče, pa bodo vse na voljo znotraj COBISS-a.
+
+00:25:52.200 --> 00:26:02.720
+<v Mark Bizilj>Torej, čeprav razumem, je vsaka knjiga povezana tudi z ustreznim zapisom v COBISS-u in ko je tukaj sposojena, se v COBISS-u vidi, da je sposojena.
+
+00:26:02.460 --> 00:26:18.722
+<v Marko Hercog>Ja, in tole ne vemo, če bo čisto v realnem času teklo, ker to ni nekaj mission critical podatek, ampak mislimo pač, da če ne drugega, bo v bistvu vsaj neka časovna sinhronizacija tega prometa se izvajala.
+
+00:26:18.722 --> 00:26:19.360
+<v Marko Hercog>Odlično.
+
+00:26:19.700 --> 00:26:26.300
+<v Nejc Žorga Dulmin>Gospod Marko, imate vi še kaj, mogoče kaj, zglede projekta, kar nismo obdelali?
+
+00:26:26.200 --> 00:26:30.210
+<v Marko Hercog>V bistvu mislim, da smo se dotaknili kar neke stvari.
+
+00:26:30.210 --> 00:26:36.944
+<v Marko Hercog>Tu je še ogromno enih tehničnih stvari zadaj, ki po mojih nima smisla narazno razgorjati.
+
+00:26:36.944 --> 00:26:52.606
+<v Marko Hercog>Dejstvo je v bistvu, da sam Biblos je zdaj še vedno v eni testni fazi in to mi poskušamo opozarjati, kako se le da, da v bistvu ni tako slabe volje pri uporabnikih, ker vemo, da nekateri stvari še ne delajo.
+
+00:26:52.606 --> 00:27:02.442
+<v Marko Hercog>Predvsem se poskušamo zdaj v tem obdobju testiranja ogromno naučiti, preučiti scenarije, ki jih nismo mogli sami prej potestirati.
+
+00:27:02.442 --> 00:27:10.462
+<v Marko Hercog>Mislim, da tule so knjižnice tudi zelo dober partner in v bistvu prihajajo z zelo dobrim feedbackom nazaj.
+
+00:27:10.462 --> 00:27:24.081
+<v Marko Hercog>Lahko povem, da imamo tudi ogromno odziva na mail, kjer zraven nekih vprašanj dobivamo tudi ogromno ene spodbude, kar v končni fazi vidimo, da je nek korak v pravo smer vse skupaj.
+
+00:27:24.081 --> 00:27:50.033
+<v Marko Hercog>Tako da upamo samo, da bojo slovenski založniki počasi videli, da pa je čas, da se premaknejo tudi na digitalno področje in začnejo počasi vse skupaj malo bolj konkretno razmišljati in realizirati še stvari, ki so, ker načeloma to ni nek proces, ki se lahko zgodi čez noč, da založnik prejde na e-gradivo, ker je treba kar nekaj zadev urediti.
+
+00:27:50.033 --> 00:28:00.096
+<v Marko Hercog>Predvsem je pa tu ena od večjih stvari, ki najbolj tare slovenske založnike in to je znanje v zvezi s samimi pretvorbami v e-formate.
+
+00:28:00.096 --> 00:28:05.998
+<v Marko Hercog>In tudi tule se zdaj mi v bistvu predvsem angažiramo, ker imamo najbrž, ker...
+
+00:28:05.998 --> 00:28:18.785
+<v Marko Hercog>Vidimo, da v Sloveniji sicer je znanje, ampak nobeden se s tem res ne ukvarja do te mere resno, da bi to lahko kar nekam porino 50-60 knjig in bi jih čez en teden dobil.
+
+00:28:18.785 --> 00:28:27.637
+<v Marko Hercog>Tako da čisto možno, da se bo do te konverzije začela izvajati v tujini, kjer so pač ti servisi veliko bolj dostopni.
+
+00:28:27.637 --> 00:28:34.220
+<v Marko Hercog>Po naših testiranjih tudi dajo kar dobre rezultate za tem sprejemljive finančne vložke.
+
+00:28:35.420 --> 00:28:42.580
+<v Nejc Žorga Dulmin>Ok, gospod Marko Hercog, najlepša hvala, da ste se nam oglasili, pa upam, da se še kdaj slišimo.
+
+00:28:42.400 --> 00:28:44.700
+<v Marko Hercog>Me je veselilo in hvala za vprašanje.
+
+00:28:44.480 --> 00:28:45.925
+<v Nejc Žorga Dulmin>Hvala, svi danes.
+
+00:28:45.925 --> 00:28:57.736
+<v Nejc Žorga Dulmin>Ok, zdaj smo zvedeli kar dosti o Biblosu česar prav nismo vedeli, ker smo že toliko časa na zvezi, kar pa imamo naprej na naša priporočila.
+
+00:28:57.736 --> 00:29:00.200
+<v Nejc Žorga Dulmin>Mark, kaj si pripravi za nas?
+
+00:29:00.200 --> 00:29:11.836
+<v Mark Bizilj>Ok, jaz sem eno aplikacijo, ki jo uporabljam čist vsak dan, v bistvu skozi, ko sem v računalniku, ker je skozi odprta v ozadju.
+
+00:29:11.836 --> 00:29:14.218
+<v Mark Bizilj>In imenuje se iStat Menus.
+
+00:29:14.218 --> 00:29:21.548
+<v Mark Bizilj>To je prilagodljiva zdeva, ki ti v zgornji, ne vem, vrstici zraven urce, kaže...
+
+00:29:21.548 --> 00:29:27.321
+<v Mark Bizilj>Obremenitev računalnika, razne statistike v računalniku recimo.
+
+00:29:27.321 --> 00:29:34.101
+<v Mark Bizilj>Pol lahko imaš tudi zamenjati lahko uro, zamenjati lahko default baterijo.
+
+00:29:34.101 --> 00:29:49.860
+<v Mark Bizilj>Ti da več podatkov, recimo, če kliknem na mojo baterijo, mi piše, da je trenutno 78%, še 2 ure 40, da si imel 66 krat polno do zdaj in da je 89% zdrava, kar koli to pomeni.
+
+00:30:12.600 --> 00:30:29.384
+<v Mark Bizilj>Tukaj v študentskem domu imamo zanič internet in lahko takoj samo, da pogledamo, da skoraj na vši covi nahajamo, da je grenet za 3,1 kilobajte dovolj zakon.
+
+00:30:29.384 --> 00:30:31.859
+<v Mark Bizilj>Preklet zanič internet.
+
+00:30:31.859 --> 00:30:42.725
+<v Mark Bizilj>In teda, stvari lahko združiš skup, mislim, da ti res vsa pregledna, zasebno, kaj bi kdaj koli hotel.
+
+00:30:42.725 --> 00:30:59.940
+<v Mark Bizilj>Pol, prek tega lahko povežeš se na VPN, prek nastavitev za net, podatkov za net, lahko pogledaš nek svoj eksterni IP, interni IP, se povežeš na kaj žive, pa na.
+
+00:30:59.940 --> 00:31:00.440
+<v Mark Bizilj>Itd.
+
+00:31:00.370 --> 00:31:04.781
+<v Mark Bizilj>Pol maš, ne vem, nadzor nad ventilatorji.
+
+00:31:04.781 --> 00:31:21.243
+<v Mark Bizilj>Lahko štimaš ventilatorji, lahko ugotoviš, da trenutno se, da je trenutno luč v ekranu porabila 46V ali V, pred 1V, in da baterija trenutno dela z 2,89A.
+
+00:31:21.243 --> 00:31:27.160
+<v Mark Bizilj>In da je moja trenutna ambientna svetloba minus 4 luxe.
+
+00:31:29.700 --> 00:31:33.222
+<v Nejc Žorga Dulmin>Ja, no cool, super, super, hvala.
+
+00:31:33.222 --> 00:31:39.200
+<v Nejc Žorga Dulmin>No, Alan, ti pa rad tečeš pravi zapisek za tale podcast.
+
+00:31:39.380 --> 00:31:43.160
+<v Mark Bizilj>Ja, takole, rad, no, rad bi rad tekel.
+
+00:31:43.320 --> 00:31:45.100
+<v Nejc Žorga Dulmin>Ja, poznam to, ja.
+
+00:31:44.800 --> 00:31:46.319
+<v Mark Bizilj>Takole, in se...
+
+00:31:46.319 --> 00:31:47.269
+<v Mark Bizilj>Se trudim.
+
+00:31:47.269 --> 00:32:00.183
+<v Mark Bizilj>V devetnaeste epizodi moja tehtnica Tvita sem med aplikacijami, za dokumentiranje življenja, predlagal Sports Tracker za beleženje teka.
+
+00:32:00.183 --> 00:32:11.199
+<v Mark Bizilj>Ampak meni je v Sports Trackerju manjkala ena funkcija, ki mi v tem Appu, ki jo danes priporočam, ta aplikacija ima.
+
+00:32:11.199 --> 00:32:18.036
+<v Mark Bizilj>Aplikacija se imenuje Runkeeper, je spet en tracker z teka oziroma hoje.
+
+00:32:18.036 --> 00:32:29.716
+<v Mark Bizilj>Ali kakršnekoli druge tako športne aktivnosti, razen kakršnih borilnih veščin, verjetno ne bi bilo lih najboljše to trekat.
+
+00:32:29.716 --> 00:32:35.793
+<v Mark Bizilj>Funkcija, ki mi je manjkala tam, ki ta ima, je namreč plan teka.
+
+00:32:35.793 --> 00:32:50.227
+<v Mark Bizilj>Ta aplikacija omogoča, da vnesemo vanjo plan, takšen kot smo si ga zamislili, recimo toliko minut počasnega teka, potem toliko minut hitrega teka in ...
+
+00:32:50.227 --> 00:32:55.830
+<v Mark Bizilj>Dodatnih toliko minut šprinta in to ponovi x krat po želji.
+
+00:32:55.830 --> 00:33:04.376
+<v Mark Bizilj>Tako da to damo notri in nam aplikacija med tem, ko tečemo, o to govori, glasovno sporoča.
+
+00:33:04.376 --> 00:33:15.296
+<v Mark Bizilj>Ok, zdaj si tekel toliko časa, prešaltaj zdaj na ta drugi segment, zdaj na ta tretji segment, tako da lepo te vodi.
+
+00:33:15.296 --> 00:33:19.949
+<v Mark Bizilj>Ma pa tudi svoje lasne plane teka, ki so zastonj.
+
+00:33:19.949 --> 00:33:33.054
+<v Mark Bizilj>Nekateri se samo prijaviš in je tam potem prav razpored po dnevih, kdaj se teče, kdaj se ne in se potem držiš teh dnevov in tako treniraš.
+
+00:33:33.054 --> 00:33:40.366
+<v Mark Bizilj>Pa lepo potem seveda ali na aplikaciji ali na spletni strani si potem gledaš.
+
+00:33:40.366 --> 00:33:53.660
+<v Mark Bizilj>Najboljše rezultate, ti zbere povprečje, ti zbere najboljše čase oziroma najdaljšo daljavo, najboljši tempo, kako bi bilo v angliščini pace.
+
+00:33:56.530 --> 00:33:59.041
+<v Mark Bizilj>Ritem, hitrost in tako.
+
+00:33:59.041 --> 00:34:01.006
+<v Mark Bizilj>V glavnem lepa je.
+
+00:34:01.006 --> 00:34:10.066
+<v Mark Bizilj>Poveže se z playlistami v Music aplikaciji, tako da potem še poslušaš direktno tam.
+
+00:34:10.066 --> 00:34:17.925
+<v Mark Bizilj>Se pravi, samo začneš nek plan teka, daš start in on sam zalavfa glasbo.
+
+00:34:17.925 --> 00:34:19.890
+<v Mark Bizilj>Izbrano playlisto.
+
+00:34:21.080 --> 00:34:26.700
+<v Nejc Žorga Dulmin>Prijatelje lahko dodaš, ker mislim, da si danes mene dodal, sam jaz ne uporabljam več tega.
+
+00:34:26.700 --> 00:34:27.557
+<v Mark Bizilj>Ja, tako.
+
+00:34:27.557 --> 00:34:33.842
+<v Mark Bizilj>Če želiš, lahko daš Facebook prijatelje ali prijatelje iz imenika.
+
+00:34:33.842 --> 00:34:39.461
+<v Mark Bizilj>Aplikacija te prijazno vpraša, če ji dovoliš dostop do tja.
+
+00:34:39.461 --> 00:34:48.602
+<v Mark Bizilj>Če dovoliš, pa če izbereš ljudi, ki jih želiš dodati ali tiste, ki že uporabljajo to aplikacijo.
+
+00:34:48.602 --> 00:34:54.697
+<v Mark Bizilj>Recimo, Nejc, sem videl tebe, da jo uporabljaš, pa sem te dodal.
+
+00:34:54.697 --> 00:34:56.982
+<v Mark Bizilj>In lahko potem to deliš.
+
+00:34:56.982 --> 00:34:58.982
+<v Mark Bizilj>Zdaj je čas, da spet.
+
+00:34:58.982 --> 00:35:10.600
+<v Mark Bizilj>Pa še, bom povedal še to, v kombinaciji z Strix, tisto aplikacijo, ko si ti ne vem kdaj priporočal, je res tak motivacija.
+
+00:35:11.700 --> 00:35:13.286
+<v Nejc Žorga Dulmin>Ja, super, hvala.
+
+00:35:13.286 --> 00:35:35.486
+<v Nejc Žorga Dulmin>Jaz imam nekaj za Mac uporabnike, ki vsake tolk časa mora biti na Windows mašini in to sem jaz, ker v službi pač imam Windows 8 oziroma pač Windows in ko se enkrat na Macu navadaš na tist invert scroll, na tist, ki gre miška v drugo smer.
+
+00:35:35.486 --> 00:35:46.494
+<v Nejc Žorga Dulmin>Kot zadnjih petnaest let, pa prideš pol na šiht, ne, ti je totalno čudo, ne znaš scrollat, vse gre v napačno smer, ne.
+
+00:35:46.494 --> 00:35:55.169
+<v Nejc Žorga Dulmin>In sem kmal po tistem, ker sem se na Maca navadil, tako in poiskal tudi v službe eno rešitev.
+
+00:35:55.169 --> 00:36:00.952
+<v Nejc Žorga Dulmin>Kako zdaj to obrniti, ker znotraj Windowsa v te nastavitve ni.
+
+00:36:00.952 --> 00:36:08.228
+<v Nejc Žorga Dulmin>In je v bistvu taka dost butasta, ampak delujoča in čist funkcionalna rešitev.
+
+00:36:08.228 --> 00:36:17.369
+<v Nejc Žorga Dulmin>Naložiš en programček, ki se mu reče AutoHotkey, ki je tudi za take makroje in take stvari delati.
+
+00:36:17.369 --> 00:36:35.466
+<v Nejc Žorga Dulmin>Tako, če morate kdaj nekaj zoprne, ponavljajoče taske delati, nekaj klik, enter, presledek, klik, enter, presledek, to se da vse s tem AutoHotkeyjem posneti in potem zalaufati kot nek tak makro.
+
+00:36:35.466 --> 00:36:39.850
+<v Nejc Žorga Dulmin>No in naložiš ta AutoHotkey, potem zdownloadaš.
+
+00:36:39.850 --> 00:36:48.245
+<v Nejc Žorga Dulmin>tole skriptico, oziroma lahko jo skopiraš tudi z te strani, k, ki bom dal povezavo do nje.
+
+00:36:48.245 --> 00:36:57.480
+<v Nejc Žorga Dulmin>In kar ta skripto naredi je potem, da reče računalniku vsakič ko gre wheel up, pošli ti wheel down.
+
+00:36:57.480 --> 00:37:07.554
+<v Nejc Žorga Dulmin>Tako da, ko ti skrolaš, rečeš računalniku najprej pejt gor in potem ta AutoHotkey, ki to obrne, na pejt gor.
+
+00:37:07.554 --> 00:37:11.658
+<v Nejc Žorga Dulmin>In potem normalno skrolaš v kontra pa v sod.
+
+00:37:11.658 --> 00:37:26.210
+<v Nejc Žorga Dulmin>In potem tukaj je tudi zabavna del, ko pride kakšni kolegi do svojega računalnika in so totalno nerodni, pa scrollanje, ker jim sploh ni jasno, kaj je zato.
+
+00:37:32.570 --> 00:37:33.730
+<v Marko Hercog>Scroll, troll.
+
+00:37:34.290 --> 00:37:34.970
+<v Mark Bizilj>Ja.
+
+00:37:34.730 --> 00:37:35.450
+<v Nejc Žorga Dulmin>tako je.
+
+00:37:35.450 --> 00:37:36.260
+<v Nejc Žorga Dulmin>Ej, Nejc!
+
+00:37:36.260 --> 00:37:36.760
+<v Nejc Žorga Dulmin>Jo!
+
+00:37:46.140 --> 00:37:58.165
+<v Mark Bizilj>In s tistim ima to ful probleme, zato ker, kaj preveč scrollov naenkrat se muči zmešanje delati.
+
+00:37:58.165 --> 00:38:15.200
+<v Mark Bizilj>Tako pa sem dobil nekaj drugega, lihti tako, kaj se imenuje WizMouse, ki je tudi zastonj, pa isto to stvar omogoča, ni nek hack, plus...
+
+00:38:42.700 --> 00:38:45.388
+<v Nejc Žorga Dulmin>Dajmo zapakirati 26.
+
+00:38:45.388 --> 00:38:52.110
+<v Nejc Žorga Dulmin>epizodo, zdaj smo že čez četrt stoletja, a kaj ne.
+
+00:38:52.110 --> 00:39:00.175
+<v Nejc Žorga Dulmin>ne alan tako je .co če ne zgodite v lečnem službu z Hrvaško.
+
+00:39:00.175 --> 00:39:04.611
+<v Nejc Žorga Dulmin>En gospod Mark, ki je se videl...
+
+00:39:04.611 --> 00:39:23.295
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, na Twitterju me najdete pod vzdevkom NejcD, sicer se ukvarjam z izobraževanjem in pišem tudi za jabolko.org.
+
+00:39:23.295 --> 00:39:41.711
+<v Nejc Žorga Dulmin>Zdaj pa na hitro povezave najdete na bitni.dulmin.si, pod številko 26, Twitter bitni pogovori in e-poštni naslov bitnipogovori@gmail.com.
+
+00:39:41.711 --> 00:39:50.314
+<v Nejc Žorga Dulmin>Če bo kdo kakšno oceno dal v iTunes, bomo pa tudi seveda veseli.
+
+00:39:50.314 --> 00:39:55.960
+<v Nejc Žorga Dulmin>Lepo se imajte do naslednjič, lep pozdrav!
+
+00:39:55.700 --> 00:39:57.252
+<v Mark Bizilj>Lahko noč.
+
+00:39:57.252 --> 00:39:58.960
+<v Mark Bizilj>Nasvidenje.
+
+00:40:12.800 --> 00:40:14.451
+<v Nejc Žorga Dulmin>Mark, a se slišimo?
+
+00:40:14.451 --> 00:40:14.951
+<v Nejc Žorga Dulmin>Ja.
+
+00:40:14.711 --> 00:40:28.960
+<v Nejc Žorga Dulmin>Ok, zato ker te je vmes ful prekinjal in mi da si bil sam tih, pa sem mislil, naj pove, pol si dol padel z pogovora in pol si prišel nazaj in pol si še kar govoril.
+
+00:40:30.020 --> 00:40:35.220
+<v Mark Bizilj>Ha, jaz se čakal na kakšen feedback, ampak dober, vse je ok, jaz sem sam govoril, govoril, govoril.

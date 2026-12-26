@@ -1,0 +1,1815 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:03.580 --> 00:00:06.250
+<v Nejc Žorga Dulmin>Dobro dan in dobrodošli v 168.
+
+00:00:06.250 --> 00:00:08.475
+<v Nejc Žorga Dulmin>epizodi Bitnih pogovorov.
+
+00:00:08.475 --> 00:00:09.543
+<v Nejc Žorga Dulmin>Danes je 18.
+
+00:00:09.543 --> 00:00:16.840
+<v Nejc Žorga Dulmin>maj 2017, moje ime je Nejc Žorga Dulmin, z nami pa je danes kot vedno Mark Bizilj.
+
+00:00:16.940 --> 00:00:18.740
+<v Mark Bizilj>In Nejc, dobro teden.
+
+00:00:18.640 --> 00:00:20.300
+<v Nejc Žorga Dulmin>Jo, groza.
+
+00:00:20.460 --> 00:00:23.096
+<v Mark Bizilj>Zelo enkrat tebe je, jaz tebe.
+
+00:00:23.096 --> 00:00:23.596
+<v Mark Bizilj>Ja.
+
+00:00:23.700 --> 00:00:33.820
+<v Nejc Žorga Dulmin>Hahahaha, jo, že včeraj so prestavljali, da je tako gužo, pa danes gužo in še in tudi, ko ne bova snimati, še naprej klikati in aha.
+
+00:00:33.640 --> 00:00:45.680
+<v Mark Bizilj>No, najboljšo bomo poljeno zjednaveli polnih epizod vsega cajta, kakor je kako stvari se rodil, čeprav bomo oklestili stvari, kakor se bo dal, da bo lahko neče napredelati.
+
+00:00:45.700 --> 00:00:49.879
+<v Nejc Žorga Dulmin>Ja, pa še najcmo tira, kar je double punch, ne.
+
+00:00:49.879 --> 00:01:02.240
+<v Nejc Žorga Dulmin>In čakaj, to mi je neverjetno, ne, prej sva imela na deset dni, a veš, zdaj so sam štirje več, tako, ne, pač ne toliko ogromen, veliko več.
+
+00:01:02.100 --> 00:01:04.360
+<v Mark Bizilj>No, ok, skor 50% več.
+
+00:01:04.320 --> 00:01:08.420
+<v Nejc Žorga Dulmin>Ja, ampak je pa tako, se pa zdi, da je stvari pol več.
+
+00:01:08.720 --> 00:01:22.880
+<v Mark Bizilj>Mislim, so kakšni tedni, ki so pač, ki so bolj polni, kaj drugi, ne, recimo, pač, ja, v tem času med epizodami se je zgodilo toliko veliko stvari, da nič ne bomo prišli do vseh, ampak, ja.
+
+00:01:23.360 --> 00:01:25.343
+<v Nejc Žorga Dulmin>Vse stvari so se zgodile, vse.
+
+00:01:25.343 --> 00:01:32.415
+<v Nejc Žorga Dulmin>Marko, na nadaljevanju imaš tudi eno aplikacijo, ki bi res priporočil, zato, ker na konc ne bo časa, menda.
+
+00:01:32.415 --> 00:01:32.915
+<v Nejc Žorga Dulmin>Aha.
+
+00:01:32.680 --> 00:01:35.720
+<v Nejc Žorga Dulmin>Ker bo še zregače, zdaj poveš, ko kar na konc.
+
+00:01:35.700 --> 00:01:38.580
+<v Mark Bizilj>Ja, ker nekaj se počasa, pa ne bi povedal.
+
+00:01:38.580 --> 00:01:46.191
+<v Mark Bizilj>Gledam, AirPodi so zakon, ampak ki jih hočeš uporabljati z meko, je kdaj občasno malo beden preklopati na njih.
+
+00:01:46.191 --> 00:02:25.823
+<v Mark Bizilj>mhm zato ker starejšimi meki moraš iti v bluetooth z novejšimi meki načeloma greš v zvočniček pa se tam pojavijo enkrat čeprav v, v, v, kaj sem jih jaz dubil je to delal zanesljivo, vsakič ko sem pač go, sem počakal, je dve sekunde so se pojavile, lih tko kukor, kaj greš na telefonu se občasno ne pojave, tako je čeprav na telefonu se še zmeram pojaviti, trej no Po ene dve update, potem je bil en update, ki se sploh niso več tam pojavili in potem je bil še en update, ki se zdaj tako pojavijo občasno in zmeram pa dela, če greš v bluetooth, zberiš AirPods in klikneš connect.
+
+00:02:25.823 --> 00:02:28.360
+<v Mark Bizilj>Je meni tudi občasno, je meni nikoli.
+
+00:02:28.360 --> 00:02:30.200
+<v Nejc Žorga Dulmin>Jaz moram vedno connectati.
+
+00:02:29.700 --> 00:02:33.674
+<v Mark Bizilj>Ja, ko maš starejši Bluetooth ali nekaj, ne vem točno kaj.
+
+00:02:33.674 --> 00:02:34.291
+<v Mark Bizilj>Ja, vsej.
+
+00:02:34.291 --> 00:02:35.045
+<v Mark Bizilj>No, glavno.
+
+00:02:35.045 --> 00:02:39.225
+<v Mark Bizilj>In meni je to pač klikniti, konektiti, Bluetooth pač ful, ne.
+
+00:02:39.225 --> 00:02:42.514
+<v Mark Bizilj>To se mogoče da s Keyboard Maestrom tudi rešiti.
+
+00:02:42.514 --> 00:02:48.544
+<v Mark Bizilj>Ampak drugače je en app, ki se imenuje Tooth Fairy, na App Store stane 3€ ali malo menj.
+
+00:02:48.544 --> 00:02:52.518
+<v Mark Bizilj>In vse kar je, je pač utility, ki živi v menu baru na vrh.
+
+00:02:52.518 --> 00:02:56.287
+<v Mark Bizilj>In ga lahko klikneš in se poveže avtomatsko na AirPods.
+
+00:02:56.287 --> 00:02:59.439
+<v Mark Bizilj>Ali pa lahko naštimaš bližnjico na tipkovnici.
+
+00:02:59.439 --> 00:03:00.261
+<v Mark Bizilj>In to je to.
+
+00:03:00.261 --> 00:03:03.550
+<v Mark Bizilj>To je njegova edina funkcija in en gumb in dela.
+
+00:03:03.550 --> 00:03:05.880
+<v Mark Bizilj>In jaz sem zelo zadovoljen z njim.
+
+00:03:06.200 --> 00:03:11.699
+<v Nejc Žorga Dulmin>Evo, med tem, kar si govoril, sem si inštaliral in že uredil zadevo.
+
+00:03:11.699 --> 00:03:13.640
+<v Nejc Žorga Dulmin>Aha, še launch at login.
+
+00:03:13.640 --> 00:03:17.300
+<v Mark Bizilj>Ja, pa tudi, da ga ni v doku, moraš še posebej klikniti.
+
+00:03:17.300 --> 00:03:19.178
+<v Nejc Žorga Dulmin>Sem pustil, da je v doku?
+
+00:03:19.178 --> 00:03:20.980
+<v Nejc Žorga Dulmin>A ja, da ni v doku, aha.
+
+00:03:20.720 --> 00:03:22.260
+<v Mark Bizilj>Da ga moraš samo na vrh, ne?
+
+00:03:22.260 --> 00:03:28.120
+<v Nejc Žorga Dulmin>Čakaj, zdaj te ne slišim, ker sem se glihkar odklopil, pa na sreč, moram pritisniti.
+
+00:03:28.100 --> 00:03:29.665
+<v Mark Bizilj>Hoče li biti v doku?
+
+00:03:29.665 --> 00:03:30.165
+<v Mark Bizilj>Ja.
+
+00:03:30.080 --> 00:03:32.013
+<v Nejc Žorga Dulmin>Zdaj sem nazaj, zdaj te slišim?
+
+00:03:32.013 --> 00:03:32.513
+<v Nejc Žorga Dulmin>Ja.
+
+00:03:33.320 --> 00:03:34.280
+<v Mark Bizilj>Jep, okej.
+
+00:03:34.200 --> 00:03:35.320
+<v Nejc Žorga Dulmin>Gledam.
+
+00:03:35.320 --> 00:03:37.080
+<v Nejc Žorga Dulmin>Dela, dela.
+
+00:03:37.180 --> 00:03:37.834
+<v Mark Bizilj>Dela, no.
+
+00:03:37.834 --> 00:03:41.320
+<v Mark Bizilj>To je nadaljevanje za danes, te gremo pa naprej.
+
+00:03:41.500 --> 00:03:55.100
+<v Nejc Žorga Dulmin>Ej, govorice, tole sem me šel danes videti, ampak na Bloombergu bil članek o tem, da zdaj, ko je Microsoft vršil s svojimi laptopi, ne bi Apple tudi v kratkem nadgradil svoje laptopi.
+
+00:03:55.200 --> 00:04:03.360
+<v Mark Bizilj>Ja, skozi več govoric okol tega, da bo ene par stvari, pa hardware stvari na WWDC-ju.
+
+00:04:03.280 --> 00:04:05.360
+<v Nejc Žorga Dulmin>Ja, kar že dolg ni bilo.
+
+00:04:05.160 --> 00:04:06.778
+<v Mark Bizilj>Ja, od 2012 se mi zdi.
+
+00:04:06.778 --> 00:04:17.738
+<v Mark Bizilj>V glavnem, ja, pač laptopi, pač mali spec bump, retin, da bo imel Kaby Lake procesore, ki so zdaj te novi, ki so iz oktobera imajo Skylake procesore.
+
+00:04:17.738 --> 00:04:20.091
+<v Mark Bizilj>in po možnosti upgrade MacBooka.
+
+00:04:20.091 --> 00:04:22.739
+<v Mark Bizilj>Čeprav, verjetno bo dobil USB-C, ne?
+
+00:04:22.739 --> 00:04:24.504
+<v Mark Bizilj>Ne, wait, sej ga že ima.
+
+00:04:24.504 --> 00:04:26.785
+<v Mark Bizilj>Ne, ne bo dobil, sej ga že ima.
+
+00:04:26.785 --> 00:04:30.021
+<v Mark Bizilj>Ampak verjetno ne bo dobil tudi Thunderbolt.
+
+00:04:30.021 --> 00:04:37.891
+<v Mark Bizilj>Problem je, ful je bilo dober, da bi imela tist stvar Thunderbolt, pa da bi podpirala recimo 5K zaslon, ne?
+
+00:04:37.891 --> 00:04:44.879
+<v Mark Bizilj>In problem je, da čip kaj noter, pač ta Core M ne podpira tega, ker je toliko pač low spec čip.
+
+00:04:44.879 --> 00:04:59.369
+<v Mark Bizilj>Če bi nekako ratal ne Core M čip noter dati, pa če te najbolj nizkoenergetske, ki niso Core M, bi bilo ful boljšo, ampak pa če je na njen, da nimajo ventilatorja, tako da mislim, da to še ni možno.
+
+00:04:59.369 --> 00:05:07.459
+<v Mark Bizilj>Tako da se zdaj bo to tudi nek spec bump tega, ampak tega laptopa, torej MacBook 1, niso update-ali že en let.
+
+00:05:07.459 --> 00:05:07.959
+<v Mark Bizilj>Ja.
+
+00:05:07.459 --> 00:05:11.460
+<v Nejc Žorga Dulmin>en let, ne, spomlati je bilo, mislim, da je še aprila bil, meni se zdi.
+
+00:05:12.600 --> 00:05:14.797
+<v Mark Bizilj>Tako da zdaj je lihti čas.
+
+00:05:14.797 --> 00:05:20.036
+<v Mark Bizilj>Mislim, da ne bo nič težavega, da zdaj pač imamo nove laptopi.
+
+00:05:20.036 --> 00:05:26.965
+<v Mark Bizilj>Pa mogoče, pač za te, za Macbook Proje, je bila govorica, pač da bo imel baterije.
+
+00:05:26.965 --> 00:05:31.443
+<v Mark Bizilj>Tako, stopniča stoneljene, kot jih ima v Macbook One.
+
+00:05:31.443 --> 00:05:45.977
+<v Mark Bizilj>Ampak potem, da jim to ni ratilo narediti v času, prednjega izdalj, in da ima zato slabšo baterijo, kot so jo oni interno predvideli, ker tudi pač ima malo slabšo baterijo.
+
+00:05:45.977 --> 00:05:51.300
+<v Mark Bizilj>Tako da mogoče bo zdaj te verzije imele to posodobitev, mogoče.
+
+00:05:51.090 --> 00:05:53.185
+<v Nejc Žorga Dulmin>Tako, kot bi mogli biti, ne.
+
+00:05:53.185 --> 00:05:53.685
+<v Nejc Žorga Dulmin>Ja.
+
+00:05:54.090 --> 00:05:57.630
+<v Mark Bizilj>To pa te druga govorica je, da bo mogoče tudi nove iPadi.
+
+00:05:57.700 --> 00:06:01.180
+<v Nejc Žorga Dulmin>In tretje govorico, da mogoče Siri speaker pride, ne?
+
+00:06:01.100 --> 00:06:02.480
+<v Mark Bizilj>Ja, to tudi.
+
+00:06:02.820 --> 00:06:07.570
+<v Nejc Žorga Dulmin>Ta je sicer tako še najbolj nevrjetna v teh vseh, no.
+
+00:06:07.570 --> 00:06:17.340
+<v Nejc Žorga Dulmin>Ampak ja, za, lahko bi bil, da un deset pa pol inče, ne, ali koliko zdi, da pride do roba trenutnega 9,7, ne.
+
+00:06:17.200 --> 00:06:28.413
+<v Mark Bizilj>Tudi zdaj v iOS 10.3.3 so neki novi wallpaperi, ki jih dobiš samo, če imaš ta velik iPad Pro, ampak so resolucije, ki ni za noben iPad.
+
+00:06:28.413 --> 00:06:31.320
+<v Mark Bizilj>Tako da ne vemo čisto, če kam paše.
+
+00:06:32.320 --> 00:06:33.660
+<v Nejc Žorga Dulmin>The best.
+
+00:06:33.640 --> 00:06:35.600
+<v Mark Bizilj>Ja, to pa...
+
+00:06:35.600 --> 00:06:38.500
+<v Nejc Žorga Dulmin>kam pa paše iPad mini, mene zanima, ne?
+
+00:06:38.680 --> 00:06:40.320
+<v Mark Bizilj>V koš, Nejc, v koš.
+
+00:06:41.460 --> 00:06:43.719
+<v Nejc Žorga Dulmin>Ja, vse tako kaže.
+
+00:06:43.719 --> 00:06:45.100
+<v Nejc Žorga Dulmin>menda je...
+
+00:06:45.700 --> 00:06:49.134
+<v Mark Bizilj>Govorica je ta, da ga bodo nehali delati.
+
+00:06:49.134 --> 00:06:49.634
+<v Mark Bizilj>Ja.
+
+00:06:49.385 --> 00:06:50.641
+<v Mark Bizilj>Mislim, serijo.
+
+00:06:50.641 --> 00:06:52.400
+<v Mark Bizilj>Da ne bo več minijev.
+
+00:06:52.200 --> 00:07:02.382
+<v Nejc Žorga Dulmin>Ja, saj, mislim, po moji čegle, pač, pač če gleda neke cifre prodaje in da to ful, da je ful, da nisim mislila, daj, zaklapa bi.
+
+00:07:02.382 --> 00:07:09.860
+<v Nejc Žorga Dulmin>Telefoni so veliki in un iPad bo pa zdaj, če pride un deset pa pol inč in bo pa itak the best.
+
+00:07:10.020 --> 00:07:18.170
+<v Mark Bizilj>Ja, sej, ne vem, jaz, verjetno en kup ljudi, ki ima iPad, zato da gleda YouTube pa bere stvari, jim je mini precej kul.
+
+00:07:18.170 --> 00:07:18.670
+<v Mark Bizilj>Ja.
+
+00:07:18.375 --> 00:07:19.060
+<v Mark Bizilj>Ampak, ja.
+
+00:07:18.700 --> 00:07:23.394
+<v Nejc Žorga Dulmin>O plusu, veš, mini sedem inčen kva še vedno več kot 200 evrov.
+
+00:07:23.394 --> 00:07:27.180
+<v Nejc Žorga Dulmin>Tisti Amazonovi so pa tako, za 70 evrov jih dobiš.
+
+00:07:27.180 --> 00:07:28.900
+<v Mark Bizilj>No, v Slovenijo?
+
+00:07:29.260 --> 00:07:35.240
+<v Nejc Žorga Dulmin>Ja, ne vem, na nemškem sem glih malo iz Firbca gledal včeraj, pa meni se zdi, da je do sedaja.
+
+00:07:35.240 --> 00:07:36.948
+<v Mark Bizilj>Okej, ja, to je cool.
+
+00:07:36.948 --> 00:07:40.200
+<v Mark Bizilj>Ali pa greš v Apple, kupiš neko Android.
+
+00:07:40.200 --> 00:07:46.376
+<v Nejc Žorga Dulmin>Ok, ne, lažem tega, piše, da ne, ampak vse je seda, kako drugač.
+
+00:07:46.376 --> 00:07:57.666
+<v Nejc Žorga Dulmin>In ta je zelo znižen, vse je tle neka akcija, ne vem kva, iz 70 na 55, ne vem kaj dobiš, nekaj dobiš na Prime zadevo.
+
+00:07:57.666 --> 00:08:02.587
+<v Nejc Žorga Dulmin>8 giga sicer samo, 16 giga model je pa 10 evra več.
+
+00:08:02.587 --> 00:08:08.280
+<v Nejc Žorga Dulmin>80 evra, evo, za 16 giga sedem inčno tablico, kar je norac.
+
+00:08:08.200 --> 00:08:09.286
+<v Mark Bizilj>Z reklamami?
+
+00:08:09.286 --> 00:08:10.100
+<v Mark Bizilj>Verjetno.
+
+00:08:10.800 --> 00:08:15.086
+<v Nejc Žorga Dulmin>Ne, mit Spezialangeboten, ne vem.
+
+00:08:15.086 --> 00:08:20.540
+<v Nejc Žorga Dulmin>Ne, Spezialangeboten, ja, z reklamami, ja.
+
+00:08:20.540 --> 00:08:23.251
+<v Mark Bizilj>To je posebni problem, ja.
+
+00:08:23.251 --> 00:08:23.981
+<v Mark Bizilj>Ja, ja.
+
+00:08:23.981 --> 00:08:24.920
+<v Mark Bizilj>Ok, cool.
+
+00:08:25.700 --> 00:08:30.886
+<v Nejc Žorga Dulmin>Cool, ja, dobro, adio, iPad mini, mislim, da ne bomo ga pogrešali.
+
+00:08:30.886 --> 00:08:34.501
+<v Nejc Žorga Dulmin>Ej Marko, kako pa ti poslušiš podcast na Macu?
+
+00:08:34.501 --> 00:08:36.780
+<v Nejc Žorga Dulmin>Kot gospod ali ne kot gospod?
+
+00:08:36.700 --> 00:08:37.821
+<v Mark Bizilj>Kot gospod, ja.
+
+00:08:37.821 --> 00:08:49.033
+<v Mark Bizilj>Ne vedno z primitivnimi spletnimi stranmi, v katerih je naložen Overcast, ampak z zelo priročnim widgetom na menu baru, v katerem je naložen Overcast.
+
+00:08:49.033 --> 00:08:53.742
+<v Mark Bizilj>V katerem je v bistvu mini verzija Overcast strani in otročnač.
+
+00:08:53.742 --> 00:08:55.760
+<v Mark Bizilj>To je v bistvu vse, kar je.
+
+00:08:55.760 --> 00:08:58.260
+<v Nejc Žorga Dulmin>Je pa mini, mini Safari v bistvu.
+
+00:08:58.260 --> 00:09:03.820
+<v Mark Bizilj>Ja, v bistvu je mini, pač kot ker da imel telefon na laptop, priliman pa Safari.
+
+00:09:04.200 --> 00:09:04.700
+<v Nejc Žorga Dulmin>Ja.
+
+00:09:04.400 --> 00:09:19.380
+<v Nejc Žorga Dulmin>Sicer, ko jaz odprem, ne, ker imam ful enih, enih, enih podcastov, imam ful downloadenih, tako nek celo arhiva, veš, ki še ni bilo cajta poslušati in potem imam toliko za scrollat prednj do tistih drugih in je kar grozan, ne.
+
+00:09:19.380 --> 00:09:22.960
+<v Mark Bizilj>Ja, na spletni strani nekak playliste niso implementirane.
+
+00:09:22.960 --> 00:09:29.860
+<v Nejc Žorga Dulmin>Je pa tudi, pa tudi na začetku ti vrže epizode, vse epizode namest da ti vrže podcaste.
+
+00:09:29.700 --> 00:09:32.637
+<v Mark Bizilj>Ja, malo je drugače kot samo Overcast.
+
+00:09:32.637 --> 00:09:43.920
+<v Mark Bizilj>Ampak pogledam, če si Overcast uporabnik, je en zastonj third party menu bar app na GitHubu, ki ga lahko inštaliraš in dobiš Overcast v menu baru.
+
+00:09:44.680 --> 00:09:48.817
+<v Nejc Žorga Dulmin>In kar je dober, tudi play, pauza, gumbi delajo s tipkovnice.
+
+00:09:48.817 --> 00:09:49.360
+<v Nejc Žorga Dulmin>Tako je.
+
+00:09:49.360 --> 00:09:52.660
+<v Mark Bizilj>Tako da, to je, samo ena ston.
+
+00:09:52.700 --> 00:10:01.377
+<v Nejc Žorga Dulmin>Edin slabše, da je Safari, da ni Chrome, zato, da daš hitrejšo hitrost in A ja, pa ma Chrome to bo že.
+
+00:10:01.377 --> 00:10:02.568
+<v Nejc Žorga Dulmin>ima ful boljš.
+
+00:10:02.568 --> 00:10:09.289
+<v Nejc Žorga Dulmin>Ta je prav, ok, sprejemljivo, če drugega ni, ampak ni, je res razlika s Chrome.
+
+00:10:09.289 --> 00:10:10.820
+<v Nejc Žorga Dulmin>Ampak ja, kaj češ.
+
+00:10:10.760 --> 00:10:14.977
+<v Mark Bizilj>Enkrat prihodnosti bo vse aplikacije mali Chromi.
+
+00:10:14.977 --> 00:10:19.107
+<v Mark Bizilj>Počas bo tako, jaz mam zdaj trenutno tri Chrome.
+
+00:10:19.107 --> 00:10:25.905
+<v Mark Bizilj>Vse te web aplikacije imajo v ozadju Chrome engine, torej Quip, Slack, Discord.
+
+00:10:25.905 --> 00:10:36.232
+<v Mark Bizilj>Pa tako naprej vse te moderne web aplikacije so v bistvu kopija Chroma, ki pač kaže to, ki kaže spletno stran basically.
+
+00:10:36.232 --> 00:10:41.911
+<v Mark Bizilj>Tako da imaš doškrat šest Chromov ali tri Chrome na enkrat pač ga.
+
+00:10:41.911 --> 00:10:59.380
+<v Mark Bizilj>Ja, enkrat bi se mogli o velikosti appov pogovarjati, ker je nekaj, kar bi že zelo dolg cajt rad imel debato o tem, tem, kako velikosti appov rastejo, ampak, ja, nimamo časa, tako da, enkrat prihodnosti.
+
+00:10:59.260 --> 00:11:04.500
+<v Nejc Žorga Dulmin>Ja, ali pa enkrat, zraven lahko še dodava, kako so velike update na iOS-a, ne?
+
+00:11:04.220 --> 00:11:05.848
+<v Mark Bizilj>No, sej, to paše tja.
+
+00:11:05.848 --> 00:11:06.348
+<v Mark Bizilj>Ja.
+
+00:11:06.820 --> 00:11:08.960
+<v Nejc Žorga Dulmin>To je, okej, ja, ne gremo tja zdej.
+
+00:11:08.960 --> 00:11:11.140
+<v Mark Bizilj>Mi updatejo vsake dva tedna, izvolite 150 MB.
+
+00:11:12.700 --> 00:11:14.174
+<v Nejc Žorga Dulmin>Ja, bug fixes, ja.
+
+00:11:14.174 --> 00:11:17.285
+<v Nejc Žorga Dulmin>A šta je app, ne vem, text editor, ja.
+
+00:11:17.285 --> 00:11:18.841
+<v Nejc Žorga Dulmin>Kva delaš 150 giga?
+
+00:11:18.841 --> 00:11:22.280
+<v Nejc Žorga Dulmin>Pol pa Marco izda Overcast, ne, pa tako 8.
+
+00:11:24.720 --> 00:11:27.095
+<v Mark Bizilj>Analitika, ne, analitika.
+
+00:11:27.095 --> 00:11:27.595
+<v Mark Bizilj>Ja.
+
+00:11:28.220 --> 00:11:32.840
+<v Nejc Žorga Dulmin>Moom, posodobitve, videl sem tvoj tweet, da ne update-at neki nekaj.
+
+00:11:32.200 --> 00:11:35.441
+<v Mark Bizilj>Ja, torej, to sem do skoraj zokrijel.
+
+00:11:35.441 --> 00:11:45.600
+<v Mark Bizilj>Ne vem, če ne bi uporabljal Mooma, mi bi bilo zelo smešno, ker je pa to me direktno prizadane, mi pa zelo ni smešno.
+
+00:11:46.820 --> 00:11:49.040
+<v Nejc Žorga Dulmin>Moom je to za okna razpored.
+
+00:11:48.700 --> 00:12:00.271
+<v Mark Bizilj>Moom je to za okne razporejati, pač načeloma gre, pač lahko uporabljaš tipkovnico ali pa če hoveraš na zelen krogec v oknu, ti pač gre tak panel, kjer lahko noter daš pač.
+
+00:12:00.271 --> 00:12:00.948
+<v Mark Bizilj>ukaze, ne?
+
+00:12:00.948 --> 00:12:21.654
+<v Mark Bizilj>In zdaj tam lahko daš pač ene par ukazov, če ste v zaslonu levo, desno, gor, dol, karkoli, in potem si lahko tudi tako mrežo, pač, ne vem, meni je bilo najbolj šeč, se ti je odprla taka mreža in si ti je rekel, ok, jaz hočem v bistvu okne vsedati na, ne vem, štir kolumne dol, pa sedem kolumne levo, desno.
+
+00:12:21.654 --> 00:12:26.053
+<v Mark Bizilj>In potem si sam v tej mreži potegnil in ti okna povečal tako, ne?
+
+00:12:26.053 --> 00:12:35.188
+<v Mark Bizilj>Tako da jaz sem večino cajta pač imel en, recimo, Tweetbot na eni, ne vem, petini zaslona in potem brskalnik na preostanku zaslona, ne?
+
+00:12:35.188 --> 00:12:44.729
+<v Mark Bizilj>In to sem sam od prvih tist oknček potegnil Tweetbot, pač prve dve kolumne in potem tist drug oknček od prvih tist pa potegnil druge kolumne.
+
+00:12:44.729 --> 00:12:46.218
+<v Mark Bizilj>In bilo ful zakon, ne?
+
+00:12:46.218 --> 00:12:46.718
+<v Mark Bizilj>Ja.
+
+00:12:46.421 --> 00:12:50.549
+<v Mark Bizilj>Potem je pa ena firma obvestila o tem, da imajo patent o tem.
+
+00:12:50.549 --> 00:12:56.300
+<v Mark Bizilj>...majo patente v uporabniških vmesnikih, kjer izbiraš velikost oken z uporabo mreže.
+
+00:12:56.300 --> 00:13:00.225
+<v Mark Bizilj>Tako da oni ne smejo uporabljati mreže, za to izbiro oken.
+
+00:13:00.225 --> 00:13:11.052
+<v Mark Bizilj>Tako da pa je ta prvi update, ta kvadratna mreža so zamenjali krogci, ker že tako ono, pa tudi ful je smešen, ker v samih updatejih ni pisali, da je to problem.
+
+00:13:11.052 --> 00:13:14.977
+<v Mark Bizilj>Še le, ker so šlo na njihov blog posti, videl kaj je fora.
+
+00:13:14.977 --> 00:13:31.217
+<v Mark Bizilj>V prvem je pač pisal, ne vem, vsi updateji so bili tako, so to hoteliko dobro reči, ne, pač v prvem je bil tako, u, redesign, krogci, ne, in pač tista je bila od včasih kvadratna mreža, ampak zdaj je mreža krogcev, kar je pač že tako čuden.
+
+00:13:31.217 --> 00:13:39.134
+<v Mark Bizilj>In potem tako naslednji dan je, ono, še en redesign, zdaj je to mreža šest kotnikov za optimalno potovanje miške, ne.
+
+00:13:39.134 --> 00:13:51.450
+<v Mark Bizilj>Jaz sem tukaj najdu screenshot, kako to zgleda, so da bodo lahko notri v zapiske, pa so da boste bili zdaj na zaslonu, če imate predvajalnik podcastov, ki podpira čapterje z slikami.
+
+00:13:51.500 --> 00:14:15.680
+<v Mark Bizilj>Ja, zdaj je moj, pač ker to ni sam šestkotnik, v smislu, da so zdaj šestkotniki, ampak je dejansko diagonalno, zdaj je moja mreža z izbirenje velikost oken, ne, paralelogram, ne, romb, romb, zdaj je moja mreža romb, zato ker ne sme biti kvadratna, tako da je zamaknena v eno smer.
+
+00:14:17.380 --> 00:14:18.240
+<v Nejc Žorga Dulmin>Romb.
+
+00:14:18.700 --> 00:14:25.494
+<v Mark Bizilj>Ja, no, tako da pač, ja, zdaj to ratal, mislim, skor neuporabno.
+
+00:14:25.494 --> 00:14:26.555
+<v Mark Bizilj>To je vse.
+
+00:14:26.555 --> 00:14:28.360
+<v Mark Bizilj>Pač, patenti, ja.
+
+00:14:33.740 --> 00:14:36.331
+<v Nejc Žorga Dulmin>Gremo v park, Apple Park.
+
+00:14:36.331 --> 00:14:40.580
+<v Nejc Žorga Dulmin>En velik člank je v Wiredu o Apple Parku.
+
+00:14:40.840 --> 00:14:42.120
+<v Mark Bizilj>Steven Levy.
+
+00:14:42.200 --> 00:14:45.696
+<v Nejc Žorga Dulmin>Velik članek o veliki zgradbi.
+
+00:14:45.696 --> 00:14:47.560
+<v Nejc Žorga Dulmin>A si ga prebral?
+
+00:14:47.560 --> 00:14:50.906
+<v Mark Bizilj>Ja, čeprav se skoraj nič ne spomnim.
+
+00:14:50.906 --> 00:14:54.903
+<v Mark Bizilj>Vem, da so zelo komplicirana stekla delali.
+
+00:14:54.903 --> 00:15:08.381
+<v Mark Bizilj>Pa da so študirali tudi, kako narediti steklo, ki je tako, da, kako geometrijo stekla narediti tako, da, ko voda dol teče z nega, ne pusti sledi.
+
+00:15:08.381 --> 00:15:09.125
+<v Mark Bizilj>Z časom.
+
+00:15:09.125 --> 00:15:09.776
+<v Mark Bizilj>Ja, ja.
+
+00:15:09.776 --> 00:15:16.840
+<v Mark Bizilj>Pa zaradi nekega razloga imajo njihovi vhodi štirna nadstropja velike vhode.
+
+00:15:16.840 --> 00:15:19.528
+<v Nejc Žorga Dulmin>A takav vrata, misliš?
+
+00:15:19.528 --> 00:15:20.028
+<v Nejc Žorga Dulmin>Ja.
+
+00:15:19.895 --> 00:15:22.461
+<v Nejc Žorga Dulmin>Za štirna nadstropja?
+
+00:15:22.461 --> 00:15:22.961
+<v Nejc Žorga Dulmin>Aha.
+
+00:15:23.220 --> 00:15:23.979
+<v Mark Bizilj>stekleno.
+
+00:15:23.979 --> 00:15:25.918
+<v Mark Bizilj>Iz nekega razloga, pač.
+
+00:15:25.918 --> 00:15:35.866
+<v Mark Bizilj>Sej, na začetku nekaj tazga, pač, ono, ne vem za več točnika odgovor, ampak kaj ga vpraša, zakaj se vrata tako velika?
+
+00:15:35.866 --> 00:15:41.430
+<v Mark Bizilj>In potem pač tisto, ki ga okoli pač pela, je reče, to ni pomembno.
+
+00:15:41.430 --> 00:15:45.140
+<v Mark Bizilj>Nekaj v tem smislu, ono, ne se ozirat na to.
+
+00:15:45.180 --> 00:15:47.440
+<v Nejc Žorga Dulmin>Odgovor je, zakaj pa ne?
+
+00:15:47.200 --> 00:15:57.257
+<v Mark Bizilj>Ja, mislim pač definitivno je pač, ne vem, ta stvar zelo postavi to, to stvar na to, na pač, ko bi rekel.
+
+00:15:57.257 --> 00:16:17.180
+<v Mark Bizilj>Nek legacy od Jobsa, pa to pač kako, a je ok, da si Apple privoščil toliko ne vem kaj, plus v bistvu ta stavba je za njih zdaj ful ful preveč mejhna, tako da bo sam nekateri izbrani uslužbenci šli tja delati.
+
+00:16:17.180 --> 00:16:21.450
+<v Nejc Žorga Dulmin>Nekaj so toliko zrasteli od 2012, kdaj je bilo tisto.
+
+00:16:21.200 --> 00:16:32.820
+<v Mark Bizilj>Mislim, ja, v glavnem, no, pač zanimivo je za brati nekaj slike, malo o tem, kako je nastajal, o dizajnerjih, o firmah, pač itd.
+
+00:16:33.640 --> 00:16:37.240
+<v Nejc Žorga Dulmin>Jesenski dogodek bo zihr v Steve Jobs teaterju.
+
+00:16:37.200 --> 00:16:38.032
+<v Mark Bizilj>Ja, če mora.
+
+00:16:38.032 --> 00:16:43.096
+<v Mark Bizilj>Mislim, sej zdaj dajo drevesa notri, tako da bi rekel, da ja, zdaj počas.
+
+00:16:43.096 --> 00:16:49.200
+<v Mark Bizilj>Mislim, da bo zdaj vsak teden 500 novih v službi zaposlenih preselili notri nekaj tazga.
+
+00:16:50.480 --> 00:16:52.080
+<v Nejc Žorga Dulmin>Bo treba enkrat na obisk, ne?
+
+00:16:51.900 --> 00:16:53.620
+<v Mark Bizilj>Ja, ne vem, če te bo notri.
+
+00:16:53.900 --> 00:16:55.740
+<v Nejc Žorga Dulmin>Ja, mislim, koliko se da.
+
+00:16:56.200 --> 00:17:11.601
+<v Mark Bizilj>To tle v članku so tudi moje najlepše stvari, pač ene par stvari, ne, in zdaj, kako ga se eksponujem, pač eno je to, da so ful stvari prototipirali, ne, pač, nekak, pisarne so tako precej identične, v bistvu so v takih modularnih.
+
+00:17:11.601 --> 00:17:19.301
+<v Mark Bizilj>Pač deli tega so modularni in se ponavljajo čez cel krog in so jih prototipirali tako, da so jih naredili v bistvu.
+
+00:17:19.301 --> 00:17:31.756
+<v Mark Bizilj>A še, ko so bili včasih stavbe tam, so pač ene par teh stavb so enkob s tem podeljeni, so znotraj stavb, ko so bili še tam, so naredili prototipe, zato da so videli, kako bojo izgledali.
+
+00:17:31.756 --> 00:17:36.644
+<v Mark Bizilj>Prijemni so jih podrli, pa tako, pač, ene, ja, ene par taki, cool stvari.
+
+00:17:36.644 --> 00:17:55.661
+<v Mark Bizilj>Mislim, je, cela stvar je pač zelo Apple produkt, sej pač, ful sej, kar je ful weird, ker so pač real el o to stvar, ta je, ampak je, pač, vse je dizajna, no, neč ni, spračano obena stvar v te celi stavbi ni kuplena, ja, kar je crazy, ne, mislim, plus pač, bač, za to je pet milijard.
+
+00:17:55.661 --> 00:17:57.000
+<v Mark Bizilj>Kar je velik dnarja.
+
+00:17:59.970 --> 00:18:02.022
+<v Nejc Žorga Dulmin>Nisem si mislil, da je toliko.
+
+00:18:02.022 --> 00:18:07.290
+<v Nejc Žorga Dulmin>Mislim, da so manje, pač milijoni, milijoni, ampak pet tisoč milijonov pa ne.
+
+00:18:07.150 --> 00:18:14.609
+<v Mark Bizilj>Ne, mislim, za milijoni samo eno bajto dobiš kopijo v njeno.
+
+00:18:14.609 --> 00:18:15.109
+<v Mark Bizilj>Pač.
+
+00:18:15.107 --> 00:18:16.350
+<v Mark Bizilj>V glavnem.
+
+00:18:16.350 --> 00:18:20.710
+<v Nejc Žorga Dulmin>Če imaš vsako stvar, custom, ja, bolj resne.
+
+00:18:20.700 --> 00:18:31.313
+<v Mark Bizilj>Ja, pa če imaš najboljše inženere, pa ta največje, kose stekla, ki so delal v Nemčiji, ki moraš vsazga posebej dobiti, čez morje v Ameriko in tako naprej.
+
+00:18:31.313 --> 00:18:31.813
+<v Mark Bizilj>Ja.
+
+00:18:32.180 --> 00:18:36.880
+<v Nejc Žorga Dulmin>Kako kašna masa enih delov opreme.
+
+00:18:36.700 --> 00:18:40.413
+<v Mark Bizilj>Vse skupaj je rahlo absurdno, po pravici povedano.
+
+00:18:40.413 --> 00:18:48.655
+<v Mark Bizilj>Ful je preveč, a veš, skoraj je ono, ne bom ni bilo treba tega narediti, ampak se naredili, zato ker ste lahko.
+
+00:18:48.655 --> 00:18:49.324
+<v Mark Bizilj>Ja, etak.
+
+00:18:49.324 --> 00:18:59.200
+<v Mark Bizilj>Ja, no, pač mogoče je malo, pač ono, vse je kul, vse je kul, vemo, vemo, da ste ful dobri, pa ne, da ste ful vseg, najde, vse je kul.
+
+00:18:59.700 --> 00:19:07.500
+<v Nejc Žorga Dulmin>Ja, ne, pa sej, lej, oni so ful narjezali drugim, ne, mislim, za une, ki to izvaja, mora biti vse en, kar ureden biznis.
+
+00:19:07.980 --> 00:19:18.040
+<v Mark Bizilj>To pa, ta, v članku je tudi omenjen, moj najljubši tak mali trivijak, mislim, da sem ga že omenil v podcastu, pač Apple ima patent za pizza škatlo.
+
+00:19:18.160 --> 00:19:20.480
+<v Nejc Žorga Dulmin>Ja, to sem včeraj videl, noro.
+
+00:19:20.700 --> 00:19:23.185
+<v Mark Bizilj>Ja, sej to je v večinam, ki jo menim.
+
+00:19:23.185 --> 00:19:29.970
+<v Mark Bizilj>In to so tako ta najboljše pizza škatle na žalost, ki jih noben druh nima, zato ker ima Apple patent.
+
+00:19:29.970 --> 00:19:39.106
+<v Mark Bizilj>Ker je pizza škatla, ki je okrogla in narena s plastikem, pa ki je tako narena, da pač, da je v bistvu en kos, ki se potem zvije skupaj.
+
+00:19:39.106 --> 00:19:43.674
+<v Mark Bizilj>In ima na vrh malo lukne za to, da gre para ven in tako naprej, pač.
+
+00:19:43.674 --> 00:19:45.017
+<v Mark Bizilj>Ful je, ful je fajn.
+
+00:19:45.017 --> 00:19:45.517
+<v Mark Bizilj>Ja.
+
+00:19:45.219 --> 00:19:47.301
+<v Mark Bizilj>In noben druh je ne more imeti.
+
+00:19:47.301 --> 00:19:48.040
+<v Mark Bizilj>Tako da ja.
+
+00:19:48.200 --> 00:19:50.460
+<v Nejc Žorga Dulmin>Pa kdaj so ta patent vzeli?
+
+00:19:50.180 --> 00:19:53.383
+<v Mark Bizilj>Mislim, da je tam 2000 ali pa 90.
+
+00:19:53.383 --> 00:20:01.440
+<v Mark Bizilj>Pa če so že zelo oceta, pač njihova notrna restauracija, Caffè Macs, pa pač ima to.
+
+00:20:01.720 --> 00:20:02.583
+<v Nejc Žorga Dulmin>The best.
+
+00:20:02.583 --> 00:20:06.420
+<v Nejc Žorga Dulmin>Ampak to je tako, ki jo pol stran vržaš?
+
+00:20:06.700 --> 00:20:08.637
+<v Mark Bizilj>Ja, mislim, da je.
+
+00:20:08.637 --> 00:20:27.257
+<v Mark Bizilj>Mislim, mogoče nečez plastik ali česa, bolj bio razgradljivga narejena, ampak je tako, v bistvu je, pač vse je en vtisnen kos, ki se potem preklopi na pol dol in se zapreje.
+
+00:20:27.257 --> 00:20:29.624
+<v Mark Bizilj>Tako da je zelo lahko.
+
+00:20:29.624 --> 00:20:32.315
+<v Mark Bizilj>Tako je, kako ne vem kaj.
+
+00:20:32.315 --> 00:20:42.862
+<v Mark Bizilj>Kot une škatlice, ko dobiš solato noter ali pa nekje, ali še kaj so en kos, ki se prekrije na pol.
+
+00:20:42.862 --> 00:20:46.522
+<v Mark Bizilj>V istem stilu, samo da je za pico.
+
+00:20:46.522 --> 00:20:49.320
+<v Mark Bizilj>Pa razgleda fulaj, kaj je.
+
+00:20:49.320 --> 00:20:55.778
+<v Mark Bizilj>Ok, vglavnem priporočam radnih članka, je dolg, ampak dober.
+
+00:20:55.778 --> 00:21:04.280
+<v Mark Bizilj>To je še ena približna Apple sorodna zadeva in potem gremo naprej v druge vode.
+
+00:21:04.280 --> 00:21:06.100
+<v Nejc Žorga Dulmin>Panic dela kodo, ne?
+
+00:21:06.000 --> 00:21:09.877
+<v Mark Bizilj>Ja, pa še ene par appov kot je Transmit pa Prompt.
+
+00:21:09.877 --> 00:21:15.615
+<v Mark Bizilj>A pa k tist, kar je pač tako je tudi Handbrake app za konvertiranje videa.
+
+00:21:15.615 --> 00:21:33.450
+<v Mark Bizilj>Se mi je to zgodilo, ker se zdi, že kar ene par Mac Appom zgodilo, ker je očitno neka ali nekdo ali pa več ali prav te appe ciljajo, da se na enem pač download serverju, uradnem, je nekdo nekako noter prišel in zamenil njihov app.
+
+00:21:33.450 --> 00:21:36.784
+<v Mark Bizilj>Z drugim Appom, ki ima zlonamerno kodo ono.
+
+00:21:36.784 --> 00:21:47.407
+<v Mark Bizilj>In za handbrake je bilo v bistvu tri dni, tri dni je bilo to, če si ga dal dol s strani, pa je z unga mirrorja, si dobil pač verzijo z...
+
+00:21:47.407 --> 00:21:48.183
+<v Mark Bizilj>Z virusom.
+
+00:21:48.183 --> 00:22:00.047
+<v Mark Bizilj>Plus še ta je bil v bistvu tak, da tako, bilo je prav, pa če ni bil normalen izsiljevalski virus ali pa kar koli tak, ampak je bilo bolj ono, da je imel.
+
+00:22:00.047 --> 00:22:14.314
+<v Mark Bizilj>Na podali so dostopali do tvojga računalnika in je lahko malo okol gledal in ne vem, saj sljevali s kaj na meni ali karkoli, ni bil lih tak, recimo, temo bolj avtomatiziran sistem, ne.
+
+00:22:14.314 --> 00:22:25.868
+<v Mark Bizilj>No in en izmed enih developerjev je to dal dol in inštaliral na svoj računalnik, ki ga uporabljalo tudi za razvijanje in potem par dni naj so dobili.
+
+00:22:25.868 --> 00:22:29.668
+<v Mark Bizilj>Mail od napadalca, da imamo pač vso njihovo kodo.
+
+00:22:29.668 --> 00:22:30.168
+<v Mark Bizilj>Ja.
+
+00:22:29.900 --> 00:22:30.521
+<v Mark Bizilj>Koda ja.
+
+00:22:30.521 --> 00:22:36.414
+<v Mark Bizilj>To in oni so pač več mene rekel in poslu jih je hoteli zjebati pač za denar.
+
+00:22:36.414 --> 00:22:46.417
+<v Mark Bizilj>Ampak je bila ta cifra očitno tako velika, da bi bilo brez veze jo plačati, ker bi šla očitno firma v stečaj, če bi tako plačali.
+
+00:22:46.417 --> 00:22:46.917
+<v Mark Bizilj>Aha.
+
+00:22:46.727 --> 00:22:47.813
+<v Mark Bizilj>Plus pač nima.
+
+00:22:47.813 --> 00:23:13.867
+<v Mark Bizilj>Smisla, ker pač mislim, vse kar lahko pač z tako kodo nekdo naredi je, da zapakira njihove appe pa jih, mogoče v kujš zvedu si pa jih da po sebi, ne, če jih bi pač prodajali, ne vem kaj bi s tem dosegal, plus pač imajo appek, ki so zdaj z novimi updati, pač to skozi bolj zastarelo, no, tako da sam zdaj onih pozarja, da pač da, mogoče.
+
+00:23:13.867 --> 00:23:24.800
+<v Mark Bizilj>To je za njih zelo dobro, ampak mogoče ne prioritizirati panic appov, ker so imeli svojo kodo, da lahko notri skrijejo stvari zelo enostavno.
+
+00:23:24.870 --> 00:23:34.809
+<v Mark Bizilj>Zato so tudi vsi ti drugi, ki imajo notri skrite viruse na open source projekti, ker open source projekt lahko vzameš, daš tudi stvari notri, pa ga zapakiraš nazaj.
+
+00:23:34.809 --> 00:23:38.930
+<v Mark Bizilj>Na aplikacijo, ki je dokončna aplikacija, je to dost težje narediti.
+
+00:23:39.700 --> 00:23:41.928
+<v Nejc Žorga Dulmin>Ja, jep, jep, jep.
+
+00:23:41.928 --> 00:23:43.908
+<v Nejc Žorga Dulmin>Kar lepo kupati.
+
+00:23:43.908 --> 00:23:47.620
+<v Nejc Žorga Dulmin>Ej, Microsoft je imel dogodek.
+
+00:23:47.740 --> 00:23:48.375
+<v Mark Bizilj>Ja, Build.
+
+00:23:48.375 --> 00:23:51.293
+<v Mark Bizilj>Torej, ker najprej so imeli tako v dveh kosih.
+
+00:23:51.293 --> 00:23:54.720
+<v Mark Bizilj>Najprej so imeli hardware, pa so imeli pa še software.
+
+00:23:54.720 --> 00:23:58.333
+<v Nejc Žorga Dulmin>Ja, ker laptopi so bli 14 dni nazaj, po moje.
+
+00:23:58.333 --> 00:24:00.260
+<v Nejc Žorga Dulmin>Al pa en teden no, vsaj.
+
+00:24:00.200 --> 00:24:28.157
+<v Mark Bizilj>Ja, no vse, in imeli so nekak tako super stvari, a veš kako imamo mi continuity, da lahko se ti clipboard čez gre in tako naprej, pač še malo boljšo verzijo continuity-ja med računalniki, pa ti zdaj so nekako obupali nad svojim mobilnim operacijskim sistemom, tako da v bistvu pač nekako njihovo cilje je, da naredijo Android in iOS.
+
+00:24:28.157 --> 00:24:33.362
+<v Mark Bizilj>Boljši z njihovo opremo in se z njihovi stvarmi, kar je dober.
+
+00:24:33.362 --> 00:24:38.399
+<v Mark Bizilj>Rekli so, da bo šli na novo design zadevo naprej od metrota.
+
+00:24:38.399 --> 00:24:40.834
+<v Mark Bizilj>Pa so mal pokazali te stvari.
+
+00:24:40.834 --> 00:24:53.343
+<v Mark Bizilj>Pol nek cool app za, da lahko v svoj, pač analizira video, ga potreka in potem lahko v video, ki si ga že posnel, daš noter neke osnovne 3D elemente.
+
+00:24:53.343 --> 00:25:01.066
+<v Mark Bizilj>V bistvu je pač nekaj, kar je drugače izjemno kompliciran narediti na super enostaven način.
+
+00:25:01.066 --> 00:25:04.844
+<v Mark Bizilj>Ej, ker pač zdaj Microsoft dela en kup takih.
+
+00:25:04.844 --> 00:25:13.156
+<v Mark Bizilj>Orodje, pač tudi njihov nov painter, ki mislim, da bo zdaj v tem updateu pride, ki je zdajle pride.
+
+00:25:13.156 --> 00:25:13.659
+<v Mark Bizilj>Paint.
+
+00:25:13.659 --> 00:25:16.850
+<v Mark Bizilj>Pač v bistvu ima noter, ja, paint, ne?
+
+00:25:16.850 --> 00:25:17.350
+<v Mark Bizilj>Ja.
+
+00:25:17.102 --> 00:25:23.398
+<v Mark Bizilj>Ima noter 3D modeliranje, tako super enostavno 3D modeliranje, kar je fajn.
+
+00:25:23.398 --> 00:25:25.581
+<v Mark Bizilj>Pač v glavnem en kup tega.
+
+00:25:25.581 --> 00:25:27.008
+<v Mark Bizilj>Tega dodaje, ono.
+
+00:25:27.008 --> 00:25:43.295
+<v Mark Bizilj>To, več stvari s penom, pa pokazali so svoje VR kontrolerje, pa, scrollam čez god, ker jaz sem, ja no, v glavnom, pa iTunes pride v Windows Store, kar je tudi zanimivo, pač zaradi Windows S, ja?
+
+00:25:43.295 --> 00:25:44.303
+<v Mark Bizilj>Ja, ja, sve.
+
+00:25:44.303 --> 00:25:45.310
+<v Mark Bizilj>Zdaj pač je.
+
+00:25:45.310 --> 00:25:51.271
+<v Mark Bizilj>Potrebno, da nekaj bolj uporabljene aplikacije pridejo v Windows Store.
+
+00:25:51.271 --> 00:26:06.970
+<v Mark Bizilj>Ta druga stvar, ki je zelo zanimiva, recimo, če mislim, v Windows svetu je predvsem kontraverzna, pa če pridemo iz Apple sveta, ni toliko zelo kontraverzna, je pa če tudi v Windows svetu.
+
+00:26:07.920 --> 00:26:13.894
+<v Mark Bizilj>lahko vsi brskalniki, ki so notri, morajo nujno uporabljati Edge-ov sistem renderiranja.
+
+00:26:13.894 --> 00:26:22.923
+<v Mark Bizilj>Tako kot na iOS-u, pač ne moreš ti imeti brskalnik, ki ima svoj lasten sistem renderiranja, ampak imaš v bistvu samo skin čez Safari.
+
+00:26:22.923 --> 00:26:28.761
+<v Mark Bizilj>Tudi v Windows-u vsi brskalniki, ki bojo, bojo v bistvu mogli biti samo skin čez Edge.
+
+00:26:28.761 --> 00:26:33.853
+<v Mark Bizilj>Pač to je zaradi boljše varnosti in zagotavljanja, pač to je vsaj cool, ne?
+
+00:26:33.853 --> 00:26:51.300
+<v Mark Bizilj>Ker Windows S je pač je narejen, da je ful bolj zaklenjen kot normalen Windows, kar je pač, če ti je to ok par iOS-u, pa ti je verjetno to ok par Windows S-u, ampak problem je samo to, da pač večino ljudi od Windows-e pričakuje, je pač čisto par sistem, ne?
+
+00:26:53.500 --> 00:26:57.544
+<v Nejc Žorga Dulmin>Ja, mislim pa lahko, da veliko App-ov ni tam, ne.
+
+00:26:57.544 --> 00:27:02.000
+<v Nejc Žorga Dulmin>Sej je že isto v Mac App Store, ne, pač veliko manjka.
+
+00:27:02.140 --> 00:27:02.768
+<v Mark Bizilj>Ja, itak.
+
+00:27:02.768 --> 00:27:12.044
+<v Mark Bizilj>A pa kaj Windows S je v bistvu, ne vem, jaz mislim, da ok, da je pač to njihova največja konkurenca, ki ima tukaj v bistvu Chrome OS.
+
+00:27:12.044 --> 00:27:14.765
+<v Mark Bizilj>In Chrome OS je lih tko omejen, mislim.
+
+00:27:14.765 --> 00:27:38.480
+<v Mark Bizilj>Je lih tko omejen, kar se tiče appov, ampak spet je večino Chrome OS fora je to, da delaš spletnimi zadevami in z Windows S lahko tudi, kako hočeš delati spletnimi zadevami, sam da jih delaš preko Edge brskalnika, ki je čisto ok, ne, pač tisto, kar moramo razumeti, je to, da je Edge iz nule napisan, nima nobene veze z Internet Explorerja.
+
+00:27:38.480 --> 00:27:41.479
+<v Mark Bizilj>In je fajn in je hiter in meni je čisto ok.
+
+00:27:41.479 --> 00:27:42.595
+<v Mark Bizilj>Tako da, ja, to.
+
+00:27:42.595 --> 00:27:43.920
+<v Mark Bizilj>To je nekako hiter.
+
+00:27:43.620 --> 00:27:47.020
+<v Nejc Žorga Dulmin>A pa sam Microsoft imajo dogodek noben drug?
+
+00:27:47.200 --> 00:27:48.581
+<v Mark Bizilj>Ne, aja, pa letko.
+
+00:27:48.581 --> 00:27:57.863
+<v Mark Bizilj>Te drugo so te beli perje, pa so enkaj stvari še dal v žur, ne vem kaj, pa ta polni Visual Studio pride zdej na Maca pač.
+
+00:27:57.863 --> 00:28:08.450
+<v Mark Bizilj>Microsoft ve, da enkaj pelik razvija zadeve za web z Microsoft storitvami, dela to še zmeram na Mekih ali pa bi se radi delal to na Mekih.
+
+00:28:08.450 --> 00:28:15.891
+<v Mark Bizilj>Tako da, dost pač teh njihovih spletnih storitev delajo tako, da so čim bolj kompatibilne z Meki.
+
+00:28:15.891 --> 00:28:17.733
+<v Mark Bizilj>Što sem hotel tudi dati.
+
+00:28:17.733 --> 00:28:23.256
+<v Mark Bizilj>Ok, ta druga stvar, ki je bila, ki je bila včeraj, je bil pa Google I.O.
+
+00:28:23.256 --> 00:28:24.100
+<v Mark Bizilj>ta prv dan.
+
+00:28:24.100 --> 00:28:28.500
+<v Nejc Žorga Dulmin>A včeraj je bil prv dan?
+
+00:28:28.500 --> 00:28:30.113
+<v Mark Bizilj>Ja, pa če tako je, pa WWDC-ja.
+
+00:28:30.113 --> 00:28:33.340
+<v Mark Bizilj>Ta prv dan je big announcement in potem so zadeve in zadeve.
+
+00:28:33.700 --> 00:28:39.660
+<v Nejc Žorga Dulmin>Ok, ok, sem se mislil, da je že del časa, ne vem, to, ki je bilo tega, da sem imel kar feeling, da je že vse mim.
+
+00:28:40.820 --> 00:28:41.920
+<v Mark Bizilj>Ne, včeraj je bilo.
+
+00:28:42.140 --> 00:28:45.976
+<v Nejc Žorga Dulmin>In, in, koliko novih messaging appov so predstavljali?
+
+00:28:45.976 --> 00:28:46.476
+<v Nejc Žorga Dulmin>Nič!
+
+00:28:47.040 --> 00:28:47.960
+<v Mark Bizilj>Wow!
+
+00:28:47.680 --> 00:28:48.600
+<v Nejc Žorga Dulmin>Tako in drugo.
+
+00:28:51.960 --> 00:28:58.943
+<v Mark Bizilj>Ja, saj mislim, da je nič, jaz se ne spomnim nobenega, tako da mislim, da je nič dejansko.
+
+00:28:58.943 --> 00:29:07.090
+<v Mark Bizilj>Več ali menj cela stvar je bila, pač strojno učenje je zakon, dajmo delati več strojnih učenjev, uhu, ne?
+
+00:29:07.090 --> 00:29:07.590
+<v Mark Bizilj>Ja.
+
+00:29:07.323 --> 00:29:13.452
+<v Mark Bizilj>To je bilo nekako glavno in potem so pač razne Google, recimo temu, iniciative.
+
+00:29:13.452 --> 00:29:21.289
+<v Mark Bizilj>...pokazali, ki bojo v bistvu znotraj vseh njihovih produktov, ki so pač na podlagi strojnega učenja.
+
+00:29:21.289 --> 00:29:30.677
+<v Mark Bizilj>Prva stvar, ki so pokazali Google Lens, ki je nekak krovno ime za stvari, za inteligentno prepoznavanje stvari v zadevah.
+
+00:29:30.677 --> 00:29:42.548
+<v Mark Bizilj>En primer, ki so ga dal, ki je bil precej kul, je, da si na ruterju slikal, ki piše uporabniški ime, pa geslo, pa ti je to telefon se preklopil na Wi-Fi.
+
+00:29:42.548 --> 00:29:45.264
+<v Mark Bizilj>A je še prepoznal in vedel, kaj je.
+
+00:29:45.264 --> 00:30:03.575
+<v Mark Bizilj>To so še ene par stvari, kako z njihovim strojnim učenjem lahko ful pomaga v zdravniških zadevah, ker prepozna neki tumori in zadeve boljši ali pa isto kot zdravniki trej in ful več materiala lahko naenkrat in potem lahko zdravniki sam.
+
+00:30:03.575 --> 00:30:04.075
+<v Mark Bizilj>sam.
+
+00:30:03.885 --> 00:30:11.178
+<v Mark Bizilj>Pač, a veš, ni treba vsega, ampak preverijo sam tiste stvari, ki pač, ki imajo to pa to, ki...
+
+00:30:11.178 --> 00:30:13.506
+<v Mark Bizilj>Sigurno zdaj nekaj narobe tam.
+
+00:30:13.506 --> 00:30:14.049
+<v Mark Bizilj>Ja, ja.
+
+00:30:14.049 --> 00:30:24.601
+<v Mark Bizilj>Pač kot pomoč zdravnikom, kar je definitivno dober, ker pač s temi metodami se definitivno da ful bolj povečati zaznavanje in pohitriti.
+
+00:30:24.601 --> 00:30:32.360
+<v Mark Bizilj>To, pol rekel so, da bo asistent zdaj na Android napravah, pa na iOS-u, pa tudi izdali so ga za iOS.
+
+00:30:32.580 --> 00:30:33.500
+<v Nejc Žorga Dulmin>Asistent.
+
+00:30:34.320 --> 00:30:36.160
+<v Mark Bizilj>Ja, Google Assistant, kaj?
+
+00:30:36.160 --> 00:30:37.969
+<v Nejc Žorga Dulmin>No, to je boljša.
+
+00:30:37.969 --> 00:30:41.480
+<v Nejc Žorga Dulmin>A ko pravi app al del Google App.
+
+00:30:41.200 --> 00:30:46.999
+<v Mark Bizilj>Ne, v bistvu je posebej app, trenutno je samo v američkem storu, ni ga še v slovenskem.
+
+00:30:46.999 --> 00:30:54.397
+<v Mark Bizilj>Jaz sem ga downloadil in pač, tako no, a veš, v seriji, kaj ga moraš pa žgati, pa pritisni gumb za to, da dela.
+
+00:30:54.397 --> 00:30:56.997
+<v Mark Bizilj>Tako da ni lih tko konvinent, kot Siri.
+
+00:30:56.997 --> 00:31:01.663
+<v Mark Bizilj>Plus niti v aplikaciji te ne posluša skozi, ampak moraš pritisni gumb.
+
+00:31:01.663 --> 00:31:05.928
+<v Mark Bizilj>Ni ne dobra stvar, je to lahko tudi tipkaš gori in tudi to dela.
+
+00:31:05.928 --> 00:31:14.260
+<v Mark Bizilj>Zdaj, na Twitteru sem tudi tweetil zadej, pač zdaj, tak čas, pač razne stvari, ki so ljudje probali, pa so komično ne delale.
+
+00:31:14.260 --> 00:31:23.021
+<v Nejc Žorga Dulmin>Ja, tisto je bilo dobro, sem videl, ki je prašal, koliko sem star in je bil odgovor 109, pa pa tako, kako pa veš, nisem zihar.
+
+00:31:23.021 --> 00:31:23.521
+<v Nejc Žorga Dulmin>Ok.
+
+00:31:27.200 --> 00:31:27.700
+<v Mark Bizilj>Ja.
+
+00:31:27.496 --> 00:31:34.693
+<v Mark Bizilj>Po defoltu maš ženski glas, ampak krat smo ostisniti, whatever, za robot.
+
+00:31:34.693 --> 00:31:57.173
+<v Mark Bizilj>Je to, da dela z third party integrationi, torej tako kot kor maš Alexa skile po Amazonu, maš tukaj tudi integracije z tretjimi osebnimi zadevami, ki so bile do zdaj za Google Home, ampak v bistvu se te delajo tudi na Assistant.
+
+00:31:57.173 --> 00:31:59.638
+<v Mark Bizilj>Tu, ki, kakorkoli, onemu.
+
+00:31:59.638 --> 00:32:00.138
+<v Mark Bizilj>Ja.
+
+00:31:59.934 --> 00:32:01.018
+<v Mark Bizilj>Ja, seveda.
+
+00:32:01.018 --> 00:32:16.794
+<v Mark Bizilj>Edin problemi tega je to, da so vsi appi super crapi, pa če edin približen uporaben, ki sem ga najdel, ki sem gledal tisto njihovo zadevo appov, je bil Todoist.
+
+00:32:16.794 --> 00:32:21.033
+<v Mark Bizilj>To lahko Todoistu preko glasa rečeš stvari.
+
+00:32:21.033 --> 00:32:27.146
+<v Mark Bizilj>Pa vprašaš pa tako naprej in vse drugo je pač je fulkar nekaj.
+
+00:32:27.146 --> 00:32:35.625
+<v Mark Bizilj>Za zdaj pač, ker je, ja, Google Home ni bila lih ena, bi popularna stvar na svetu, ne.
+
+00:32:35.625 --> 00:32:36.710
+<v Mark Bizilj>Ne, ne, ne.
+
+00:32:36.330 --> 00:32:37.068
+<v Nejc Žorga Dulmin>To in...
+
+00:32:37.068 --> 00:32:42.233
+<v Nejc Žorga Dulmin>Zdaj so že dve druge, dva druga Echota zunaj, od Amazon.
+
+00:32:42.233 --> 00:32:42.733
+<v Nejc Žorga Dulmin>Ja.
+
+00:32:42.233 --> 00:32:44.208
+<v Mark Bizilj>ki jih tudi nismo očekirali.
+
+00:32:44.208 --> 00:32:45.786
+<v Mark Bizilj>In tudi ne bomo, haha.
+
+00:32:45.786 --> 00:32:47.077
+<v Mark Bizilj>Kaj je rešilo min?
+
+00:32:47.077 --> 00:32:58.409
+<v Mark Bizilj>V glavnem to plus tisto, kar so pokazali, tako kot Echo, tudi Google Home je v bistvu zdaj tudi na voljo za druge firme, da ga uporabljajo v svojih produktih.
+
+00:32:58.409 --> 00:33:01.565
+<v Mark Bizilj>Torej, da lahko ti Google Assistant ugradiš.
+
+00:33:01.565 --> 00:33:07.231
+<v Mark Bizilj>Pa če v svoji hladilnik ali pa karkoli, tako, ker lahko Echo ugradiš v karkoli.
+
+00:33:07.231 --> 00:33:11.749
+<v Mark Bizilj>Tako da zdaj sta precej pa že direktno konkurirata en s drugim.
+
+00:33:11.749 --> 00:33:15.120
+<v Mark Bizilj>To pa tisto, kar je tudi kool je to, da zdaj...
+
+00:33:15.120 --> 00:33:23.082
+<v Mark Bizilj>Nekaj funkcij so pokazali, ki bodo dele danes, pa nekaj funkcij so pokazali, ki bodo dele enkrat v prihodnosti.
+
+00:33:23.082 --> 00:33:38.430
+<v Mark Bizilj>Tako da trenutno se lih ne spomnim, kako točno so povezane, ampak pač Assistant je tudi kul, pač oziroma Google Home je tudi kul, ker pač če imaš Chromecast, ti lahko stvari kaže po Chromecastih, če recimo vprašaš.
+
+00:33:38.430 --> 00:33:57.938
+<v Mark Bizilj>Za neke napotke, kam uršiti ti na telefon pošle notification v Google Maps, tako da se ti odprejo Google Maps in videš in tudi prepozna, kater glas govori, tako da če ti rečeš pokliči mojo mamo, bo pokličal tvojo mamo in če Maja reče pokliči mojo mamo, pokliče njeno mamo.
+
+00:33:57.938 --> 00:34:03.748
+<v Mark Bizilj>Torej dejansko ve, kdo govori in pač da te prave podatke, kar je tudi zelo dober.
+
+00:34:03.748 --> 00:34:04.248
+<v Mark Bizilj>Yes.
+
+00:34:04.035 --> 00:34:04.535
+<v Mark Bizilj>To.
+
+00:34:04.700 --> 00:34:23.603
+<v Nejc Žorga Dulmin>To sem, čak to sem, ko si zdaj Google Home govoril, sem videl, da Amazon ima zdaj tale Fire Stick, ne, ki je za 39 evrov na nemškem Amazonu, spet vno, moraš nekako zrihtati, da pride do Slovenije, ker ne pošilja v Slovenijo.
+
+00:34:23.603 --> 00:34:27.063
+<v Nejc Žorga Dulmin>Ampak je zanimivo, da imaš Alekso zraven.
+
+00:34:27.063 --> 00:34:40.227
+<v Nejc Žorga Dulmin>Ni sicer Always On, v bistvu je tak, da je daljinska pri Apple TV, da imaš mikrofonček, ampak imaš Alekso in imaš Netflix in cel tist interfejs za 40 evrov.
+
+00:34:40.227 --> 00:34:43.434
+<v Nejc Žorga Dulmin>Kar je tako, kaj pa če bi jaz to vzel?
+
+00:34:43.434 --> 00:34:44.700
+<v Nejc Žorga Dulmin>Sem malo igral.
+
+00:34:44.700 --> 00:34:52.010
+<v Mark Bizilj>Ja, mislim, večino teh stvari v bistvu rata res uporabnih šele k maš home automation zadeve.
+
+00:34:52.010 --> 00:34:52.510
+<v Mark Bizilj>Yes.
+
+00:34:52.328 --> 00:34:54.314
+<v Mark Bizilj>Predtem niti ne tako zlo.
+
+00:34:54.314 --> 00:35:06.233
+<v Mark Bizilj>To, potem so še en kup stvari za Google Photos, dal pač, ne vem, recimo deljene knjižnice, torej da ti lahko pač z družino deliš knjižnice in potem...
+
+00:35:06.233 --> 00:35:18.788
+<v Mark Bizilj>V bistvu, mislim, da je tudi nekaj tazga pametnega, da samo fotke, ki vsebujejo družinske člane, grejo v družinsko deljeno knjižnico, če to hočeš, ali pa vse.
+
+00:35:18.788 --> 00:35:20.536
+<v Mark Bizilj>Mislim, da je možnost.
+
+00:35:20.536 --> 00:35:26.018
+<v Mark Bizilj>To, potem so še ene par stvari z avtomatskim poboljšanjem slik, pa...
+
+00:35:26.018 --> 00:35:37.540
+<v Mark Bizilj>Zdaj imajo pač, kukor Google, Apple, ne vem, če imajo še zmeraj, ampak lahko pač naročiš digitalno sprintano knjigo, fotk, ne, Google, album, to.
+
+00:35:37.540 --> 00:35:38.720
+<v Nejc Žorga Dulmin>Ja, Ja, o...
+
+00:35:39.200 --> 00:35:54.462
+<v Mark Bizilj>Ja, no, tako da en kup pač takih v redu posodobitev, to pa za svoje VR zadeve so v bistvu, eno so pokazali nekaj, če mora reči WorldSense, ki je v bistvu SBREK-u da upgrade ali pa nadaljevanje Tango tehnologije, da v bistvu...
+
+00:35:54.462 --> 00:36:11.344
+<v Mark Bizilj>Nekaj, kar je relativno smisleno, pa na meni tega v bistvu ne počne, je to, da ti imaš telefon v zadevi in ta telefon ima senzorje in potem te senzorji gledajo in trekajo svet in potem ugotovijo premikanje tvoje glave, ne na podlagi nekih posebnih...
+
+00:36:11.344 --> 00:36:23.161
+<v Mark Bizilj>Tarče ali pa karkoli, ali pa da ima neki senzori, ki noter pošiljajo podatke, karkoli pač uporaba kamero pa senzor oddaljenosti, zato da, v bistvu podobno kot HoloLens, pač...
+
+00:36:23.161 --> 00:36:32.886
+<v Mark Bizilj>Preprosto treka stvari, ki so pred tabo, kot je tista miza ali pa tisto ali pa karkoli na podlagi teh podatkov, kot viki si ti in kako se gibaš.
+
+00:36:32.886 --> 00:36:41.934
+<v Mark Bizilj>To ni lihno čisto milimetr natančno, kot je Vive ali pa kaj takega, ampak je pa dost natančno sploh za neko napravo, ki je bolj pocen.
+
+00:36:41.934 --> 00:37:03.814
+<v Mark Bizilj>Pa ima vse noter, ker pač zdaj so oznanili tudi pač Daydream je njihova zadeva za telefone, pa do zdaj pač telefoni, ki so v Daydream kompatibilni, pač lahko grejo v njihov VR, ne vem, na tiso stvar, ki daš na glavo in potem je pač, če je Daydream kompatibilen, pomeni, da ima vse funkcije tok dobre, da bo vse delal tekoče.
+
+00:37:03.814 --> 00:37:08.136
+<v Mark Bizilj>No in zdaj bodo ali pa tudi pač naprave, ki v bistvu imajo en...
+
+00:37:08.136 --> 00:37:11.917
+<v Mark Bizilj>K jim ni treba telefona dodati, ampak majo že vse noter.
+
+00:37:11.917 --> 00:37:14.821
+<v Mark Bizilj>In te bomo imeli ta WorldSense tehnologiji.
+
+00:37:14.821 --> 00:37:30.623
+<v Mark Bizilj>Torej, bi so bilo bolj pocen, upam, verzija VR headseta, ki ne bo zdaj ta najboljši, ki bo bi so imeli noter še zmeram telefon, ampak bo vse optimizirano, ne zato, da je telefon večino cajta, ampak zato, da je VR headset večino cajta.
+
+00:37:30.623 --> 00:37:37.443
+<v Mark Bizilj>In tisto, kar je koli, je pač, da bo to to, to daš na glavo in ne boš imel nobenega računalnika, nič.
+
+00:37:37.443 --> 00:37:47.100
+<v Mark Bizilj>Prvič bo sledil svet okol tebe, tako da boš pač, nisem to, da ima glavo levo pa desno, pa dejansko hodeš okol po sobi in sledi tvojemu gibanju.
+
+00:37:46.900 --> 00:37:58.831
+<v Mark Bizilj>Edin, imam počutek, da če si v sobi k ma, premal stvari noter ne bo delal, zato kar v bistvu pač optično skenera, mislim skenera pač treka stvari okol tebe, da ugotovi to gibanje.
+
+00:37:58.831 --> 00:38:01.364
+<v Mark Bizilj>Tako da boljše imeti neke stvari okol.
+
+00:38:01.364 --> 00:38:20.360
+<v Mark Bizilj>A pa kje, to je kul, pa so še novo verzi Androida pokazali, ki se na dve stvari nekako nagiba, kaj so te dve stvari, se je trenutno ne spomnim, ena od teh je tako kot v vsaki verzi, pa čudo, da bodo delali hitrejši in boljši in delali, saj so imeli baterije porabili in te druga stvar.
+
+00:38:20.360 --> 00:38:21.680
+<v Nejc Žorga Dulmin>Kaj še ne pa za ime?
+
+00:38:21.580 --> 00:38:26.540
+<v Mark Bizilj>Vitals, ali kaj misliš, o, pa če Android O, nima še imena.
+
+00:38:26.540 --> 00:38:28.130
+<v Nejc Žorga Dulmin>A, o, je, okej.
+
+00:38:28.700 --> 00:38:43.286
+<v Mark Bizilj>In ta druga stvar, ki je bila še to pač isto za Android je to, da Android Go, ki je v bistvu minimalna verzija Androida, ki je pač narejen za ljudi, ki imajo veliko večje omejitve, kar se tiče podatkov.
+
+00:38:43.286 --> 00:38:56.283
+<v Mark Bizilj>Pač tisti Appi so v bistvu super skrčeni, pa zelo malo podatkov porabijo, pa vsakič, če jih bojo porabljati, vprašajo, če si ok, s njim ne porabljajo tako podatkov, pa tako naprej.
+
+00:38:56.283 --> 00:39:03.359
+<v Mark Bizilj>Recimo Go verze YouTube-a, pač dejansko, lahko downloada YouTube videje, zdaj gledaš offline, itd.
+
+00:39:03.359 --> 00:39:08.341
+<v Mark Bizilj>In tudi Android, ki je namenjen za razvijajoč trg, kjer mogoče nimaš.
+
+00:39:08.341 --> 00:39:15.851
+<v Mark Bizilj>1 GB na voljo, ali pa 10, ali pa nekje, ampak je bolj plačaj, kukor porabeš, pa še to je verjetno visok.
+
+00:39:15.851 --> 00:39:34.336
+<v Mark Bizilj>To in tista stvar, ki jo se še znal, ki je tudi napomenila za Android, če probo enkrat v prihodnosti to, vse aktualno je to, da je bilo ful skrajšal sistem updatenja, tako da ni treba zdaj, oni dajo ven update, potem morajo vsi izdelovalci čipov ta update.
+
+00:39:34.336 --> 00:39:44.300
+<v Mark Bizilj>Popraviti, tako da dela z njihovmi čipi in potem morajo še vsi Samsungi in izdelovalci telefonu narediti svoje skine in potem ga šele ven.
+
+00:39:44.300 --> 00:39:46.467
+<v Mark Bizilj>Ampak enega izmed teh korakov.
+
+00:39:46.467 --> 00:39:53.832
+<v Mark Bizilj>izrezali, tako da v bistvu zdej čip bo imel neki standarden API, s katerim bo komuniciral s telefonom.
+
+00:39:53.832 --> 00:40:12.894
+<v Mark Bizilj>Torej, ni zdaj, da vsakič, k je nova verzija Androida, morajo izdelovalci čipa potem to verzijo prilagoditi, tako da se lahko pogovarja s čipom direktno, ampak bo v bistvu nek znamenjen API, tako da bojo razvijalci čipov delali proti API-ju in Google bo sam pač...
+
+00:40:12.894 --> 00:40:23.509
+<v Mark Bizilj>Naredil spremembe tako, da bo z vsemi čipi delal univerzalno, kar je super, pač en korak manj in upamo, da bo to privedlo boljše updatenje sistema.
+
+00:40:23.509 --> 00:40:25.819
+<v Mark Bizilj>In zdaj smo fertig z Google I/O.
+
+00:40:25.819 --> 00:40:30.513
+<v Mark Bizilj>Pač machine learning je zakon, bla bla bla, TensorFlow neki neki.
+
+00:40:30.513 --> 00:40:37.950
+<v Mark Bizilj>Naredili so svoje lastne čipe, ki delajo 45 tisoč, kar je drugi čipi in lahko delaš strojno učenje z...
+
+00:40:38.200 --> 00:40:39.740
+<v Mark Bizilj>njimi in juhu.
+
+00:40:40.000 --> 00:40:40.500
+<v Nejc Žorga Dulmin>Juhu.
+
+00:40:40.402 --> 00:40:47.480
+<v Nejc Žorga Dulmin>In še, pa ravno, če kot ti čak na konc tega le šova, ker mu bom jaz kar rekel, Mark šel.
+
+00:40:48.260 --> 00:40:50.220
+<v Mark Bizilj>Ja, Nejc je bil zaposlen.
+
+00:40:50.200 --> 00:40:52.846
+<v Nejc Žorga Dulmin>Ja, norov, norov, norov.
+
+00:40:52.846 --> 00:40:54.279
+<v Nejc Žorga Dulmin>Norov, norov.
+
+00:40:54.279 --> 00:40:57.365
+<v Nejc Žorga Dulmin>Ja, še, tle imaš par stvari.
+
+00:40:57.365 --> 00:40:57.865
+<v Nejc Žorga Dulmin>Go!
+
+00:40:57.696 --> 00:40:59.460
+<v Nejc Žorga Dulmin>13 minut ti dam.
+
+00:40:59.700 --> 00:41:03.983
+<v Mark Bizilj>Ok, tri toliko velike stvari so se zgodile v tem cajtu, tri.
+
+00:41:03.983 --> 00:41:05.268
+<v Mark Bizilj>Ok, tri štej zdaj.
+
+00:41:05.268 --> 00:41:23.758
+<v Mark Bizilj>Ok, prva stvar, ki je bila, je bil Intel Management neki, zadeva vsak Intel čip ima dejansko gre noter še en mali procesorček, ki je tam namenjen zato, da lahko administratori na omrežjih, v bistvu zbudijo računalnik na daljavo, mu dajo update in tako naprej.
+
+00:41:23.758 --> 00:41:27.471
+<v Mark Bizilj>Zelo malo je to dejansko uporablja, ampak je v vseh.
+
+00:41:27.471 --> 00:41:34.538
+<v Mark Bizilj>V bistvu v večini Intel čipov je noter, doskat pa ni pač gano in ni konfigurirana, tako da ne dela.
+
+00:41:34.538 --> 00:41:53.599
+<v Mark Bizilj>Tako da v bistvu imaš tak, poleg normalnega procesora, imaš en mali procesor, ki je direktno zvezan v internetno lan, ne, kako se reče, mrežno kartico in skozi posluša za ukaze, pač kar je open source, zato jim zelo ni všeč, ne, in tudi pač zdaj smo bili vsi pač, no.
+
+00:41:53.599 --> 00:42:00.738
+<v Mark Bizilj>To je tem namenjeno, zato da oddaljeni administratori imajo dostop do računalnika, hukar da bli tem.
+
+00:42:00.738 --> 00:42:05.736
+<v Mark Bizilj>Zato da ga lahko, recimo, flešajo disk z novoj inštalacijo na daljavo.
+
+00:42:05.736 --> 00:42:16.515
+<v Mark Bizilj>Torej, da lahko reštartejo komp, da lahko karkoli delajo s kompom, tudi če niso tam, stvari, ki bi drugače bilo zelo težko jih narediti prek interneta.
+
+00:42:16.515 --> 00:42:18.443
+<v Mark Bizilj>Mislim, prek lokalne mreže.
+
+00:42:18.443 --> 00:42:32.364
+<v Mark Bizilj>Če bi bilo to recimo na voljo na internet, jim bi imel problem, bi bil to velik problem, ker lahko prideš v računalnik, ampak prideš na procesor direktno, kot da bi ga gledal z nekim mikroskopom.
+
+00:42:32.364 --> 00:42:38.503
+<v Mark Bizilj>Ne prideš dejansko v računalnik, ampak prideš v zadevo, ki ima nadzor nad procesorjem.
+
+00:42:38.503 --> 00:42:39.574
+<v Mark Bizilj>Ker je problem.
+
+00:42:39.574 --> 00:42:46.785
+<v Mark Bizilj>Ker v bistvu ta mali čipak ima tudi dostop do vsega rama in do vseh ukazov procesorja in tako naprej.
+
+00:42:46.785 --> 00:42:50.854
+<v Mark Bizilj>Tako da v bistvu, pač ne veš sploh, da se kar kaj dogaja.
+
+00:42:50.854 --> 00:42:54.352
+<v Mark Bizilj>V glavnem, to je bilo zelo bad, če bi dejansko...
+
+00:42:54.352 --> 00:43:11.200
+<v Mark Bizilj>Če gremo zdaj en korak nazaj, tist, k je problem je samo to, da če imaš to stvar prižgano, lahko prideš notri v administratorsko konzolo, precej enostavno, ni pa tako velik vsaj za zdaj, mislim, da ni najden noben problem v sami zadevi.
+
+00:43:11.200 --> 00:43:23.165
+<v Mark Bizilj>Tako da ne moreš te zadevi reči, da dela kar nekaj naključne ukaze, lahko delaš samo tisto, kar lahko delaš z administracijske konzole, tako ni to tako velik problem.
+
+00:43:23.165 --> 00:43:27.562
+<v Mark Bizilj>Te stvari pač načeloma ne bi smeli biti na prostem internetu.
+
+00:43:27.562 --> 00:43:33.761
+<v Mark Bizilj>Seveda so, ampak pač so nekaj, kar ni lih normalno podporovano, kar se routerjev tiče.
+
+00:43:33.761 --> 00:43:40.177
+<v Mark Bizilj>Precej malo računalnikov, ki imajo to dejansko prižgano, pač bolj korporatni računalniki.
+
+00:43:40.177 --> 00:43:51.493
+<v Mark Bizilj>Ampak je tudi, for some reason, eni laptopi imajo to tudi na LAN priklopno, mislim na Wi-Fi priklopno, tako da vsakeč, ko si na nekem krenku Wi-Fi, vse to...
+
+00:43:51.493 --> 00:43:52.358
+<v Mark Bizilj>je dostopno.
+
+00:43:52.358 --> 00:43:53.944
+<v Mark Bizilj>Ok, kako prideš noter?
+
+00:43:53.944 --> 00:43:55.242
+<v Mark Bizilj>To je zabavan del.
+
+00:43:55.242 --> 00:43:59.278
+<v Mark Bizilj>Drgače pa ne bi o tem govoril, če ne bi bil tako smešen.
+
+00:43:59.278 --> 00:44:10.234
+<v Mark Bizilj>Pač to je ta super varna zadeva, ker vsi updati so podpisani, zato ker če bi pač se tudi dal kar updatat s kakršnim koli softwarom, bi bil pač dizaster.
+
+00:44:10.234 --> 00:44:13.550
+<v Mark Bizilj>Tako da vsi, pač vse te zadeve so super varne.
+
+00:44:13.550 --> 00:44:24.290
+<v Mark Bizilj>Edin, način za preverjanje gesel, dela tako, ti daš geslo noter, ja, in ta stvar potem geslo preveri z, preveri z hashem, preveri z hranjenim geslom.
+
+00:44:24.290 --> 00:44:35.535
+<v Mark Bizilj>Edin, pač, ki ti preveraš dve zadeve, moraš zmeram upoštevati dolžino in ne smeš pač narediti, da je ta dolžina, mora biti zmeram ista na obaj dveh zadevah.
+
+00:44:35.535 --> 00:44:49.519
+<v Mark Bizilj>Oziroma, pač, kar nočeš narediti je to, da če imaš, če je moj geslo dolgo deset znakov shranjeno, pa jaz dam teb, geslo, pa če jaz kot uporabnik napišem geslo, ki je trijeset znakov, da potem...
+
+00:44:49.519 --> 00:44:57.231
+<v Mark Bizilj>Program, ki preveri geslo, ne preveri tih deset znakov gesla in potem še kar dveset znakov programa naprej.
+
+00:44:57.231 --> 00:45:01.196
+<v Mark Bizilj>Ti bo sprožil buffer overflow, ti ga ne hočeš narediti.
+
+00:45:01.196 --> 00:45:05.665
+<v Mark Bizilj>Tako da zmeraj moraš preveriti največ to, kako je geslo dolgo.
+
+00:45:05.665 --> 00:45:21.090
+<v Mark Bizilj>Tako da, kar ponavadi v programi naredijo je to, da preverijo, aha, geslo, shranjeno geslo je dolgo 20 znakov, naše, pač, dano geslo od uporabnika je z dolgo, ne vem, 6 znakov, torej ni prav, ali pa kakorkoli, pač.
+
+00:45:21.150 --> 00:45:23.994
+<v Mark Bizilj>No, v glavnem, ta program dela tako.
+
+00:45:23.994 --> 00:45:31.975
+<v Mark Bizilj>Preveri, namesto preveri, kaj je dolžina gesla, ki je shranjeno, preveri dolžino gesla, ki je podano.
+
+00:45:31.975 --> 00:45:38.770
+<v Mark Bizilj>Če podaš dolžino gesla nula, preveri nula znakov shranjenega gesla in te spusti noter.
+
+00:45:41.930 --> 00:45:43.550
+<v Nejc Žorga Dulmin>Zelo pametno.
+
+00:45:45.680 --> 00:45:54.017
+<v Mark Bizilj>Ja, pač tak super stvar, ki ne vem, v začetnih programerjih verjetno se zelo enostavno to napako narediti ali nekaj.
+
+00:45:54.017 --> 00:46:02.282
+<v Mark Bizilj>Ampak več, nekdo, ki dela nek super high security za tebo, pač je to nekaj, ki bi mogel vedeti, da to ni prav tako.
+
+00:46:02.282 --> 00:46:03.360
+<v Mark Bizilj>Ok, ogledam to.
+
+00:46:03.360 --> 00:46:12.846
+<v Mark Bizilj>Druga stvar, na hitro je bilo pač najden napaka v Windows Defenderju, ker je vgrajen antivirus v vseh modernih Windows računalnikih.
+
+00:46:12.846 --> 00:46:25.136
+<v Mark Bizilj>Zakaj je to tako zelo badest, ker je v vseh modernih računalnikih razen tisti, ki imajo druge antivirusa in potem je izklopan, čeprav po pravici povedano Windows Defender.
+
+00:46:25.136 --> 00:46:29.879
+<v Mark Bizilj>vendar po mojem mnenju je v bistvu najboljša izbira, ker je pač...
+
+00:46:29.879 --> 00:46:31.101
+<v Mark Bizilj>Dobar in zastonj.
+
+00:46:31.101 --> 00:46:40.947
+<v Mark Bizilj>Edin problemi v antivirusih se zmeram, ful velik problem, zaradi tega, ker antivirusi morajo avtomatsko delati na nekem dvignenem nivoju.
+
+00:46:40.947 --> 00:47:02.723
+<v Mark Bizilj>Pravice v sistemu, ne, zato ker bi so morali gledati vse, kar pride noter in potem morajo delati stvari na tem, kar pride v računalnik, pač morajo imeti zelo dvignjene pravice, da lahko spremljajo, mislim, da lahko zbrišajo karkoli na sistemu, tudi če je v neki ful, pač pomembni mapi ali kakorkoli, ne.
+
+00:47:02.723 --> 00:47:08.329
+<v Mark Bizilj>Tako da, če najdeš napako v antivirusu, tako lahko antivirus zate dela stvari.
+
+00:47:08.329 --> 00:47:13.144
+<v Mark Bizilj>Je to precej bad, zato ker je nadvignenje pravice in je to bad, ne?
+
+00:47:13.144 --> 00:47:13.644
+<v Mark Bizilj>Ja.
+
+00:47:13.360 --> 00:47:22.918
+<v Mark Bizilj>No in tukaj pride noter Tavis Ormandy, ki je najdel bi so v skor vseh antivirusih pač take probleme, s tem, da ki je to najdenem v...
+
+00:47:22.918 --> 00:47:28.883
+<v Mark Bizilj>McAfee antivirus je to ni tak velik problem, ker ga ne uporablja tako veliko ljudi.
+
+00:47:28.883 --> 00:47:47.282
+<v Mark Bizilj>Problem, ki je to najde, pač oziroma, mislim, on pa, naprej, ki je neka ženska najdla in potem je reportala, v glavnem, vsi so skupaj v Google Project Zero ekipi, ker je zelo hitro čest in nisem jaz v bistvu odprl tega članka, tako da grem bolj po spominu.
+
+00:47:47.282 --> 00:47:47.785
+<v Mark Bizilj>No, ok.
+
+00:47:47.785 --> 00:47:50.588
+<v Mark Bizilj>So najdli in problem je v tem, da če...
+
+00:47:50.588 --> 00:48:06.830
+<v Mark Bizilj>Windows računalnik vidi nek košček javascripta, če je ta košček javascripta spravljen kjerkoli na disk in ga Windows Defender prebere, zato da hoče ugotoviti, če je virus, to lahko sproži zlonamerno kodo in zavzame računalnik.
+
+00:48:07.170 --> 00:48:10.457
+<v Mark Bizilj>Ker bi bil tudi ful velik problem, kako spoh.
+
+00:48:10.457 --> 00:48:25.359
+<v Mark Bizilj>To pokazati, da je problem, zato ker če si to poslal po mailu, tudi če je bilo v zazipano ali pa karkoli, zato ker Windows Defender karkoli, ki je zazipano odzipa, zato lahko preveri, če je karkoli notri.
+
+00:48:25.359 --> 00:48:28.792
+<v Mark Bizilj>Če je šestkrat zazipano, bo šest zipov odzipal.
+
+00:48:28.792 --> 00:48:34.344
+<v Mark Bizilj>Vsi antivirusi to delajo, pogledajo notri vse zadeve, različne enkriptirano.
+
+00:48:34.344 --> 00:48:38.070
+<v Mark Bizilj>Vsakič, ki si to poslal, je sesul Windows Defender.
+
+00:48:38.070 --> 00:48:55.674
+<v Mark Bizilj>Tako da to, no, v glavnem to je pečan, tako da če imaš, znam, da je tam računalnik, kar bi bilo ful dobro, bi bil, ni več problem, ampak to je še ena izmed teh stvari, kakor bomo videli v naslednji zgodbi, pač lahko imajo ful hude posledice.
+
+00:48:55.674 --> 00:48:57.281
+<v Mark Bizilj>Ok, naslednja skupina.
+
+00:48:57.281 --> 00:49:09.261
+<v Mark Bizilj>Torej, taj je tista, ki je najbolj v novicah, zato ker so velike posledice in sicer WannaCrypt, WannaCry, whatever, pač izsiljevalski virus, ki se šeri z uporabo...
+
+00:49:09.261 --> 00:49:17.370
+<v Mark Bizilj>SMB napada, ki je bil leakan iz strani NSA, mislim, ki je bil ukraden NSA-ju in potem leakan javno na internet.
+
+00:49:17.370 --> 00:50:02.441
+<v Mark Bizilj>Torej NSA imel nek napad, s katerim se lahko pač prevzel Windows mašino, sam s tem, da so se preko SMB protokola not povezali, SMB protokol je deljenje diskov, torej če imaš ti nek oddaljen disk, zdaj sicer to je vse v SMB1 protokolu, ki je sicer pač ni več od Windows Viste, ni več v uporabi, ampak je še zmeram aktiviran, zato ker pač ful veliko stvari starejših, ne vem, NAS-ov, pa ta, ki se zdel pač ne podpira, ali pa kakšni Linux škatla, ali pa ne vem kaj, ne podpira tega, tako da je na vseh mašinah še zmeram aktiviran, ampak če se zmenja, ponavadi uporabljata ta novejšega, ampak un je pa še zmeram na voljo.
+
+00:50:02.441 --> 00:50:06.970
+<v Mark Bizilj>Zdaj, to stvar je Windows, se je Microsoft pečil že februarja.
+
+00:50:30.300 --> 00:50:30.800
+<v Mark Bizilj>Ja.
+
+00:50:30.590 --> 00:50:35.511
+<v Mark Bizilj>In vsaka kopija tega genera svoj random 128 IP-jev.
+
+00:50:35.511 --> 00:50:38.407
+<v Mark Bizilj>Tako da se širi, pač tako, ja.
+
+00:50:38.407 --> 00:50:42.460
+<v Mark Bizilj>Tisto, kar je ful zanimivo, da v bistvu...
+
+00:50:42.460 --> 00:51:03.113
+<v Mark Bizilj>V tem internetna varnost svetu je ful nič jasno, kaj je fora tega, oziroma zgleda, kot da je mogoče, pač sploh to zamaskeran kot izsiljevalski virus, ampak je dejansko kaos iz kakšne države, ki hoče povzročit kaos.
+
+00:51:03.113 --> 00:51:07.745
+<v Mark Bizilj>Sej pa štukirata špekulacija in tako naprej, ne?
+
+00:51:07.745 --> 00:51:25.020
+<v Mark Bizilj>Ful ima metod in zadev, ki so zelo podobne metodam in zadevam, ki jih je naredila skupina, ki so hekali Sony takrat, ki je povezana z zlobno Korejo, južno, južno, severno, ne vem.
+
+00:51:25.020 --> 00:51:27.152
+<v Nejc Žorga Dulmin>Ne, severno, severno, severno.
+
+00:51:27.152 --> 00:51:27.652
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:51:27.650 --> 00:51:30.990
+<v Nejc Žorga Dulmin>Jaz sem skozi kontra mislil, ampak ja, severno.
+
+00:51:31.200 --> 00:51:37.086
+<v Mark Bizilj>Ja, vse je ful čudno, ker ta dobra Koreja bi so ločena od sveta za ta zlobna Koreja.
+
+00:51:37.086 --> 00:51:45.635
+<v Mark Bizilj>Ok, v glavnem, in tisto, kar je tudi zanimivo, da je ta izsiljevalski virus je preveden v 14 jezikov, ne, to je ena stvar.
+
+00:51:45.635 --> 00:52:07.637
+<v Mark Bizilj>In drugo, pač niso mogli niti generirati, pač izsiljuje za bitcoine, ne, ampak niso mogli generirati tako, da vsak okužen ima svoj lasten bitcoin naslov, na katerega bi mogel poslati bitcoine, ampak gre vsi v enga, tako da v bistvu ne vem niti kako vejo, kdo je kdo, kdo je kaj plačal, ne, ker gre vsi v en naslov.
+
+00:52:07.637 --> 00:52:11.982
+<v Mark Bizilj>Vse skup so do zdaj zaslužili tako 70 tisoč evrov, kar je neč.
+
+00:52:11.982 --> 00:52:13.313
+<v Mark Bizilj>To je res malo, ja.
+
+00:52:13.313 --> 00:52:20.530
+<v Mark Bizilj>Ja, pa če kakor veliko škode so naredili, ki so pač več imel zaprl celo angliški sistem zdrave zaparni.
+
+00:52:20.530 --> 00:52:53.954
+<v Mark Bizilj>Pač ta zdravstvenega zavarovanja pa v pač ful velik del sveta so pač en kup velikih korporacij je pač se ustavil zaradi tega, ne, zato ker ta stvar pride na sistem in potem kriptira vse računalnike, ne, ne samo enega, ker ponavadi je to pač, ponavadi je problem tako, pač nekdo odpre mail, ima kriptirano njihov računalnik in potem mogoče je njihov računalnik klik slučajno, ima še pravice za pisanje, ne vem, na tistem enem disku, tem mrežnem, ne, in potem zaklene še un disk.
+
+00:52:53.954 --> 00:52:59.560
+<v Mark Bizilj>Ta stvar pa zgleda vse računalnike in vse diske, tako da je precej dost bil bad.
+
+00:52:59.560 --> 00:53:03.729
+<v Nejc Žorga Dulmin>Ja, mečken me spominja na Mr.
+
+00:53:03.729 --> 00:53:06.460
+<v Nejc Žorga Dulmin>Robot, tako mečken.
+
+00:53:06.200 --> 00:53:11.659
+<v Mark Bizilj>Ja, ja, pač naš svet je ratal spel cyber war ast v zadnjem tako treh letih.
+
+00:53:11.659 --> 00:53:12.168
+<v Mark Bizilj>Ja, ja.
+
+00:53:12.168 --> 00:53:23.158
+<v Mark Bizilj>To pa lih tko še ena stvar, ki je relativno zanimiva, ki je nek angliški raziskovalec najdel, da ta prva verzija imela noter en IP, mislim ne IP, en...
+
+00:53:23.158 --> 00:53:35.749
+<v Mark Bizilj>Neaktiviran URL, pač ka ponavadi dosti krat imajo ti virusi, imajo pač neke spletne strani, ki so kontrolni centri in potem pač nazaj pošiljo podatke na neke spletne strani.
+
+00:53:35.749 --> 00:53:42.954
+<v Mark Bizilj>In pač na en, ki je bil še registriran, pač spletni naslov in potem še en, ki je bil neregistriran.
+
+00:53:42.954 --> 00:53:52.343
+<v Mark Bizilj>In ga je on pač registriral, zato ker ponavadi ta stvar pač preveri vse naslove, ki so registrirane in potem pošilja tja podatke.
+
+00:53:52.343 --> 00:53:57.728
+<v Mark Bizilj>Ampak potem, ko je registriral, kar naenkrat so se vsi te virusi ustavili.
+
+00:53:57.728 --> 00:54:07.262
+<v Mark Bizilj>Zato, ker je bilo očitno, ker je bilo pač stvarjo, je bila v kodi tko narejeno, da če je dobila unta druh naslov, je nehala delati.
+
+00:54:07.262 --> 00:54:26.040
+<v Mark Bizilj>Najverjetnije je to zato, pač ena špekulacija je to, da je pač demoprof notru geren pač kill switch, če bi šlo kaj grozno narobe, da bi lahko oni sami ustavili, kar spet podpira možnost, da je bila to nekak s strani države, profesionalno organizirana zadeva.
+
+00:54:26.040 --> 00:54:29.970
+<v Mark Bizilj>Ker pač ne predviprave, to niti ne bi toliko zanimalo.
+
+00:54:29.970 --> 00:54:47.364
+<v Mark Bizilj>In druga, mislim, tisto, kar je pa najverjetne, je to, da v bistvu, ker doskoro te stvari delajo, je, da je to, ki si v nekih laboratorijskih zadevah analiziraš zadeve v ene par teh softwarejih, v bistvu lažijo, da so povezane na internet.
+
+00:54:47.364 --> 00:54:51.804
+<v Mark Bizilj>In potem vsi URL-e, ki jih probaš, dobiš nekaj nazaj od njih.
+
+00:54:51.804 --> 00:55:10.290
+<v Mark Bizilj>Tako da špekulacija je to, da pač tisti znaš tam noter, zato da je neka domena, ki vejo, da ni registrirana in če jo dobiš nazaj nekaj od nje, pomeni, da je najverjetne ta virus trenutno v nekem programu, ki hoče ugotoviti, kako dela in zato se ustavlja.
+
+00:55:11.180 --> 00:55:12.959
+<v Mark Bizilj>To je ta druga teorija.
+
+00:55:12.959 --> 00:55:28.812
+<v Mark Bizilj>Ampak v glavnem ta prva verzija tega, je pač nekdo ustavil s tem, da je registriral domeno in potem seveda so odstranili, so komentirali ven uno vrstico in dali to verzijo ven, ki se zdaj lepo širi naprej.
+
+00:55:28.812 --> 00:55:30.900
+<v Mark Bizilj>Tako da ja, mislim, ne vem.
+
+00:55:30.900 --> 00:55:33.780
+<v Nejc Žorga Dulmin>In trej so popečali, ne, kot IT-ovci v firmah.
+
+00:55:33.700 --> 00:55:50.120
+<v Mark Bizilj>Ja, ker pač Microsoft je dal, ful veliko problemi so XP-e tukaj, ne, Microsoft je dal ven zdaj uraden update tudi za XP-e, pač v zapiskih je, a, kako je izklopati SMB1-a, zato, če ga ne rabaš, če nimaš nobene naprave, ki ga rabi, potem ga rajši izklop na računalniku.
+
+00:55:50.000 --> 00:55:52.700
+<v Nejc Žorga Dulmin>Ampak čak, če imaš popravke, je že v redu, a ni?
+
+00:55:53.440 --> 00:55:58.738
+<v Mark Bizilj>Ja, čeprav odvisno kakšen je ta popravek, mogoče se da to čisto malo tweakati, pa pa spet problem.
+
+00:55:58.738 --> 00:56:03.063
+<v Mark Bizilj>Mislim pač, SMB1 je protokol, ki načeloma ni več za uporabo, že v Windows Viste.
+
+00:56:03.063 --> 00:56:06.145
+<v Mark Bizilj>Je ful bolj počasen, ko je SMB2 ali pa 3, pač vse slabši.
+
+00:56:06.145 --> 00:56:11.443
+<v Mark Bizilj>Tko da, če ga res ne rabiš, ga je brez veze uporabljati in ga je brez veze imeti sploh prižganega.
+
+00:56:11.443 --> 00:56:14.200
+<v Mark Bizilj>Ker definitivno obena nova naprava ga ne bo rabila.
+
+00:56:14.200 --> 00:56:15.540
+<v Nejc Žorga Dulmin>Ja, ja, ja, štet.
+
+00:56:15.540 --> 00:56:22.788
+<v Mark Bizilj>Tako da sam nekje pač v terminal napišeš, mislim, whatever napišeš in ga je sklop.
+
+00:56:22.788 --> 00:56:29.859
+<v Mark Bizilj>To in ta druga stvar sem dal linke do posodobitev za starejše sisteme kot so XP.
+
+00:56:29.859 --> 00:56:40.378
+<v Mark Bizilj>Tisto, kar je ful zanimivo, da ima Microsoft cel update, pač oni še zmeram delajo update za XP, ampak ki delajo samo...
+
+00:56:40.378 --> 00:56:46.565
+<v Mark Bizilj>ljudem, jih dajo samo ljudem, ki zelo, zelo, zelo dobro plače za njih.
+
+00:56:46.565 --> 00:56:47.065
+<v Mark Bizilj>Ja.
+
+00:56:46.830 --> 00:56:49.482
+<v Mark Bizilj>Ja, to je te velike firme, ne?
+
+00:56:49.482 --> 00:56:55.404
+<v Mark Bizilj>Ne, ful tudi ne velike firme, mislim, da še bolj ekskluzivno je to.
+
+00:56:55.404 --> 00:57:03.006
+<v Mark Bizilj>Kaj je tudi ta update z XP, ki so ga zdaj izdali, je bil dejansko narejen v februarju.
+
+00:57:03.006 --> 00:57:21.833
+<v Mark Bizilj>Če res moraš poslati neko o Microsoftu, zato ker je en drug podcast, ki ga poslušam, o tem, da so oni sprašvali Microsoft Support, kako prideš v ta program, da dobiš update, so oni rekli, da ta program ne obstaja.
+
+00:57:21.833 --> 00:57:24.042
+<v Mark Bizilj>Čeprav praktično obstaja.
+
+00:57:24.042 --> 00:57:24.542
+<v Mark Bizilj>To?
+
+00:57:24.308 --> 00:57:24.926
+<v Mark Bizilj>Ja, no.
+
+00:57:24.926 --> 00:57:26.429
+<v Mark Bizilj>Ok, še dve točke.
+
+00:57:26.429 --> 00:57:38.096
+<v Mark Bizilj>Pač eno je tudi, da Microsoft nekako krivi NSA, da so naredili, pač, da so najdli bug in in naredili exploit za njega, ne, ker je...
+
+00:57:38.096 --> 00:57:38.596
+<v Mark Bizilj>Ja.
+
+00:57:38.362 --> 00:57:57.012
+<v Mark Bizilj>V glavnem, če bi bilo to obratno, da bi američani Rusom ukradli nekaj super zadeve in potem bi američani izdal to nasplošno in potem bi se iz tega virusi nastal, a bi potem krivili Rusijo ali bi krivili Ameriko.
+
+00:57:57.012 --> 00:58:10.359
+<v Mark Bizilj>V tej zdajšnji situaciji so v bistvu krivili Ameriko, da so razvili exploite, ne pa tisti, ki so jih ukradli pa izdali na internet, ne, kar je bizarno.
+
+00:58:10.359 --> 00:58:25.120
+<v Mark Bizilj>In druga stvar, ki je taka, je, da pač zakaj imate še zmero XP-je, ne, pa zakaj niste updatali Windowsa, čeprav je ta update zuni že od februarja ali pa začetka marca.
+
+00:58:25.020 --> 00:58:32.638
+<v Mark Bizilj>Am, je pač, ne vem, zdaj sem ful več bral o tem, pač kako, pač je dobesedno skor nemogoče update-ati zadeve.
+
+00:58:32.638 --> 00:58:49.778
+<v Mark Bizilj>Am, ker pač, ne vem, pač ful te, ful več bolnišnici prizadetih lih zaradi tega, ker oni ne morejo update-ati sistemov, zato ker, dobesedno v nekih primerih, pač njihove zdravstvene naprave zgubijo certifikacijo, če daš, če update-aš Windows-e.
+
+00:58:49.778 --> 00:58:55.068
+<v Mark Bizilj>In potem jih moraš še enkrat certificirati, zato ker si spremenil software.
+
+00:58:55.068 --> 00:58:55.568
+<v Mark Bizilj>Ja.
+
+00:58:55.279 --> 00:59:09.245
+<v Mark Bizilj>Zdaj, zakaj te naprave, delajo na Windowsih, je dobro vprašanje, ki pač ne bi smele, bi mogli pač, pa zakaj so na internetu, je še boljše vprašanje, ampak ja no, pač je super kompliciran in pač, ja.
+
+00:59:09.245 --> 00:59:15.240
+<v Mark Bizilj>so legitimni razloge, zakaj ljudje ne updatejo Windowsu, ali pa zakaj updatejo počas.
+
+00:59:15.240 --> 00:59:27.372
+<v Mark Bizilj>Tukaj tudi ena angliška podmornica, ki je delal na XP-ju, tukaj so iz nekega razloga mislili, da bo dobra ideja pač, da Windows je osnovni operacijski sistem za podmornice.
+
+00:59:27.372 --> 00:59:36.965
+<v Mark Bizilj>In ji pač ne morajo update-at, nekaj je pač vse custom narejena za tisti in so morali nekaj neimši, saj so bili zdravlji ali ne vem kaj.
+
+00:59:36.965 --> 00:59:38.940
+<v Mark Bizilj>Ja, okej, to, no smo fertig.
+
+00:59:38.940 --> 00:59:41.010
+<v Nejc Žorga Dulmin>E, odlično, Marko, vse vsem.
+
+00:59:40.700 --> 00:59:44.243
+<v Mark Bizilj>Ok, ful sem hitro govoril, pa ne, ker tega spohod splih.
+
+00:59:44.243 --> 01:00:04.618
+<v Mark Bizilj>To, če koga zanima en ful dober podcast, ki sem ga že dosti lahko hvala to priporočati, se imenuje Risky Business, to bi lahko zdaj, za kje te lahko najdemo uporabo, pa nisem, ampak Risky Business, risky.biz, avstralski, tako da, vem, da mi je Jan rekel, da je malo težko razumel, kaj govorijo, ker govorijo po avstralsko.
+
+01:00:04.618 --> 01:00:17.780
+<v Mark Bizilj>Ampak, ne vem, meni čisto ok, pa nisem imel tega problema, tako da, če koga zanimajo pač bolj novice o informacijski varnosti, kakorkoli je Risky Business res najboljši podcast na to temo, pač samo o novicah.
+
+01:00:17.490 --> 01:00:19.410
+<v Nejc Žorga Dulmin>Kaj pa security now?
+
+01:00:19.200 --> 01:00:24.700
+<v Mark Bizilj>Security Now je tudi cool, ampak pač tiste novice in tudi, mislim, jaz oba rad poslušam, no.
+
+01:00:24.700 --> 01:00:26.620
+<v Nejc Žorga Dulmin>Un je bolj tehničen mogoče.
+
+01:00:26.620 --> 01:00:33.562
+<v Mark Bizilj>Novice pač dosti stvari razložijo in razložijo tako, da so tudi precej jasne normalni ljudem, ne.
+
+01:00:33.562 --> 01:00:37.141
+<v Mark Bizilj>Risky Business je pač čisto res samo v industriji.
+
+01:00:37.141 --> 01:00:41.865
+<v Mark Bizilj>Pač in gre do skrat globine zadeve in ful več pač ma stvari noter.
+
+01:00:41.865 --> 01:00:44.084
+<v Mark Bizilj>Ker pač Security Now je bolj...
+
+01:00:44.084 --> 01:00:55.106
+<v Mark Bizilj>Za, pač, ne vem, varnostne zadeve, ki bi bile, ki bi bile cool, normalni ljudem, recimo, plus razlagane tehnologije in tako naprej, ti se tudi zelo vredo.
+
+01:00:55.106 --> 01:00:59.185
+<v Mark Bizilj>Ampak Risky Business je pa bolj, pač, sam na to temo, no.
+
+01:00:59.185 --> 01:00:59.685
+<v Mark Bizilj>Ok,
+
+01:01:00.710 --> 01:01:03.970
+<v Nejc Žorga Dulmin>hvala, hvala, hvala, hvala, hvala, Mark, povej, kje te lahko najdemo.
+
+01:01:04.200 --> 01:01:06.784
+<v Mark Bizilj>Hhh, nič njega, prečtivam ga.
+
+01:01:06.784 --> 01:01:14.980
+<v Mark Bizilj>Bom povedal drug teden, ker bom mogoče že una stvar, katero sem delal prejšnji mesec, zunaj.
+
+01:01:15.340 --> 01:01:20.384
+<v Nejc Žorga Dulmin>Jaz bom samo rekel, uživite, ulete na Slack, se slišimo čez 14 dni.
+
+01:01:20.384 --> 01:01:20.884
+<v Nejc Žorga Dulmin>Ajde.
+
+01:01:20.920 --> 01:01:21.940
+<v Mark Bizilj>Čau.

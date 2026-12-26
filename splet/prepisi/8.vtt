@@ -1,0 +1,1440 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:05.960 --> 00:00:09.914
+<v Nejc Žorga Dulmin>Kvalitetno posnetje kot ostale.
+
+00:00:09.914 --> 00:00:38.737
+<v Nejc Žorga Dulmin>Mi posnamemo tako, da vsak je za svojim računalnikom doma in potem se prek Skype-a slišimo, ampak snema se vsak doma po sebi, tako da kvaliteta se ne zgubi, ki pride čez Skype, ker se vsak že lokalno snima s svojim mikrofonom.
+
+00:00:38.737 --> 00:00:48.940
+<v Nejc Žorga Dulmin>In prejšnjič sem jaz imel nek nov program nameščen pri sebi, ki se mu reče Boom.
+
+00:01:06.550 --> 00:01:32.362
+<v Nejc Žorga Dulmin>Potem edina varjanta, ki sem jo lahko izbral, je, da sem vzel svoj zvok s tem zvokom, ki ga je boom ojačal, ki je vse skupaj bilo v enem kanalu in potem sem mogel to nekako normalizirati, da je bila glasnost vseh nas približno enaka in pri vsem temu je tudi malo do enega šuma prišlo in žal, ni bila tako huda kvaliteta, kot ste jih vajni.
+
+00:01:32.362 --> 00:01:40.661
+<v Nejc Žorga Dulmin>Nesreča, ampak zdaj je tale boom zelo izklopljen, ker zdaj vem kaj luna robe, tako da lahko štartamo epizodo.
+
+00:01:40.661 --> 00:01:47.438
+<v Nejc Žorga Dulmin>Alan, ti imaš neke posodobitve glede WorldCata, tega kataloga knjig in Delicious Library.
+
+00:01:47.438 --> 00:01:49.570
+<v Nejc Žorga Dulmin>Kaj si odkril vod prejšnjič?
+
+00:01:50.200 --> 00:01:56.758
+<v Alan Rener>Odkriv sem torej, da Delicious Library se še ne povezuje z WorldCatom.
+
+00:01:56.758 --> 00:02:01.068
+<v Alan Rener>Delicious Library išče samo po Amazonovi bazi.
+
+00:02:01.068 --> 00:02:04.160
+<v Alan Rener>Drugih baz podatkov ne uporablja.
+
+00:02:04.620 --> 00:02:08.920
+<v Nejc Žorga Dulmin>Ker če bi jo uporabljal, bi lahko tudi do slovenskih knjig prišli jedko.
+
+00:02:09.700 --> 00:02:12.601
+<v Alan Rener>To načeloma, ja, bi držalo tako.
+
+00:02:12.601 --> 00:02:18.585
+<v Alan Rener>Zato, ker v WorldCat-u so vse knjige, ki so tudi v našem COBISS-u.
+
+00:02:18.585 --> 00:02:24.387
+<v Alan Rener>Pravi, kar je v COBISS-u, kar se tam išče, je tudi v WorldCat-u.
+
+00:02:24.387 --> 00:02:31.277
+<v Alan Rener>In se da to iskat preko spleta worldcat.org, tako poiščeš katerokoli knjigo.
+
+00:02:31.277 --> 00:02:34.722
+<v Alan Rener>Bi morala biti tudi tam na WorldCat-u.
+
+00:02:34.722 --> 00:02:43.244
+<v Alan Rener>No, kot sem rekel, Delicious Library ne išče po tej bazi, tako da si s tem ne moramo pomagati.
+
+00:02:43.244 --> 00:02:54.576
+<v Alan Rener>Je pa WorldCat izdal en, tako imenovan WorldCat Search API, ki pač omogoča razvijalcem in aplikacijam, da po tej bazi iščejo.
+
+00:02:54.576 --> 00:03:08.447
+<v Alan Rener>Zdaj nisem še siguren ali prav omogoča, prevzem zapisov, se pravi zapis noto knjigi, ko je, da poišče po tej bazi in samo downloada notri v lokalno bazo.
+
+00:03:08.447 --> 00:03:14.975
+<v Alan Rener>Ali pa to uporablja samo za pregledat, katere knjižnice imajo to knjigo.
+
+00:03:14.975 --> 00:03:19.417
+<v Alan Rener>Oziroma ima to knjigo ali CD ali film, kakoli že.
+
+00:03:19.417 --> 00:03:21.593
+<v Alan Rener>In kje je to dosegljivo?
+
+00:03:21.593 --> 00:03:37.096
+<v Alan Rener>Zdaj pri nekaterih opisih, tukaj ko sem gledal, piše, da naj bi sicer pogledal prav ta zapis in ga pobral, ampak vseh programov še nisem sprobal, ali to res deluje ali ne.
+
+00:03:37.096 --> 00:03:40.450
+<v Alan Rener>To je mogoče kaj še prihodnji update.
+
+00:03:40.200 --> 00:03:50.940
+<v Nejc Žorga Dulmin>Torej je, lahko mogoče pričakujemo, da bo Delicious Library s kakšno posodobitvijo dobil tudi WorldCat dodatek.
+
+00:03:50.700 --> 00:03:56.259
+<v Alan Rener>Ja, zdaj tale API obstaja, tako da lahko bi poskušali.
+
+00:03:56.259 --> 00:04:08.614
+<v Alan Rener>Neke aplikacije za iPhone je že, pač za iOS, nekaj tudi za Android sem videl, tako da neke aplikacije to že uporabljajo.
+
+00:04:08.614 --> 00:04:13.555
+<v Alan Rener>Ampak testirano še ni, mislim se, z moje strani.
+
+00:04:13.555 --> 00:04:18.600
+<v Alan Rener>Tako da, kot sem rekel, en prihodni update bo to.
+
+00:04:18.600 --> 00:04:20.393
+<v Nejc Žorga Dulmin>Upam, da bojo dodali.
+
+00:04:20.393 --> 00:04:25.773
+<v Nejc Žorga Dulmin>Jaz imam pa tudi še eno zadevo za glede Instapaperja pa Kindle.
+
+00:04:25.773 --> 00:04:41.657
+<v Nejc Žorga Dulmin>Prejšnjič smo tudi omenili, da obstaja en plugin za Chrome, ki ga je izdal Amazon, tako da lahko pošleš članke direkt na Kindle z enim vtičnikom, samo en klik stran je ta funkcionalnost.
+
+00:04:41.657 --> 00:04:54.125
+<v Nejc Žorga Dulmin>In takrat nisem točen vedel, a obstaja tudi z Instapaper tak gumb, da bi lahko, torej z funkcionalnostjo Instapaper je poslal ti članek na Kindle.
+
+00:04:54.125 --> 00:04:58.139
+<v Nejc Žorga Dulmin>In obstaja torej Bookmarklet, to, kar si dodaš.
+
+00:04:58.139 --> 00:05:15.474
+<v Nejc Žorga Dulmin>Ta medzaznamka je tak poseben applet, ki ti potem omogoča, da to pošleš, ampak samo v primeru, da imaš naročnino na Instapaper, ki je pa pač žal zelo draga, 3 dolarja za 3 mesece, torej 1 dolar na mesec.
+
+00:05:15.474 --> 00:05:29.650
+<v Nejc Žorga Dulmin>In ti potem omogoča, da imaš Bookmarklet, plus še pač enih par drugih bombončkov zraven, tako da je mogoče tudi prekinjstva, pa je predirekti članek poslat na Kindle.
+
+00:05:29.650 --> 00:05:33.407
+<v Nejc Žorga Dulmin>Preden gremo na glavno temo, ki so e-knjige.
+
+00:05:33.407 --> 00:05:42.459
+<v Nejc Žorga Dulmin>Se bomo slišali zdaj še z Mihom Rekarjem, ki ima Kindle Paperwhite, tako da pa ajmo pogledati, kaj dogaja.
+
+00:05:42.459 --> 00:05:44.765
+<v Nejc Žorga Dulmin>In sedaj z nami Miha Rekar.
+
+00:05:44.765 --> 00:05:46.900
+<v Nejc Žorga Dulmin>Hvala Miha, da si prišel.
+
+00:05:47.040 --> 00:05:48.000
+<v Miha Rekar>Živjo.
+
+00:05:48.200 --> 00:05:55.555
+<v Nejc Žorga Dulmin>Ti imaš lepo doma Kindle Paperwhite in kot vem si prej imel Kindle Touch.
+
+00:05:55.555 --> 00:06:01.500
+<v Nejc Žorga Dulmin>Kako bi jih primerjal, kaj se ti zdi, da so glavne razlike?
+
+00:06:01.700 --> 00:06:05.291
+<v Miha Rekar>Ja, mislim, največja razlika je tako, da ma lučko, ne.
+
+00:06:05.291 --> 00:06:11.209
+<v Miha Rekar>Ampak poleg tega, pa tisto, kar jaz bolj opazem, je to, da je ekran res nekajkrat boljši.
+
+00:06:11.209 --> 00:06:22.847
+<v Miha Rekar>Mislim, resolucija, jaz mam rad majhne črke sploh, pa še rad imam veliko teksta na strani, pa da bolj počas treba, mislim, da manjkrat treba stran obrniti in je ful boljš res.
+
+00:06:22.847 --> 00:06:25.440
+<v Miha Rekar>Fonti so veliko lepši, ne normalna, no.
+
+00:06:26.000 --> 00:06:29.660
+<v Nejc Žorga Dulmin>Torej, ustrina je retina, recimo.
+
+00:06:29.200 --> 00:06:41.842
+<v Miha Rekar>In tako imam tisto, ki pride od Publisherja, ki berem Game of Thrones in je od Publisher Font zraven.
+
+00:06:41.842 --> 00:06:54.233
+<v Miha Rekar>Drugač pa mislim, da so fonti celo isti, oziroma da so prišli s software update-om tudi na touch-a.
+
+00:06:54.233 --> 00:06:59.240
+<v Miha Rekar>Nisem čisto zihren, ampak se mi zdi, da.
+
+00:06:59.840 --> 00:07:01.311
+<v Nejc Žorga Dulmin>Kaj pa tale lučka?
+
+00:07:01.311 --> 00:07:06.460
+<v Nejc Žorga Dulmin>Si kaj probal to čez dan uporabljati, a pol po noč čist v temi?
+
+00:07:07.200 --> 00:07:19.991
+<v Miha Rekar>In tako je fora, da se sploh ne da čisto gasiti, tudi če imaš v temi, pa če daš čisto do konca dol, še zmeri čisto mečken sveti, pa oni ti že tam je tako fajn lepo narisan, da pač v dark rooms moraš imeti.
+
+00:07:19.991 --> 00:07:23.984
+<v Miha Rekar>Tako, low settings in brightly lit rooms, pa kako high settings.
+
+00:07:23.984 --> 00:07:25.357
+<v Miha Rekar>In ja, ful se poznava.
+
+00:07:25.357 --> 00:07:34.841
+<v Miha Rekar>Fajne, ker ni treba imeti lučke pržganje, pa ker res lahko bereš tako, kjer kolik, lahko jaz kar rajš, rad ponoči berem oziroma ponoči več časa za brat.
+
+00:07:34.841 --> 00:07:44.450
+<v Miha Rekar>In je ful je fajne, res ne rabim imeti lučke pržganje, nač berem čisto normalno in me nač oči ne bolijo, pa ker mislim, tako, ko oglašujejo, res super je.
+
+00:07:44.450 --> 00:07:46.800
+<v Nejc Žorga Dulmin>Ja, ni tako, kot bi gledal LCD-a, ne?
+
+00:07:46.800 --> 00:07:47.300
+<v Nejc Žorga Dulmin>Ne.
+
+00:07:46.800 --> 00:07:49.088
+<v Miha Rekar>Ni tako, iPad mi preveč sveti.
+
+00:07:49.088 --> 00:07:54.660
+<v Miha Rekar>Če ga daš na minimalno, ali nič ne videš več, ali pa ni tako prijetno.
+
+00:07:55.120 --> 00:08:03.700
+<v Nejc Žorga Dulmin>A pa je fora lučke potem, da pravzaprav tudi čez dan jo imaš ti do konca, da ti da feeling beline papirja.
+
+00:08:03.700 --> 00:08:31.517
+<v Miha Rekar>Oni pravijo, da ja, mislim pač oglašovanje je tako, da bi mogo to delati, zraven, da pač imaš slovo napisano, da pač, kadar je ful svetlo, se dej do konca na svetlo in če se da še res tako, ja, pač zgleda čist belo, sploh ne več tak normalen sivkast e-ink, ampak je tak čist bel in črke res tako ven stopijo in zgleda ful dober, ampak ne vem, da bi si zdaj to dajel glik zaradi tega, ne vem če.
+
+00:08:31.517 --> 00:08:32.929
+<v Miha Rekar>Pustim tam, kjer je.
+
+00:08:32.929 --> 00:08:34.059
+<v Miha Rekar>Nisem še opazil.
+
+00:08:34.059 --> 00:08:41.260
+<v Miha Rekar>Zunaj, k je svetlo se e-ink tako samo od sebe ven prbije, ker ni LCD in dober zgleda v vsakem primeru.
+
+00:08:41.950 --> 00:08:43.970
+<v Nejc Žorga Dulmin>Avtomatske nastavitve pa ni, ne?
+
+00:08:44.200 --> 00:08:58.460
+<v Miha Rekar>Ne, nima, kar nima nobenega senzorja, res so ga postripali čist, ko v primerjavi s touchem, so mu skinel mikrofon board, so mu skinel zvočnik, vse so mu skinel, no, v bistvu imaš sedaj sam USB, pa power button, pa eno lučko.
+
+00:08:58.760 --> 00:08:59.397
+<v Nejc Žorga Dulmin>To je to.
+
+00:08:59.397 --> 00:09:10.940
+<v Nejc Žorga Dulmin>Per, kar sem bral reviewje na internetu, edino, kar je folk opazil, pa jim ni bilo všeč, je, da spodaj ni enakomerno osvetljeni, ni ene par takih lis, čist na dnu.
+
+00:09:11.200 --> 00:09:15.162
+<v Miha Rekar>Ja, to je, kot sem jaz opazil, je tam nekje na sred svetlosti.
+
+00:09:15.162 --> 00:09:30.433
+<v Miha Rekar>Tako od spodine, če imaš čisto malo svetlosti, tega ni, pa če imaš ful svetlosti, tega ni, ampak če imaš nekje na sredini, se pa tako ene tri take lise pojavijo, ki se mi zdi, da se od spodin v bistvu teh LED, ki so od spodin te tri lučke.
+
+00:09:30.433 --> 00:09:30.933
+<v Miha Rekar>LEDice.
+
+00:09:46.280 --> 00:09:46.917
+<v Nejc Žorga Dulmin>Super, ja.
+
+00:09:46.917 --> 00:09:58.120
+<v Nejc Žorga Dulmin>Zdaj, tale Kindle Paperwhite še vedno ni mogoče naročiti tako po uradni poti, pa me zanima, zdaj, kakšen je postopek, če bi se nekdo hotel tega lotati in ga predčasno naročiti?
+
+00:09:57.840 --> 00:10:06.314
+<v Miha Rekar>Kukor sem jaz videl, ga zdaj že v Nemčiji prodajo, pa v Angliji, tako da, če ima kdo, kakšne kolege, bo najbolj štonacnejša varijanta.
+
+00:10:06.314 --> 00:10:16.243
+<v Miha Rekar>Takrat, ko smo ga pa mi naročali, smo valjda hoteli biti ta prvi, čeprav se je pač malo zavlekel, ker so 3G in malo delj časa kot bil, kakor je Amazon rekel.
+
+00:10:16.243 --> 00:10:19.785
+<v Miha Rekar>Smo pa naročili iz Amerike in prek BorderLinxa v bistvu.
+
+00:10:19.785 --> 00:10:25.287
+<v Miha Rekar>Tudi BorderLinx ustvari tako virtualen naslov v Ameriki, kamor ti pošleš svoje izdelke.
+
+00:10:25.287 --> 00:10:28.891
+<v Miha Rekar>Ni nujno, da so z Amazon, pa čez kjerko lahko pošleš tja.
+
+00:10:28.891 --> 00:10:36.923
+<v Miha Rekar>In potem iz tam oni pošljajo kamorkoli po svetu in pač za nas tretje razredne, kako bi rekel, svetovljane, je to zelo priročno.
+
+00:10:36.923 --> 00:10:51.468
+<v Miha Rekar>Res, kar, ko si lahko dobi, že prvega tača sem tako naročil in je bilo brez problemov in tudi zdaj, mislim, bili so problemi, ker na carini niso vedeli, kaj je Kindle, sem mogel poslati formalen mail z prevodom, kaj pomeni Kindle.
+
+00:10:51.468 --> 00:10:55.516
+<v Miha Rekar>Ampak drugač, kar se je postali, svojštiče je šlo pa lepo skozi.
+
+00:10:55.516 --> 00:10:59.500
+<v Miha Rekar>Oni lepo zrihtajo davke in carino in vse prispevke in gre cool.
+
+00:11:00.750 --> 00:11:05.870
+<v Nejc Žorga Dulmin>Torej, ko te že naročaš prek BorderLinxa, so vse te stvari že pokrite?
+
+00:11:06.200 --> 00:11:18.535
+<v Miha Rekar>Mislim, plačaš jih tam, oni ti že vse zračunajo in plačaš, nakažeš, oziroma ali prek Paypala ali na račun ali ne vem kako, ali s kreditno in pač ja pošlejo, pride zdihaj, jel vam vlaj tri dni.
+
+00:11:18.535 --> 00:11:29.200
+<v Miha Rekar>Mi smo čakali dva dne, da je bil vmes vikend, pa zato, ker na carini niso vedeli, kaj je Kindle, ampak vse skupaj je šest dni trajali, da je prišlo iz Amerike do nas.
+
+00:11:29.200 --> 00:11:35.640
+<v Nejc Žorga Dulmin>Koliko je pa pol ta ekstra strošek za BorderLinx, ne, za Kindle je 119 dolarjev, ne?
+
+00:11:35.260 --> 00:11:48.740
+<v Miha Rekar>Ja, nas je pa šlo, mi smo naročali osam oseb skupaj in pol se pač se porazdelijo stroški za, poštnino se porazdelijo, ampak narastajo pa stroški za carino oziroma za davk, zato ker če ti...
+
+00:12:15.200 --> 00:12:17.120
+<v Nejc Žorga Dulmin>Ja, super cena.
+
+00:12:17.100 --> 00:12:20.390
+<v Miha Rekar>Ja, fajn, mislim, lej, jaz sem zelo zadovoljen.
+
+00:12:20.390 --> 00:12:24.730
+<v Miha Rekar>Tač mi je prišel 115, tam je prišel 120, razlika je drastična.
+
+00:12:24.730 --> 00:12:29.700
+<v Miha Rekar>Tača sem pa prodal za 110 po enem letu, ker je pa sploh impresionantno.
+
+00:12:29.500 --> 00:12:32.200
+<v Nejc Žorga Dulmin>Ja, pa zelo hitro, če se prav spomnem, lej.
+
+00:12:32.200 --> 00:12:33.009
+<v Miha Rekar>Isti dan, res.
+
+00:12:33.009 --> 00:12:42.080
+<v Miha Rekar>In to človeku, ki ni zvedel prek social medij, ni prek ničesar, ampak je videl na bolhi in je rekel, to hočem in je kupil in model je zadovoljen, lej, super.
+
+00:12:43.140 --> 00:12:49.100
+<v Nejc Žorga Dulmin>Glede tač skrina, zdaj, ko ti držiš to z eno roko, kako je z obračanjem strani?
+
+00:13:03.550 --> 00:13:07.917
+<v Miha Rekar>Tipkam tle edino kadar sem kaj kupoval, ki je bilo pa ful malkrat.
+
+00:13:07.917 --> 00:13:12.880
+<v Miha Rekar>Tle sem mogel pač pasvort za WiFi vtipkati, je bilo že vse, kar sem tipkal.
+
+00:13:12.880 --> 00:13:23.799
+<v Miha Rekar>Itak je butas tipkati na E-ink, zato ker je počasno odzivno in takrat ti pritisneš pa, da on pobarva, pa da nazaj odfarba, že traja veliko več, kot pa ta džez znava.
+
+00:13:23.799 --> 00:13:29.556
+<v Miha Rekar>Drugač je pa tako, prijeten je za držati, lihk prav ma bezela tam prakraj, da ga držiš.
+
+00:13:29.556 --> 00:13:40.078
+<v Miha Rekar>In, kako bi rekel, ta desne dve trtine, če pritisneš kamorkoli, gre eno strano naprej, ta levo trtino ali pa še manj ekrana, pa če tam pritisneš, gre pa nazaj.
+
+00:13:40.078 --> 00:13:44.842
+<v Miha Rekar>Ker pomeni, da če ga imaš v levi roki, zlahka to listaš naprej in nazaj.
+
+00:13:44.842 --> 00:13:46.761
+<v Miha Rekar>Ful v redu, kar se tega tiče.
+
+00:13:46.761 --> 00:13:50.930
+<v Miha Rekar>Ampak to mislim, da je čisto isto, kaj je bilo prav pri Touchu.
+
+00:13:53.340 --> 00:14:22.820
+<v Nejc Žorga Dulmin>Kako bi pa ti, če imaš v desni roki in je palce na desni strani, kako bi pol šel ti stran nazaj?
+
+00:14:22.720 --> 00:14:24.560
+<v Miha Rekar>Ga je pa treba preprijeti.
+
+00:14:24.560 --> 00:14:32.982
+<v Miha Rekar>Ampak mislim, realno, kolikrat sem bral knjigo, sem šel večkrat po nesreč nazaj, kolikrat pa da bi res hotel iti nazaj.
+
+00:14:32.982 --> 00:14:40.201
+<v Miha Rekar>Mislim, pač, ko sem kaj šaril z komolcem ali pa kaj, sem kaj, da sem, pač to se mi pri Touchu dogajal.
+
+00:14:40.201 --> 00:14:55.204
+<v Miha Rekar>Tukaj pa mislim, res ne vem kdaj bi šel nazaj v knjigi, razen kaj nekje res hočeš pogledati oziroma ne razumeš čist kaj, pa najbrž si tako obe roke uporaboš, kaj kaj označeš, pa si skopiraš ali pa daš na kamerko.
+
+00:14:55.204 --> 00:14:59.380
+<v Miha Rekar>Drgač pa ja, je mogoče, da glih ne dosežeš, oziroma najbrž.
+
+00:14:59.750 --> 00:15:07.630
+<v Nejc Žorga Dulmin>Torej, če se bi recimo nekdo odločil, pa bi gledal še mogoče tač verzijo ali pa paperwhite, bi ti rekel, vzem paperwhite.
+
+00:15:07.700 --> 00:15:08.621
+<v Miha Rekar>Ja, definitivno.
+
+00:15:08.621 --> 00:15:12.940
+<v Miha Rekar>Sej touch, mislim, da je discontinued, tako kar jaz vem, se ne prodaje več.
+
+00:15:12.660 --> 00:15:15.880
+<v Nejc Žorga Dulmin>Ni, na strani ga ni več, ne, samo mogoče, če bi kdo, ne vem.
+
+00:15:16.460 --> 00:15:23.386
+<v Miha Rekar>Ja, niti, mislim, jaz osebno niti ne tako zaradi lučke, ampak ekran sam po sebi je fenomenalen, res.
+
+00:15:23.386 --> 00:15:24.840
+<v Miha Rekar>Primerjavi s touchom.
+
+00:15:26.020 --> 00:15:27.677
+<v Mark Bizilj>Ja, vprašanja, ok.
+
+00:15:27.677 --> 00:15:34.580
+<v Mark Bizilj>Prvo stvar, koliko globog v meniju moraš iti, da lahko spraviti tole lučko?
+
+00:15:35.200 --> 00:15:41.620
+<v Miha Rekar>En tap na vrh in imaš takož lučko, en tap in lahko nastavaš kok.
+
+00:15:43.620 --> 00:15:48.320
+<v Mark Bizilj>Pa se zgodi, da jo velikrat spremenjaš ali jo pustiš nekje in je tako.
+
+00:15:48.200 --> 00:15:57.634
+<v Miha Rekar>Jo pustim nekje zato, ker se, kot sem rekel, jaz največ berem ponoč in se nač ne spreminja svetloba prostora, tako da mi ni treba spreminjati.
+
+00:15:57.634 --> 00:16:09.193
+<v Miha Rekar>Mogoče, če bi not pa ven hodil, da bi hodil spreminjati, sam ne vem, ali pa bi pustil nekje na sredinski svetlobi, pa bi popravil najbrž, če bi me motel, pa dvomim, da bi me.
+
+00:16:09.193 --> 00:16:15.040
+<v Miha Rekar>Ker tudi, če daš do konca na svetlo, lej, prbije ven črke, ampak ni pa uno, da bi motel.
+
+00:16:15.040 --> 00:16:18.760
+<v Miha Rekar>Tako lepa porazdelitev svetlobe je in se je nemil efekt.
+
+00:16:18.950 --> 00:16:19.450
+<v Mark Bizilj>Cool.
+
+00:16:19.319 --> 00:16:22.270
+<v Mark Bizilj>Si že kaj opazil, da vpliva na baterijo?
+
+00:16:22.570 --> 00:16:29.454
+<v Miha Rekar>Ne, itak baterija tok časa drži, da še nisem prišel do te točke, da bi jo lahko sprav sprazno.
+
+00:16:29.454 --> 00:16:30.040
+<v Miha Rekar>Vse, ja.
+
+00:16:30.040 --> 00:16:32.530
+<v Miha Rekar>Baterija je dva tedna in ne moreš.
+
+00:16:32.200 --> 00:16:35.992
+<v Mark Bizilj>Polej še zmeram legendarna Kindle baterija.
+
+00:16:35.992 --> 00:16:36.521
+<v Mark Bizilj>Super.
+
+00:16:36.521 --> 00:16:38.108
+<v Mark Bizilj>To je pa večno to.
+
+00:16:38.108 --> 00:16:41.900
+<v Mark Bizilj>Sem izjesta, da je Laura pokrila vse točke.
+
+00:16:44.500 --> 00:16:46.999
+<v Nejc Žorga Dulmin>Miha, hvala, da si se vglasil.
+
+00:16:46.999 --> 00:16:47.831
+<v Nejc Žorga Dulmin>Hvala vam.
+
+00:16:47.831 --> 00:16:50.080
+<v Nejc Žorga Dulmin>Lepo se imaj do naslednjič.
+
+00:16:50.060 --> 00:16:51.224
+<v Miha Rekar>Enako.
+
+00:16:51.224 --> 00:16:52.000
+<v Miha Rekar>Čau.
+
+00:17:07.620 --> 00:17:13.075
+<v Nejc Žorga Dulmin>Kako bereš knjige Marka, kje, kaj, na čem bereš in tudi jaz, kako se tega lotim.
+
+00:17:13.075 --> 00:17:17.780
+<v Nejc Žorga Dulmin>Tako da lahko, Alan, kar začneš, kakšna je tvoja navada z e-knjigami?
+
+00:17:18.200 --> 00:17:21.240
+<v Alan Rener>Z E-knigami ali tudi A-knigami?
+
+00:17:21.240 --> 00:17:22.908
+<v Nejc Žorga Dulmin>Z obojmi.
+
+00:17:22.908 --> 00:17:24.020
+<v Nejc Žorga Dulmin>Oboje.
+
+00:17:24.020 --> 00:17:25.693
+<v Alan Rener>Ja, berem oboje.
+
+00:17:25.693 --> 00:17:29.982
+<v Alan Rener>Tako stare tiskane kot vešje elektronske.
+
+00:17:29.982 --> 00:17:54.143
+<v Alan Rener>Zdaj pri elektronskih sem bolj usmerjen v angleške in preko Kindla, preko Amazona nabavljam knjige in potem dobijem tiste, ki so im potekle avtorske pravice, ki so v public domen, v javni domeni, pa potem se organiziram s Calibrom.
+
+00:17:54.143 --> 00:17:58.640
+<v Alan Rener>In program, ki jaz pač dajem gor na Kindle.
+
+00:17:58.640 --> 00:18:06.380
+<v Alan Rener>Analogne ostajajo slovenske, takrat pač Kindle-u ni in to je to v glavnem.
+
+00:18:06.670 --> 00:18:15.890
+<v Nejc Žorga Dulmin>Pa poleg na Kindle-u pa tudi na iPhonu bereš pol prek aplikacije ali samo raj e-papir?
+
+00:18:15.700 --> 00:18:27.545
+<v Alan Rener>Ne, samo e-papir, tisto imam tako bolj za tako, kaj na hitro pogledat, mogoče, če ni Kindla pri roki, če je zaseden, kar je pogosto.
+
+00:18:27.545 --> 00:18:42.800
+<v Alan Rener>Ampak drugače ne, prav, da berem v pomenu, da si vzamem čas, se usedem ali uležem in primem knjigo oziroma to stvar v roke, napravo je samo Kindle ali pa analogno knjigo.
+
+00:18:44.360 --> 00:18:45.900
+<v Nejc Žorga Dulmin>Pa pr teb, Mark?
+
+00:18:46.700 --> 00:19:08.251
+<v Mark Bizilj>Ja, jaz sem rahlo čuden primer, ker imam disleksijo, ker pomeni, da zelo težko berem standardne knjige in odkar sem odkril avdioknjige, v bistvu sem prebral izjemno malo standardnih knjig in to samo tiste, ki so mi res mogli, ko pač ni bila druga alternativa.
+
+00:19:08.251 --> 00:19:17.487
+<v Mark Bizilj>Tako da ja, v večinoma, pač te, ki se mi res mogo in ni bilo druge alternative, so bile zato totalna logna, ne.
+
+00:19:17.487 --> 00:19:24.642
+<v Mark Bizilj>In to so bili v večinoma kakšni priročniki in take stvari in pač stvari za učenje itd.
+
+00:19:24.642 --> 00:19:37.872
+<v Mark Bizilj>Tako, zdaj šele pred kratkim sem pa v bistvu še, pač, ko sem kupil iPad, in sem se malo bolj zanimal za Kindle in iBooks in te zadeve, ki na telefonu je pač...
+
+00:19:37.872 --> 00:19:40.701
+<v Mark Bizilj>Se niti ne da brati, ki je preveč.
+
+00:19:40.701 --> 00:19:46.942
+<v Mark Bizilj>Čeprav upisom nireš, če spoletim, sem eno celo knjigo prebrano na telefonu.
+
+00:19:46.942 --> 00:19:48.939
+<v Mark Bizilj>To se ravno kar spomnim.
+
+00:19:48.939 --> 00:19:54.680
+<v Mark Bizilj>Še pred iBooksom, ko je bilo, kaj je bilo, že neka aplikacija Stanza.
+
+00:19:54.680 --> 00:19:57.600
+<v Nejc Žorga Dulmin>Ja, preden je Amazon kupil Stanza.
+
+00:19:57.200 --> 00:20:00.071
+<v Mark Bizilj>Ja, ki so bil noter zaston knjige.
+
+00:20:00.071 --> 00:20:04.462
+<v Mark Bizilj>Tako da, glavnem to, ampak to bo že ne tretjem zdaj.
+
+00:20:04.462 --> 00:20:09.360
+<v Mark Bizilj>No ja, no, in zdaj pač večinoma jaz poslušam audio knjige.
+
+00:20:09.700 --> 00:20:26.181
+<v Nejc Žorga Dulmin>No, pri meni je pa tako, da torej največ berem na Kindlu, tudi, tako kot si rekel, Alan, včasih na telefonu, ampak najraj imam Kindle, všeč mi je, da mi ne sije direkt v oči LCD zaslon, tako da.
+
+00:20:26.181 --> 00:20:37.990
+<v Nejc Žorga Dulmin>Kindle mi je res všeč, tudi na morju je bilo odlično, na plaži, sonce je nabijal in Kindle se je super izkazal, lahko je fajn je za držati.
+
+00:20:37.990 --> 00:20:49.968
+<v Nejc Žorga Dulmin>Včasih sem, tudi s sabo sem imel iPad na moment, da sem ga malo prižgal in neč se ni videl tismo v soncu, neč, šipa, torej zrcalo sem gledal.
+
+00:20:49.968 --> 00:20:52.687
+<v Nejc Žorga Dulmin>Med tem, da Kindle je bil super.
+
+00:20:52.687 --> 00:21:07.724
+<v Nejc Žorga Dulmin>Tako da v glavnem na Kindlu, analogne seveda, če ni druzga, ampak če le mogoče, poiščem knjigo v e-obliki, tudi zaradi samega fizičnega prostora, ker pač knjige vzamejo prostor.
+
+00:21:07.724 --> 00:21:31.171
+<v Nejc Žorga Dulmin>Zdaj pa kar pa ajmo naprej na ekosistem, torej, če bi se nekdo odločil med Kindle pa iBooks in še nobene e-knjige nima in ne ve, kaj kupati in kje začeti, moramo zdaj mi poskusiti predstaviti, kaj so plusi enega ekosistema pa druga, pa kako smo se recimo mi odločili in zakaj.
+
+00:21:31.171 --> 00:21:33.210
+<v Nejc Žorga Dulmin>Mark, Kindle ali iBooks?
+
+00:21:33.200 --> 00:21:34.539
+<v Mark Bizilj>Jaz pravim oboje.
+
+00:21:34.539 --> 00:21:39.186
+<v Mark Bizilj>Niti ne vidim razloga, zakaj ne bi mogel uporabljati oboje.
+
+00:21:39.186 --> 00:21:45.408
+<v Mark Bizilj>Mislim, potem nimaš lih tako lepo razporenih knjig, da imaš vse na istem mestu.
+
+00:21:45.408 --> 00:21:49.819
+<v Mark Bizilj>Ampak še vedno, Kindle ima definitivno veliko več knjig.
+
+00:21:49.819 --> 00:22:05.020
+<v Mark Bizilj>Ja, no, čeprav nima slovenskih, iBooks pa ima slovenske knjige, plus, recimo, če rabiš kakšen učbenik ali pa kakšno tako bolj tehnično stvar, spet se da dobiti ful bolj interaktivne zadeve, ne.
+
+00:22:05.880 --> 00:22:06.970
+<v Nejc Žorga Dulmin>Ja, to je res.
+
+00:22:06.970 --> 00:22:12.187
+<v Nejc Žorga Dulmin>Ampak recimo, rečmo, ena knjiga je na voljo na Kindle pa na iBooks.
+
+00:22:12.187 --> 00:22:16.313
+<v Nejc Žorga Dulmin>Zdaj moj predlog bi bil, da vzameš za Kindle verzijo.
+
+00:22:16.313 --> 00:22:34.299
+<v Nejc Žorga Dulmin>Zato, ker Kindle v ekosistem, torej Amazon v ekosistem, torej te knjige, ki so za Kindle, lahko bereš na računalniku, lahko jih bereš na Kindlih bralnikih, lahko jih bereš na iPadu z aplikacijo za Kindle, lahko jih bereš na iPhone.
+
+00:22:34.299 --> 00:22:45.200
+<v Nejc Žorga Dulmin>Ravno zaradi tega širokega dostopa teh knjig, ki so za Kindle narejene, imam jaz izbiro te prvo, da vzamem knjige, ki so za Kindle narejene.
+
+00:22:45.200 --> 00:22:46.218
+<v Mark Bizilj>Se strinjam.
+
+00:22:46.218 --> 00:22:51.729
+<v Mark Bizilj>Čeprav jaz osebno knjig nikoli se mislim, da ne bom kupil Kindla.
+
+00:22:51.729 --> 00:22:59.107
+<v Mark Bizilj>Bom še zmeraj kupoval v iBooksu, zato ker je bralnik rahlo lepši, ne zelo, ampak rahlo.
+
+00:22:59.107 --> 00:23:03.771
+<v Mark Bizilj>In tudi nimam velikega interesa brati knjih na laptopu.
+
+00:23:03.771 --> 00:23:05.128
+<v Mark Bizilj>Če že imam iPad.
+
+00:23:05.128 --> 00:23:12.844
+<v Mark Bizilj>Tako da bi verjetno vseeno kupil v iBooksu, ampak definitivno drugim tega ne bi priporočil.
+
+00:23:12.844 --> 00:23:18.780
+<v Mark Bizilj>Se strinjam s tabo, da je bolj pametno kupiti, če so obe dve na voljo.
+
+00:23:20.200 --> 00:23:23.692
+<v Alan Rener>Moja izbira je tudi Kindle, to je iz prve.
+
+00:23:23.692 --> 00:23:34.500
+<v Alan Rener>Prvič zato, zaradi vseh naštetih razlogov že, drugič pa bi to priporočil enostavno, ker iBooks ekosistema še ne poznam tako dobro.
+
+00:23:34.700 --> 00:23:41.588
+<v Nejc Žorga Dulmin>Plus, kot sem prej rekel, Kindle je povsod od teh sistemov na voljo, od teh naprav.
+
+00:23:41.588 --> 00:23:51.048
+<v Nejc Žorga Dulmin>Med tem, ko če kupiš knjigo na iBooks, potem bereš loh na iPadu, pa iPhoneu, pa še iPod Touch, torej iOS napravah.
+
+00:23:51.048 --> 00:23:55.280
+<v Nejc Žorga Dulmin>Ne moreš tudi na iMacu, mislim na Macu je ne moreš.
+
+00:23:59.940 --> 00:24:05.940
+<v Mark Bizilj>Z Apple sistemom, ampak verjetno se da, mislim, da sigurno se da odpreti, ampak dobro, ja, se strinjam.
+
+00:24:06.560 --> 00:24:23.756
+<v Nejc Žorga Dulmin>Ne, čisto v svojem košu in tam čaka in ne moreš je gor dati, no, vsaj ne, ne brez komplikacij, pa tudi kakšnega razbijanja in kakšnih zaščit.
+
+00:24:23.756 --> 00:24:24.256
+<v Nejc Žorga Dulmin>Ja.
+
+00:24:24.122 --> 00:24:34.000
+<v Nejc Žorga Dulmin>Za Kindle obstajajo tudi brezplačne knjige, ki so, mislim, da Amazon vsake tok...
+
+00:25:19.350 --> 00:25:23.322
+<v Nejc Žorga Dulmin>Učenje jezika, hrana pa otroške, mladinske knjige.
+
+00:25:23.322 --> 00:25:27.215
+<v Nejc Žorga Dulmin>Potem pa še knjige Kindle, ki so vedno zastonjne.
+
+00:25:27.215 --> 00:25:39.609
+<v Nejc Žorga Dulmin>In če gremo na non-fiction, torej ne leposlovje, tukaj so pač biografije, poslovne, podjetniške knjige, družinske, fitness, šport, osebni razvoj, potovanja.
+
+00:25:39.609 --> 00:25:50.493
+<v Nejc Žorga Dulmin>Zraven ima tudi tako številko, vsaka knjiga ima številko zraven, ki ti pove, koliko je reviewjev na Amazonu, koliko je ocen za to knjigo.
+
+00:25:50.493 --> 00:25:56.769
+<v Nejc Žorga Dulmin>In s tem tudi dobiš feeling, da je knjiga tako bolj popularna ali manj ali nič.
+
+00:25:56.769 --> 00:25:58.278
+<v Nejc Žorga Dulmin>Biste zelo neznana.
+
+00:25:58.278 --> 00:26:01.059
+<v Nejc Žorga Dulmin>In tle se da kar dost knjig dobiti.
+
+00:26:01.059 --> 00:26:06.700
+<v Nejc Žorga Dulmin>Zdaj se vsak dan spremljam, kajšne dve izberem, mi to se že ful nabira.
+
+00:26:06.700 --> 00:26:15.995
+<v Nejc Žorga Dulmin>Sej, ne vem, kdaj bo čas to brati, ampak so tam, približno ne vem, kje da sem zbral in ga moram potem vedno pogledat.
+
+00:26:15.995 --> 00:26:18.696
+<v Nejc Žorga Dulmin>Ja, kaj pa s slovenskimi knjigami.
+
+00:26:18.696 --> 00:26:19.570
+<v Nejc Žorga Dulmin>E-knjigami.
+
+00:26:19.970 --> 00:26:21.010
+<v Mark Bizilj>Pol jih ni!
+
+00:26:21.700 --> 00:26:29.422
+<v Nejc Žorga Dulmin>Žal res, to je največji minus pri teh današnjih e-knjigah in e-bralnikih.
+
+00:26:29.422 --> 00:26:38.097
+<v Nejc Žorga Dulmin>Za angliško govoreče je super, če pa iščeš slovenščino, je pa bolj švoh situacija.
+
+00:26:38.097 --> 00:26:45.079
+<v Nejc Žorga Dulmin>Na Kindlu jih pravzaprav ni, ker Amazon še ne podpira slovenščine.
+
+00:26:45.079 --> 00:26:56.292
+<v Nejc Žorga Dulmin>V iBooks pa so in je na voljo, če gremo v iBooks Store in izberemo jezik slovenščina, pa da ven 222 knjig.
+
+00:26:56.292 --> 00:27:04.120
+<v Nejc Žorga Dulmin>Ene so zastonj, ene so po 2,50 EUR, tukaj so neke solate, neki recepti so.
+
+00:27:28.700 --> 00:27:35.190
+<v Alan Rener>Slovenske knjige se da nekaj dobiti, e-knjig na strani ruslica.si.
+
+00:27:35.190 --> 00:27:39.516
+<v Alan Rener>To je založba od Večera in ima kar precej...
+
+00:27:39.516 --> 00:27:45.121
+<v Alan Rener>Ima precej e-knjig v slovenščini, točnega števila ne vem.
+
+00:27:45.121 --> 00:27:51.709
+<v Alan Rener>Ima pa kar nekaj formatov, sicer en, dva, tri, štiri, pet formatov.
+
+00:27:51.709 --> 00:27:56.723
+<v Alan Rener>ePub, LRF, Lit, Mobi in pa AZW, to je ta od Kindla.
+
+00:27:56.723 --> 00:28:06.458
+<v Alan Rener>Tako da, če treba se je prijaviti na spletno stran z uporabniškim imenom, geslom, se izbere knjigo.
+
+00:28:06.458 --> 00:28:20.420
+<v Alan Rener>In se bo potem pa je treba na Kindle dati ali se pošlje preko tistega maila namenskega ali z, ko ga vklopiš v računalnik, preseliš gor knjigo.
+
+00:28:20.420 --> 00:28:26.320
+<v Alan Rener>Tako da ni nekakšnega avtomatizma, da bi šlo avtomatsko tja.
+
+00:28:26.540 --> 00:28:31.220
+<v Nejc Žorga Dulmin>Ja, ker to je izven Amazonove trgovine, a ne?
+
+00:28:31.220 --> 00:28:32.800
+<v Alan Rener>Ja, to je čisto izven, ja.
+
+00:28:32.700 --> 00:28:38.740
+<v Nejc Žorga Dulmin>A čeprav mislim, da je Mobi format ta prav za Kindle, a ni Mark?
+
+00:28:40.360 --> 00:28:41.420
+<v Mark Bizilj>Oba sta.
+
+00:28:43.080 --> 00:28:45.960
+<v Nejc Žorga Dulmin>Mobi pa A, A, Z, V ali kaj si rekel?
+
+00:28:46.160 --> 00:28:47.674
+<v Alan Rener>Ja, A, Z, dvojni V.
+
+00:28:47.674 --> 00:28:48.174
+<v Alan Rener>En je.
+
+00:28:48.152 --> 00:28:51.020
+<v Alan Rener>Tisti, ki ga sedaj uporablja Amazon.
+
+00:28:50.700 --> 00:28:56.560
+<v Mark Bizilj>Ja, Mobi je pa starejši, pa bolj odprt, pa bolj standarden recimo.
+
+00:28:57.780 --> 00:29:01.238
+<v Nejc Žorga Dulmin>Ja, se mogoče bi šel v teh formatih, ne.
+
+00:29:01.238 --> 00:29:09.020
+<v Nejc Žorga Dulmin>iBooks uporablja ePub, e-p-u-b, med tem, kot ste rekli, Amazon ima pa, torej, mobi pa azw.
+
+00:29:09.200 --> 00:29:20.402
+<v Mark Bizilj>Da, Appleva verze ePuba tudi ni ravno po standardih, ker so hoteli stvari, ki jih ePub ne omogoča in so potem pač več ali manj.
+
+00:29:20.402 --> 00:29:25.077
+<v Mark Bizilj>Je ePub Plus recimo, torej vse stvari, ki jih ePub...
+
+00:29:25.077 --> 00:29:34.515
+<v Mark Bizilj>Na novejšo verzijo mogoče pa še ene par, ker so hoteli imeti lepšo poravnavo in lepše fonte in tako naprej.
+
+00:29:34.515 --> 00:29:39.013
+<v Mark Bizilj>Tako da ni lih čist standarden e-pub, ampak recimo.
+
+00:29:39.013 --> 00:29:48.980
+<v Mark Bizilj>Mislim, zato iBooks knjige, iBooks author knjige ne moreš odprt, to bi so nekaj druge, ker ni čist po standardih.
+
+00:29:50.700 --> 00:29:59.046
+<v Nejc Žorga Dulmin>Ja, tisto je pravzaprav čisto svoja, tisto ne bi čisto skor rekel navadna e-kniga, tisto je že multimedijska e-kniga.
+
+00:29:59.046 --> 00:29:59.831
+<v Nejc Žorga Dulmin>Ja, ja, ja.
+
+00:29:59.831 --> 00:30:01.329
+<v Nejc Žorga Dulmin>Ker tisto je čisto...
+
+00:30:01.329 --> 00:30:01.900
+<v Nejc Žorga Dulmin>No si...
+
+00:30:03.860 --> 00:30:18.655
+<v Mark Bizilj>Čisto osnovna iBooks Author knjiga, ki jo lahko eksportaš pod ePub, je še vedno ePub plus nekatere stvari, ki jih bojo mogoče vredno dodali v naslednji versiji ePuba.
+
+00:30:18.655 --> 00:30:27.300
+<v Mark Bizilj>Ampak Apple je ePub in bere ePub, tako da če daš kerokoli ePub knjigo notri po iBooks, jo, lahko.
+
+00:30:27.200 --> 00:30:34.440
+<v Nejc Žorga Dulmin>Če vidiš kjerkolj formatke, e-pub, za kjerkolj stvar, potem veš, ok, lahko dam na iBooks.
+
+00:30:35.380 --> 00:30:39.751
+<v Alan Rener>Tako slik naj bi bilo v Ruslici preko 160.
+
+00:30:39.751 --> 00:30:42.040
+<v Alan Rener>Tako en hiter izračun.
+
+00:30:42.200 --> 00:30:47.922
+<v Nejc Žorga Dulmin>In je tudi na voljo e-pub, mobi in pdf.
+
+00:30:47.922 --> 00:31:03.180
+<v Nejc Žorga Dulmin>Skoraj vse knjige imajo vse formate podprte, nekatere so samo pdf, nekatere so samo tiste e-pub in mobi.
+
+00:31:03.180 --> 00:31:24.600
+<v Nejc Žorga Dulmin>Ampak je pa 95 knjig, tako da je mogoče tukaj tudi dobiti še zastonske, slovenske in jih potem tudi naložiti ali poslati kukorkoli na naš bralnik.
+
+00:31:24.700 --> 00:31:35.860
+<v Mark Bizilj>Ja, tako da, če imate željo, brati, ne vem, klasične slovenske knjige, recimo, Jara Gospoda, so tukaj na voljo, zastonj.
+
+00:31:35.860 --> 00:31:41.280
+<v Alan Rener>To je tisti, ki imajo domače branje, pa vse pobrano iz knjižnic, bojo veseli tega.
+
+00:31:41.380 --> 00:31:41.880
+<v Mark Bizilj>Ja.
+
+00:31:41.716 --> 00:31:43.172
+<v Mark Bizilj>Srednja šola.
+
+00:31:43.172 --> 00:31:46.420
+<v Mark Bizilj>To je recimo ena uporaba, ja.
+
+00:31:46.700 --> 00:32:05.865
+<v Nejc Žorga Dulmin>Zdaj, če probamo mi tole zaključiti, kar se tiče ekosistemov in a bi Kindle, a bi iBooks, moj predlog je knjige, te navadne, jemlješ na Kindlu, na Amazonu, ker jih imaš potem posod na voljo, tiste multimedijske, ta posebne pa v iBooks.
+
+00:32:05.865 --> 00:32:09.861
+<v Nejc Žorga Dulmin>Pa seveda slovenske, ker žal niso na voljo druge.
+
+00:32:09.861 --> 00:32:19.893
+<v Nejc Žorga Dulmin>Da če imaš samo Kindle bralnik, torej e-papir, potem itak tako ne moreš do iBooks-ov prideti, ker rabeš iPad ali pa iPhone.
+
+00:32:19.893 --> 00:32:26.580
+<v Nejc Žorga Dulmin>Oziroma za tiste multimedijske sploh ne delajo na iPhone, ker je premajhen format.
+
+00:32:26.580 --> 00:32:28.670
+<v Mark Bizilj>Ja, ti samo za iPad, ja.
+
+00:32:28.670 --> 00:32:31.536
+<v Nejc Žorga Dulmin>Tako da tako nekak je moja praksa.
+
+00:32:31.536 --> 00:32:36.930
+<v Nejc Žorga Dulmin>V glavnem vse, v glavnem Kindle, iBooks pa za posebnosti recimo.
+
+00:32:36.930 --> 00:32:38.630
+<v Alan Rener>Ja, potrjujem.
+
+00:32:38.700 --> 00:32:50.732
+<v Nejc Žorga Dulmin>Ja, mogoče še ena taka zelo velika praktičnost je pri knjigah je še to, če bi ti, če imaš ti Kindle in bereš na Kindle in ga potem enkrat zgubiš, nisi zgubil tistih knjig.
+
+00:32:50.732 --> 00:33:03.678
+<v Nejc Žorga Dulmin>Vse knjige so v oblaku pri Amazonu ali pa Applu, ker je vse pod svojim uporabniškim računom in kar, kol si ti kupil, vejo, da si kupil in lahko še desetkrat dol potegneš brez problema.
+
+00:33:03.678 --> 00:33:17.680
+<v Nejc Žorga Dulmin>To je ena taka zadeva, ki mi je zelo všeč, tako da vem, da kukorkoli bom jaz naprave zgubljal ali pa uničil ali karkoli, moje stvari so še vedno dostopne in so zastonj na rukovah, ker so že kupljene.
+
+00:33:18.300 --> 00:33:30.612
+<v Mark Bizilj>Čeprav so bili tudi že stvari, ki so, ki je Amazon recimo zbrisil en kindle in zbrisil vse knjige in zbrisil njihov račun, brez kerega koli razloga.
+
+00:33:30.612 --> 00:33:38.016
+<v Mark Bizilj>Sicer ti problemi so ponavad, potem so prišli v medije in potem so na hiter popravili to.
+
+00:33:38.016 --> 00:33:43.174
+<v Mark Bizilj>Ampak ja, pač vsake, ne vem, se mislim, da vem za dva primera.
+
+00:33:43.174 --> 00:33:48.082
+<v Mark Bizilj>En je bil tako pred par tedni, neke ženske iz Skandinavije.
+
+00:33:48.082 --> 00:33:55.319
+<v Mark Bizilj>So zbrisali cel Amazon račun in vsa knjige in remote wipe, pa ljubim le in tako naprej.
+
+00:33:55.319 --> 00:33:56.068
+<v Mark Bizilj>O, še to.
+
+00:33:56.068 --> 00:34:01.558
+<v Mark Bizilj>Ja, pa tudi po licenci knjige v bistvu niso tvoje, ampak jih ti...
+
+00:34:01.558 --> 00:34:05.385
+<v Mark Bizilj>Maš licenčno pogodbo s Kindle-om, ampak dobro.
+
+00:34:05.385 --> 00:34:08.796
+<v Mark Bizilj>Za for all intents and purposes so tvoje.
+
+00:34:08.796 --> 00:34:17.614
+<v Mark Bizilj>Tako da pač nimaš 100% te varnosti, kot če bi kupil analogno knjigo, ampak definitivno, po mojem mnenju...
+
+00:34:17.614 --> 00:34:25.600
+<v Mark Bizilj>Praktičnost digitalne knjige premaga neke male pomislike o varnosti in zasebnosti in ne vem čim.
+
+00:34:26.830 --> 00:34:33.110
+<v Nejc Žorga Dulmin>Ja, mislim, da tisto so, a veš, to je ne vem, na deset milijonov uporabnikov je mogoče en problem.
+
+00:34:33.110 --> 00:34:34.870
+<v Mark Bizilj>Ja, ali pa še manj.
+
+00:34:35.200 --> 00:34:41.888
+<v Nejc Žorga Dulmin>Ja, zdaj pa naredimo prehod na avdioknige, ki si ti že na začetku Mark omenil.
+
+00:34:41.888 --> 00:34:54.407
+<v Nejc Žorga Dulmin>In pravzaprav avdioknige pri nas so zelo nerazširjene, torej v Sloveniji za te nove knjige, ki pridejo ven, pravzaprav ni mogoče dobiti avdioknig.
+
+00:34:54.407 --> 00:34:57.408
+<v Nejc Žorga Dulmin>Nekaj ime jih ne zbir, ki so pri...
+
+00:34:57.408 --> 00:35:09.413
+<v Nejc Žorga Dulmin>Teh društvih za slepe in slabovidne, to smo zmanj nekaj raziskovali, kako, kakšne situacije pri nas s temi avdioknigami in praktično jih ni.
+
+00:35:09.413 --> 00:35:19.445
+<v Nejc Žorga Dulmin>Čeprav zanimivo, za otroke imaš cel kup zgodbic na kasetah, tudi mi smo jih poslušali, ampak za odrasle pa nekak, ni.
+
+00:35:19.445 --> 00:35:23.046
+<v Nejc Žorga Dulmin>In seveda na voljo so stvari v angliščini.
+
+00:35:23.046 --> 00:35:30.506
+<v Nejc Žorga Dulmin>In jaz poslušam knjige, ki jih kupim pri audible.com, v katerej je tudi lastnik Amazon.
+
+00:35:30.506 --> 00:35:32.993
+<v Nejc Žorga Dulmin>In pravzaprav, neč posebnega.
+
+00:35:32.993 --> 00:35:37.452
+<v Nejc Žorga Dulmin>Nekdo, nek govorec prebere knjigo in ti jo poslušaš.
+
+00:35:37.452 --> 00:35:43.111
+<v Nejc Žorga Dulmin>Zdaj, kakšna je kvaliteta tega, je čisto odvisno od samega bravca.
+
+00:35:43.111 --> 00:35:52.372
+<v Nejc Žorga Dulmin>Eni se zelo potrudijo pri menjavi glasov različnih likov, drugi berejo čisto tako, pač brez tega uživljanja.
+
+00:35:52.372 --> 00:35:58.888
+<v Nejc Žorga Dulmin>Tako da čisto različen je ta občutek tiste knjige takrat pri tem poslušanju.
+
+00:35:58.888 --> 00:36:04.805
+<v Nejc Žorga Dulmin>Ja pa običajno taka knjiga se mi zdi poprečna, tam okolj 12 ur pride.
+
+00:36:04.805 --> 00:36:10.035
+<v Nejc Žorga Dulmin>Med tem, ka tiste Game of Thrones se mi zdi, da je kar 24 ur.
+
+00:36:10.035 --> 00:36:15.180
+<v Nejc Žorga Dulmin>Tudi Steve Jobs biografija je 24 ur, se mi zdi, da je dolga.
+
+00:36:15.560 --> 00:36:18.500
+<v Mark Bizilj>Čeprav lahko poslušaš pri večkratni hitrosti.
+
+00:36:19.200 --> 00:36:24.040
+<v Nejc Žorga Dulmin>Ja, to je res, lahko 1,5 kratno hitrost izberš.
+
+00:36:24.040 --> 00:36:25.252
+<v Mark Bizilj>Ali pa 2 ali pa 3.
+
+00:36:25.252 --> 00:36:31.851
+<v Mark Bizilj>Z trikratno hitrostjo poslušaš nekaj, kar je zelo zabavno in moraš biti z njim zbran, ampak se da.
+
+00:36:31.851 --> 00:36:40.200
+<v Mark Bizilj>In kdorkoli, če slučajno poslušaš ta podcast z več hitrejšo hitrostjo, kot bi bilo priporočeno, je zdaj le bilo čisto zmedn.
+
+00:36:40.700 --> 00:36:41.200
+<v Nejc Žorga Dulmin>Res.
+
+00:36:41.178 --> 00:36:48.340
+<v Nejc Žorga Dulmin>Ja, Mark, če se ne motim, tudi ti na Audible kupuješ knjige.
+
+00:36:48.020 --> 00:36:50.255
+<v Mark Bizilj>Rener, Miha Rekar.
+
+00:36:50.255 --> 00:37:02.794
+<v Mark Bizilj>Če ti prideš v Sloveniji, potem v bistvu imaš, ne vem, različne kraje so različne pogodbe s knjigami.
+
+00:37:02.794 --> 00:37:03.294
+<v Mark Bizilj>Ja.
+
+00:37:03.166 --> 00:37:21.168
+<v Mark Bizilj>Ker pomeni, da če ti daš svoj slovenski naslov notri in tako naprej, v bistvu boš imel, ne boš imel dostopa do vseh knjih, kar je sploh nadležno.
+
+00:37:21.168 --> 00:37:34.700
+<v Mark Bizilj>Lih tisto boš plačal za nekaj in vse, ampak dostopa boš imel pa verjetno do ene tretjine knjižnice tam nekje.
+
+00:37:37.860 --> 00:37:40.980
+<v Nejc Žorga Dulmin>In teoretično...
+
+00:37:40.700 --> 00:38:06.757
+<v Mark Bizilj>Teoretično se da prideti okoli tega, tako da bi nekdo lahko preprosto potem ko da noter svoje podatke, ki so pravi, kasneje preprosto zamenjal teoretično svoj naslov na nek pravi ameriški naslov in potem bi teoretično Kindle sprejel ta naslov in ti dal dostop do cele knjižnice brez, da bi...
+
+00:38:06.757 --> 00:38:12.200
+<v Mark Bizilj>Preveril, ali to karkoli vplivalo na tvoje plačevanje Kindla.
+
+00:38:12.200 --> 00:38:15.680
+<v Mark Bizilj>To je teoretično in mogoče funkcionira.
+
+00:38:15.810 --> 00:38:18.930
+<v Nejc Žorga Dulmin>A ne vemo, da to praktično funkcionira.
+
+00:38:19.200 --> 00:38:36.051
+<v Mark Bizilj>Vrjetno bi bilo to, če bi kdo šel to delati, bi bilo v skrižu s kakšnim zakonom oziroma s kakšno pogodbo, ki jo podpišeš pri Amazonu oziroma Appleu, ko se strinjaš, da boš poslušal njihove knjige.
+
+00:38:36.051 --> 00:38:43.960
+<v Mark Bizilj>Zato recimo, da se teoretično mogoče da to narediti, ampak jaz tega nisem teoretično probal.
+
+00:38:44.200 --> 00:39:10.660
+<v Nejc Žorga Dulmin>Ja, mislim, da imaš teoretično čist prav in da bi se to dal in vem, kako je nadležno, ko najprej iščeš neko knjigo in jo z veseljem odkriješ, da obstaja v avdio obliki, potem se pa upišiš v svoj uporabniški račun in potem na enkrat tista knjiga zgine in je zelo, zelo frustrira.
+
+00:39:11.200 --> 00:39:22.213
+<v Mark Bizilj>In potem pomočiš ti, najdeš eno knjigo in se po dolgem času odločiš, jaz bom zdaj končno kupil ta Audible, ker spet ni to grozen pocen.
+
+00:39:22.213 --> 00:39:24.987
+<v Mark Bizilj>In potem ga bom imel in bom vesel.
+
+00:39:24.987 --> 00:39:28.576
+<v Mark Bizilj>In potem, ko narediš račun, ta knjiga zgine.
+
+00:39:28.576 --> 00:39:33.960
+<v Mark Bizilj>Ja, pač tukaj imaš stvari za urediti, kar se tiče licenci in tega.
+
+00:39:34.700 --> 00:39:41.260
+<v Alan Rener>Se meni je bilo to grozno, ko se je zgodilo v prvičku, nisem še vedel, da je na različno področje, različno.
+
+00:39:41.200 --> 00:39:42.960
+<v Mark Bizilj>Ja, meni se je to zgodilo, ja.
+
+00:39:42.960 --> 00:39:47.000
+<v Alan Rener>V pogodbe in gleda, a kam je šla, kam je to zginila.
+
+00:39:48.620 --> 00:39:57.440
+<v Nejc Žorga Dulmin>Ja, drugač pa Audible, kar se tiče cen, koliko je, je 14 dolarjev, 15 dolarjev, koliko je tist minimum?
+
+00:39:57.700 --> 00:39:58.345
+<v Mark Bizilj>Tm nekje.
+
+00:39:58.345 --> 00:40:04.940
+<v Mark Bizilj>V glavnem, definitivno se ne splača vsako knjigo posebej, kupat, če misliš več kot eno brat.
+
+00:40:05.200 --> 00:40:12.203
+<v Nejc Žorga Dulmin>Ja, kar njihov pr njih je približen zlati membership račun, nekaj tazga se reče.
+
+00:40:12.203 --> 00:40:17.892
+<v Nejc Žorga Dulmin>In recimo, da je 14 dolarjev na mesec, dobiš eno knjigo na mesec.
+
+00:40:17.892 --> 00:40:26.208
+<v Nejc Žorga Dulmin>Oziroma, za 14 dolarjev dobiš takrat en kredit, kar je v bistvu 90% vseh knjig stane en kredit.
+
+00:40:26.208 --> 00:40:30.760
+<v Nejc Žorga Dulmin>Tako da, drugače povem, eno knjigo na mesec dobiš...
+
+00:40:39.850 --> 00:40:42.630
+<v Miha Rekar>Če boš eno, dve, tri...
+
+00:40:55.200 --> 00:40:58.200
+<v Nejc Žorga Dulmin>Ja, tako da v bistvu knjiga na mesec.
+
+00:40:59.680 --> 00:41:11.117
+<v Mark Bizilj>Tako da, če recimo hočeš veliko knjige na kilo cene, potem recimo kupiš Steve Jobs knjigo, ki za en kredit dobiš 24 ur.
+
+00:41:11.117 --> 00:41:16.018
+<v Mark Bizilj>Za razliko od kakšne druge knjige, ki ne vem, 7 ur.
+
+00:41:16.018 --> 00:41:17.460
+<v Mark Bizilj>Za isto dnarja.
+
+00:41:17.700 --> 00:41:23.960
+<v Nejc Žorga Dulmin>Pa tudi najdejo se neke kratki članki, ki so tudi en kredit in ena ura.
+
+00:41:23.980 --> 00:41:32.229
+<v Mark Bizilj>Ali pa še mnj, so kakšni članki iz raznih strokovnih revij in govori in take zadeve.
+
+00:41:32.229 --> 00:41:34.291
+<v Mark Bizilj>In so isto en kredit.
+
+00:41:34.291 --> 00:41:39.496
+<v Mark Bizilj>Tako da ja, pač moraš zbrati to, kar bi rad poslušal.
+
+00:41:39.496 --> 00:41:55.209
+<v Mark Bizilj>Ampak v glavnem je ogromna knjižnica, zelo velik knjih pač američani, imajo očitno zelo radi avdioknige in večino ameriških takih top selling knjig recimo temu.
+
+00:41:55.209 --> 00:42:00.414
+<v Mark Bizilj>Izide v audio obliki ali takoj ali pa kmalu po izidu.
+
+00:42:00.414 --> 00:42:09.252
+<v Mark Bizilj>Plus Audible ima tudi svojo lastno založniško zadevo, ki stare knjige dajo v audio oblike.
+
+00:42:09.252 --> 00:42:17.600
+<v Mark Bizilj>Tako da tudi knjige, ki še niso ble, im dodajo v audio oblike, višne starejše knjige.
+
+00:42:17.600 --> 00:42:19.760
+<v Mark Bizilj>Tako da tega je velik.
+
+00:42:20.200 --> 00:42:26.652
+<v Nejc Žorga Dulmin>Ja, Audible ima tudi, torej poleg spletne, seveda, pol, kje pa to poslušaš?
+
+00:42:26.652 --> 00:42:27.684
+<v Nejc Žorga Dulmin>A ja, točno.
+
+00:42:27.684 --> 00:42:36.802
+<v Nejc Žorga Dulmin>Oni imajo kar dost zaščiten to, da se ne da kar kopirati in pravzaprav ti tam zbereš, kakšno napravo imaš.
+
+00:42:36.802 --> 00:42:50.910
+<v Nejc Žorga Dulmin>Zdaj pri nas, ki smo bolj na Apple usmerjeni, obstaja tudi iOS aplikacija za Audible, ki jo naložiš na iPhone, se upišeš na Audible račun in potem imaš tukaj takoj.
+
+00:42:50.910 --> 00:42:55.899
+<v Nejc Žorga Dulmin>Moja knjižnica in imaš seznam vseh nepodownloadanih knjig.
+
+00:42:55.899 --> 00:43:00.200
+<v Nejc Žorga Dulmin>In tukaj ti da cel seznam, jih lahko potegneš dol.
+
+00:43:00.200 --> 00:43:03.974
+<v Mark Bizilj>To je Jobsa biografija.
+
+00:43:03.974 --> 00:43:09.061
+<v Mark Bizilj>Tri je prehiter, ja, to ne vem.
+
+00:43:09.061 --> 00:43:12.507
+<v Mark Bizilj>Jaz so tri ne zmorem.
+
+00:43:12.507 --> 00:43:14.312
+<v Mark Bizilj>Dva pa gre.
+
+00:43:14.312 --> 00:43:47.131
+<v Mark Bizilj>Čeprav spet s večinoma jaz, ker rad normalno poslušam in se koncentriram na to stvar, mislim, nikoli ne grem, ne vem, si rečem, o, groza še, ne vem, to kur, nimam časa tega narediti, zato bom pohitil.
+
+00:43:47.131 --> 00:43:50.249
+<v Mark Bizilj>Zmerno pač, mislim.
+
+00:43:50.249 --> 00:44:02.720
+<v Mark Bizilj>Nikogar da berejo, no razen če imaš kakšnega izjemno počasnega bralca ali...
+
+00:44:02.720 --> 00:44:05.447
+<v Nejc Žorga Dulmin>Ja, ja, vem, točno toč.
+
+00:44:05.447 --> 00:44:09.479
+<v Nejc Žorga Dulmin>Kajšni pač bolj počas berejo in...
+
+00:44:09.479 --> 00:44:10.190
+<v Nejc Žorga Dulmin>Kišnj.
+
+00:44:10.200 --> 00:44:10.923
+<v Mark Bizilj>Hitchens.
+
+00:44:10.923 --> 00:44:12.610
+<v Mark Bizilj>Christopher Hitchens.
+
+00:44:12.610 --> 00:44:13.654
+<v Mark Bizilj>Al pa na dva.
+
+00:44:13.654 --> 00:44:17.109
+<v Mark Bizilj>To je še ena stvar, ki se mogoče da omenit.
+
+00:44:17.109 --> 00:44:24.981
+<v Mark Bizilj>Gdaj večinoma, recimo, recimo, gdaj berejo profesionalni bralci knjige, ki so večinoma zelo dobre.
+
+00:44:24.981 --> 00:44:46.511
+<v Mark Bizilj>Zbog leposlovne knjige, ki imajo več karakteri in tako naprej berejo profesionalni bralci z lepim glasom in ki se izmislijo vsak karakter po sebi in tako naprej in imaš prav še neko radijsko igro, večinoma neleposlovnih knjih pa berejo, ali pa dosti jih berejo avtori.
+
+00:44:46.511 --> 00:44:58.882
+<v Mark Bizilj>In zdaj, kakšni avtori so boljši bralci in so fajn, kakšni avtori so pa ne zelo dobri bralci, ali pa berejo zelo počas, ali pa imajo čudna glas, ali pa...
+
+00:44:58.882 --> 00:45:00.328
+<v Mark Bizilj>Ne vem, nekje, ne?
+
+00:45:00.328 --> 00:45:07.960
+<v Mark Bizilj>Tako da to je kdaj problem in moraš preview-ati knjigo pred njegu, pač to vidiš, kaj boš dubal.
+
+00:45:09.700 --> 00:45:17.320
+<v Nejc Žorga Dulmin>Ja, to je dobro, da se prej poslušati, pa tako je vidiš, mogoče ta bralec ne bi tebi sedel ali pa bi.
+
+00:45:17.700 --> 00:45:28.365
+<v Mark Bizilj>Aja, pa še to, spet Audible, ker je tudi od Amazona, tako kot Kindle, dela na vsem, praktično na toasterjih.
+
+00:45:28.365 --> 00:45:34.388
+<v Mark Bizilj>Vsi Garmin GPSi imajo podporo za Audible, recimo, kot primer.
+
+00:45:34.388 --> 00:45:41.893
+<v Mark Bizilj>Skor vsi, tudi neki xypšni on mp3 playeri imajo podporo za audible ponavadi.
+
+00:45:41.893 --> 00:45:50.188
+<v Mark Bizilj>Sploh če niso nekaj japonska firma, ampak so nekaj Philips ali nekaj, imajo podporo.
+
+00:45:50.188 --> 00:46:00.260
+<v Mark Bizilj>Tako da se da kar, mislim, ni tako kaj recimo iBooks, ki res tako dela na dveh napravah, ampak je kar.
+
+00:46:00.200 --> 00:46:14.996
+<v Nejc Žorga Dulmin>Če še skočim nazaj, tale player njihov, ki je za iPhone, poleg teh hitrosti podpira še sleep, da pač neha predvajat čez 15, 30, 45, 60 minut ali pa recimo na koncu poglavja.
+
+00:46:14.996 --> 00:46:23.891
+<v Nejc Žorga Dulmin>Potem dodaješ lahko zaznamke, torej če si sred knjige pa bi rad nekaj zapisal pa shranil, lahko zapišeš.
+
+00:46:23.891 --> 00:46:28.937
+<v Nejc Žorga Dulmin>Zaznamek, torej dodaš zaznamek in tudi svojo opombo zraven.
+
+00:46:28.937 --> 00:46:38.516
+<v Nejc Žorga Dulmin>Ma tale gumb, ki je zlata vreden, se mu reče 30 sekund nazaj, če kaj nisi dobro slišel, sam pak 30 sekund nazaj.
+
+00:46:38.516 --> 00:46:49.549
+<v Nejc Žorga Dulmin>Potem še neki, torej delitve prek e-maila, Facebooka, Tweetanja, sicer ne vem točno kaj pošera, evo, če kliknem share via e-mail.
+
+00:46:49.549 --> 00:46:57.760
+<v Nejc Žorga Dulmin>A, sem piše, čekaj, disajtem avtore, pogledaj, kaj poslušam in ti da link do Audible knjige, ne.
+
+00:47:01.700 --> 00:47:05.302
+<v Mark Bizilj>In to je to več ali manj.
+
+00:47:05.302 --> 00:47:17.835
+<v Mark Bizilj>Tako da, če si v avtu, recimo lahko še zmeram relativno varno kontroliraš svojo knjigo.
+
+00:47:17.835 --> 00:47:38.580
+<v Mark Bizilj>Ker pač večino ljudi, mislim ne v Sloveniji, ampak večino ljudi v Ameriki, zelo verjetno tudi v Sloveniji, posluša avdioknjige, ko se vozi okol.
+
+00:47:38.580 --> 00:47:45.330
+<v Nejc Žorga Dulmin>Ja, to je najboljš izkoristek vožnje, če mene prašeš.
+
+00:47:45.700 --> 00:47:46.200
+<v Mark Bizilj>Hrm.
+
+00:47:45.960 --> 00:47:47.777
+<v Mark Bizilj>Mislim, ja, vse se strinjam.
+
+00:47:47.777 --> 00:47:59.720
+<v Mark Bizilj>Jaz jih je v bistvu tudi, ampak se ponavadi vozim z javnimi in prometnimi zadevami, tako da mi ne pride toliko za v poštev poenostavljene kontrole, ker ne bo za malo to puse, ampak ja.
+
+00:48:03.180 --> 00:48:03.680
+<v Nejc Žorga Dulmin>Res.
+
+00:48:03.570 --> 00:48:06.980
+<v Nejc Žorga Dulmin>Potem pa še obstaja LibriVox, Alan.
+
+00:48:07.700 --> 00:48:12.112
+<v Alan Rener>To je pa ne tako sofisticirano kot Audible.
+
+00:48:12.112 --> 00:48:19.909
+<v Alan Rener>Gre za v bistvu zbirko audioknig tistih, ki so jim potekle avtorske pravice.
+
+00:48:19.909 --> 00:48:24.321
+<v Alan Rener>Naslov je LibriVox.org in tukaj se najde...
+
+00:48:24.321 --> 00:48:28.014
+<v Alan Rener>Res vsega, predvsem te stare knjige.
+
+00:48:28.014 --> 00:48:31.913
+<v Alan Rener>Ampak kar se tiče bralcev, je pa tako.
+
+00:48:31.913 --> 00:48:40.736
+<v Alan Rener>Moraš met srečo, da najdeš tisto knjigo, ki te zanima, plus dobrega bralca ali bralko.
+
+00:48:40.736 --> 00:48:51.714
+<v Alan Rener>V večinama, tako kot sem kaj naključno klikal, bralci niso bili lih najboljši, ker to namreč bere kdorkoli.
+
+00:48:51.714 --> 00:48:55.920
+<v Alan Rener>Hvala, da ste pripravljeni na naši kanal.
+
+00:49:18.200 --> 00:49:23.440
+<v Nejc Žorga Dulmin>Potem pa še obstajajo knjige kot podcast, jesi mi omenil, Mark.
+
+00:49:23.080 --> 00:49:26.471
+<v Mark Bizilj>Ja, tako sem se v bistvu prišel do audio knjig.
+
+00:49:26.471 --> 00:49:40.682
+<v Mark Bizilj>In sicer 2006 recimo so je ene, dva, tri avtori se to v bistvu istem času začeli, da so pač bili neki avtori, ki so ful hotel met knjigo in so jo poslali vsem mogočem založnikom in so vsi zavrnili.
+
+00:49:40.682 --> 00:50:03.118
+<v Mark Bizilj>In potem so rekli, a, ok, dober, pet let že to knjigo hočem izdati in je noben noče, tukaj so te podcasti nekje nove zadeve, jo bom pa dal ven in jo bom pač zaston en čepter na teden, mislim, eno ali pa, ne vem, pol ure te knjige, avdioknjige na teden in jo bom prebral in bo pač to, nek način za promocijo, ne.
+
+00:50:03.118 --> 00:50:06.797
+<v Mark Bizilj>In če bo to potem ljudje interesirani, bo mogoče...
+
+00:50:06.797 --> 00:50:11.703
+<v Mark Bizilj>Hotele pa kupiti to knjigo ali pa pač bom si naredil neko občinstvo.
+
+00:50:11.703 --> 00:50:14.228
+<v Mark Bizilj>In tako je ene par avtorjev prišlo.
+
+00:50:14.228 --> 00:50:20.360
+<v Mark Bizilj>Najbolj znan v teh je Scott Sigler, ki je zdaj New York Times bestselling author itd.
+
+00:51:56.200 --> 00:52:07.320
+<v Nejc Žorga Dulmin>Torej, tukaj, kaj gledamo te tam zap, te všečke, torej, te top 5, smo lahko zihr, da so dobre.
+
+00:52:07.580 --> 00:52:11.836
+<v Mark Bizilj>Ja, od teh sem jaz tisto, kar je na četrtem mestu prebral.
+
+00:52:11.836 --> 00:52:16.019
+<v Mark Bizilj>Ja, te, pa spostno so drugi, mislim, ful je dobrih knjih.
+
+00:52:16.019 --> 00:52:18.147
+<v Mark Bizilj>Pač tudi, ne vem, te mi so...
+
+00:52:18.147 --> 00:52:19.688
+<v Mark Bizilj>Ne, to pravzaprav ne.
+
+00:52:19.688 --> 00:52:20.496
+<v Mark Bizilj>Mislim, ni.
+
+00:52:20.496 --> 00:52:30.109
+<v Mark Bizilj>Večinoma teh so avtori, ki so res zagreti za svojo stvar do te mere, da so šli celo svojo knjigo prebrati, ker spet ni mali podvig.
+
+00:52:30.109 --> 00:52:36.640
+<v Mark Bizilj>Tako da tisto, kar pride ven, pa tisto, kar pride tukaj, je dejansko ponavadi kvalitetno.
+
+00:52:38.700 --> 00:52:47.501
+<v Nejc Žorga Dulmin>Kako pa se pol, aha, čakaj, kje pa se pol naročiš, aha, Listen in iTunes, pa RSS feed imaš direkt, aha, je, vrtko.
+
+00:52:47.501 --> 00:52:50.512
+<v Nejc Žorga Dulmin>Ja, super, tole bo treba preveriti, ja.
+
+00:52:50.512 --> 00:53:06.880
+<v Nejc Žorga Dulmin>No, zdaj smo predelali knjige, e-knjige, avdioknjige, zdaj so pa na vrsti naša priporočila, tokrat ne bojo na vrsti aplikacije, ampak kar knjige oziroma avdioknjige in povej nam, Alan, kaj si ti pripravil za nas?
+
+00:53:07.200 --> 00:53:16.282
+<v Alan Rener>Tako, jaz bi vam rad vsem priporočal audiokniga, audioknigo It, avtorja Stephena Kinga.
+
+00:53:16.282 --> 00:53:19.518
+<v Alan Rener>Že sama zgodba je meni odlična.
+
+00:53:19.518 --> 00:53:34.028
+<v Alan Rener>Našel sem to audioknigo, ki je tako dober bralec, tako dobro interpretira in bere, da jo enostavno, raje poslušam, kot pa sam berem, ker...
+
+00:53:34.028 --> 00:53:39.456
+<v Alan Rener>Jaz sam sabo ne berem tako dobro, kot jo ta prebere.
+
+00:53:39.456 --> 00:53:48.120
+<v Alan Rener>Bere jo pa igralec Steven Weber in rečem, da je tako možnost, da jo res priporočam.
+
+00:53:48.050 --> 00:53:48.780
+<v Nejc Žorga Dulmin>Ok, super.
+
+00:53:48.780 --> 00:53:51.990
+<v Nejc Žorga Dulmin>Kaj pa ti Mark, kaj imaš za nas pripravljen?
+
+00:53:51.700 --> 00:53:56.613
+<v Mark Bizilj>Jaz sem pa takoj prekršil pravila in priporočil aplikacijo.
+
+00:53:56.613 --> 00:54:01.942
+<v Mark Bizilj>Čeprav, no, ta je spet ena za recimo temu Apple usmerjeni ljudi.
+
+00:54:01.942 --> 00:54:04.274
+<v Mark Bizilj>Čeprav, ah, to k nema nekaj.
+
+00:54:04.274 --> 00:54:07.771
+<v Mark Bizilj>Tako kvalificirajo, ampak zdaj bom še jaz.
+
+00:54:07.771 --> 00:54:20.262
+<v Mark Bizilj>Večino ljudi, če imaš recimo iPhone ali kjero koli drugo iOS napravo, je ena aplikacija ali pa mapca, ki ne moreš nikamor dati, pa ponavadi je prazna.
+
+00:54:20.262 --> 00:54:22.011
+<v Mark Bizilj>Imenuje se Newsstand.
+
+00:54:22.011 --> 00:54:30.255
+<v Mark Bizilj>Vsaj zame do zdaj, saj na telefonu je bila prazna in jo nisem mel kam dati in sem jo mogel gledati.
+
+00:54:30.255 --> 00:54:34.668
+<v Mark Bizilj>Zdaj pa je končno prišla ena revija, ki je meni všeč.
+
+00:54:34.668 --> 00:54:41.663
+<v Mark Bizilj>In sicer je sprašal zanimivo zgodovino, ali pa ne zgodovino, ker je stara tri tedne.
+
+00:54:41.663 --> 00:55:00.399
+<v Mark Bizilj>Ampak avtor Instapapera, aplikacija, o kateri kar skoz govorimo, Marco Arment, mencev, noču, da bo postal Publisher, založnik, se je odločil da bo postal založnik in je naredil svojo revijo, ki se imenuje seveda The Magazine.
+
+00:55:00.399 --> 00:55:05.645
+<v Mark Bizilj>Zdokar, zakaj bi hotel natančnost, ko lahko rečeš The Magazine.
+
+00:55:05.645 --> 00:55:09.726
+<v Mark Bizilj>In, pač noter, nova izdaja izide vsake dva tedna.
+
+00:55:09.726 --> 00:55:25.297
+<v Mark Bizilj>Okoli štiri članke, ki so relativno kratki, tako da plus je zelo simple, ni tako kot druge revije, ki dobiš nek 500 MB PDF, ki si potem eno uro downloada in potem moraš čez njega gledati.
+
+00:55:25.297 --> 00:55:38.787
+<v Mark Bizilj>In potem imaš neke animacije in ne vem kaj, ampak je tekst, ki ga lahko prebereš, pomor si ga lahko zbereš, pomor si ti ga lahko telefon prebere, ampak v glavnem.
+
+00:55:38.787 --> 00:55:42.701
+<v Mark Bizilj>Tekst je, pa linki so, pa footnoti in to je to.
+
+00:55:42.701 --> 00:55:46.698
+<v Mark Bizilj>Mogoče kakšno slika graj, če predvzdejš ni bilo.
+
+00:55:46.698 --> 00:55:54.859
+<v Mark Bizilj>Tako da je zelo enostavno in plus tisto, kar je meni velik plus, ni podprto z reklamami, ker je...
+
+00:55:54.859 --> 00:56:02.270
+<v Mark Bizilj>Vsebina na internetu je skoraj zmeraj podprta z reklamami in potem moraš gledati reklame.
+
+00:56:02.240 --> 00:56:14.480
+<v Mark Bizilj>To je podprto z naročnino, ki ga plačaš, ker pomeni, da moraš vsako izdajo plačati.
+
+00:56:14.480 --> 00:56:39.550
+<v Mark Bizilj>Stane CCA evro pa pol na izdajo, zdaj ne vem točno, kak je, pač subscription, kar je ena izmed lepih stvari newsstanda, da si lahko naročen na neki in se ti avtomatsko...
+
+00:56:39.550 --> 00:56:41.025
+<v Mark Bizilj>Ja, točno.
+
+00:56:41.025 --> 00:56:43.532
+<v Mark Bizilj>Sami se bini, ja.
+
+00:56:43.532 --> 00:56:48.693
+<v Mark Bizilj>Hitro Bizilj je bil članki za geke.
+
+00:56:48.693 --> 00:57:03.440
+<v Mark Bizilj>Torej, ni direktno o tehnologiji, ampak je o zadevah, ki bi zanimale ljudi, ki ime všeč tehnologija.
+
+00:57:03.280 --> 00:57:05.760
+<v Nejc Žorga Dulmin>Ja, mislim, da si dober poziv, ja.
+
+00:57:05.700 --> 00:57:14.722
+<v Mark Bizilj>Tako da so pač te dobi standardni pisci na internetni pisci, ne vem, Jason Snell, Guy English in pač te.
+
+00:57:14.722 --> 00:57:15.937
+<v Mark Bizilj>John Siracusa.
+
+00:57:15.937 --> 00:57:24.178
+<v Mark Bizilj>Ja, John Siracusa, Gina Trapani, pač te, ki so znani pisci za ne vem, pač te razne znane bloge.
+
+00:57:24.178 --> 00:57:32.420
+<v Mark Bizilj>In plus v prihodnosti jih bo še več in tudi če si pisec lahko predlagati članke in tako naprej.
+
+00:57:32.420 --> 00:57:42.136
+<v Mark Bizilj>In ja, in pač oni pač pišejo stvari, ki ponavadi niso, mislim, ki niso direktno o tehnologiji, ampak so, ne vem.
+
+00:57:42.136 --> 00:58:03.824
+<v Mark Bizilj>O tem, kako se kvalitetno obriti ali pa razmišljanja o bivanju in o tem, kako ljudje živimo s tehnologijo ali pa in ti članki so na dosti različnih tem, večinoma, kot sem že rekel, za ljudi, ki imajo všeč tehnologijo, ampak ne direktno o tehnologiji.
+
+00:58:03.824 --> 00:58:06.340
+<v Mark Bizilj>To bi bil najboljši opis, ja.
+
+00:58:06.200 --> 00:58:13.311
+<v Nejc Žorga Dulmin>Ja, tudi The Magazine, na voljo v Newsstand oziroma iTunes App Store.
+
+00:58:13.311 --> 00:58:13.811
+<v Nejc Žorga Dulmin>Jep.
+
+00:58:13.724 --> 00:58:21.659
+<v Nejc Žorga Dulmin>Jaz sem pa eno literarno delo, ampak tako zelo zabavno, naslov je Skinny Dip.
+
+00:58:21.659 --> 00:58:49.486
+<v Nejc Žorga Dulmin>Ubil, ker je imel nekaj, ne vem kaj že kot, v glavnem bil je bad guy in on je v njo vrži česo napadal, tam je ful mrzlo morje potov, ampak ona je bila neka huda olimpijska plavalka in je v glavnem padec preživela in tudi odplavala nekam stran, potem jo nekdo rešil in...
+
+00:58:49.486 --> 00:58:57.834
+<v Nejc Žorga Dulmin>Se potem ona odloči, tam, ki okreva pri enemu tipu, da pa bo ona njemu to vrnila.
+
+00:58:57.834 --> 00:59:16.591
+<v Nejc Žorga Dulmin>In on, pravzaprav, skozi večino zgodbe mislil, da je ona mrtva, ampak ona se pol prikrade nazaj v hišo in mu neke stvari potika in ga straši tako in drugač, skoraj kot da je ona duh.
+
+00:59:16.591 --> 00:59:29.680
+<v Nejc Žorga Dulmin>Ampak potem je še tle detektiv, ki rešuje njeno izginotje, pa mu je vse skupaj malo sumljivo, ta Charles mu je tak sumljiv tip.
+
+00:59:29.680 --> 00:59:44.830
+<v Nejc Žorga Dulmin>In zelo mi je bilo všeč, ker je tako je govoril, isto se je ful potrudil za Charlesa imel en glas, za Joey imel en glas, za detektiva imel en glas.
+
+01:00:11.700 --> 01:00:19.464
+<v Nejc Žorga Dulmin>In torej, skinny dip v seboj povezave potem v podcastu, ampak na voljo na audible.com.
+
+01:00:19.464 --> 01:00:27.409
+<v Nejc Žorga Dulmin>Evo, lej pa smo prišli do konca, tako da lahko zapakiramo osmo epizodo bitnih pogovorov.
+
+01:00:27.409 --> 01:00:31.020
+<v Nejc Žorga Dulmin>Hvala Alan, povej, kje te lahko najdemo?
+
+01:00:30.980 --> 01:00:35.980
+<v Alan Rener>Twitter, nik, alanpepelko in to je to za zdaj.
+
+01:00:36.120 --> 01:00:38.440
+<v Nejc Žorga Dulmin>No Mark, kje pa lahko tebe najdemo?
+
+01:00:38.700 --> 01:00:46.220
+<v Mark Bizilj>DuckDuckGo, ki je iskalnik primerljiv z Google-om, upišite noter Mark Bizilj in ven dobite vse moje povezave.
+
+01:00:46.460 --> 01:00:47.368
+<v Nejc Žorga Dulmin>Ok, the best.
+
+01:00:47.368 --> 01:00:58.338
+<v Nejc Žorga Dulmin>Moje ime je Nejc Žorga Dulmin, na Twitteru me najdete pod vzdevkom NejcD, sicer se ukvarjam z e-izobraževanjem, gradim e-tečaje in pišem tudi za jabolko.org.
+
+01:00:58.338 --> 01:01:04.068
+<v Nejc Žorga Dulmin>Do vseh stvari, ki smo jih danes omenili, boste našli povezave na bitni.dulmin.si.
+
+01:01:04.068 --> 01:01:13.710
+<v Nejc Žorga Dulmin>Naslednjič pa bomo govorili o tem, kako v praksi uporabljati metodologijo GTD Getting Things Done, ki smo jo že predelali v šesti epizodi.
+
+01:01:13.710 --> 01:01:16.016
+<v Nejc Žorga Dulmin>Tako da hvala, da ste bli z nami.
+
+01:01:16.016 --> 01:01:18.042
+<v Nejc Žorga Dulmin>Lepo se imejte do naslednjič.
+
+01:01:18.042 --> 01:01:18.542
+<v Nejc Žorga Dulmin>Živjo!
+
+01:01:18.461 --> 01:01:18.961
+<v Nejc Žorga Dulmin>Čau!
+
+01:01:18.741 --> 01:01:19.241
+<v Nejc Žorga Dulmin>Živjo!

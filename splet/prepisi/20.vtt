@@ -1,0 +1,1221 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:06.820 --> 00:00:26.160
+<v Nejc Žorga Dulmin>Eden od naših najpriljubljenih appov za iPhone je gotovo Toshl, o katerem smo tudi večkrat govorili in danes imamo v gosteh soustanovitelja Toshla Matica Bitenca.
+
+00:00:26.160 --> 00:00:26.876
+<v Nejc Žorga Dulmin>Živjo.
+
+00:00:26.876 --> 00:00:29.980
+<v Nejc Žorga Dulmin>Hvala, da si prišel Matic.
+
+00:00:29.980 --> 00:00:31.320
+<v Matic Bitenc>Ni za kaj, z veseljem.
+
+00:00:31.840 --> 00:00:32.370
+<v Nejc Žorga Dulmin>Super.
+
+00:00:32.370 --> 00:00:34.846
+<v Nejc Žorga Dulmin>Dajmo kar začeti na začetku.
+
+00:00:34.846 --> 00:00:40.680
+<v Nejc Žorga Dulmin>Kako je nastal Toshl, kdaj in kako so bile ideje, kako ste začeli?
+
+00:00:40.700 --> 00:00:48.968
+<v Matic Bitenc>Toshl je spin-off podjetja 3FS in mi smo skupaj začeli delati v tem podjetju in tudi razvijali spletne in mobilne aplikacije.
+
+00:00:48.968 --> 00:00:52.671
+<v Matic Bitenc>In potem je en dan prišel dalajlama na obisko Slovenijo.
+
+00:00:52.671 --> 00:01:06.627
+<v Matic Bitenc>In smo pač bili nadušeni nad tem nematerializmom, ampak smo prišli do zaključka, da zato, da si nematerialističen, rabiš v bistvu fulajnih začetnih sredstev in da bi lahko od narepa šparal, da bi do tega prišli.
+
+00:01:06.627 --> 00:01:10.728
+<v Matic Bitenc>Ne, v bistvu, ta prava zgodba je dosti bolj dolgočasna kot to.
+
+00:01:10.728 --> 00:01:25.014
+<v Matic Bitenc>Hotl smo malo slediti svojim financem, lih sveže smo imeli smartphone in potem smo videli, da ni neči tazega pametnega od zuni, kar bi bilo nam všeč in smo nekako skoraj na recesujdno rekli, mi to rav boljš naredimo.
+
+00:01:25.014 --> 00:01:32.620
+<v Matic Bitenc>Nekak smo začeli z enim prvim prototipom za Android, potem so pa začeli ideje padati, kaj vse bi se da še narediti.
+
+00:01:32.700 --> 00:01:37.220
+<v Nejc Žorga Dulmin>To je ful dober, da lahko rečeš, pismo neč doberga, ni Zuni, gremo nekaj spisati.
+
+00:01:37.700 --> 00:01:42.640
+<v Matic Bitenc>To je bil nekako osnovno koncept, pač smo videli, da je z tega lahko tudi večji projekt.
+
+00:01:43.280 --> 00:01:45.093
+<v Nejc Žorga Dulmin>Kako ste pa do imena prišli?
+
+00:01:45.093 --> 00:01:47.100
+<v Nejc Žorga Dulmin>Je bilo še kakšno drugo v igri?
+
+00:01:47.200 --> 00:02:03.483
+<v Matic Bitenc>Je bilo nekaj nekaj drugih v igri, jaz sem si priželil nekaj nezazname, fan sem teh zadev, da je v bistvu nekaj slovensko zvenečega, ampak potem to malo spisavo, narediš nekaj bolj primerno angližem, domena je bila Frej in potem sem pošel nekaj do tega.
+
+00:02:03.483 --> 00:02:12.300
+<v Matic Bitenc>Je pa res, da je za tujce, ker doskar težko je zgovoril zaradi tega neslišnega polglasnika, pa se je marsikdo lovi, da je zgovoril to še.
+
+00:02:12.120 --> 00:02:14.803
+<v Nejc Žorga Dulmin>A da un, l na konc, ne?
+
+00:02:14.803 --> 00:02:15.620
+<v Nejc Žorga Dulmin>Ja, ja.
+
+00:02:15.720 --> 00:02:22.656
+<v Matic Bitenc>Včasih, če ni aprekaj, so se napisali in mislili, da je še Antoši ali kajtaz, ki je na hitro podberal.
+
+00:02:22.656 --> 00:02:24.560
+<v Matic Bitenc>Kljub temu je zadevo uspelo.
+
+00:02:25.840 --> 00:02:28.840
+<v Nejc Žorga Dulmin>Zdaj ste na treh platformah.
+
+00:02:29.200 --> 00:02:31.162
+<v Matic Bitenc>V bistvu petih še trenutno.
+
+00:02:31.162 --> 00:02:34.503
+<v Matic Bitenc>Smo na iOS-u, na Androidu, na Windows Phone-u.
+
+00:02:34.503 --> 00:02:45.837
+<v Matic Bitenc>Symbian pa MeeGo imate zaenkrat še približen feature parity, tako da imate podobne zmožnosti, ampak v bistvu zaključujemo z razvijanjem za Symbian pa MeeGo.
+
+00:02:45.837 --> 00:02:47.871
+<v Matic Bitenc>In je bil tako hobi projekt.
+
+00:02:47.871 --> 00:02:54.700
+<v Matic Bitenc>Mislim, da tudi za BlackBerry aplikacijo, to sem pa v bistvu že pol leta nazaj nehal razvijat.
+
+00:02:55.040 --> 00:02:57.460
+<v Nejc Žorga Dulmin>Kaj pa zelo je, kaj je pršo BlackBerry, ta nov?
+
+00:02:57.700 --> 00:03:07.594
+<v Matic Bitenc>Ne, ne, mislim, vse zgleda kar lušteno, ampak tako malo je too little, too late in ne verjamemo, da bojo dejansko prišli do kakšnega večjega market sharea.
+
+00:03:07.594 --> 00:03:23.680
+<v Matic Bitenc>Vse je bilo ful lušteno, če bi, ampak tako pač iz poslovnih razlogov, mislim, da se ne splače začeti razvijati dokler, oziroma če dokler ne doseže nekega 10%-ega market sharea ali pa kaj tazega, da se pa lahko pogovarjamo, da obstaja ena publika za to.
+
+00:03:24.600 --> 00:03:26.340
+<v Nejc Žorga Dulmin>Windows Mobile pa je, ne?
+
+00:03:26.520 --> 00:03:28.000
+<v Matic Bitenc>Ja, Windows Phone imamo.
+
+00:03:28.000 --> 00:03:42.240
+<v Matic Bitenc>To mi tudi kar lušno, pač je predvsem manj kot za ostale platforme povpraševanja, ampak smo pa za to dost lažji na unih top 10 listah za personal finance po celem svetu in to prinesi nekaj dodatnih downloadov, ki je naša platforma.
+
+00:03:42.420 --> 00:03:49.240
+<v Nejc Žorga Dulmin>Kako pa je v procentih v številu uporabnikov iOS, Android, Windows Phone?
+
+00:03:49.620 --> 00:03:53.990
+<v Matic Bitenc>V bistvu je tako, da je iOS-a je približno pol, tam nekje so okologi bile.
+
+00:03:53.990 --> 00:03:57.415
+<v Matic Bitenc>Android malo raste in ga je pa trenutno za dobro četrtino.
+
+00:03:57.415 --> 00:04:01.194
+<v Matic Bitenc>Ostalo se pa razporedi med Symbian, BlackBerry in Windows Phone.
+
+00:04:01.194 --> 00:04:05.800
+<v Matic Bitenc>Pa MeeGo seveda, MeeGo je nekaj odključen na ta Symbian, ki bo ena Qt-ju nare.
+
+00:04:05.700 --> 00:04:08.080
+<v Nejc Žorga Dulmin>Zdaj, vaš model je freemium, ne?
+
+00:04:08.080 --> 00:04:15.739
+<v Nejc Žorga Dulmin>Zdaj, jaz se spomnim, ko poslušam tudi Evernote podcast, da so, no mogoče še razložim, kaj je freemium.
+
+00:04:15.739 --> 00:04:24.886
+<v Nejc Žorga Dulmin>Torej, gre za to, da imaš čisto delujočo aplikacijo, ali pa neko storitev, ki pač deluje do neke mere, če pa hočeš kaj več.
+
+00:04:24.886 --> 00:04:26.596
+<v Nejc Žorga Dulmin>Moraš pa za to plačati.
+
+00:04:26.596 --> 00:04:39.312
+<v Nejc Žorga Dulmin>In pri vas je tako, da imate na spletnih, da v bistvu aplikacije so zaston, ampak potem analiza teh podatkov na spletnih stranih je bolj napredna analiza, je pa plačljiva.
+
+00:04:39.312 --> 00:04:49.500
+<v Nejc Žorga Dulmin>In pri Evernote so, vem, da so rekli, da če delj časa je uporabnik, pač uporabnik Evernote, večje šanse so, da postane premium uporabnik.
+
+00:04:49.500 --> 00:04:51.880
+<v Nejc Žorga Dulmin>A je kaj podobnega tudi pri vas?
+
+00:04:52.200 --> 00:04:54.393
+<v Matic Bitenc>Ja, predvam drži nekaj podobnega.
+
+00:04:54.393 --> 00:05:04.030
+<v Matic Bitenc>V bistvu, če te uporabniki ustvarijo to navado, da začnejo redno vpisati te stroške, pa je kar precejšna šansa, da bojo postali pravi uporabniki.
+
+00:05:04.030 --> 00:05:07.619
+<v Matic Bitenc>In tudi med tistimi, ki pa postanejo pravi uporabniki.
+
+00:05:07.619 --> 00:05:12.470
+<v Matic Bitenc>Imamo precej fajn ta retention rate, tako da tudi v glavnem kar ostanejo.
+
+00:05:12.470 --> 00:05:15.195
+<v Matic Bitenc>Je pa kar ene par teh povezav z Evernote.
+
+00:05:15.195 --> 00:05:32.940
+<v Matic Bitenc>Imamo precej podoben model, tako da se tudi enkrat soustanovitelji pri njih oglasili, ker smo bili v Mountain Viewu in nam celo pomagajo recimo z našim orodjem za prevajanje, ker imamo crowd sourcenja tazlešnje, tako da smo kar to pridobili Evernotovo verzijo Pootla.
+
+00:05:34.040 --> 00:05:34.937
+<v Nejc Žorga Dulmin>Kaj je to pol?
+
+00:05:34.937 --> 00:05:35.642
+<v Nejc Žorga Dulmin>Phil Libin?
+
+00:05:35.642 --> 00:05:36.860
+<v Nejc Žorga Dulmin>Pri njemu ste bili?
+
+00:05:37.080 --> 00:05:39.306
+<v Matic Bitenc>Ne, pri direktorju marketinga.
+
+00:05:39.306 --> 00:05:42.720
+<v Matic Bitenc>Mislim, da je Aleksandar Aleksandar Nikitazov.
+
+00:05:42.720 --> 00:05:44.426
+<v Nejc Žorga Dulmin>Ja, ne morem se spomniti.
+
+00:05:44.426 --> 00:05:46.200
+<v Nejc Žorga Dulmin>On vod podcast njihov, ja.
+
+00:05:46.040 --> 00:05:46.726
+<v Matic Bitenc>Aha, cool.
+
+00:05:46.726 --> 00:05:47.960
+<v Matic Bitenc>Nisem sploh vedel.
+
+00:05:48.240 --> 00:05:52.920
+<v Nejc Žorga Dulmin>Ja, oni imajo tako enkrat na en mesec do štir mesece.
+
+00:05:53.440 --> 00:05:55.840
+<v Matic Bitenc>Aha, dost redno pa.
+
+00:05:56.200 --> 00:06:02.020
+<v Nejc Žorga Dulmin>Koliko odstotkov uporabnikov pa potem imate na premium, če ni skrivnost?
+
+00:06:02.420 --> 00:06:04.943
+<v Matic Bitenc>Rajš ne bi v točnih cifrah.
+
+00:06:04.943 --> 00:06:08.401
+<v Matic Bitenc>So neki te klasični premium procenti.
+
+00:06:08.401 --> 00:06:12.420
+<v Matic Bitenc>Ampak ja, rajš ne bi šel preveče v detajle.
+
+00:06:12.300 --> 00:06:15.800
+<v Nejc Žorga Dulmin>V redu, samo prašati ni greh.
+
+00:06:15.700 --> 00:06:24.703
+<v Mark Bizilj>Men je ful zanima, ne vem, ta, tako bi rekel, aplikacija ima ful dobro osebnost, no, tako z grafiko, z ikonce, z vsem skupaj.
+
+00:06:24.703 --> 00:06:28.880
+<v Mark Bizilj>A je bilo to že v začetku, mislim, ali kako je to nastalo?
+
+00:06:29.200 --> 00:06:45.674
+<v Matic Bitenc>Ja, smo v bistvu sledimo temu nekemu načelu, da aplikacija mora tudi nekako čustveno vplivati na človeka, da ne se bi samo ta commodity taj z tehnologije, ker vse zgleda enako drugemu, ampak probamo nekaj več osebnosti do samih aplikacij.
+
+00:06:45.674 --> 00:06:55.226
+<v Matic Bitenc>Tako da je bil že od začetka ta koncept, imamo tudi odličnega ilustratorja v ekipi, Janeza, ki dela vse te ilustracije pa to še monsterje.
+
+00:06:55.226 --> 00:07:05.054
+<v Matic Bitenc>Nekaj prispeva tudi, da teksti, kopije in nekaj teh štosov, ki jih damo noter, to odlično pomaga pri uporabljanju in diferenciranju aplikacij.
+
+00:07:05.054 --> 00:07:06.923
+<v Matic Bitenc>Še prijetno je uporabljati.
+
+00:07:06.923 --> 00:07:11.769
+<v Matic Bitenc>Tudi iz tega je šel naš slogan, that we're trying to make finance fun.
+
+00:07:11.769 --> 00:07:14.814
+<v Matic Bitenc>Nekak na bolj lahkoten način to predstaviti.
+
+00:07:14.814 --> 00:07:28.381
+<v Matic Bitenc>Zasebnimi financemi se folk večinoma moči ukvarjati, ker se večini za to zdi pa čakaj, zasebno pa ukvarjati s nekimi Excel razpredelnicami, pa dolg cedbo, pa ko da bi statistiko poslušal na faksu.
+
+00:07:28.381 --> 00:07:35.164
+<v Matic Bitenc>Če pa v bistvu to zaspinaš na nek malo bolj zabavan način, pa se ljudje dost raje s tem ukvarjajo.
+
+00:07:35.164 --> 00:07:47.000
+<v Matic Bitenc>Tako da to je to nekaj, ki je že od začetka bil koncept in v bistvu gradimo na tem, da bi naredili zadevo še z več osebnosti, pa še bolj na zabavno stran, kot je trenutno.
+
+00:07:48.070 --> 00:07:50.570
+<v Nejc Žorga Dulmin>Tisti, tisti sporočile me, da si...
+
+00:07:54.980 --> 00:08:22.480
+<v Matic Bitenc>Pa da enkrat namigujemo meh na spolne igračke, čeprav ne tok dobesedno in se je ena mama pritožila, da to pa njeni otroci, da ne morejo uporabljati aplikacije ali nekaj v tem stilu.
+
+00:08:24.710 --> 00:08:36.390
+<v Nejc Žorga Dulmin>Evo, jaz sem openal uporabniško vprašanje, a je, gledam, obstaja nastavitev za, torej na iOS, da takoj, kaj se odpre, da lahko upišem, da mi ni treba plusa stisniti.
+
+00:08:36.200 --> 00:08:38.347
+<v Matic Bitenc>Ne, na iOS-u ni, imamo pa to v todo.
+
+00:08:38.347 --> 00:08:43.417
+<v Matic Bitenc>V bistvu na ostalih platformah imamo rešenje z raznimi vidžeti in podobnimi zadevami.
+
+00:08:43.417 --> 00:08:51.945
+<v Matic Bitenc>Na Androidu obstajata dva vidžeta, na Windows Phone imamo pa live tiles, ki imamo tudi mini grafke notri, pa to eden od njih je pa Add Expense.
+
+00:08:51.945 --> 00:08:56.180
+<v Matic Bitenc>Tako da bomo v bistvu na iPhone zdaj posebej dodalo nastavitve možnost.
+
+00:08:57.120 --> 00:09:01.340
+<v Nejc Žorga Dulmin>Na on-launch Add Expense.
+
+00:09:01.700 --> 00:09:11.232
+<v Matic Bitenc>Ampak zelo pazimo, kaj damo not, zato ker pač nočimo narediti teh preveč ogromnih nastavitev, kjer lahko pač tri dni rabiš, da skozi prideš.
+
+00:09:11.232 --> 00:09:14.636
+<v Matic Bitenc>Good defaults so nekak po moje dobro vodilo tukaj.
+
+00:09:14.636 --> 00:09:23.760
+<v Matic Bitenc>Ja, za ta on launch bi pa tudi marsikdo raje videl kaj drugega, ko se odpre, tako da je fajn, da je customizable zadeva v tem primeru.
+
+00:09:23.700 --> 00:09:43.320
+<v Alan Rener>Nam lahko razkriješ kaj o kakšnih prihodnih načrtih, mogoče kakšne ideje ali če mogoče razmišljate več funkcij, mislim, ne tehničnih funkcij, ampak čisto teh za beleženje financ, recimo več računov, prenašanje sredstev z enega na drugega in podobno.
+
+00:09:43.700 --> 00:09:44.612
+<v Matic Bitenc>Ja, absolutno.
+
+00:09:44.612 --> 00:09:52.820
+<v Matic Bitenc>Ravno te računike, ki jih omenjaš, so trenutno najbolj zaželeni fičer, tudi ko odgovarjamo na support, pa je del v uporabniku.
+
+00:09:52.820 --> 00:09:53.880
+<v Alan Rener>Ja, jaz si to ful želim.
+
+00:09:57.840 --> 00:10:10.458
+<v Matic Bitenc>Skoraj celo osebne finance, pa če s tem probaš kontrolirati in accounti so logično naslednja stvar.
+
+00:10:10.458 --> 00:10:36.075
+<v Matic Bitenc>Obenem je pa to tudi neka podstat, neka baza, na kateri moramo graditi, ker nameravamo tudi delati več na avtomatskem uvozu podatkov, iz virov kot so online banke, pa tudi razni exporti in tako naprej.
+
+00:10:36.075 --> 00:10:36.840
+<v Matic Bitenc>Super.
+
+00:10:36.610 --> 00:10:37.550
+<v Alan Rener>Odlično.
+
+00:10:37.700 --> 00:10:42.624
+<v Matic Bitenc>Tako da naš to-do list za prihajoče fičere oziroma zmožnosti je ogromen.
+
+00:10:42.624 --> 00:10:55.960
+<v Matic Bitenc>Zdaj je pač stvar prioritizacije, kaj se nam najbolj splača v smislu tega, da je the most bang for the buck, se pravi, da imajo uporabniki največ od tega, pa da lahko relativno hitro ven spravim.
+
+00:10:55.780 --> 00:11:04.500
+<v Nejc Žorga Dulmin>Kako pa kaj glede na to, da ste razvijalci razvoj iOS vs Android vs Windows Phone?
+
+00:11:04.700 --> 00:11:06.682
+<v Matic Bitenc>V vsakem so svoje specifike.
+
+00:11:06.682 --> 00:11:12.486
+<v Matic Bitenc>Jaz osebno nisem developer, tako da ne bom v tehničnih rešitvah toliko komentiral.
+
+00:11:12.486 --> 00:11:26.147
+<v Matic Bitenc>Z mojega stališča zelo zanimivo je distribucija, ker recimo na iOS-u je treba vedno čakati en teden, prav tako na Windows Phone-u, da ti potrdijo aplikacijo, vloži se zadeva čisto bolj zavleče.
+
+00:11:26.147 --> 00:11:32.092
+<v Matic Bitenc>Android ima to prednost, da je zadeva takoj gor, ampak po drugi strani je pa tudi...
+
+00:11:32.092 --> 00:11:39.241
+<v Matic Bitenc>App Store je z tega stališča malo bolj spucan, pa uporabniki si mi zdi, da več lov, da je aplikacija.
+
+00:11:39.241 --> 00:11:44.338
+<v Matic Bitenc>Poprečen iOS user več aplikacij naloži, pa jih tudi malo bolj uporablja.
+
+00:11:44.338 --> 00:11:52.194
+<v Matic Bitenc>Drugač pa je, da probamo biti native na vseh platformah, pa se nekako prilagoditi tudi look and feel platforme.
+
+00:11:52.194 --> 00:12:06.067
+<v Matic Bitenc>S tem, da moramo na tem zdaj malo nadoknaditi, ker se recimo Android v vmesnem času precej razvijo in osmer, pa moramo naslednjo verzijo boljšo tudi narediti malo bolj Jelly Bean like temu recimo.
+
+00:12:06.067 --> 00:12:10.527
+<v Matic Bitenc>Drugač pa nekaj bi še povedal, kakšne so razlike po platformah.
+
+00:12:10.527 --> 00:12:29.850
+<v Matic Bitenc>Tako nam pač treba zelo paziti v uporabniški izkušnji, da določenih zadev ne ponavljaš samo zato, ker je že tako, ker je na drugi platformi, ampak da se prilagodiš nekim običajam, pa kako stvari delujo na kakšni platformi in da se ljudem oziroma uporabnikom to ne zdi tuje.
+
+00:12:30.200 --> 00:12:43.000
+<v Mark Bizilj>Ta zadnja stvar je zelo pomembna in sem vesel, da to spoštujete, da je vsaka platforma svoja denaritena stvar in potem pač v user interface spravljate posod, kar dost več dela.
+
+00:12:43.200 --> 00:12:51.695
+<v Matic Bitenc>Ja, mislim sej, razmišljal smo na začetku tudi v kakšni ti cross-platform frameworkih, ali PhoneGap, pa Appcelerator, pa tako naprej.
+
+00:12:51.695 --> 00:12:58.785
+<v Matic Bitenc>Ampak zelo hitro trčiš v zid, kjer se ne da zadev tok prilagoditi, koliko bi hotel, ali pa izpade malo nenativ.
+
+00:12:58.785 --> 00:13:19.479
+<v Matic Bitenc>In zato sem pa rekel, da gremo razvijati native aplikacijo na vseh platformah, kar je po svoje lov bolečina, zaradi tega, ker moramo ogromno enakih stvari na novo implementirati tam in iz teh zadev lahko rata včasih konflikti, ker zadeva ni čisto enotena, ampak to probamo kar se da hitro rešiti in zaenkrat nam kar zneseno.
+
+00:13:19.479 --> 00:13:25.100
+<v Matic Bitenc>Mislimo pa, da je uporabniška izkušnja tako pomembna, da je apsolutno vredna tega truda.
+
+00:13:25.200 --> 00:13:28.780
+<v Nejc Žorga Dulmin>Ok, Matic, super, hvala, da si se oglasil.
+
+00:13:28.780 --> 00:13:29.632
+<v Nejc Žorga Dulmin>Ni za kaj.
+
+00:13:29.632 --> 00:13:34.320
+<v Nejc Žorga Dulmin>Pa, neč, se slišimo mogoče kmalu, če ne pa malo kasnej.
+
+00:13:34.320 --> 00:13:38.000
+<v Matic Bitenc>Ja, hvala za vabilo, pa ja, upam, da se še kaj slišimo.
+
+00:13:38.000 --> 00:13:39.540
+<v Nejc Žorga Dulmin>Zmenen, v redu, živjo.
+
+00:13:39.540 --> 00:13:40.040
+<v Matic Bitenc>Čau.
+
+00:13:40.200 --> 00:13:50.170
+<v Nejc Žorga Dulmin>Ok, pa pa imamo naprej do enega zanimivega Apple buga, ki se dogaja na OS X računalnikih, na Mountain Lionu samo.
+
+00:13:50.170 --> 00:14:03.758
+<v Nejc Žorga Dulmin>Če v skoraj da katerikoli app na Macu upišeš file dvopiče slash slash slash in file z veliko začetnico, ta aplikacija po nekaj sekundah Se sesuje, krešne.
+
+00:14:03.758 --> 00:14:13.640
+<v Nejc Žorga Dulmin>In vzrok naj bi bil v črkovalniku, da črkovalnik ko vidi to kombinacijo znakov se mu zmeša in sesuje aplikacijo.
+
+00:14:13.700 --> 00:14:22.038
+<v Mark Bizilj>Ja, jaz sem, to so tudi nekako si podatki, ki jih jaz vem, zanimiva napakica, upamo, da bojo odpravljali.
+
+00:14:22.038 --> 00:14:34.108
+<v Mark Bizilj>Če kdo izmed naših programerskih poslušalcev lahko ugotovi, kaj bi bilo zatem, nam lahko piše, ker bi bilo zanimivo vedeti, Apple vrjetno veliko povedo.
+
+00:14:34.108 --> 00:14:39.270
+<v Mark Bizilj>Tisto, kar je zanimivo, je tudi, da če počasno pišeš, potem dela.
+
+00:14:39.270 --> 00:14:49.117
+<v Mark Bizilj>Ampak moraš za tem še zmerom zelo počas pisati, kukor naenkrat začneš hitro pisati, potem neha delati in se suja aplikacijo.
+
+00:14:49.117 --> 00:14:54.040
+<v Mark Bizilj>Spet ne vem kako, zakaj ali kukoli, ampak pač zanimiva opaska.
+
+00:14:54.700 --> 00:14:57.314
+<v Nejc Žorga Dulmin>To si prej men rekel, da naj počas probam.
+
+00:14:57.314 --> 00:15:02.168
+<v Nejc Žorga Dulmin>Jaz sem že prej probal v Texteditu in sem vpisal in je čez par sekund krešnil.
+
+00:15:02.168 --> 00:15:05.280
+<v Nejc Žorga Dulmin>Prav sliši se, da prav računalnik začne neki mlet.
+
+00:15:05.280 --> 00:15:09.948
+<v Nejc Žorga Dulmin>Potem si pa rekel, da naj počas probam in sem počas natipkal in je bilo ok.
+
+00:15:09.948 --> 00:15:15.300
+<v Nejc Žorga Dulmin>Tako, nisem se zasunil, potem sem pa sam presledek dal, pa se je slišal, mlet je kreš.
+
+00:15:15.200 --> 00:15:15.879
+<v Mark Bizilj>Ja, sej.
+
+00:15:15.879 --> 00:15:26.579
+<v Mark Bizilj>Ja, jaz tudi, da bom iskel, na en počas napišem, pač hvala, ok, super se dejem, pa tisnje zraven napišem, bag, tup, se sesuje.
+
+00:15:26.579 --> 00:15:35.920
+<v Mark Bizilj>Zakar pač, ja, tako da, a jaz napravil pa niso, ne vpliva na njih, tako da, spet, nimam pojma, ampak zanimivo.
+
+00:15:35.720 --> 00:15:39.520
+<v Nejc Žorga Dulmin>A se kaj ve, kdo je to odkril, pa kako to odkriješ po nesreči?
+
+00:15:39.700 --> 00:16:02.240
+<v Mark Bizilj>Po Twitterju nekdo je, pač Apple ima sistem, da razvijalci prijavljajo napake, ki se imajo radar in potem je OpenVers, ki je seveda samo za razvijalce in noter v bistvu nimajo normalni ljudje nobenega vpogleda, zato je nekaka kopija na internetu, ki se imajo OpenRadar.
+
+00:16:21.700 --> 00:16:27.001
+<v Alan Rener>Še ena zanimiva zveza s tem, se mi je zdaj preizkusil.
+
+00:16:27.001 --> 00:16:33.284
+<v Alan Rener>Odpreš notes na iOS-u, napišeš notri tale file in trikrat slash.
+
+00:16:33.284 --> 00:16:42.609
+<v Alan Rener>In potem prežgeš notes še na OS X-u in se začneš premikati po unem zapisku in krešne, lih tako.
+
+00:16:42.609 --> 00:16:45.260
+<v Alan Rener>Tam se moraš postaviti not.
+
+00:16:45.780 --> 00:16:53.850
+<v Nejc Žorga Dulmin>Prej, ko sem to upisal v TextEdit in je krešnil, sem se sprašal, a kaj bom odprl, pa bo to še vedno noter, če je slučajno shranil.
+
+00:16:53.850 --> 00:17:01.424
+<v Nejc Žorga Dulmin>Zdaj mi bo to non-stop krešal, ampak zgleda, da ni bil v tistem stanju, da bi shranil tisto verzijo, ki je bila na zadnji.
+
+00:17:01.424 --> 00:17:06.577
+<v Nejc Žorga Dulmin>Tako da tega teksta pa ni bilo noter, ampak to, kar si pa ti naredil, je pa zoprno.
+
+00:17:06.577 --> 00:17:09.060
+<v Nejc Žorga Dulmin>To je skozi noter, to je v iCloudu zdaj.
+
+00:17:09.500 --> 00:17:11.100
+<v Alan Rener>Ja, pa si ga zbrišeš.
+
+00:17:11.200 --> 00:17:13.950
+<v Nejc Žorga Dulmin>Že, samo ga imaš na telefonu, ne?
+
+00:17:13.950 --> 00:17:14.450
+<v Nejc Žorga Dulmin>Ja.
+
+00:17:14.740 --> 00:17:19.160
+<v Alan Rener>Ali pa ne klikneš not v zapisek, prižgaš not.
+
+00:17:21.380 --> 00:17:27.760
+<v Nejc Žorga Dulmin>To je bolj, če šeraš s kom Evernote, lahko ti ja noter pišeš to, pa samo čakeš, da pride do tvojega zapiska.
+
+00:17:27.760 --> 00:17:32.230
+<v Mark Bizilj>Ja, pa me zanima, če dela preko chata.
+
+00:17:32.230 --> 00:17:32.730
+<v Mark Bizilj>Ja.
+
+00:17:32.583 --> 00:17:36.700
+<v Mark Bizilj>Ej, v bistvu ne vi, zakrabaš polje.
+
+00:17:37.700 --> 00:17:40.327
+<v Nejc Žorga Dulmin>Morajo biti polje za besedilo, ne?
+
+00:17:40.327 --> 00:17:41.640
+<v Nejc Žorga Dulmin>Vnosno polje, ja.
+
+00:17:41.840 --> 00:17:42.747
+<v Mark Bizilj>Gledam.
+
+00:17:42.747 --> 00:17:43.247
+<v Mark Bizilj>Ok.
+
+00:17:43.136 --> 00:17:45.080
+<v Mark Bizilj>Zanimiva stvar.
+
+00:17:45.200 --> 00:18:04.006
+<v Nejc Žorga Dulmin>Pa imamo naprej na eno Microsoftovo novičko o tem, da če si kupec MS Surface Pro verzije, ki ima 64 GB prostora, prideš domov, pa odpreš, pa prižgeš in videš, da imaš samo 23 GB prostora.
+
+00:18:04.006 --> 00:18:13.460
+<v Nejc Žorga Dulmin>Zato, ker v njih približno 40 GB, ki ostane, zasedajo Windowsi, pa Office, pa še kakšna stvar.
+
+00:18:13.200 --> 00:18:15.060
+<v Mark Bizilj>Printeri za drajverje.
+
+00:18:37.880 --> 00:18:40.102
+<v Nejc Žorga Dulmin>pa lahko zbrišeš pol Office pa vse tisto.
+
+00:18:40.102 --> 00:18:42.540
+<v Nejc Žorga Dulmin>Verjetno, glih drajvere ne moraš iti brisati.
+
+00:18:42.540 --> 00:18:45.010
+<v Mark Bizilj>Lahko, v bistvu...
+
+00:18:45.010 --> 00:18:54.750
+<v Mark Bizilj>In potem so malo pobrskal okoli in so najdu XP-je, ki so veliki 250 MB.
+
+00:18:54.750 --> 00:19:11.214
+<v Mark Bizilj>Ker so imeli pobrisene ven čiste driverje, odvečne driverje za modem iz 90-ih, printerje, neke knjižnice vsega mogočega.
+
+00:19:11.214 --> 00:19:24.110
+<v Mark Bizilj>In pa čist normalno so funkcionirali, programi so noter delali super in so bili veliki 260 MB.
+
+00:19:24.110 --> 00:19:27.540
+<v Mark Bizilj>Tako da očitno se da, ne?
+
+00:19:27.700 --> 00:19:35.000
+<v Nejc Žorga Dulmin>Ja, pa res, če li driveri toko zamejo, mislim, se imajo oblak, ne, se bi lahko na zahtevo potegnil, kaj rabeš.
+
+00:19:35.700 --> 00:19:48.191
+<v Mark Bizilj>Ja, mislim, en kup je te prejme, ki jo vredno klopaš pred naš internet ali pa, mislim, možno, da je ful tega neka stara tehnologija, ki jo niso nikoli ven dal.
+
+00:19:48.191 --> 00:19:51.804
+<v Mark Bizilj>Kaj pač, vem, XP imajo recimo, ne vem, kako...
+
+00:19:51.804 --> 00:20:10.972
+<v Mark Bizilj>Pač driverjev za modeme, torej, če se spomnim v časih, ki si vštekl kabel za telefon v računalnik, ne, vne driverje imajo, tako, stotine in stotine driverjev za razne, razne modele, zato ker, pač, če nimaš interneta, težko da imaš driverje, ne.
+
+00:20:10.972 --> 00:20:11.522
+<v Mark Bizilj>Res je.
+
+00:20:11.522 --> 00:20:13.329
+<v Mark Bizilj>Ampak ja, tu je do kaj.
+
+00:20:13.329 --> 00:20:23.620
+<v Mark Bizilj>Mislim, pač, kje na produktu piše, da je samo 23 GB uporabnega prostora na spletni strani ali pa v kakšnih, ne vem, specifikacijah.
+
+00:20:23.840 --> 00:20:27.560
+<v Nejc Žorga Dulmin>V kakšni specifikaciji zihar, ne vem, pa če je na škatli, ne.
+
+00:20:27.560 --> 00:20:29.147
+<v Mark Bizilj>Ja, na škatli.
+
+00:20:29.147 --> 00:20:31.640
+<v Mark Bizilj>Mislim, zdaj so 23 GB.
+
+00:20:31.640 --> 00:20:36.740
+<v Mark Bizilj>Ja, ne vem, ampak kje do kaj, do kaj, ne vem.
+
+00:20:36.700 --> 00:20:52.643
+<v Nejc Žorga Dulmin>Čakaj, evo sem na spletni strani, specifications, Surface with Windows 8 Pro, Display Storage 64 GB, zvezdica, torej sistem uporablja veliko prostora.
+
+00:20:52.643 --> 00:20:55.832
+<v Nejc Žorga Dulmin>Prostor, ki je na voljo, je...
+
+00:20:55.832 --> 00:21:03.272
+<v Nejc Žorga Dulmin>Se lahko spremeni glede na sistemske posodobitve in uporabo aplikacij.
+
+00:21:03.272 --> 00:21:10.819
+<v Nejc Žorga Dulmin>Torej, pri številki 64 GB imaš to zvezdico zraven, pri številki 128 ne.
+
+00:21:10.819 --> 00:21:15.070
+<v Nejc Žorga Dulmin>Ampak, a veš, ne povejo ti pa kolik, ne?
+
+00:21:15.070 --> 00:21:17.940
+<v Nejc Žorga Dulmin>Sam pač, da to malo varira.
+
+00:21:18.130 --> 00:21:22.190
+<v Mark Bizilj>Ja, če downloadaš stvari na računalnik, imaš potem menj placa.
+
+00:21:22.190 --> 00:21:25.110
+<v Nejc Žorga Dulmin>Ja, to je pa nekaj novega.
+
+00:21:25.200 --> 00:21:31.380
+<v Mark Bizilj>Za me večja novica je to, da je Surface Pro sploh izšel.
+
+00:21:32.060 --> 00:21:34.562
+<v Nejc Žorga Dulmin>Surface Pro je izšel, Mark.
+
+00:21:34.562 --> 00:21:36.879
+<v Nejc Žorga Dulmin>Dobro, to je Surface Pro.
+
+00:21:36.879 --> 00:21:39.567
+<v Nejc Žorga Dulmin>Zdaj pa nekaj bolj zabavnega.
+
+00:21:39.567 --> 00:21:41.420
+<v Nejc Žorga Dulmin>OmniFocus 2 za Maca.
+
+00:21:41.700 --> 00:21:58.149
+<v Mark Bizilj>Jep, mislim, hitro ustavite svoje App Store ali pa spletne strani ali pa karkoli, ni dejansko, ven išel samo slike produkta, kako bo izgledal, ko bo išel enkrat v prihodnosti.
+
+00:21:58.149 --> 00:22:11.215
+<v Mark Bizilj>So preobjavljene, pomal so napisali, ker so imeli pač zdaj Macworld, pa so imeli nek event, tako da možno da tudi video tistega objavljeno.
+
+00:22:11.215 --> 00:22:30.014
+<v Mark Bizilj>Ampak v glavnem stvari je poenostavljena, zgleda tako malo bolj moderno, ker OmniFocus ima zdaj že tako zelo nejedno, dva, svažno tosno na počutek, kar se tiče ikonc, pa zgorne vrstice in tako naprej.
+
+00:22:30.014 --> 00:22:39.038
+<v Mark Bizilj>Tako da je stvar ponostavljena, nimaš več 100.000 gumbov na vrh, dober, ali pa 12 gumbov na vrh.
+
+00:22:39.038 --> 00:22:51.257
+<v Mark Bizilj>Vse je v stranski vrstici, v eni zadevi imaš zdaj perspektive, ne perspektive, kontekste pa projekte imaš v isti stranski vrstici.
+
+00:22:51.257 --> 00:23:00.187
+<v Mark Bizilj>Pa dodajajo se vse one funkcije, ko se jih doda za iPad, pač pregled stvari pa napoved, ne vem.
+
+00:23:00.187 --> 00:23:08.271
+<v Mark Bizilj>Pri OmniFocus Proju boš lahko dodal svoje lasne perspektive, pa bo podpiral skripting.
+
+00:23:08.271 --> 00:23:13.534
+<v Mark Bizilj>Običen OmniFocus pa bo imel samo te perspektive, kot so.
+
+00:23:13.534 --> 00:23:18.234
+<v Mark Bizilj>Pridejo že zraven, pa ne bo omogočal skriptiranja.
+
+00:23:18.234 --> 00:23:25.190
+<v Mark Bizilj>Tako da to je tudi cool za večino uporabnikov, bo s tej OmniFocus pocenej.
+
+00:23:25.700 --> 00:23:33.260
+<v Nejc Žorga Dulmin>Pa tudi tlele piše, da je nadgradnja bo 20 dolarjev.
+
+00:23:33.220 --> 00:23:41.660
+<v Mark Bizilj>Ja, čeprav problematično bo zelo, ki ste ga kupili preko Mac App Store, ki v bistvu ni možnosti nadgradnje, ne?
+
+00:23:42.180 --> 00:23:44.380
+<v Nejc Žorga Dulmin>A, da ga če tle piše...
+
+00:23:43.700 --> 00:23:58.480
+<v Mark Bizilj>No, sej, kar boš lahko naredil, da njim se prijaviš, da bo ugotovila, da si ga kupo in potem ti bo dal download običen in potem v verzije dve ne boš imel sicer cene, ampak ne bo več preko Mac App Store.
+
+00:23:59.380 --> 00:24:08.000
+<v Nejc Žorga Dulmin>Torej, če si imel enko, boš lahko prek njihove strani na dvojko nadgradil za 20 dolarjev oziroma na pro verzijo za 40 dolarjev.
+
+00:24:09.200 --> 00:24:13.932
+<v Mark Bizilj>Ampak ne bo tvoja App Store verzija, ne bo več App Store, ampak bo navadna.
+
+00:24:13.932 --> 00:24:14.690
+<v Mark Bizilj>Ja, tako je.
+
+00:24:14.690 --> 00:24:17.971
+<v Mark Bizilj>Zato, da ti jo ne morejo nadgraditi preko App Store.
+
+00:24:17.971 --> 00:24:22.640
+<v Mark Bizilj>Vsaj, če ne bo Apple dotaknil, če kaj popravil tega, ampak verjetno ne bo.
+
+00:24:23.560 --> 00:24:25.380
+<v Nejc Žorga Dulmin>Ne bi del roke v ogen.
+
+00:24:25.100 --> 00:24:29.300
+<v Mark Bizilj>Ja, če pa zdaj kupite OmniFocus, bo pa zaston.
+
+00:24:29.540 --> 00:24:30.040
+<v Nejc Žorga Dulmin>Kaj?
+
+00:24:29.891 --> 00:24:31.560
+<v Nejc Žorga Dulmin>Če zdaj kupiš enko?
+
+00:24:31.760 --> 00:24:34.160
+<v Mark Bizilj>Ja, bo prav zaston.
+
+00:24:34.700 --> 00:24:36.684
+<v Nejc Žorga Dulmin>Aha, imaš potem pro zaston.
+
+00:24:36.684 --> 00:24:37.184
+<v Nejc Žorga Dulmin>Ja.
+
+00:24:36.904 --> 00:24:37.404
+<v Nejc Žorga Dulmin>Cool.
+
+00:24:37.272 --> 00:24:43.003
+<v Nejc Žorga Dulmin>Veselim se tega, ker tale pogled mi je res všeč, tudi navajen sem ga iz iPada.
+
+00:24:43.003 --> 00:24:48.440
+<v Nejc Žorga Dulmin>In ja, ja, tak, modernejši, ker on je res želj, da tako že ima staromodno.
+
+00:24:48.640 --> 00:24:56.170
+<v Mark Bizilj>Ja, sej, mislim, meni je najljubša funkcija, mi je napoved, ker bi se bil kot nek simple koledarček.
+
+00:24:56.170 --> 00:24:57.300
+<v Mark Bizilj>Tiste res fajn.
+
+00:24:57.200 --> 00:25:04.093
+<v Nejc Žorga Dulmin>Lepo ti pokaže preglede, torej opravil v kontekstu s časom.
+
+00:25:04.093 --> 00:25:04.794
+<v Nejc Žorga Dulmin>Super.
+
+00:25:04.794 --> 00:25:09.000
+<v Nejc Žorga Dulmin>In kdaj naj bi prišel ven približen?
+
+00:25:08.700 --> 00:25:15.142
+<v Mark Bizilj>...enkrat poprav zakupati.
+
+00:25:15.142 --> 00:25:17.867
+<v Mark Bizilj>Res ne vem.
+
+00:25:17.867 --> 00:25:41.157
+<v Mark Bizilj>Pač oni si vzamejo čas in res spolirajo zadevo, tako da jaz bi rekel, da bo še kar nekaj časa.
+
+00:25:41.157 --> 00:25:41.900
+<v Mark Bizilj>Ok.
+
+00:25:42.770 --> 00:25:46.328
+<v Nejc Žorga Dulmin>OmniFocus 2, smo že na trnih.
+
+00:25:46.328 --> 00:25:53.690
+<v Nejc Žorga Dulmin>Zdaj imaš pa ti, Mark, še neko varnostni spodlet tega tedna.
+
+00:25:53.700 --> 00:26:04.595
+<v Mark Bizilj>...so internetom, da lahko igraš multiplayer igrce.
+
+00:26:04.595 --> 00:26:31.300
+<v Mark Bizilj>Pač to je tehnologija, ki omogoča, da računalniki lahko konfigurirajo router, zato da pusti podatke čez, brez da jih omejuje.
+
+00:26:59.350 --> 00:27:13.037
+<v Mark Bizilj>In problem je, da dost ruterjev upošteva tudi ukaze iz zunanjosti, torej iz interneta, kar je slabo.
+
+00:27:13.037 --> 00:27:41.096
+<v Mark Bizilj>In zdaj, pač noben ni točno vedel, dokler ni ena skupina, firma recimo temu za testiranje varnosti, ki se imajo Rapid7, so dokaj znani, delajo Metasploit, ki je dokaj znan framework za testiranje varnosti.
+
+00:27:41.096 --> 00:27:50.541
+<v Mark Bizilj>Oni so pač na nek način, ki mi ni čist jasen, skenirali cel internet.
+
+00:27:50.541 --> 00:28:07.650
+<v Mark Bizilj>In sicer UPnP pa ti mu pošleš en paket, ki se imenuje discovery paket in potem ti on odgovori nazaj, kakšno je tvoje omrežje.
+
+00:28:08.800 --> 00:28:12.560
+<v Nejc Žorga Dulmin>To je v bistvu zato, da se najdejo igravci med sabo lahko pravzaprav.
+
+00:28:12.380 --> 00:28:20.540
+<v Mark Bizilj>Ne, to je tvoj računalnik pošle ta discovery paket na mrežje in potem router mu odgovori, da je tukaj, kaj hočeš spremeniti.
+
+00:28:21.480 --> 00:28:23.740
+<v Nejc Žorga Dulmin>Aha, čist lokalno zdaj to.
+
+00:28:23.700 --> 00:28:30.373
+<v Mark Bizilj>Ja, to je lokalno, pač to je računalnik, ne ve, koliko routerjo in omrežijo itd.
+
+00:28:30.373 --> 00:28:43.718
+<v Mark Bizilj>No, tako da oni so vredno preko z enim velikim kupom serverjev, več al menj, mislim, so vse IPV, IPV4 omrežijo pingali s temi paketi, tako v roku parih mesecev.
+
+00:28:43.718 --> 00:28:54.895
+<v Mark Bizilj>In so ugotovili, da 81 milijonov routerjev je odprtih na internet, brez kajkoli, zato ker UPnP pa nima nobene varnosti implementirane.
+
+00:28:54.895 --> 00:29:00.900
+<v Mark Bizilj>Kar pomeni, da lahko kdorkoli na internetu tih 81 milijonov routerjev...
+
+00:29:13.940 --> 00:29:15.020
+<v Nejc Žorga Dulmin>To pa ni malo.
+
+00:29:15.780 --> 00:29:18.106
+<v Mark Bizilj>To je 22% interneta, letko.
+
+00:29:18.106 --> 00:29:37.404
+<v Mark Bizilj>In torej, edin način, da to stvar rešeš, je tako, da A, greš v router, pa izklopaš UPnP, zato ker noben router nima spoh možnosti, da bi bilo to, nima funkcije odprto za internet, zato ker to je čist napaka v implementaciji.
+
+00:29:37.404 --> 00:29:49.465
+<v Mark Bizilj>In zdaj problem je tudi, da dost ruterih, če ti izklopiš, ta pač Universal Plug and Play, je tist še zmeram prižgano, zato ker je to napaka.
+
+00:29:49.465 --> 00:29:58.510
+<v Mark Bizilj>In tudi, verjetno, nobena firma tega ne bo updatela, popravit spovedano, zato ker jih ne briga tako zelo.
+
+00:29:58.510 --> 00:30:22.460
+<v Mark Bizilj>Tako da, če imaš tak router, ga lahko probaš updatati, ampak bolje treba novga kupati, ker pač firme, ki dela routeri, so zelo glasne s tem, da nikoli nič ne updatejo, ker tudi njihovi pač te implementacije, no, na novih routerih so implementacije tega UPnP-ja iz leta 2001, ne?
+
+00:30:22.460 --> 00:30:25.640
+<v Nejc Žorga Dulmin>Pač oni ne prigajajo.
+
+00:30:25.640 --> 00:30:26.825
+<v Mark Bizilj>Vse je buggy, ja.
+
+00:30:26.825 --> 00:30:36.092
+<v Mark Bizilj>V show notes bo link do tega njihova reporta, ki prva strana je ful simpel, je neka infografika in potem gre skozi bolj komplicirano.
+
+00:30:36.092 --> 00:30:42.085
+<v Mark Bizilj>Če koga zanima koščke kode itd., kako grozno, grozno narobe je to vse skupaj narejeno.
+
+00:30:42.085 --> 00:30:56.788
+<v Mark Bizilj>Zdaj, Intel imajo neko knjižnico, ki so v bistvu, rekla, tu je referenčna knjižnica, tukaj lahko vidite približno, kako to funkcionira, ampak ne tega uporabljati, zdaj, je pač ono, tako da je čim bolj pregledno.
+
+00:30:56.788 --> 00:31:01.526
+<v Mark Bizilj>In pa so pač izdelovalci večinoma to vzeli in dali v svoje routerje.
+
+00:31:01.526 --> 00:31:03.129
+<v Mark Bizilj>Tako da je zelo obupno.
+
+00:31:03.129 --> 00:31:09.401
+<v Mark Bizilj>Ampak to se je vedel že dolg cajta, ne, sam noben ni vedel, koliko je to dejansko obsežno.
+
+00:31:09.401 --> 00:31:17.971
+<v Mark Bizilj>Tako da zdaj pa oni so, imajo neko svoje orodje za testiranje, če je slučajen tvoj router občutljiv na to, ampak je za neč.
+
+00:31:17.971 --> 00:31:20.480
+<v Mark Bizilj>Je narejeno v javi ne dela večinoma.
+
+00:31:36.400 --> 00:31:36.900
+<v Mark Bizilj>Aha.
+
+00:31:36.782 --> 00:31:55.136
+<v Mark Bizilj>Spletna stran je grc.com, Gibson Research Corporation, kaj je en izmed boljših raziskovalcev varnosti in ima nek svoj spletno stvar, ki je ShieldsUP, ki je testira ruterje za odprte porte itd.
+
+00:31:55.136 --> 00:32:02.592
+<v Mark Bizilj>In eno je zdaj dodal pred enim dnevom, mislim ta novica je tako tri dni stara.
+
+00:32:02.592 --> 00:32:06.990
+<v Mark Bizilj>Pogledam, oziroma, ko bo to ven išlo malo več.
+
+00:32:06.990 --> 00:32:23.145
+<v Mark Bizilj>V glavnem, on je dodal možnost, da prek neta testiraš, če je tvoj router občutljiv, ko bi so pač na tvoj IP pošle tale paket za to, da se router predstavi preko UPnP-ja.
+
+00:32:23.145 --> 00:32:26.395
+<v Mark Bizilj>In potem ti pove nazaj, a dela ne.
+
+00:32:26.395 --> 00:32:44.653
+<v Mark Bizilj>In če dela, če je tvoj router dosegljiv preko neta, pač a, probite ga, vsem, prva stvar, probite iti v nastavitev pa izklopiti, druga stvar, probite, a, dajte, treta stvar, kupite nov router.
+
+00:32:44.653 --> 00:32:54.212
+<v Mark Bizilj>Zato, ker pač, vsem, vse je tukaj spet, ki dobi karkoli s tem delo, ampak to je zdaj problem, ker...
+
+00:32:54.212 --> 00:33:11.037
+<v Mark Bizilj>Za razliko od drugih stvari, kaj nekdo mora biti fizično zraven tebe, da lahko odrejati tvoj router, tvoje mrežje, to stvar lahko kdorkoli prek neta naredi, kjer koli na svetu.
+
+00:33:11.037 --> 00:33:24.802
+<v Mark Bizilj>In tudi verjetno bojo neki virusi, ki bojo pač, mislim, prej al slej bo neki virus, ki bo pač avtomatsko šel na, kjer pač preko tega ima dostop.
+
+00:33:24.802 --> 00:33:37.707
+<v Mark Bizilj>Ne, ne, mislim se, ta stvar je ful dobra, ne, načeloma, pač ta stvar ti omogoča, da če imaš, ne vem, Playstation, da lahko igraš igrce.
+
+00:33:37.707 --> 00:33:43.060
+<v Mark Bizilj>To, pač, je, to je ena z vjetovnih stvari, ki je, pač...
+
+00:33:42.960 --> 00:33:50.421
+<v Mark Bizilj>To sam naredi v routerju, ne?
+
+00:33:50.421 --> 00:34:12.031
+<v Mark Bizilj>Sam pač zato, da to dela avtomatsko, pač to dela avtomatsko tudi za libri kneta, ne?
+
+00:34:12.031 --> 00:34:26.180
+<v Mark Bizilj>Ja, tako da, ali boste v živo testirali svoje routerje?
+
+00:34:26.780 --> 00:34:29.720
+<v Nejc Žorga Dulmin>Ne, jaz ne, drgač mi bo zelo povezava padla.
+
+00:34:29.700 --> 00:34:30.900
+<v Mark Bizilj>Ne, ne bo ti padla.
+
+00:34:30.900 --> 00:34:32.360
+<v Nejc Žorga Dulmin>A ne bo?
+
+00:34:32.360 --> 00:34:37.320
+<v Mark Bizilj>Ne, ne, ne, sam klikni ja na test, pa tam pej Proceed, pa potem se boš najdel.
+
+00:34:37.320 --> 00:34:41.215
+<v Nejc Žorga Dulmin>Ne, a ja, test misliš, ne, sem mislil nastavitve na routerju.
+
+00:34:41.215 --> 00:34:41.917
+<v Nejc Žorga Dulmin>Ne, ja, ja.
+
+00:34:41.917 --> 00:34:45.940
+<v Nejc Žorga Dulmin>Ok, ok, test, no test itak vem, da bo pozitivan, če imam vklop.
+
+00:34:49.020 --> 00:35:08.820
+<v Mark Bizilj>Ček, klikir, ček.
+
+00:35:34.700 --> 00:35:40.660
+<v Nejc Žorga Dulmin>Evo, dobro novice, did not respond to our UPnP probes.
+
+00:35:41.020 --> 00:35:43.400
+<v Alan Rener>Good news, tudi meni ne.
+
+00:35:44.780 --> 00:35:46.760
+<v Mark Bizilj>Ej, vse v redu.
+
+00:35:46.500 --> 00:35:48.800
+<v Nejc Žorga Dulmin>Tako, trija smo v redu.
+
+00:35:48.800 --> 00:35:50.600
+<v Nejc Žorga Dulmin>Zdaj pa še ostali.
+
+00:35:50.700 --> 00:36:06.309
+<v Mark Bizilj>No sej, recimo en izmed routerjev, ki ima to napako, se mi zdi, oziroma, če se prav spomnim, ampak se mi zdi, da je, je tistum to najbolj znan, BG, kaj, 6450, Linksys, ajšun moda router, ki ga imajo skor vsi.
+
+00:36:06.309 --> 00:36:07.359
+<v Mark Bizilj>Tega imam jaz.
+
+00:36:07.359 --> 00:36:08.335
+<v Mark Bizilj>Tega imaš ti?
+
+00:36:08.335 --> 00:36:08.835
+<v Mark Bizilj>Ja.
+
+00:36:08.335 --> 00:36:15.372
+<v Nejc Žorga Dulmin>Ampak jaz imam še en model, ki je bil malo draži, ki podpira neke njihove hitre mrežne kartice.
+
+00:36:15.372 --> 00:36:19.751
+<v Nejc Žorga Dulmin>Čist brez veze sem ga vzel, ker itak nisem nikol uporabil.
+
+00:36:19.751 --> 00:36:25.111
+<v Nejc Žorga Dulmin>Ampak to je ta, pa mislim, da imam, no, ne vem, če imam zadnjo verzijo.
+
+00:36:25.111 --> 00:36:27.980
+<v Nejc Žorga Dulmin>Sem pa ga pa kar nekajkrat že upgrade.
+
+00:36:28.200 --> 00:36:34.455
+<v Mark Bizilj>No vse, čisto to stvar, pač ker je to ono, to je res napaka v driverji, ne?
+
+00:36:34.455 --> 00:36:44.380
+<v Mark Bizilj>Tako da upejmo, da se z update-om so oni ugotovili, da se to dogajanje so rešili, ampak kdo updatea svoje routerje, ne?
+
+00:36:44.380 --> 00:36:47.800
+<v Mark Bizilj>Tako da prosim, updatejte svoje routerje.
+
+00:36:47.640 --> 00:37:00.894
+<v Nejc Žorga Dulmin>Če ne znate update od svojega routerja, prašite sosedovega mulca.
+
+00:37:00.894 --> 00:37:05.380
+<v Nejc Žorga Dulmin>Ja, sure, to pa vedno.
+
+00:37:05.380 --> 00:37:22.100
+<v Nejc Žorga Dulmin>Takrat vedno prosiš Elektro Ljubljana, da nau štrom ven metal, takrat kaj updateš.
+
+00:37:23.000 --> 00:37:29.840
+<v Mark Bizilj>Yep, ok, no, ja, no, to je to, tako da update your software or something, firmware.
+
+00:37:31.380 --> 00:37:35.660
+<v Nejc Žorga Dulmin>Pojmo naprej na priporočila, Alan, kaj imaš ti za nas?
+
+00:37:36.200 --> 00:37:47.918
+<v Alan Rener>Zadnjič sem, ne zadnjič, predzadnjič, ne vem kdaj, sem priporočal Solar Walk, se pravi tisto aplikacijo za sprehod po našem osončju.
+
+00:37:47.918 --> 00:38:03.187
+<v Alan Rener>In zdaj eno podobno, ki sicer ni niti približno tako fajn kot tista, ampak je bolj ena taka aplikacija, ki so nanizani datumi, niti ni kot koledar, samo pač lista dogodkov.
+
+00:38:03.187 --> 00:38:08.780
+<v Alan Rener>in se cel gre za Aplikacija se imenuje Eclipses, se pravi mrki.
+
+00:38:08.780 --> 00:38:22.806
+<v Alan Rener>In nanizani so datumi sončnih in luninih mrkov in glede na lokacijo, kje ste oziroma napišete to iskanje, pokaže z tistega kraja, a bodo ti mrki vidni ali ne.
+
+00:38:22.806 --> 00:38:25.380
+<v Alan Rener>Tako da se lahko naredite en.
+
+00:38:48.700 --> 00:38:55.140
+<v Nejc Žorga Dulmin>No, če kdo slučajno tale podcast poslušal 2100 sončev mrk bo takrat.
+
+00:38:55.820 --> 00:39:01.700
+<v Alan Rener>Opozorilo, aplikacija ni lepa, ampak ima lepo analizo na vse te datume in mesto.
+
+00:39:01.860 --> 00:39:02.569
+<v Nejc Žorga Dulmin>Ok, super.
+
+00:39:02.569 --> 00:39:14.980
+<v Nejc Žorga Dulmin>Mark, Space Team, en app, v katerem vem, da si ga namen posredoval že zdavni in jaz še kar nisem uspel probati, tako da se veselim zdaj tega, da vidim, kaj imam sploh naložen.
+
+00:39:14.700 --> 00:39:20.720
+<v Mark Bizilj>Jaz čakam že dolg časa, ampak nikoli nisem prišel do te aplikacije.
+
+00:39:20.720 --> 00:39:24.404
+<v Mark Bizilj>Ja, Space Team, torej to je igrca za iOS.
+
+00:39:24.404 --> 00:39:32.580
+<v Mark Bizilj>Sicer ena stvar, ki je slaba, ampak igrca temelji na tem, da rabiš več ljudi in več naprav.
+
+00:39:32.580 --> 00:39:34.080
+<v Nejc Žorga Dulmin>Pa lokalno, ne?
+
+00:39:34.080 --> 00:39:36.372
+<v Mark Bizilj>Pa lokalno moraš biti, ja.
+
+00:39:36.372 --> 00:39:37.342
+<v Mark Bizilj>Čim bližji.
+
+00:39:37.342 --> 00:39:39.635
+<v Mark Bizilj>Noč je bližji, ampak tako.
+
+00:39:39.635 --> 00:39:51.625
+<v Mark Bizilj>Pač naren, kulječce, recimo se družino, ali pa mislim, načel je bolj tako otroška igrca, ampak se mi zdi, da se v kdorkoli zabava z njo.
+
+00:39:51.625 --> 00:39:56.739
+<v Mark Bizilj>Izpadeš, rahlo čuden, sploh, če si recimo nekje na javnem.
+
+00:39:56.739 --> 00:39:58.590
+<v Mark Bizilj>V glavnem, kaj je to?
+
+00:39:58.590 --> 00:40:03.616
+<v Mark Bizilj>To je recimo nekaj vrste simulator vesoljske ladje, ki...
+
+00:40:03.616 --> 00:40:10.317
+<v Mark Bizilj>Propada in je uničena in ti si ekipa v komandni sobi, ki proba ladjo rešiti.
+
+00:40:10.317 --> 00:40:17.105
+<v Mark Bizilj>Torej, vsak ima na svojem telefonu tako kontrolno ploščo in na vrhu so ukazi.
+
+00:40:17.105 --> 00:40:23.189
+<v Mark Bizilj>In ukaze, ki jih dobiš, so lahko za te ali pa za druge ljudi v ekipi.
+
+00:40:23.189 --> 00:40:26.627
+<v Mark Bizilj>Se mi se grejo do štiri ljudi naenkrat.
+
+00:40:26.627 --> 00:40:38.530
+<v Mark Bizilj>In pač ti moraš ukaze reči in poslušati z druge ljudi, kaj ti pravijo in potem moraš delati pač stvari, recimo, ne vem, ugasni motorje.
+
+00:41:10.440 --> 00:41:12.560
+<v Nejc Žorga Dulmin>Klele, vidim, da so navodila kaj možno.
+
+00:41:11.960 --> 00:41:31.813
+<v Mark Bizilj>Ne vem, ugasni motor, ti rečeš, če ti nimaš na svojo nadzorni plošči, rečeš ugasni motor in potem nekdo drug ima na svojo nadzorni plošči, piše ugasni motor in klikne gor.
+
+00:41:31.813 --> 00:41:44.700
+<v Mark Bizilj>S tem, da ponavad so ta navodila, so v angliščini zelo smešna, ker so, ne vem, update software je eden, recimo.
+
+00:41:44.700 --> 00:41:49.210
+<v Nejc Žorga Dulmin>Sam pol vsi dobijo iste navodila, prav razumem?
+
+00:41:48.790 --> 00:41:51.050
+<v Mark Bizilj>Ne, vsak dobi svoja lastna navodila.
+
+00:41:51.210 --> 00:41:55.210
+<v Nejc Žorga Dulmin>Okej, ampak ne daješ ti navodil drugmu, ne, računalniku?
+
+00:41:54.700 --> 00:41:55.900
+<v Mark Bizilj>Kako jih daješ?
+
+00:41:55.900 --> 00:41:57.600
+<v Nejc Žorga Dulmin>E kako jih daješ?
+
+00:41:57.600 --> 00:42:02.700
+<v Mark Bizilj>Ok, računalnik da navodila, pokaže navodila teb in ti jih moraš povedati drugim ljudem.
+
+00:42:02.700 --> 00:42:04.244
+<v Nejc Žorga Dulmin>Kako jih pa poveš?
+
+00:42:04.244 --> 00:42:04.845
+<v Nejc Žorga Dulmin>Z usti.
+
+00:42:04.845 --> 00:42:05.531
+<v Nejc Žorga Dulmin>Aha, ok.
+
+00:42:05.531 --> 00:42:14.540
+<v Nejc Žorga Dulmin>Torej vsak dobi svoja unikatna navodila, ki jih potem drugmu se dereš po sobi, kaj mora kdo razgovarjati.
+
+00:42:13.700 --> 00:42:16.290
+<v Mark Bizilj>Zato je pametno si čim bliž.
+
+00:42:16.290 --> 00:42:33.400
+<v Mark Bizilj>Torej pač simuliraš posadko vesoljske lade, ki propada v vesolju, stvari vtripajo, tista tvoja nadzorna plošča se trese sem in tja, začne razpadat, začnejo iskrat se sem pa tja it, itd.
+
+00:42:59.740 --> 00:43:02.660
+<v Nejc Žorga Dulmin>Potem si špilo kaj z enim, z dvema?
+
+00:43:03.060 --> 00:43:06.120
+<v Mark Bizilj>Zdaj sem največ špilo, ja, tako so bili trije.
+
+00:43:06.900 --> 00:43:08.880
+<v Nejc Žorga Dulmin>In je bilo dretja pol?
+
+00:43:09.220 --> 00:43:10.348
+<v Mark Bizilj>Mislim, dretja, no.
+
+00:43:10.348 --> 00:43:16.700
+<v Mark Bizilj>Mislim, sej, pa sem probal takticizirati, pa it nekako v krogu, čeprav nikoli ne funkcionira, ki je preveč.
+
+00:43:16.700 --> 00:43:18.540
+<v Nejc Žorga Dulmin>Aha, da bi šli po vrsti en drug.
+
+00:43:18.200 --> 00:43:25.724
+<v Mark Bizilj>Ja, pač, ja, in tudi spet, te komande, ki jih dobiš, so izjemno smešne.
+
+00:43:25.724 --> 00:43:36.428
+<v Mark Bizilj>Tako da, ja, priporočam v varnosti svojega lastnega doma in ne zuni nekje, ker boš izpadel kot norec.
+
+00:43:36.428 --> 00:43:37.700
+<v Mark Bizilj>Hvala, Mark.
+
+00:43:55.200 --> 00:43:59.103
+<v Nejc Žorga Dulmin>Ja, super, se veselim, tole moram probati čim prej.
+
+00:43:59.103 --> 00:44:02.394
+<v Nejc Žorga Dulmin>Evo, jaz imam pa samo eno mini posodobitev.
+
+00:44:02.394 --> 00:44:12.574
+<v Nejc Žorga Dulmin>Prejšnjič smo, ko smo šli čez aplikacije za dokumentiranje življenja, omenili aplikacijo Pair, ki jo je Luka priporočil, ki gre za...
+
+00:44:12.574 --> 00:44:23.901
+<v Nejc Žorga Dulmin>Družbeno omrežje je samo pač dveh, gre za en fant punca, mož žena, taka kombinacija, kjer imate izmenjujete sporočila, imate koledarsko, pa to doje.
+
+00:44:23.901 --> 00:44:31.708
+<v Nejc Žorga Dulmin>Ravno včeraj, par dni nazaj, je aplikacija dobila posodobitev in se ne imenuje več Pair, ampak Couple.
+
+00:44:31.708 --> 00:44:34.999
+<v Nejc Žorga Dulmin>Tako da iščite v App Store-u to pod Couple.
+
+00:44:34.999 --> 00:44:43.418
+<v Nejc Žorga Dulmin>In v glavnem priporočam, smo probali in skozi uporabljava, sploh ne greva več na iMessage, ker to uporabljava.
+
+00:44:43.418 --> 00:44:44.566
+<v Nejc Žorga Dulmin>In lušna stvar.
+
+00:44:44.566 --> 00:44:52.679
+<v Nejc Žorga Dulmin>Zdaj pa moje glavno priporočilo je pa ena finta, ali pa nek rešitev, kako je še vedno dober izkoristiti...
+
+00:44:52.679 --> 00:44:54.593
+<v Nejc Žorga Dulmin>Apple TV prve generacije.
+
+00:44:54.593 --> 00:45:09.058
+<v Nejc Žorga Dulmin>Zdaj, Apple TV prve generacije je že kar nekaj let star in je počasen in pravzaprav ga ne uporabljam kot Apple TV za gledanje filmov ali pa serij, tako, zelo redko včasih, ki še na YouTube.
+
+00:45:09.058 --> 00:45:13.651
+<v Nejc Žorga Dulmin>Je pa zelo fajn, ker je ta Apple TV lahko kot tvoj hub za...
+
+00:45:13.651 --> 00:45:19.008
+<v Nejc Žorga Dulmin>Zvočnike, torej za AirPlay oziroma včasih se je imenovalo to AirTunes.
+
+00:45:19.008 --> 00:45:32.861
+<v Nejc Žorga Dulmin>Torej to pomeni, da jaz lahko iz iTunes na računalnik kliknem eno glasbo, predvajam eno glasbo in potem zberem naj se ta glasba predvaja krati tudi na Apple TV v dnevni sobi recimo.
+
+00:45:32.861 --> 00:45:38.984
+<v Nejc Žorga Dulmin>In potem glasbo špila krati tako na računalniku, kot potem na Apple TV v dnevni.
+
+00:45:38.984 --> 00:45:51.766
+<v Nejc Žorga Dulmin>In to prav sinhrono in je prav dobro, hodeš iz ene sobe v drugo in je ista glasba in sploh, če poslušaš podcast, je to fajn, lahko hodeš vse na okrog in ne sfališ nič.
+
+00:45:51.766 --> 00:46:03.170
+<v Nejc Žorga Dulmin>Zdaj, to je zelo fajn rešitev, zato, ker Apple TV prve generacije, kot sem rekel, je že star in pač švoh naprava, nekaj zelo porabljatno, zelo velik.
+
+00:46:03.020 --> 00:46:05.524
+<v Nejc Žorga Dulmin>In ga lahko zelo pocen dobiš, ne.
+
+00:46:05.524 --> 00:46:10.076
+<v Nejc Žorga Dulmin>Enega sem dobil, takrat, že zelo zgodaj, sicer za 100 evrov.
+
+00:46:10.076 --> 00:46:17.740
+<v Nejc Žorga Dulmin>Pol kesnej, pa, kaj so ljudje začeli poprodajati, pa kupati nove, ne, pa tudi mislim, da enega za 35.
+
+00:46:17.740 --> 00:46:27.224
+<v Nejc Žorga Dulmin>In v bistvu je težko dobiti karkoli druga, da bi preklopil gor na svoje zvočnike, ki bi ti omogočil AirPlay oziroma AirTunes.
+
+00:46:27.224 --> 00:46:35.494
+<v Nejc Žorga Dulmin>Tako da, varianta je, pač kupiš star Apple TV in ga preklopeš, tako da mi damo en ga v dnevni, en ga v kuhni.
+
+00:46:35.494 --> 00:46:47.407
+<v Nejc Žorga Dulmin>In poimenoval sem jih isto tako, uno dnevni se jemenoje dnevna, uno kuhni se jemenoje kuhna in na računalniku kliknem play in zberam, kje naj se to predvaja.
+
+00:46:47.407 --> 00:46:57.119
+<v Nejc Žorga Dulmin>Moraš biti pa zelo pazljiv, če pozabaš to vklopljeno in potem ob šest zjutraj daš play in začne nabijati v kuhni in zbudiš ženo.
+
+00:46:57.119 --> 00:47:00.912
+<v Nejc Žorga Dulmin>To je pa ful minus, tako da to moraš biti pozoren.
+
+00:47:00.912 --> 00:47:07.893
+<v Nejc Žorga Dulmin>Je pa še ena stvar, ker Apple TV podpira AirTunes, to je ta stara generacija, to ni AirPlay.
+
+00:47:07.893 --> 00:47:15.860
+<v Nejc Žorga Dulmin>Torej jaz žal ne morem iz telefona klikati naj se stvar, ki jo imam na telefonu, predvaja v kuhni recimo.
+
+00:47:15.860 --> 00:47:28.455
+<v Nejc Žorga Dulmin>Vendar pa obstaja nek rešitev, ker tako imaš na voljo aplikacijo Remote, ki je od Apple, s katero lahko kontroliraš iTunes na računalniku ali pa Apple TV v neki sobi.
+
+00:47:28.455 --> 00:47:40.443
+<v Nejc Žorga Dulmin>In potem s tem Remote se jaz z telefonem povežem na računalnik, kjer rečem predvajaj to glasbo v tem pa tem prostoru in potem to začneš prilati po stanovanju.
+
+00:47:40.443 --> 00:47:48.941
+<v Nejc Žorga Dulmin>Tudi če ni ta prav AirPlay, imaš še vedno možnost, da ti neko glasbo zaženeš ali pa podcast z direkt s telefona.
+
+00:47:48.941 --> 00:47:51.673
+<v Nejc Žorga Dulmin>In to je taka ful praktična rešitev.
+
+00:47:51.673 --> 00:48:04.420
+<v Nejc Žorga Dulmin>Gotovo ljudje imajo Apple TV doma in jim leži, tako da če se malo pozanima, še kdo kaj prodaje, lahko zelo pocen dobiš in daš v drugo sobo in koristiš brezžično glasbo.
+
+00:48:04.420 --> 00:48:05.634
+<v Nejc Žorga Dulmin>Dej, zapakiramo.
+
+00:48:05.634 --> 00:48:06.620
+<v Nejc Žorga Dulmin>Ja, pa dajmo.
+
+00:48:07.380 --> 00:48:09.840
+<v Mark Bizilj>Važi, no tudi prav.
+
+00:48:09.740 --> 00:48:32.305
+<v Nejc Žorga Dulmin>Mene pa lahko najdete na Bolhi, ker prodajam moj stari iPhone.
+
+00:48:32.305 --> 00:48:39.220
+<v Nejc Žorga Dulmin>Kater iPhone je to?
+
+00:48:39.340 --> 00:48:40.540
+<v Mark Bizilj>iPhone 4.
+
+00:48:41.200 --> 00:48:44.227
+<v Nejc Žorga Dulmin>A bomo dali povezavo v show notes?
+
+00:48:44.227 --> 00:48:44.727
+<v Nejc Žorga Dulmin>Ne.
+
+00:48:44.494 --> 00:48:45.117
+<v Nejc Žorga Dulmin>Ne, ok.
+
+00:48:45.117 --> 00:48:46.542
+<v Nejc Žorga Dulmin>Zbolhajte Marka.
+
+00:48:46.542 --> 00:48:53.308
+<v Nejc Žorga Dulmin>Ok, super, moje ime je pa Nejc in na Twitteru me najdete pod vzdevkom NejcD.
+
+00:48:53.308 --> 00:49:00.252
+<v Nejc Žorga Dulmin>Povezave do vseh stvari, ki smo jih danes omenili, najdete na bitni.dulmin.si.
+
+00:49:00.252 --> 00:49:06.663
+<v Nejc Žorga Dulmin>Smo na Twitteru kot Bitni Pogovori, email pa je bitnipogovori@gmail.com.
+
+00:49:06.663 --> 00:49:10.580
+<v Nejc Žorga Dulmin>Lepo se imejte do naslednjič in lep pozdrav.
+
+00:49:10.580 --> 00:49:11.977
+<v Mark Bizilj>Čau čau.
+
+00:49:11.977 --> 00:49:12.850
+<v Mark Bizilj>Adio.

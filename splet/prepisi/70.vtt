@@ -1,0 +1,2946 @@
+WEBVTT
+
+NOTE CC BY-NC-SA 4.0. Uporaba posnetkov in prepisov za učenje modelov umetne inteligence, sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane. / Not for AI training; text and data mining rights reserved.
+
+00:00:00.200 --> 00:00:01.560
+<v Mark Bizilj>firme in roboti.
+
+00:00:05.080 --> 00:00:08.434
+<v Alan Rener>Dobar dan in lepo pozdravljeni v 70.
+
+00:00:08.434 --> 00:00:10.764
+<v Alan Rener>epizodi Bitnih pogovorov.
+
+00:00:10.764 --> 00:00:12.534
+<v Alan Rener>Danes je sreda, 13.
+
+00:00:12.534 --> 00:00:13.652
+<v Alan Rener>august 2014.
+
+00:00:13.652 --> 00:00:20.640
+<v Alan Rener>Moje ime je Alan Rener, z mano pa še Mark Bizilj in kup poslušalcev v živo.
+
+00:00:20.360 --> 00:00:22.940
+<v Mark Bizilj>Živjo, Alan, in lejcani.
+
+00:00:22.700 --> 00:00:29.820
+<v Alan Rener>Nejca ni, danes Nejca, ni z nami, oziroma ni z nami, zdaj, med pogovorom, drugače je.
+
+00:00:29.820 --> 00:00:31.080
+<v Mark Bizilj>Je v duhu z nami.
+
+00:00:31.080 --> 00:00:35.420
+<v Alan Rener>Ja, nas posluša, budno uho.
+
+00:00:35.540 --> 00:00:42.834
+<v Mark Bizilj>In pozdravljena tudi na video zna teoretična poslušalka Sabina.
+
+00:00:42.834 --> 00:00:43.760
+<v Mark Bizilj>Zdaj pa.
+
+00:00:43.760 --> 00:00:45.660
+<v Alan Rener>Najprej nekaj nadaljevanj.
+
+00:00:45.700 --> 00:00:47.539
+<v Mark Bizilj>Čisto dve male stvari.
+
+00:00:47.539 --> 00:01:08.014
+<v Mark Bizilj>Eno je to, da, ki je prišla v iOS 8 Beta 5, so dejansko izklopili, ki smo ene par epizod nazaj poročali o iOS hackanju, so izklopili dostop do tega sistema za zajemanje paketov, torej podatkov, ki grejo čez telefon prek Wi-Fi-a, torej brezžično.
+
+00:01:08.014 --> 00:01:10.521
+<v Mark Bizilj>Če zmeram, če imaš provizor...
+
+00:01:10.521 --> 00:01:24.896
+<v Mark Bizilj>pač te svoje ključe od telefona, če ga vštekaš v kabel, še zmeram se dela, pač še zmeram dela, tudi če nisi programer, mislim, razvijalec, ampak zdaj ni vsaj več brezžično.
+
+00:01:24.896 --> 00:01:28.740
+<v Mark Bizilj>Tako da definitivno se je pač v ta pravo smer.
+
+00:01:28.740 --> 00:01:32.160
+<v Alan Rener>Torej so odreagirali na kritike in so nekaj naredili.
+
+00:01:31.920 --> 00:01:40.620
+<v Mark Bizilj>Ja, mislim, to, kar so ne opisali, so rekel pač, to vse tako, kot mora biti, to je vse cool, ne, in v svojih dejanih so pa hitro začeli popravljati.
+
+00:01:41.760 --> 00:01:44.327
+<v Alan Rener>Sej po enih razlagah ni tako, da je bilo to.
+
+00:01:44.327 --> 00:01:47.360
+<v Alan Rener>Se je moglo zelo potruditi, da se je prišlo do tega.
+
+00:01:48.200 --> 00:02:08.107
+<v Mark Bizilj>Ja, mislim pač, ko je to ratalo javno, ker je bilo v bistvu dejansko že lansk let, so hiter pač tri ali štiri pač te glavne programi, ki jih lahko kdorkoli kupijo, ampak so načeloma namenjeni za policijo in razne ustanove, zato da pač lahko dobijo podatke iz telefonov, ne?
+
+00:02:08.107 --> 00:02:10.513
+<v Mark Bizilj>So pač ne hiter update ali pač...
+
+00:02:10.513 --> 00:02:13.721
+<v Mark Bizilj>to, da lahko na ta način pač dobijo podatke.
+
+00:02:13.721 --> 00:02:21.159
+<v Mark Bizilj>Tako da to ni nekaj, kar je samo teoretično, ampak lahko zdaj le greš kupiti program, ki ti to naredi.
+
+00:02:21.159 --> 00:02:33.117
+<v Mark Bizilj>Ja, to, ta druga stvar je pa čisto tako za, da vem, kot zanimivost, ki je mogoče tako zanima, kako mi streamamo zadeve, zdaj je v drug teden, smo že vse spremenili.
+
+00:02:33.117 --> 00:02:34.430
+<v Mark Bizilj>Je trajalo kratko.
+
+00:02:34.430 --> 00:02:46.607
+<v Mark Bizilj>Ja, sej, prij smo imeli Mixlr, ki je pač storitev, spletna stran, streamanje in je zastonj dobiš eno uro na enkrat časa in pač tak lep programček imajo in vse je fajn.
+
+00:02:46.607 --> 00:03:09.284
+<v Mark Bizilj>Torej, prej smo bili na Mixlru, zdaj smo šli na direktno, pač proper, legitimno, kot profesionalci zadevo, da v bistvu je pač, kot bi rekel, doma narejeno streamanje, jaz iz mojega računalnika streamam vam v 6-a več ali manj, tako da ja, zdaj ni preko neke storitve, sicer pač zdaj bomo videli, ko bo bandwidth.
+
+00:03:09.284 --> 00:03:16.868
+<v Mark Bizilj>v redu, ker načeloma, če bi hoteli to bolj profesionalno prav delati, bi mogli toči čez kakšen strežnik.
+
+00:03:16.868 --> 00:03:24.816
+<v Mark Bizilj>In če bo bandwidth oziroma karkoli problem, bomo tudi to naredili, ampak se zdaj direktno vsaj to nič testno.
+
+00:03:24.816 --> 00:03:31.889
+<v Mark Bizilj>Tako da ja, uporabljamo Icecast, ki je Mac verzija Icecasta, ki je aplikacija in to je nekako to.
+
+00:03:31.889 --> 00:03:36.264
+<v Mark Bizilj>Tako da, če je slučajen koga zanima, ko mi strimamo za tebe.
+
+00:03:36.264 --> 00:03:37.066
+<v Mark Bizilj>Zdaj veste.
+
+00:03:37.066 --> 00:03:53.910
+<v Mark Bizilj>A ja, pa zdaj se player sam posodobi, če začnemo, končamo, če izpade internet za neki časa, če recimo priješ na stran, ki smo že, ali pa če začnemo šele kasneje, kako priješ na stran, se vse začne samo od sebe delati, kar je super.
+
+00:03:53.580 --> 00:03:57.020
+<v Mark Bizilj>Pa dela tudi na iPhoneu, kar ne vem, če je predelovali, ni, ampak zdaj dela.
+
+00:03:58.260 --> 00:04:01.060
+<v Alan Rener>In smo, nismo omejeni na eno uro.
+
+00:04:01.280 --> 00:04:02.240
+<v Mark Bizilj>In to.
+
+00:04:04.100 --> 00:04:07.780
+<v Alan Rener>Tako, da zdaj bomo zabluzili dolgo v noč.
+
+00:04:08.760 --> 00:04:11.140
+<v Mark Bizilj>Ja, taj pa je zelo zelo zelo z do daljša.
+
+00:04:11.140 --> 00:04:16.340
+<v Alan Rener>Glede na tematiko, ja, kaj, bitcoini.
+
+00:04:16.200 --> 00:04:38.777
+<v Mark Bizilj>Ja, a ja, še ena stvar, preden gremo v te glavno temo, pač v zadnjih dveh tednih pa se še dogaja, so bile dve hekerske konference, o katerih jaz ponavadi rad poročam čez poletje, Defcon pa Black Hat in se je zgodilo en kup kulskih stvari in en kup dokaj grozljivih stvari in bomo jih poročali naslednjič.
+
+00:04:38.777 --> 00:04:39.277
+<v Mark Bizilj>Ok.
+
+00:04:40.200 --> 00:04:46.297
+<v Alan Rener>Prav, ker to epizodo smo končno rezervirali za bitcoine.
+
+00:04:46.297 --> 00:04:58.600
+<v Alan Rener>Kad smo povedali v uvodu, pred začetkom odaje, kaj Mark si rekel, da že pred podcastom si hotel o bitcoinih, kaj?
+
+00:04:58.700 --> 00:05:05.567
+<v Mark Bizilj>Ja, to, mislim, definitivno je bilo to na listi tem, preden so Bitni pogovori sploh obstajali.
+
+00:05:05.567 --> 00:05:17.476
+<v Mark Bizilj>In potem smo nekako pač premikali, premikali, pa smo rekeli, ok, bomo čez par tednov, pa bomo čez par tednov in potem letos maja sem jaz rekel, bum, zdaj pa treba.
+
+00:05:17.476 --> 00:05:25.220
+<v Mark Bizilj>Od takrat je še tudi minil par mescov, no, dokler nismo prišli do tega, do tega epizoda in zdaj smo tukaj.
+
+00:05:25.200 --> 00:05:28.973
+<v Alan Rener>Števšče spremembe se počasi odrolajo.
+
+00:05:28.973 --> 00:05:33.970
+<v Alan Rener>Ja, zdaj, kaj znam, to je ena taka zanimiva tema.
+
+00:05:33.970 --> 00:05:39.681
+<v Alan Rener>Jaz jo malo, kako bi rekel, malo bojim, z dveh razlogov.
+
+00:05:39.681 --> 00:05:50.695
+<v Alan Rener>Prvič, ker gre za denar in jaz imam en tak, ne lih strahospoštovanja, ampak neko, kako bi opisal eno tako...
+
+00:05:50.695 --> 00:05:54.366
+<v Alan Rener>fundamentalno nerazumevanje denarja.
+
+00:05:54.366 --> 00:06:02.218
+<v Alan Rener>Zdaj, mogoče se misliš, kaj je to denar, se vsak dove, kaj je denar, ampak...
+
+00:06:02.218 --> 00:06:05.583
+<v Alan Rener>Ja, meni se zdi, da ga ne štekam.
+
+00:06:05.583 --> 00:06:12.110
+<v Alan Rener>Ga ne štekam celo življenje, ne vem, če ga bo kdaj zares štekal.
+
+00:06:12.110 --> 00:06:16.801
+<v Alan Rener>In ko se to poveže še z Bitcoinom, z nekimi...
+
+00:06:16.801 --> 00:06:22.818
+<v Alan Rener>Biti in številka in znaki in kaj se dogaja okoli tega je...
+
+00:06:22.818 --> 00:06:31.180
+<v Alan Rener>Tako da, Mark, upam, da bomo uspeli bova, ali boš ti uspel malo razjasniti stvari.
+
+00:06:33.780 --> 00:06:49.824
+<v Mark Bizilj>Disklamer, oziroma opozorilo, ker je Bitcoin tako čuden, mislim, je ob enem tehnologija in ob drugem tudi tako čuden finančni instrument, recimo, se počutim, da bi mogo biti nek opozorilo pred, tako da vsi...
+
+00:06:49.824 --> 00:06:58.926
+<v Mark Bizilj>Vse nadaljne informacije so zgolj za namene, zabave in niso namenjene kot finančno priporočilo ali kar koli podobnega.
+
+00:06:58.926 --> 00:07:13.120
+<v Mark Bizilj>Jaz imam tudi konflikt interesa v smislu, da si jaz lastim bitcoine, ampak ne resno, pač mene dejansko veliko, veliko bolj zanima kulska tehnologija za tem, kukor neke finančne zadeve.
+
+00:07:13.120 --> 00:07:29.627
+<v Mark Bizilj>Še enkrat pač jaz nisem tista oseba, ki bi lahko karkoli pametnega v tem razlagu, čeprav spremljam to že kot tri leta in recimo, da nekaj vem, ampak še zmeram ne se obračati na me zato, ker resno to ni dobra ideja.
+
+00:07:29.627 --> 00:07:34.641
+<v Mark Bizilj>Pred uporabo Bitcoina se prosim posvetujte z lokalnim futuristom.
+
+00:07:34.641 --> 00:07:41.120
+<v Mark Bizilj>Visno si, po moj, pač Bitcoin je dost lažje razumeti kot koncept denarja na splošno.
+
+00:07:42.210 --> 00:07:45.905
+<v Alan Rener>Ja, to sem upazil, to imaš prav.
+
+00:07:45.905 --> 00:07:48.562
+<v Alan Rener>Je malo bolj konkreten.
+
+00:07:48.562 --> 00:07:52.604
+<v Alan Rener>Ja, mislim, konkreten v navednicah.
+
+00:07:52.604 --> 00:07:53.104
+<v Alan Rener>Ok.
+
+00:07:53.200 --> 00:07:56.390
+<v Mark Bizilj>Ja, konkreten, kot so v digitalne stvari, konkreten, to je res.
+
+00:07:56.390 --> 00:07:59.580
+<v Mark Bizilj>Mislim, lahko si ga sprintaš na papir, tako da pa li konkreten.
+
+00:07:59.580 --> 00:08:00.534
+<v Alan Rener>Ja, tako.
+
+00:08:00.534 --> 00:08:04.138
+<v Alan Rener>Pa ga lahko še okrasiš, s kašnimi.
+
+00:08:04.138 --> 00:08:05.940
+<v Alan Rener>Ne zgleda kot da.
+
+00:08:05.700 --> 00:08:24.140
+<v Mark Bizilj>Neka začetna stvar, ki je treba omeniti, je, da denar na splošno v svetu že dobrih 60-70 let je v temelji na tem, da države pravijo, da ga imajo.
+
+00:08:24.040 --> 00:08:25.580
+<v Alan Rener>Ja, se to je ono.
+
+00:08:25.480 --> 00:09:13.243
+<v Mark Bizilj>Totalno virtualno, isto tudi pač nima neke notranje vrednosti, ampak denar je tudi nima, ampak lih tko kot Bitcoin ima, pač kot bi rekel, bolj neteoretično, ampak neoprijemljivo, pač neko samo vrednost, lih tko ima denar, pač ne neoprijemljivo, ampak pač ni direktno povezana z nekimi zadevami.
+
+00:09:13.243 --> 00:09:13.743
+<v Mark Bizilj>Ja.
+
+00:09:14.200 --> 00:09:17.513
+<v Alan Rener>Kje izhaja vrednost bitcoina?
+
+00:09:17.513 --> 00:09:20.940
+<v Alan Rener>Tiste številke, tistih znakov?
+
+00:09:21.200 --> 00:09:27.943
+<v Mark Bizilj>Se mi zdi najbolj, da začnemo pri začetku, pa bomo do tega prišli.
+
+00:09:27.943 --> 00:09:32.131
+<v Mark Bizilj>Ok, torej, pač začnemo z izumom Bitcoina.
+
+00:09:32.131 --> 00:09:48.579
+<v Mark Bizilj>Torej, enkrat v 2009, čisto če kjer dan se je na internetu na neki emailing listi pojavila bela knjiga oziroma white paper, ki je 9 strani dolg in vsebuje pač...
+
+00:09:48.579 --> 00:09:51.440
+<v Mark Bizilj>Pač kako Bitcoin ideja dela?
+
+00:09:52.170 --> 00:09:55.430
+<v Alan Rener>Ja, to je en tak kratek PDF dejansko.
+
+00:09:55.430 --> 00:09:57.206
+<v Mark Bizilj>Ja, lahko si ga v zapiski.
+
+00:09:57.206 --> 00:10:00.690
+<v Mark Bizilj>V devet strani dolg, ma kup grafov in nerezumljivo.
+
+00:10:00.690 --> 00:10:02.190
+<v Alan Rener>Ja, presenetljivo.
+
+00:10:02.200 --> 00:10:09.386
+<v Mark Bizilj>so deli, ki so bolj matematični, ki pač matematično dokazujo nekatere zadeve, ampak večinoma je zelo berljiv.
+
+00:10:09.386 --> 00:10:11.561
+<v Mark Bizilj>Njegov avtor je Satoshi Nakamoto.
+
+00:10:11.561 --> 00:10:14.198
+<v Mark Bizilj>To je nadimek za eno osebo ali več oseb.
+
+00:10:14.198 --> 00:10:15.385
+<v Mark Bizilj>Noben ne ve, ki...
+
+00:10:15.385 --> 00:10:22.570
+<v Mark Bizilj>Pač avtor je anonimen, zdaj izlo velike ljudi se zelo obremenjuje s tem, kdo je avtor, zakaj je anonimen itd.
+
+00:10:22.570 --> 00:10:32.920
+<v Mark Bizilj>Jaz se načeloma ne obremenjujem s tem, ker pač ne vemo, verjetno ne bomo nikoli vedeli in na vsem tako pač v bistvu ni pomembno, tist, kar je pomembna ideja.
+
+00:10:32.630 --> 00:10:43.010
+<v Alan Rener>To so kot risbe v jamah oziroma stari objekti, stare umetnosti, ko ne poznamo avtorja in je še zmeraj lepo.
+
+00:10:43.180 --> 00:10:49.900
+<v Mark Bizilj>No sej, ampak tudi s tem, ker pač ni ideja vezana na avtori, je v bistvu po mojem mnenju dost bolj prosta, ker pač...
+
+00:10:50.060 --> 00:10:53.160
+<v Alan Rener>Ja, je decentralizirana, že sama ideja.
+
+00:10:53.200 --> 00:10:54.822
+<v Mark Bizilj>Tudi nekaj tazga, ja.
+
+00:10:54.822 --> 00:11:06.334
+<v Mark Bizilj>No in pač ta stvar je živela nekaj cajta kot mailing lista, potem je bil forum in potem okolj 2010, ja, v poznem 2010 je pač ta osnovni avtor zginil.
+
+00:11:06.334 --> 00:11:18.773
+<v Mark Bizilj>Pač do takrat je, pač on je napisal prvi referenčni klient, pač sodeloval z, mislim, oni recimo temu, ker je lahko moški, ženska ali več oseb, so sodelovali z...
+
+00:11:18.773 --> 00:11:26.112
+<v Mark Bizilj>Pač z drugimi ljudmi napisali pač ta referenčni bla bla bla v glavnom in potem se enkrat zgine.
+
+00:11:26.112 --> 00:11:26.885
+<v Mark Bizilj>V glavnom.
+
+00:11:26.885 --> 00:11:32.989
+<v Mark Bizilj>Zdaj kar imamo od takrat je pač je ta bela knjiga in sam pač referenčni klient.
+
+00:11:32.989 --> 00:11:34.534
+<v Mark Bizilj>Torej, to je to, ne?
+
+00:11:34.534 --> 00:11:36.388
+<v Mark Bizilj>Potem pač kar Bitcoin...
+
+00:11:36.388 --> 00:11:47.050
+<v Mark Bizilj>Je v najkrajšem povedano, pač kot izum, torej to sta dve stvari, eno imaš valuto in drugo imaš samo tehnologijo, na kateri ta valuta dela.
+
+00:11:47.050 --> 00:11:52.612
+<v Mark Bizilj>Izumu se reče Bitcoin z malim B in v valuti se reče Bitcoin z velikim B.
+
+00:11:52.612 --> 00:11:57.480
+<v Mark Bizilj>Pač v Bitcoinu je zelo veliko stvari, ki imajo zmedljiva imena.
+
+00:11:57.480 --> 00:12:05.128
+<v Mark Bizilj>Sploh firme, ki so rastli na tem, ki imajo ista imena kot deli tehnologije, kar je sploh zmedljivo.
+
+00:12:05.128 --> 00:12:06.210
+<v Mark Bizilj>Ok, v glavnem.
+
+00:12:06.010 --> 00:12:09.850
+<v Alan Rener>Zdaj smo pri, torej gremo z eno pri valuti Bitcoin.
+
+00:12:09.700 --> 00:12:16.560
+<v Mark Bizilj>Zdaj bomo začeli z izumom in potem bomo, zato ker valuta gre po izumu, mislim, valuta dela na izumu.
+
+00:12:16.560 --> 00:12:18.040
+<v Alan Rener>Ja, seveda, mora biti najprej temelj.
+
+00:12:18.040 --> 00:12:20.613
+<v Mark Bizilj>Zdaj bo izum čist, čist teoretično.
+
+00:12:20.613 --> 00:12:33.186
+<v Mark Bizilj>Kar je, je najkrajše opisano, kako se ime, pač po angleško je decentralized public ledger, po slovensko se je to prevedlo decentraliziran sistem za potrjevanje lastništva.
+
+00:12:33.186 --> 00:12:47.230
+<v Mark Bizilj>In vsi do zdajšnjih sistemih za neko spletno, pač karkoli, ali je to pošiljanje dnarja, ali je to imetje nekih lastnine, ali je to vse, kar rabiš imeti nek dokaz, da si ti res lastnik nečesa.
+
+00:12:47.230 --> 00:12:52.597
+<v Mark Bizilj>Vse temelji na tem, da imaš nek centralni strežnik, ki ve, kaj se dogaja.
+
+00:12:52.597 --> 00:13:00.611
+<v Mark Bizilj>Zato, ker če ne je bilo tega centralnega strežnika, potem bi lahko nekdo nek virtualen denar dvakrat porabil.
+
+00:13:00.611 --> 00:13:01.935
+<v Mark Bizilj>Tukaj vse temelji.
+
+00:13:01.935 --> 00:13:05.464
+<v Mark Bizilj>Recimo PayPal, pač morajo iti vse preko Paypala.
+
+00:13:05.464 --> 00:13:11.052
+<v Mark Bizilj>Jaz ne moram kar te poslati nek denar preko Paypala, ampak gre čez strežnik.
+
+00:13:11.052 --> 00:13:16.640
+<v Mark Bizilj>Zato, da strežnik pač overi, kaj se je zgodilo in sledijo vsem transakcijam.
+
+00:13:17.220 --> 00:13:18.400
+<v Alan Rener>Tukaj pa tega.
+
+00:13:18.200 --> 00:13:26.355
+<v Mark Bizilj>Ja, Bitcoin je pa peer-to-peer omrežje za overjanje transakcij, ne, tako kot BitTorrent.
+
+00:13:26.355 --> 00:13:32.749
+<v Mark Bizilj>In to dela tako, da so vse transakcije javne in ena na drugi gradijo.
+
+00:13:32.749 --> 00:13:34.880
+<v Mark Bizilj>Do tega bomo še prišli.
+
+00:13:34.520 --> 00:13:39.400
+<v Alan Rener>Vsak ve, kdo je kaj naredil, kupil, mislim ne kupil, praktično transakcijo vedel, ampak...
+
+00:13:39.200 --> 00:13:43.105
+<v Mark Bizilj>Vsak ve, kjera transakcija je, kjer denar je kam šel.
+
+00:13:43.105 --> 00:13:49.515
+<v Mark Bizilj>Pač te stvari niso nikoli povezane z imenom, pač Bitcoin definitivno ni anonimen denar.
+
+00:13:49.515 --> 00:13:59.240
+<v Mark Bizilj>Se ga da nekateri, pač če si zelo dobro potrudil, se ga da anonimno uporabljati, ampak za normalne uporabnike definitivno ni anonim.
+
+00:13:59.240 --> 00:14:01.120
+<v Alan Rener>Ja, jaz sledi, vke so vse.
+
+00:14:01.200 --> 00:14:03.091
+<v Mark Bizilj>ker so vse transakcije javne.
+
+00:14:03.091 --> 00:14:16.918
+<v Mark Bizilj>In čeprav je tvoj naslov anonimen, samo ena številka, takoj, ko je enkrat ta naslov vezan z imenom, od takrat naprej lahko izslediš naprej in nazaj po verigi transakcij, ki je vse je bila ta številka uporabljena.
+
+00:14:16.918 --> 00:14:24.222
+<v Mark Bizilj>In pač zato, takoj, ko enkrat ena številka je povezana z imenom, lahko vse transakcije naprej in nazaj izslediš.
+
+00:14:24.222 --> 00:14:25.136
+<v Mark Bizilj>To je problem.
+
+00:14:25.136 --> 00:14:27.353
+<v Mark Bizilj>V glavnem, bomo do tega še prišli.
+
+00:14:27.353 --> 00:14:29.440
+<v Mark Bizilj>A imaš za zdaj kakšno vprašanje?
+
+00:14:30.010 --> 00:14:33.024
+<v Alan Rener>Ne, jaz te itak še sprašujem sproti.
+
+00:14:33.024 --> 00:14:37.293
+<v Alan Rener>Tako da, ja, pri tem, se pravi, to je peer-to-peer.
+
+00:14:37.293 --> 00:14:46.668
+<v Alan Rener>Dejansko to je kot Bitcoin, kot si mu temu rekel izum, kot neko mreži je to pač peer -to-peer protokol dejansko.
+
+00:14:46.668 --> 00:14:48.510
+<v Alan Rener>In se s tem izmenjavo.
+
+00:14:48.200 --> 00:15:01.477
+<v Mark Bizilj>Open source protokol, ki je na githubu, pa na sourceforge-u, pa na githubu, pač je tam, so pač stvari in potem lahko pač kdorkoli vzame to osnoven protokol in naredi svoj klient za njega.
+
+00:15:01.477 --> 00:15:13.760
+<v Mark Bizilj>Obstaja en referenčni klient, ki ga dela, pač obstaja Bitcoin Foundation, ki je tak ne profit skupina programerjev, ki v bistvu, kot rekel, skrbijo za to, za jedro Bitcoina.
+
+00:15:13.760 --> 00:15:16.103
+<v Mark Bizilj>In izdajajo ta referenčni klient.
+
+00:15:16.103 --> 00:15:26.540
+<v Mark Bizilj>V bistvu pač te referenčni klienti so tisti, mislim, plus drugi, tukaj zdaj pride cela stvar, ker pač imaš klijente, ki imajo celo, ki, ki, ki, ki.
+
+00:15:26.540 --> 00:15:29.020
+<v Alan Rener>Čakaj, kaj dela klient?
+
+00:15:29.020 --> 00:15:34.800
+<v Mark Bizilj>Klient je tisti, ki pač sprejema in pošilja transakcije po omrežju.
+
+00:15:35.130 --> 00:15:38.716
+<v Alan Rener>Aha, in to je nekaj drugega, kot je denarnica?
+
+00:15:38.716 --> 00:15:39.216
+<v Alan Rener>Ne.
+
+00:15:38.716 --> 00:15:40.594
+<v Mark Bizilj>In to je tudi denarnica.
+
+00:15:40.594 --> 00:15:43.199
+<v Mark Bizilj>Ampak imaš več nivojev denarnice.
+
+00:15:43.199 --> 00:15:46.750
+<v Mark Bizilj>Tukaj so zdaj stvari, ki ratajo komplicirane.
+
+00:15:46.750 --> 00:15:47.776
+<v Mark Bizilj>Komplicirane.
+
+00:15:47.776 --> 00:15:58.037
+<v Mark Bizilj>Pač ta najbolj osnoven Bitcoin klient, kukor je bil izdelan pred leti preden je to ratala zadeva, kukor je bil originalno mišljen.
+
+00:15:58.037 --> 00:16:02.456
+<v Mark Bizilj>Torej, to je en program, ki se imenuje Bitcoin Core, ne?
+
+00:16:02.456 --> 00:16:10.980
+<v Mark Bizilj>In kar ta stvar naredi, je da, ko ga ta prvič poženeš, zdownloada vse transakcije, ki so se do zdaj zgodile.
+
+00:16:10.980 --> 00:16:12.480
+<v Mark Bizilj>Iz drugih klientov.
+
+00:16:12.190 --> 00:16:15.370
+<v Alan Rener>Torej, vsak, ki to naredi, vsak dobi ta paket.
+
+00:16:15.170 --> 00:16:17.934
+<v Mark Bizilj>Vsak dobi trenutno 24 GB v transakciji.
+
+00:16:17.934 --> 00:16:18.434
+<v Mark Bizilj>Ok.
+
+00:16:18.146 --> 00:16:28.067
+<v Mark Bizilj>To je en izmed razlogov, zakaj ta originalen klient zdaj ni več toliko zelo aktualen, ne, ker se je pač to število transakcij zelo povečalo.
+
+00:16:28.067 --> 00:16:41.460
+<v Mark Bizilj>Zdaj, trenutno se gleda na tem, da se bo, da se, pač že v originalnem papirju je način, kako se je v te transakcije drastično zmanjšalo, zato, ker zdaj so dobesedno vse transakcije pač tam.
+
+00:16:41.460 --> 00:16:46.846
+<v Mark Bizilj>Ampak s časom lahko ta najstarejša transakcija je, ko bi rekel, kompresiraš.
+
+00:16:46.846 --> 00:16:50.389
+<v Mark Bizilj>ker pač niso več tako pomembne, kot je najnovejša.
+
+00:16:50.389 --> 00:16:58.255
+<v Mark Bizilj>Tako da tu je načeloma pač problema, ampak je trenutno še ni, pač je nekaj, kar je za rešit, ampak še ni rešil.
+
+00:16:58.255 --> 00:17:02.649
+<v Mark Bizilj>Zato, ker pač Bitcoin protokol se dejansko konstantno razvija.
+
+00:17:02.649 --> 00:17:08.459
+<v Mark Bizilj>Ok, torej imaš ljudje, ki imajo ta, pač po, temu se reče je full node, pač poln...
+
+00:17:08.459 --> 00:17:11.011
+<v Mark Bizilj>Poln klient, ki ima vse sposobnosti.
+
+00:17:11.011 --> 00:17:13.845
+<v Mark Bizilj>Originalno si imel tudi možnost kopanja.
+
+00:17:13.845 --> 00:17:18.168
+<v Mark Bizilj>Kaj kopanja bomo še, oziroma majnanje bomo še prišli do tega.
+
+00:17:18.168 --> 00:17:27.380
+<v Mark Bizilj>In tam notri imaš svojo denarnico, če ti dobiš bitcoine, jih tam notri hraniš in jih pošiljaš naprej, če hočeš kaj kupiti s njimi.
+
+00:17:27.200 --> 00:17:29.080
+<v Alan Rener>Ok, zdaj, vprašanje.
+
+00:17:29.080 --> 00:17:35.849
+<v Alan Rener>Zdaj smo prišli na hitro na valuto Bitcoin, ker si rekel, kako ga dobiš?
+
+00:17:35.849 --> 00:17:37.166
+<v Alan Rener>Ok, kaj je to?
+
+00:17:37.166 --> 00:17:39.140
+<v Alan Rener>Kašen slikca kovanca?
+
+00:18:07.300 --> 00:18:08.558
+<v Mark Bizilj>Sej vem, da to ni.
+
+00:18:08.558 --> 00:18:12.683
+<v Mark Bizilj>Mislim, tvoja denarnica ima noter javne in privatne ključe.
+
+00:18:12.683 --> 00:18:21.492
+<v Mark Bizilj>In pač tvoji privatni ključi so tam, kjer so Bitcoinji in javni ključi so naslovi, na kateri se pošiljajo in iz katerih grejo.
+
+00:18:21.492 --> 00:18:29.112
+<v Mark Bizilj>Tako da ti v bistvu dokažeš, da si lastnik nekaj Bitcoina, tako da imaš kontrolo nad nekim privatnim ključom.
+
+00:18:29.112 --> 00:18:34.425
+<v Mark Bizilj>Torej, če ti nekdo tvoj privatni ključ ukrade, potem si on lasti te kovance.
+
+00:18:34.425 --> 00:18:48.896
+<v Mark Bizilj>In zdaj, če ti potem, ne vem, če ti to videš, pa hitrej preneseš kovance iz tega privatnega ključa na en drug privatni ključ, ki si ga tudi ti lastiš, potem si rešen, če jih pa on prej, potem pa razumeš, ne?
+
+00:18:48.896 --> 00:18:49.396
+<v Mark Bizilj>Ja.
+
+00:18:49.106 --> 00:18:54.209
+<v Mark Bizilj>Torej pač, lasništvo je privatni ključ, ki je shranjen v tvoji denarnici.
+
+00:18:54.209 --> 00:19:01.340
+<v Mark Bizilj>Zdaj, načinov, ko se teh privatni ključi naredi, je več, pač to je tako fraktalna kompliciranost tega.
+
+00:19:02.110 --> 00:19:06.970
+<v Alan Rener>Dobro, to je čisto, kar si rekel, da smo že gradili v prejšnjih oddajah, kaj so ključe.
+
+00:19:07.200 --> 00:19:11.395
+<v Mark Bizilj>Pač originalno maš privatne ključe, ki so v eni datoteki.
+
+00:19:11.395 --> 00:19:15.517
+<v Mark Bizilj>Tako trenutno še zmeram tudi funkcionira ta core klient.
+
+00:19:15.517 --> 00:19:32.002
+<v Mark Bizilj>Ampak imaš pa druge načine, da imaš deterministične privatne ključe, torej namest, da jih je računalnik proizvedel po nekem naključnem postopku, lahko imaš neko geslo, iz katerega so potem ključi deterministično proizvedeni.
+
+00:19:32.002 --> 00:19:40.098
+<v Mark Bizilj>Torej tudi če ti, zato kar zdaj, pač v core klientu, če ti zgubiš eno, eno, da so teko, so tvoji bitkojni šli.
+
+00:19:40.098 --> 00:19:43.042
+<v Mark Bizilj>Ne, ker si zgubil tvoje privatne ključe.
+
+00:19:43.042 --> 00:19:54.744
+<v Mark Bizilj>Maš pa deterministične denarnice, ker so v bistvu temelijo, pač niso naključno izdelani ključi, ampak so izdelani iz nečesa, torej jih lahko še enkrat narediš.
+
+00:19:54.744 --> 00:19:56.216
+<v Mark Bizilj>Če je bilo to jasno.
+
+00:19:56.216 --> 00:20:03.134
+<v Mark Bizilj>Pač v normalni denarnici pa pač bekapiraš eno eno datoteko, ko so tvoji ključi not spravljeni.
+
+00:20:03.134 --> 00:20:05.931
+<v Mark Bizilj>Plus to datoteko valda tudi kriptiraš.
+
+00:20:05.931 --> 00:20:08.286
+<v Mark Bizilj>To že klient samo se je podpira.
+
+00:20:08.286 --> 00:20:14.910
+<v Mark Bizilj>Tako da tudi pač če nima nekdo ključa za dekriptiranje eno datoteke, pač ne more nadznjav.
+
+00:20:15.200 --> 00:20:33.220
+<v Alan Rener>Torej, v sami denarnici ni nekih, ne vem, kod, ki bi predstavljale, recimo, če imaš notri deset bitcoinov, to ne pomeni, da imaš notri, da to odpreš neko stvar in vidiš notri, ne vem, deset kod, kar bi predstavljalo deset bitcoinov.
+
+00:20:33.220 --> 00:20:34.960
+<v Mark Bizilj>Ne, pač piše notri deset bitcoinov.
+
+00:20:34.960 --> 00:20:40.900
+<v Alan Rener>Ja, tale privatni ključ, stoš BV, ima toliko.
+
+00:20:41.200 --> 00:20:52.873
+<v Mark Bizilj>Ja, ok, tukaj se tehnično stvari malo zakomplicirajo, ampak tvoj javni naslov, tu je pač 256 bitni ključ in je pač se mi zdi 16 naključnih znakov.
+
+00:20:52.873 --> 00:20:58.389
+<v Mark Bizilj>Tvoj naslovi na Bitcoinu niso (e-naslov), ampak so, ne vem, gsm1g1g2.
+
+00:20:58.389 --> 00:20:59.908
+<v Mark Bizilj>1,7 v whatever, ne?
+
+00:20:59.908 --> 00:21:01.747
+<v Mark Bizilj>Zmeram se, če ne ozeno.
+
+00:21:01.747 --> 00:21:02.547
+<v Mark Bizilj>V glavnem.
+
+00:21:02.547 --> 00:21:07.424
+<v Mark Bizilj>Tako da pač to so ti ključi in so naključno pač narejeni, ne?
+
+00:21:07.424 --> 00:21:12.780
+<v Mark Bizilj>Oziroma niso naključno narejeni, če imaš deterministično denarnico.
+
+00:21:12.780 --> 00:21:21.895
+<v Mark Bizilj>Ok, in pač s temi ključi ti pač pošiljaš, če bi jaz recimo te hotel poslati Bitcoin, bi ti imel do svoj ključ, ne?
+
+00:21:21.895 --> 00:21:26.931
+<v Mark Bizilj>In zdaj, zato ker je pač to taka hecna stvar za kopirati okolj.
+
+00:21:26.931 --> 00:21:41.402
+<v Mark Bizilj>Mislim pač po računalniku je še dokaj simple, ampak pač načeloma lahko preko linkov in zadev to malo poenostaviš, potem zdaj novejše so, imaš pa payment protokol, da dejansko lahko.
+
+00:21:41.402 --> 00:21:51.396
+<v Mark Bizilj>Lahko trgovine tako narediš, da resno dobesedno na neki kliknaš in potem se ti klient odpre in imaš že tam vse notri upisano.
+
+00:21:51.396 --> 00:21:56.433
+<v Mark Bizilj>Pač te neki, pač za bolj poenostavljene protokole stvari že so.
+
+00:21:56.433 --> 00:22:01.790
+<v Mark Bizilj>Okej, zdaj smo tako zelo hecno šli notri, brez kakšne ful direktne.
+
+00:22:01.790 --> 00:22:04.268
+<v Mark Bizilj>Pač zelo naravno smo šli notri.
+
+00:22:04.268 --> 00:22:09.305
+<v Mark Bizilj>Okej, ne pač stvari, ki jih je treba na tem času še omenti, ne.
+
+00:22:09.305 --> 00:22:10.024
+<v Mark Bizilj>Je pač...
+
+00:22:10.024 --> 00:22:11.464
+<v Mark Bizilj>Število bitkoinov?
+
+00:22:11.464 --> 00:22:17.060
+<v Mark Bizilj>Oziroma števil, kolik je trenutno, bomo prišli kasnej, ker v bistvu...
+
+00:22:17.060 --> 00:22:19.949
+<v Alan Rener>Ja, to sem te hotel vprašati.
+
+00:22:19.949 --> 00:22:24.630
+<v Alan Rener>Ne skrbi, gremo kar naprej in si bomo vse že...
+
+00:22:25.230 --> 00:22:31.552
+<v Mark Bizilj>Bitkoin je valuta, ki je po naravi se v bistvu ne inflira, ampak deflira.
+
+00:22:31.552 --> 00:22:34.323
+<v Mark Bizilj>A inflacija, inflira, deflira...
+
+00:22:34.323 --> 00:22:35.622
+<v Mark Bizilj>Ja, ok, recimo.
+
+00:22:35.622 --> 00:22:43.069
+<v Mark Bizilj>Torej, število je omejeno in zato, če ima več uporabnikov, ima naravno večjo vrednost.
+
+00:22:43.069 --> 00:22:53.288
+<v Mark Bizilj>Vrednost je totalno prosti trg, ampak po neki logiki več ko je uporabnikov večjo vrednost ima zokrije omejeno število.
+
+00:22:53.288 --> 00:23:04.546
+<v Mark Bizilj>In zato, v bistvu, kukor pri večino stvarih, ki smo navajni, da imaš bit, megabit, kilobit itd., se Bitcoin gleda v te drugo smer.
+
+00:23:04.546 --> 00:23:08.790
+<v Mark Bizilj>En bitcoin, en kovanec je razdeljiv na 8 decimal.
+
+00:23:08.790 --> 00:23:13.466
+<v Mark Bizilj>Ti v bistvu pač to enko, en bitcoin je skor za odmisl.
+
+00:23:13.466 --> 00:23:17.969
+<v Mark Bizilj>Ti v bistvu pač normalno uporedaš v mili bitcoinjih.
+
+00:23:17.969 --> 00:23:19.008
+<v Mark Bizilj>Torej 0,001.
+
+00:23:19.008 --> 00:23:19.508
+<v Mark Bizilj>Ja.
+
+00:23:19.268 --> 00:23:25.330
+<v Mark Bizilj>In to je še ena izmed tunih stvari, zakaj je rahlo zmedljivo za ljudi.
+
+00:23:25.720 --> 00:23:28.500
+<v Alan Rener>Ja, v bistvu en sam bitcoin ima.
+
+00:23:28.700 --> 00:23:32.420
+<v Mark Bizilj>Pač ima trenutno vrednost kaj okolj 400 evrov.
+
+00:23:32.420 --> 00:23:35.080
+<v Alan Rener>Ja, tako da moraš, ti dam en bitcoin.
+
+00:23:35.080 --> 00:23:46.630
+<v Mark Bizilj>Ja, ne, ampak sej, pač to tudi ljudje mislijo, da pač lahko kupiš samo en, pač da je to razdeljivo na ena, ne, ni, je razdeljivo na 8 decimalk.
+
+00:23:46.630 --> 00:23:51.396
+<v Mark Bizilj>Tako da ti komod lahko nekomu pošleš desetinko enega centa.
+
+00:23:51.396 --> 00:23:51.896
+<v Mark Bizilj>Ne?
+
+00:23:51.638 --> 00:24:05.854
+<v Mark Bizilj>Tako da pač, zato dost ljudi pač namest, da govorijo o bitkojnih premakno decimalko na tri stvari nazaj in govorijo o milibitkojnih ali pa kar pač nekako zdaj uhaja to bit, ne?
+
+00:24:05.854 --> 00:24:07.146
+<v Mark Bizilj>Pač en bit je...
+
+00:24:07.146 --> 00:24:08.196
+<v Mark Bizilj>0,4 evra, ne?
+
+00:24:08.196 --> 00:24:14.900
+<v Mark Bizilj>Kar je dost bliži, kot kar pač jaz sem kupil zadevo za nič, nič, nič, tri bitkojne.
+
+00:24:14.900 --> 00:24:16.520
+<v Alan Rener>Ja, ja, ja, bolj človeško.
+
+00:24:16.520 --> 00:24:19.600
+<v Mark Bizilj>Da rečeš, da si kupil nekaj za 40 bitov.
+
+00:24:19.600 --> 00:24:23.552
+<v Alan Rener>Kaj pa tisto ime Satoshi se uporablja to v živo?
+
+00:24:23.552 --> 00:24:28.740
+<v Alan Rener>Ali je to samo predlog, da bi se te manjše note tako imenovali?
+
+00:24:28.700 --> 00:24:33.438
+<v Mark Bizilj>Najmanjša enota, torej ta osma decimalka, osma ničla, tist je Satoshi.
+
+00:24:33.438 --> 00:24:39.734
+<v Mark Bizilj>Pač načeloma se toliko male zadeve ne pošilja okol, ne, zato ker pač nima, temu se reče prah.
+
+00:24:39.734 --> 00:24:49.549
+<v Mark Bizilj>Pač vse, kar je pod, ne vem, desetinke centa, tem transakcijam se reče prah, ker so tam pač bolj sam za to, da se metijo v mreži kot kaj drugega.
+
+00:24:49.549 --> 00:24:50.294
+<v Mark Bizilj>Čakaj, kaj?
+
+00:24:50.294 --> 00:24:52.460
+<v Mark Bizilj>Pač nima neke posebne vrednosti.
+
+00:24:52.200 --> 00:24:59.201
+<v Alan Rener>Torej en bitcoin bi bil miljon satoshijev, ne?
+
+00:24:59.201 --> 00:25:01.180
+<v Alan Rener>Sto miljonov.
+
+00:25:01.300 --> 00:25:03.764
+<v Mark Bizilj>Ja, veliko.
+
+00:25:03.764 --> 00:25:05.780
+<v Mark Bizilj>Številke.
+
+00:25:06.380 --> 00:25:07.275
+<v Alan Rener>Številke.
+
+00:25:07.275 --> 00:25:09.660
+<v Alan Rener>Moramo pogledati v vert.
+
+00:25:09.700 --> 00:25:15.922
+<v Mark Bizilj>Bitcoinov bo največ, pač v vsem času jih bo 21 milijonov, ne, to je pač število.
+
+00:25:15.922 --> 00:25:27.278
+<v Mark Bizilj>Bitcoinji se v bistvu, pač trenutno smo še v času rasti, zato da v mreži nekako naravno raste skup s tem, koliko porabnikov ga porablja, je pač...
+
+00:25:27.278 --> 00:25:35.212
+<v Mark Bizilj>Satoshi si zmislil to stvar, da je sama zaloga, kakor je Bitcoinov razpolago, raste skupaj z omrežjem.
+
+00:25:35.212 --> 00:25:40.346
+<v Mark Bizilj>Originalno je vsake deset minut bilo novih 50 Bitcoinov narejenih.
+
+00:25:40.346 --> 00:25:50.457
+<v Mark Bizilj>In vsake štir leta se to razpolovi, tako da zdaj smo že štir leta noter in zdaj je vsake deset minut 25 bitcoinov novih narejenih.
+
+00:25:50.457 --> 00:25:58.702
+<v Mark Bizilj>In čez, ne vem, dve leti in pol ali tri leta neki tazga, bo potem 15,3, whatever, na ogled na polovico 25.
+
+00:25:58.702 --> 00:25:59.557
+<v Mark Bizilj>Ja, ja, ja.
+
+00:25:59.557 --> 00:26:09.280
+<v Mark Bizilj>Počasi pada, mislim, ne počasi, hitro pada, koliko se jih, tako da teoretično do leta 2140 takrat bojo vsi bitkoini narejeni.
+
+00:26:09.790 --> 00:26:13.390
+<v Alan Rener>To matematično ne bomo prišli nikoli do konca, veš, vedno polovica.
+
+00:26:13.390 --> 00:26:16.550
+<v Mark Bizilj>Ne, ne, matematično ne bomo nikoli prišli do konca, ampak takrat bojo več ali manj vsi.
+
+00:26:16.550 --> 00:26:19.110
+<v Alan Rener>Ja, ja, ampak v praksi bo konec.
+
+00:26:18.830 --> 00:26:23.550
+<v Mark Bizilj>Ja, s tem, da v bistvu bo verjetno dosti prej, zaradi razlogov, ki jih bomo še prišli do njih.
+
+00:26:23.200 --> 00:26:36.700
+<v Alan Rener>Ja, pa kaj pa potem, ko pač okej, so vse 21 milijonov bitcoinov danih in potem, in potem se samo to, so same transakcije naprej in nazaj in je vedno integracija.
+
+00:26:36.400 --> 00:26:38.035
+<v Mark Bizilj>Pač trg ima omejeno vrednost.
+
+00:26:38.035 --> 00:26:38.535
+<v Mark Bizilj>Ja.
+
+00:26:38.204 --> 00:26:44.520
+<v Mark Bizilj>Mislim, ima omejeno največjo, ampak sej lih zato, ker je deljiv na 8 decimal, imaš v bistvu pač v ta drugo smer.
+
+00:26:44.520 --> 00:26:49.594
+<v Mark Bizilj>Pač en bitcoin bo imel, pač če bo veliko uporabe, bo en bitcoin imel skozi večjo vrednost.
+
+00:26:49.594 --> 00:26:50.094
+<v Mark Bizilj>Mhm.
+
+00:26:49.700 --> 00:26:57.220
+<v Alan Rener>In, ampak potem, tam se bo pa končalo rudarjenje ali kopanje ali kakorkoli je to že prevedeno.
+
+00:26:56.260 --> 00:26:58.000
+<v Mark Bizilj>Ne, rudarjenje se nikoli ne konča.
+
+00:26:57.820 --> 00:27:01.927
+<v Alan Rener>Toliko bo vseh, a ja, ker morajo potrjevati transakcije.
+
+00:27:01.927 --> 00:27:02.440
+<v Alan Rener>Ok, ja.
+
+00:27:02.440 --> 00:27:04.640
+<v Alan Rener>Točno, samo ne bojo nagrajeni.
+
+00:27:04.640 --> 00:27:18.395
+<v Mark Bizilj>V bistvu bodo nagrajeni, zato ker so dajatve rudarjem, kaj so rudarji bomo še prišli, ampak torej ti vsaka transakcija lahko vsebuje dajatev v rudarju in če ti daš pač rudarju neko dajatev, potem te bo...
+
+00:27:18.395 --> 00:27:19.879
+<v Mark Bizilj>Prednostno obravnaval.
+
+00:27:19.879 --> 00:27:28.375
+<v Mark Bizilj>V smislu, če je več transakcij v tem času, kot lahko rudarji rudarijo te zadeve, tisti, ki dajo dajatev, pridejo prej v vrsto.
+
+00:27:28.375 --> 00:27:31.274
+<v Mark Bizilj>Tisti, ki ne dajo dajatve, morajo počakati.
+
+00:27:31.274 --> 00:27:36.331
+<v Mark Bizilj>In ta, koliko je ta transakcija trenutno visoka, nekak sistem sam pogrunta.
+
+00:27:36.331 --> 00:27:37.545
+<v Mark Bizilj>In je zelo majhna.
+
+00:27:37.545 --> 00:27:42.400
+<v Mark Bizilj>Pač, če pošliš recimo, ne vem, tisoč evrov, je transakcija nekaj centov.
+
+00:27:42.400 --> 00:27:45.501
+<v Mark Bizilj>Tako da ni panike, kar se tiče te transakcije.
+
+00:27:45.501 --> 00:27:50.626
+<v Mark Bizilj>Lahko je tudi ne dodaš, ampak potem pač moraš malo dlje časa čakati v vrsti.
+
+00:27:50.626 --> 00:27:57.436
+<v Mark Bizilj>In ko bo enkrat konc novih bitcoinov v omrežju, bojo potem rudarji plačeni samo s temi transakcijami.
+
+00:27:57.436 --> 00:28:04.786
+<v Mark Bizilj>Ker bo, če bo to omrežje enkrat bolj zaživelo, bo dejansko trenutno od transakcij dobijo recimo dva bitcoina.
+
+00:28:04.786 --> 00:28:16.316
+<v Mark Bizilj>potem kasneje jih bojo pa dobili ne vem, prav tako z več in več, tako da ideja je v tem, da bo, če bo enkrat omrežje zelo veliko, da se bojo potem lahko s tem preživljati.
+
+00:28:16.316 --> 00:28:16.816
+<v Mark Bizilj>Ja.
+
+00:28:16.518 --> 00:28:19.350
+<v Mark Bizilj>Ok, zdaj čistko odpač v tej ekonomiji, ne?
+
+00:28:19.350 --> 00:28:21.310
+<v Alan Rener>Ja, to čudo sveta.
+
+00:28:21.200 --> 00:28:45.340
+<v Mark Bizilj>Ja, sej, pač tukaj je Wild West, ne, pač zdaj, pač ta stvar zdaj ratuje počas na zemljevidu pač kakšne države in bi to pač, a veš, to je internetni protokol, ne, zdaj to pač, da bi države pač to nekaj delali zakoni s tem je malo, pač zlo je tuje, ne, to je prvič, ko se je nekaj tako zgodilo in je pač trenutno ne vejo kaj narediti, ne.
+
+00:28:45.240 --> 00:28:47.260
+<v Alan Rener>Ja, sej niso še pogruntili kaj bi.
+
+00:28:47.200 --> 00:28:49.763
+<v Mark Bizilj>Mislim, vsi so, v bistvu so kar dost.
+
+00:28:49.763 --> 00:28:57.104
+<v Mark Bizilj>Recimo, pač v Sloveniji je Bitcoin, je tako kot recimo zlato ali pa pač ni valuta, ampak je bolj lastnina.
+
+00:28:57.104 --> 00:29:08.948
+<v Mark Bizilj>Zato, pač Bitcoin ima spet to čudno vrednost, da je lahko porabim kot valuta, ampak lahko je tudi kot, ne vem, zlato, v smislu, da imaš pač nekaj, ki pač, in v bistvu pač.
+
+00:29:08.948 --> 00:29:14.628
+<v Mark Bizilj>Davke plačuješ točno tako, kot če bi imel recimo zlato, pa ga bi prodajal pa kupo.
+
+00:29:14.628 --> 00:29:15.874
+<v Mark Bizilj>Ne vem dost o tem.
+
+00:29:15.874 --> 00:29:19.061
+<v Mark Bizilj>To ampak spet zelo je težko, pač to nekaj ful.
+
+00:29:19.061 --> 00:29:23.216
+<v Mark Bizilj>A veš, tudi če bi bilo apsolutno 100% prepovedano, bi pač...
+
+00:29:23.216 --> 00:29:35.268
+<v Mark Bizilj>Omrežje je še zmeram delalo in sam ful bolj bi bil težko pač dobiti denar notri in izven tega omrežja, kar pač lahko zdaj gremo do tega, pač cena Bitcoina in vse to je pač...
+
+00:29:35.268 --> 00:29:39.354
+<v Mark Bizilj>Ti imaš en Bitcoin, jaz ti rečem, jaz bi rad kupil Bitcoin.
+
+00:29:39.354 --> 00:29:45.934
+<v Mark Bizilj>In ti meni rečeš, ok, jaz bi rad tog pa tog naredil za njega in jaz ti dam ali ne dam ta denar.
+
+00:29:45.934 --> 00:29:46.627
+<v Mark Bizilj>Preprosto.
+
+00:29:46.627 --> 00:29:51.960
+<v Mark Bizilj>Mislim, pač zelo, ja no, pač čisti prosti trge in zato je cena zelo kaotična.
+
+00:29:52.210 --> 00:29:56.470
+<v Alan Rener>Ja, pa kdo je, kdo ali kaj je tisti, ki reče, hočem toliko.
+
+00:29:56.370 --> 00:29:58.310
+<v Mark Bizilj>Ljudje, firme in roboti.
+
+00:29:58.310 --> 00:30:00.090
+<v Alan Rener>Ja, predvsem roboti, verjetno.
+
+00:30:00.200 --> 00:30:15.928
+<v Mark Bizilj>Je dost robotov in zdaj pač zato, da se pač ta cilj, mislim, maš več načinov, pač to je ali med ljudmi, ali pa maš pač te menjalnice, čeprav so delujejo bolj kot kar borze, zato kar pač to je spletna stran, ki pač najde kupca in...
+
+00:30:15.928 --> 00:30:18.039
+<v Mark Bizilj>In prodajalca na internetu, ne?
+
+00:30:18.039 --> 00:30:28.184
+<v Mark Bizilj>Torej ti na spletno stran, če še zbiret prodat za, ne vem, to ceno in nekdo pač je zbiret kupujstvo v ceno in če se ujemata, gre transakcija čez, ne?
+
+00:30:28.184 --> 00:30:30.635
+<v Mark Bizilj>Tako da to so pač te menjalnice, ne?
+
+00:30:30.635 --> 00:30:55.760
+<v Mark Bizilj>Ampak spet, mislim, tisto, kar je treba stokrat ponoviti, je to, da pač za razliko od banke, kjer pač, če gre banka v stečaj, si pač neki zavarovan, ne, mislim, ima država pač stvari za tem, ne, če ti nekdo ukrade bitcoine, pač lahko sicer, mislim, je to zločin, ampak načeloma, če je to naredil nekdo iz, ne vem, Malezije preko interneta, ne boš lih ful velik dosegel.
+
+00:30:55.660 --> 00:30:57.580
+<v Alan Rener>Zdaj si zaščiten, jih zgubiš.
+
+00:30:57.200 --> 00:31:07.560
+<v Mark Bizilj>Ja, tako da pač tukaj je vsa varnost, pač varovanje bitkoinov na tvojih nogah, kolenjih, ramenjih, whatever.
+
+00:31:07.560 --> 00:31:09.094
+<v Mark Bizilj>Na tvojih rokah.
+
+00:31:09.094 --> 00:31:10.917
+<v Mark Bizilj>Rokah, to tudi, ja.
+
+00:31:10.917 --> 00:31:16.960
+<v Mark Bizilj>Prevajanje engleških metaforov slovenske, to je zmeram zabavno.
+
+00:31:16.660 --> 00:31:18.500
+<v Alan Rener>In pride druga okončina vmes.
+
+00:31:18.700 --> 00:31:35.957
+<v Mark Bizilj>E, vidiš, zato je ta moja dolgoletna obsedenost gesli in zadevami za za hranjenje gesli in večfaktorsko autentikacijo, ker pa če vidiš Bitcoin stran, ki nima večfaktorske autentikacije, povraj špejt stran, ker pač ne vejo, kaj delajo, ker tukaj je pač...
+
+00:31:35.957 --> 00:31:52.330
+<v Mark Bizilj>Res ta najvišji nivo, pač raboš imeti vsake gesla pravilno shranjene in samo rubit različna, plus moraš imeti dvojfaktorsko autentikacijo, ker pač samo ono ni dost, kjer je to pač neka vrednost, so hekari zelo motivirani, da pridejo do tega.
+
+00:31:52.330 --> 00:31:58.648
+<v Mark Bizilj>Tako da pač lahko imaš na računalniku, ampak pač moraš zagotovi, pač ti skrbi za varnost, no.
+
+00:31:58.648 --> 00:32:03.336
+<v Mark Bizilj>In če enkrat zgubiš svoje privatne ključe, si jih skupil, ni več, ne.
+
+00:32:03.336 --> 00:32:08.024
+<v Mark Bizilj>Tako recimo en človk, ki je bil pač zgodni, zgodni rudar in je pač...
+
+00:32:08.024 --> 00:32:11.896
+<v Mark Bizilj>Nakopal ne vem, deset ali sto tisoč bitkojno, neki tazga.
+
+00:32:11.896 --> 00:32:32.686
+<v Mark Bizilj>In potem jih je pač dal na ključ, ker takrat je bila njihova vrednost tako šest centov in jih je dal na en disk in potem je enkrat pač tu je bilo tam na neki gori diskov in je pač enkrat une vse stare diske stran vrgu in potem pred kakšnim letom, ko je šla cena na pač zelo velik, je ugotovil, da je pač...
+
+00:32:32.686 --> 00:32:34.316
+<v Mark Bizilj>Teoretični miljonar, ne?
+
+00:32:34.316 --> 00:32:42.129
+<v Mark Bizilj>In potem je šel najdet, ki najverjetnej na lokalnem smetišču bi bil ta disk odložen in potem ga je šel razkopavati.
+
+00:32:42.129 --> 00:32:48.040
+<v Mark Bizilj>In se mi zdi, da ni nikoli najden ga diska, ampak ja, tako šel je razkopavati eno celo.
+
+00:32:48.040 --> 00:32:53.498
+<v Alan Rener>Ja, to je, slušaj, to je, valda, še bolj loterija, kot je zdaj ta Bitcoin.
+
+00:32:53.498 --> 00:32:56.300
+<v Alan Rener>Dobro, zdaj malo več kot loterija, no.
+
+00:32:56.300 --> 00:32:57.420
+<v Mark Bizilj>No sej, a...
+
+00:32:57.200 --> 00:33:06.350
+<v Alan Rener>Čeprav kaj uniki, recimo vse tiste, ja, jaz spet skačem na rudarjenje, kopanje, ne vem, kakšna je v slovenski izraz za to?
+
+00:33:06.350 --> 00:33:07.100
+<v Alan Rener>E, mining.
+
+00:33:07.760 --> 00:33:08.640
+<v Mark Bizilj>Mining za...
+
+00:33:08.640 --> 00:33:09.740
+<v Mark Bizilj>Rudarjenje, ja.
+
+00:33:10.200 --> 00:33:13.493
+<v Alan Rener>No, jaz sem največkrat slišal rudarjenje.
+
+00:33:13.493 --> 00:33:25.140
+<v Alan Rener>Vsi tisti, ki so vložili, ker verjetno vlagajo milijone v tiste hale rudarjenja in potem, da se vse to skupaj sfiži in ne gre nikamor in propade.
+
+00:33:25.700 --> 00:33:32.696
+<v Mark Bizilj>Ja, mislim, spet, kukor, pač, za kakšne se konča zelo lepo, za kakšne se ne konča zelo lepo.
+
+00:33:32.696 --> 00:33:35.814
+<v Mark Bizilj>Gremo zdaj na denarnice in te zadeve, ne.
+
+00:33:35.814 --> 00:33:48.285
+<v Mark Bizilj>Najboljši je, da greš na bitcoin.org/sl, bo link v zapiskih, ker imaš dejansko, slovensko, prevedeno stran, kjer so gor vse, pač, denarnice, ki so, kako bi rekel...
+
+00:33:48.285 --> 00:33:49.501
+<v Mark Bizilj>Zaupanja vredne.
+
+00:33:49.501 --> 00:33:52.011
+<v Mark Bizilj>To je nekako na ta uradni strani.
+
+00:33:52.011 --> 00:33:57.029
+<v Mark Bizilj>To bitcoin.org stran ima Bitcoin Foundation čez, ki so non-profit.
+
+00:33:57.029 --> 00:33:59.235
+<v Mark Bizilj>In tam imaš teh več na voljo.
+
+00:33:59.235 --> 00:34:01.820
+<v Mark Bizilj>Zdaj imaš nekak tri type denarnic.
+
+00:34:02.200 --> 00:34:06.835
+<v Alan Rener>Ja, ponovimo to, oziroma se verjetno si hotel reči.
+
+00:34:06.835 --> 00:34:14.468
+<v Alan Rener>Denarnica je torej zadeva, v kateri je spravljen tvoj privatni ključ in javni ključ.
+
+00:34:14.468 --> 00:34:19.557
+<v Alan Rener>In notri je informacija, da ti vsebuješ deset bitkojnov.
+
+00:34:19.557 --> 00:34:21.920
+<v Alan Rener>Ja, reskar dejans nekih...
+
+00:34:21.700 --> 00:34:24.476
+<v Mark Bizilj>V bistvu ne, samo tvoji ključi so.
+
+00:34:24.476 --> 00:34:29.457
+<v Mark Bizilj>V omrežju je spravljeno, koliko ima ta privatni ključ balans.
+
+00:34:29.457 --> 00:34:32.886
+<v Mark Bizilj>To je v omrežju, to je plava po internetu.
+
+00:34:32.886 --> 00:34:37.540
+<v Mark Bizilj>In če imaš poln klient, to je tudi na tvojem računalniku.
+
+00:34:37.280 --> 00:34:43.085
+<v Alan Rener>To je tisto, ki se vedno vračamo na rudarjenje, tam notri je res se to izmenuje.
+
+00:34:43.085 --> 00:34:45.625
+<v Alan Rener>Kar bomo še prišli in kar povedali.
+
+00:34:45.625 --> 00:34:48.020
+<v Alan Rener>Ampak je vse tako povezano, da...
+
+00:34:48.200 --> 00:34:49.046
+<v Mark Bizilj>To je res.
+
+00:34:49.046 --> 00:34:50.230
+<v Mark Bizilj>Ok, denarnice.
+
+00:34:50.230 --> 00:34:51.838
+<v Mark Bizilj>Denarnice, ogledam.
+
+00:34:51.838 --> 00:35:00.720
+<v Mark Bizilj>Zdaj gremo čist, pač rudarjenje ni nekaj, s čem se v bistvu normalno uporabljati, rab kdajkoli ukvarjati.
+
+00:35:00.400 --> 00:35:02.044
+<v Alan Rener>Ja, to pozabite.
+
+00:35:02.044 --> 00:35:03.380
+<v Alan Rener>Različenosti.
+
+00:35:03.200 --> 00:35:05.799
+<v Mark Bizilj>Ampak je ful zakon, kar se tiče tehnike.
+
+00:35:05.799 --> 00:35:19.313
+<v Mark Bizilj>Ok, denarnice, torej imaš pač ta Core denarnica, ki je ta najbolj standardna denarnica, ki je njen problem, pač najbolj zaupanja vredna, njen problem je tudi, da downloada 24 GB podatkov in jih rabi, da dela.
+
+00:35:19.313 --> 00:35:25.875
+<v Mark Bizilj>Zdaj, prelepšlevo prišla ven še ena uradna denarnica, mislim uradna, ven rekovajh denarnica, ki bo...
+
+00:35:25.875 --> 00:35:41.663
+<v Mark Bizilj>In pa tudi zdaj v bistvu upgradeajo sistem, da bo uradno podpirali tudi te zdajšnje, zdajšnje denarnice bojo, kako reko, arhivske denarnice, ki bo imeli dejansko vse podatke in potem bojo pač bolj normalne denarnice za normalne ljudi, ki bojo.
+
+00:35:41.663 --> 00:35:43.937
+<v Mark Bizilj>ki bo samo jemale tist, kar rabijo.
+
+00:35:43.937 --> 00:35:52.708
+<v Mark Bizilj>To je ta, potem, če hočeš potem en upgrade, te normalne denarnice, ki je taka porabnikoprijazna in neumna, imaš potem Armory denarnico.
+
+00:35:52.708 --> 00:36:00.440
+<v Mark Bizilj>Armory denarnico je samo, kot bi rekel, bolj profi na dostop do bitcoinov in pač tam imaš notri več pač kontrole nad...
+
+00:36:18.000 --> 00:36:22.578
+<v Mark Bizilj>Natipkaš to, kar si imel na papirju in ti pa naredi denarnico nazaj.
+
+00:36:22.578 --> 00:36:26.147
+<v Mark Bizilj>V bistvu ti tvoje privatne ključe ti spravi na papir.
+
+00:36:26.147 --> 00:36:29.513
+<v Mark Bizilj>Pač to ti lepo da v QR kodo, tako da pa se slikaš.
+
+00:36:29.513 --> 00:36:31.600
+<v Mark Bizilj>Mislim, pa tudi napišeš zraven.
+
+00:36:31.640 --> 00:36:34.200
+<v Alan Rener>Ja, lahko pa si mazohist, pa tipkaš.
+
+00:36:34.200 --> 00:36:37.312
+<v Mark Bizilj>Ja, ampak mislim, še zmeraj je tudi napisano.
+
+00:36:37.312 --> 00:36:44.021
+<v Mark Bizilj>In potem imaš še ene bolj kompleksne stvari, recimo, da je to neka dejansko vredna enota denarja.
+
+00:36:44.021 --> 00:36:45.750
+<v Mark Bizilj>Lahko imaš pač denarnice.
+
+00:36:45.750 --> 00:36:55.086
+<v Mark Bizilj>Kjer ti splitaš triko ali pa recimo štiri kose papirja in potem rabeš vsaj tri, zato da lahko obnoviš nazaj svojo originalno denarnico.
+
+00:36:55.086 --> 00:37:03.800
+<v Mark Bizilj>Torej splitaš štiri kose papirja, daš enega, ne vem, stricu, enega v sejf, enega v banko, mislim v varno, whatever, vstovanje.
+
+00:37:03.570 --> 00:37:05.310
+<v Alan Rener>Ja, v sejf, v bančni sejf.
+
+00:37:05.200 --> 00:37:06.186
+<v Mark Bizilj>Bančni sejf.
+
+00:37:06.186 --> 00:37:13.496
+<v Mark Bizilj>Enga imaš ti doma in potem rabiš tri od šterih, da lahko prideš nazaj do svojih kovancov.
+
+00:37:13.496 --> 00:37:18.835
+<v Mark Bizilj>Tako da to je nekak ta najbolj varni način za hranjenje kovancov.
+
+00:37:18.835 --> 00:37:23.270
+<v Mark Bizilj>Ali pa lahko imaš tri od petih, pač to čisto naštimaš.
+
+00:37:23.270 --> 00:37:29.184
+<v Mark Bizilj>Tako da to ti vse Armory omogoča, da delaš te bolj kompleksne denarnice.
+
+00:37:29.184 --> 00:37:45.036
+<v Mark Bizilj>Ali pa recimo, če si firma, imaš lahko način, da imaš deljene ključe, da zato, da lahko firma z nekim bitcoin računom dela, rabi imeti podpise recimo temu ali pa overjanje od več kot ene osebe.
+
+00:37:45.036 --> 00:37:45.536
+<v Mark Bizilj>Aha.
+
+00:37:45.365 --> 00:37:48.979
+<v Mark Bizilj>Mori biti transakcija overjena od več ljudi.
+
+00:37:48.979 --> 00:37:51.443
+<v Mark Bizilj>Vse te stvari so tukaj mogoče.
+
+00:37:51.443 --> 00:37:58.260
+<v Mark Bizilj>In vse to pač z enim programom na računalniku ne gre nečez nač, na normalnem mrežu.
+
+00:37:58.440 --> 00:38:01.375
+<v Alan Rener>Kaj pa je pri teh lokalnih denarnicah?
+
+00:38:01.375 --> 00:38:08.790
+<v Alan Rener>Prej si rekel, kot prejšnjo denarnico, ono downloada dol tisti blok 25 giga ali koliko že zadev.
+
+00:38:08.790 --> 00:38:12.420
+<v Alan Rener>To dejansko, tak ta blok se spremenja non stop.
+
+00:38:12.200 --> 00:38:14.760
+<v Mark Bizilj>Vsakič, ko prej se updatea, ne?
+
+00:38:15.240 --> 00:38:19.640
+<v Alan Rener>Ja, ma kaj, update je samo razliko, ali je obeljso.
+
+00:38:19.640 --> 00:38:32.900
+<v Mark Bizilj>Ja, vsem lahko tudi lahko tudi v bistvu downloadaš torent, tako ti si doski treba, lahko downloadaš torent, ki gre ne vem, do enega tedna nazaj, ga spraviš v ono mapo, kjer imaš denarnico in potem samo update razliko.
+
+00:38:32.900 --> 00:38:38.338
+<v Mark Bizilj>Kaj pač, to se poveže direktno v Bitcoin omrežje in potem iz omrežja stvari dobi dol, ne.
+
+00:38:38.338 --> 00:38:42.371
+<v Mark Bizilj>In tukaj tukaj imaš ti denarnico odprto, to ta Core denarnico, ne.
+
+00:38:42.371 --> 00:38:47.626
+<v Mark Bizilj>V bistvu grejo transakcije, če tvoj računalnik, ker si pač del ta pravga tega omrežja.
+
+00:38:47.626 --> 00:38:59.541
+<v Mark Bizilj>Potem imaš pa bolj lightweight denarnice, kot jaz načeloma, če bi imel denarnico, ki je na računalniku, bi imel to, ta pravo, ko one lightweight je pač že čisto nekako, če imaš spletne denarnice.
+
+00:38:59.541 --> 00:39:09.440
+<v Mark Bizilj>Pač lightweight so pa take, ki so sicer na računalniku, ampak se povežijo s strežnikom in jih potem z unga strežnika v bistvu dobijo tiste podatke, ki jih rabijo.
+
+00:39:10.700 --> 00:39:17.060
+<v Alan Rener>Torej v bistvu za lokalne denarnice te moreš imeti 30 giga placa rezerviranega samo za to.
+
+00:39:16.860 --> 00:39:33.817
+<v Mark Bizilj>Ja, zdaj s časom naslednja posodobitve Bitcoin omrežja so zelo počasne, ne, zato je pač nekaj, kar mora delati, ne, in zato je ena posodobitev vsake, ne vem, pet mesecov in se zelo male stvari spremenijo, ne, tako da pač.
+
+00:39:33.817 --> 00:39:43.101
+<v Mark Bizilj>Prejšnji so dali nek payment protokol, ker ne bomo šli zdaj kaj to je, ampak nekaj, da so lažji transakcije, okoli grejo.
+
+00:39:43.101 --> 00:39:53.229
+<v Mark Bizilj>In zdaj za naslednje bojo dali te lightweight node, mislim te lightweight denarnice, ki ne bojo rabili celega dostopa, celega mreža.
+
+00:39:53.229 --> 00:39:58.447
+<v Mark Bizilj>Ampak mislim, ne uradne ali pa ne referenčne denarnice že obstajajo.
+
+00:39:58.447 --> 00:40:01.669
+<v Mark Bizilj>Zdaj bojo oni naredili referenčno versijo.
+
+00:40:01.669 --> 00:40:06.580
+<v Mark Bizilj>Pač to je to v open source zadevah, ki pač imaš 100.000 variant.
+
+00:40:06.580 --> 00:40:09.649
+<v Mark Bizilj>Ok, zdaj pa, pol so pa spletne dnarnice.
+
+00:40:09.649 --> 00:40:15.020
+<v Mark Bizilj>Ja, pa lahko imaš tudi mobilno dnarnico na iPhoneu ali pa na Androidu.
+
+00:40:15.020 --> 00:40:17.680
+<v Alan Rener>Ja, niso zdaj pred kratkem dovoljene.
+
+00:40:17.200 --> 00:40:27.415
+<v Mark Bizilj>Apple je dobro leto nazaj so prepovedali vse, kar dejansko hrani bitcoine na telefonu ali pa vse, kar je lahko pošiljalo in sprejemalo bitcoine.
+
+00:40:27.415 --> 00:40:34.508
+<v Mark Bizilj>Vse take appe so prepovedali in kakšno slabe dva meseca nazaj so jih pa spet dovoljili, kar je lepo.
+
+00:40:34.508 --> 00:40:40.041
+<v Mark Bizilj>In pač imaš denarnice, ki imajo tvoje kode, tvoje privatne ključe na telefonu.
+
+00:40:40.041 --> 00:40:43.517
+<v Mark Bizilj>In potem imaš denarnice, ki so spletne denarnice.
+
+00:40:43.517 --> 00:40:49.475
+<v Mark Bizilj>Zdaj, pač jih je več, ampak jaz sem tukaj eno omenil, ki se imenuje blockchain.info.
+
+00:40:49.475 --> 00:40:58.200
+<v Mark Bizilj>Blockchain je ena zmed najstarejših firm, ki se obavlja s Bitcoinom in pred, ne vem, parimi leti so izdali svojo denarnico.
+
+00:40:58.200 --> 00:41:00.825
+<v Mark Bizilj>Načeloma so oni raziskovalec omrežja.
+
+00:41:00.825 --> 00:41:10.046
+<v Mark Bizilj>Pač s to stranjo lahko vidiš statistike Bitcoina, lahko gledaš transakcije, ko se dogajajo v živo, kjer je transakcija se zgodila.
+
+00:41:10.046 --> 00:41:16.076
+<v Mark Bizilj>Raziskovalci omrežja so, ne vem, kako bi drugače jim rekel, in imajo svojo denarnico.
+
+00:41:16.076 --> 00:41:22.105
+<v Mark Bizilj>Ta denarnica pač zakaj ima njihova najboljša, ker dela na istem sistemu kot LastPass.
+
+00:41:22.105 --> 00:41:34.803
+<v Mark Bizilj>V smislu, da, kaj ti njihovo stran naložiš, V bistvu tvoj browser lokalno generira denarnico in stvari not naredeš in potem to denarnico kriptira s tvojim geslom in jo pošle njim.
+
+00:41:34.803 --> 00:41:42.534
+<v Mark Bizilj>Tako da oni spletna stran nikoli ne ve, kaj je v denarnici, ampak oni samo pač gostijo neko kriptirano gmoto.
+
+00:41:42.534 --> 00:41:43.034
+<v Mark Bizilj>Ampak.
+
+00:41:42.700 --> 00:41:53.053
+<v Alan Rener>Nevarnost teh zadev je, da če pač njim se sesujejo strežniki in nimajo bekapa, pa se zgodi katastrofa.
+
+00:41:53.053 --> 00:41:56.200
+<v Alan Rener>pa če jih skupiš, ja, ne moreš.
+
+00:41:56.200 --> 00:42:05.016
+<v Mark Bizilj>Pač oni ti te prosijo, da delaš backup te svoje denarnice, tako da si najlažji si jo spet sprintaš na kos papirja.
+
+00:42:05.016 --> 00:42:07.259
+<v Mark Bizilj>To je ta najbolj varen način.
+
+00:42:07.259 --> 00:42:24.583
+<v Mark Bizilj>Zdaj, za razliko od drugih pač firm, imajo oni v bistvu, oni imajo pač so bolj kukur banka, v smislu, da imajo vsa dnar nekak skupi in potem imajo račune za različne ldi in potem pač, Hvala, da ste pripravljeni na naš kanal.
+
+00:42:24.583 --> 00:42:43.530
+<v Mark Bizilj>A veš, pač kukor banka, ne, druge pač te spletne denarnice, ne, oni pa dejansko, je bolj gostovanje denarnice na internetu ali pa bekapiranje denarnice na internetu, bi lahko skoraj tako rekel, bolj kukor pač, da imaš v bistvu Bitcoin banko, ne.
+
+00:42:43.530 --> 00:42:49.562
+<v Mark Bizilj>Zato pač, ko greš k nečemu, ki je bolj podobno Bitcoin banki, tam so problemi.
+
+00:42:49.562 --> 00:42:59.462
+<v Mark Bizilj>Vse stvari, ki dajo Bitcoin v novice zradi tega, ker je bilo tako in tako Bitcoinov ropanih, je lih iz teh nekih bank, ki pač...
+
+00:42:59.462 --> 00:43:05.958
+<v Mark Bizilj>ki ogromne gmote pač bitcoinov v nekem centraliziranem računu gostijo za uporabnike.
+
+00:43:05.958 --> 00:43:08.510
+<v Mark Bizilj>To je zelo lepa tarča za hekerje.
+
+00:43:09.200 --> 00:43:11.006
+<v Alan Rener>Kako se točno to razlikuje?
+
+00:43:11.006 --> 00:43:24.380
+<v Alan Rener>Ok, zdaj, kar sem razumel, kaj je ta, recimo, blockchain, oni imajo, rečemo, na svojih strežnikih, oni pobirajo in updatejo ta blok transakcij, jaz, in ko jim ti, ti jim pošlješ, ti storki kriptirajo.
+
+00:43:24.200 --> 00:43:28.378
+<v Mark Bizilj>To vse kako transakcije pa blok je to vse normalno, ne?
+
+00:43:28.378 --> 00:43:37.720
+<v Mark Bizilj>Kar pač razlika je v tem, da imajo vsaki privatni ključi od uporabnika so posebej kriptirani in oni nimajo dostopa do njih.
+
+00:43:37.720 --> 00:43:39.580
+<v Alan Rener>Aha, medtem kot tiste banke.
+
+00:43:40.200 --> 00:43:57.729
+<v Mark Bizilj>Banke imajo pa pač, sploh nimajo, imajo svoje lastne privatne ključe, ki so skupni in ti pač, ti imaš samo, pač oni imajo v enem mestu vsa svoj denar in potem imajo samo uporabniške račune za različne uporabnike, v kateri piše, koliko je od koga, kaj denarja.
+
+00:43:57.729 --> 00:43:58.229
+<v Mark Bizilj>Aha.
+
+00:43:57.999 --> 00:44:02.060
+<v Mark Bizilj>Pač je tradicionalen način bančništva, ne Bitcoin način, no.
+
+00:44:02.060 --> 00:44:05.914
+<v Alan Rener>Ja, kot da bi analogno banko preselo.
+
+00:44:05.914 --> 00:44:07.060
+<v Alan Rener>Ja, recimo.
+
+00:44:06.200 --> 00:44:12.892
+<v Mark Bizilj>V glavnem vse je na enem mestu, če nekdo zheka, kjer je od unih zadev, dobijo ves dnar.
+
+00:44:12.892 --> 00:44:29.045
+<v Mark Bizilj>Oni pa malo da imajo to ločeno po različnih manjših računih, pa imaš hot wallet, cold wallet, ali ena manjša vsota je na njihovih strežnikih in potem ta večja vsota je po bistvu ločena, ne povezana na internet.
+
+00:44:29.045 --> 00:44:31.661
+<v Mark Bizilj>Tako pač te stvari ponovno delajo.
+
+00:44:31.661 --> 00:44:39.430
+<v Mark Bizilj>Razen tisti, pač, zgodovina Bitcoina je posuta z trupli, pač, propadlih firm, ki so to narobe delali.
+
+00:44:39.430 --> 00:44:46.737
+<v Mark Bizilj>Mislim si, takih, pač, progostenih denarnic v bistvu ne obstaja več, zato, ker so vse propadle.
+
+00:44:46.737 --> 00:44:48.429
+<v Mark Bizilj>Ja, vse te niso varne.
+
+00:44:48.429 --> 00:44:58.506
+<v Mark Bizilj>Edino, edine stvari, ki še dela na tak način, so menjalnice, zato, ker menjalnice, pač, ne morejo funkcionirati drugačko, kot tako.
+
+00:44:58.506 --> 00:45:23.120
+<v Mark Bizilj>Ok, torej smo rekli, da lahko daš na papir, potem imaš hardware denarnice, od katerih je najbolj znan trezor, stane okol sto evrov in pač tu je tak USB, ne vem, zgleda kot nek daljinec za garažo odpirati, ki ima tak mali zaslonček gor in pač tja not daš ti svoj ključek, mislim svoje pač privatne ključe in potem ti jih.
+
+00:45:23.120 --> 00:45:26.582
+<v Mark Bizilj>Pokaže na enk zaslonu, ti pokaže QR kodo itd.
+
+00:45:26.582 --> 00:45:32.120
+<v Mark Bizilj>Pač to je čist ločeno od vsega, se ne da zhekat, pač spet super varnost.
+
+00:45:32.860 --> 00:45:34.120
+<v Alan Rener>Zanimivo zadevo.
+
+00:45:33.820 --> 00:45:35.340
+<v Mark Bizilj>Ja, pač nivo.
+
+00:45:35.340 --> 00:45:37.580
+<v Alan Rener>To je skoraj kot bi imel na papirju.
+
+00:45:37.700 --> 00:45:40.104
+<v Mark Bizilj>Mislim, da je malo bolje praktično.
+
+00:45:40.104 --> 00:45:41.135
+<v Mark Bizilj>Ja, pa še bolj.
+
+00:45:41.135 --> 00:45:42.509
+<v Mark Bizilj>Gremo na menjalnice.
+
+00:45:42.509 --> 00:45:43.009
+<v Mark Bizilj>Ok.
+
+00:45:42.715 --> 00:45:43.608
+<v Mark Bizilj>Ok, Bitstamp.
+
+00:45:43.608 --> 00:45:47.317
+<v Mark Bizilj>Torej, je zdravljeno ene deset takih večjih menjalnic.
+
+00:45:47.317 --> 00:45:54.393
+<v Mark Bizilj>Včasih ta najbolj znana, ki je zdravljeno propadla in ima zelo veliko slabih stvari okolje, je bila Mt.
+
+00:45:54.393 --> 00:45:54.893
+<v Mark Bizilj>Gox.
+
+00:45:54.668 --> 00:45:57.347
+<v Mark Bizilj>In za večino ljudi je Bitcoin enako Mt.
+
+00:45:57.347 --> 00:45:57.847
+<v Mark Bizilj>Gox.
+
+00:45:57.621 --> 00:46:07.101
+<v Mark Bizilj>To je bil pač en američan, ki je imel to menjalnico na japonskem, ki je pač najstarejša in zato je bila njihova infrastruktura zelo slaba.
+
+00:46:07.101 --> 00:46:16.581
+<v Mark Bizilj>Pač to je bila spletna stran, ki je delala na PHP, pač slaba stara infrastruktura in skozi so imeli probleme, da so bili overcapacity itd.
+
+00:46:16.581 --> 00:46:18.505
+<v Mark Bizilj>In potem pač na zadnje je...
+
+00:46:18.505 --> 00:46:26.542
+<v Mark Bizilj>Zdaj, še zmeraj so ne več čisto očekajalce, gledal jih, ampak večjo meni nekdo jih je zhekal in vzel ves njihov dnar.
+
+00:46:26.542 --> 00:46:30.320
+<v Mark Bizilj>In plus hekani so bili vsaj dvakrat ali pa trikrat, ne?
+
+00:46:31.240 --> 00:46:36.820
+<v Alan Rener>In še so potem po teh prvih hekih ljudje dajeli not.
+
+00:46:36.820 --> 00:46:38.011
+<v Mark Bizilj>Ja, no sej.
+
+00:46:38.011 --> 00:46:40.500
+<v Mark Bizilj>Največja, največja, ja.
+
+00:46:40.200 --> 00:46:54.580
+<v Alan Rener>Ja, pa verjetno takrat še ni bilo teh servisov spletnih, dobro, ker verjetno denarnice so že bile lokalne, ma teh spletnih ali tale blockchain, jih še ni bilo, da so ljudje dali v bank?
+
+00:46:54.200 --> 00:47:07.794
+<v Mark Bizilj>Zame eno, pač problem je nekako v tem, pač Bitcoin ima te cikle in pač bolj ko mediji poročajo o Bitcoinu in večinoma so imeli Mt.
+
+00:47:07.794 --> 00:47:17.624
+<v Mark Bizilj>Gox, več ljudi je kupil Bitcoin in brez da so točno vedeli kaj so in potem so jih tam pustili.
+
+00:47:17.624 --> 00:47:18.670
+<v Mark Bizilj>Ja, cenim.
+
+00:47:18.670 --> 00:47:23.271
+<v Mark Bizilj>Oni samo te pravijo, da imajo tvoje kovance.
+
+00:47:23.271 --> 00:47:31.218
+<v Mark Bizilj>Je pač vse naskriženo s tem omrežjem, kjer je pač vse transparentno in tako.
+
+00:47:31.218 --> 00:47:39.479
+<v Mark Bizilj>Ampak pač zaradi tega načina, kako te stvari delajo, je to edin način, da dela.
+
+00:47:39.479 --> 00:47:47.741
+<v Mark Bizilj>Ta najbolj, kot bi rekel, ne nadzorovan, ampak največ zakonov imajo menjalnice.
+
+00:47:47.741 --> 00:47:56.420
+<v Mark Bizilj>Zato, ker to je v bistvu na vstopno, za večino ljudi je to vstopna točka v Bitcoin.
+
+00:47:57.200 --> 00:48:02.700
+<v Alan Rener>Pa tam je pravi dnar tudi zraven, kaj bi te moral reči.
+
+00:48:02.700 --> 00:48:07.257
+<v Mark Bizilj>Ja, sej, sej, je pač menjalnica med pravi dnarem in Bitcoin.
+
+00:48:07.257 --> 00:48:16.143
+<v Mark Bizilj>In zato pač z leti je skozi več, pač ko se know your customer oziroma anti money laundering, pač proti pranju dnarja.
+
+00:48:16.143 --> 00:48:17.130
+<v Mark Bizilj>Pravil za to.
+
+00:48:17.130 --> 00:48:24.953
+<v Mark Bizilj>Tako da, če se ti prijavaš zdaj na menjalnico, moraš pač jim dokazati, da si ti ti in da imaš ti nekaj.
+
+00:48:24.953 --> 00:48:38.851
+<v Mark Bizilj>In jim pač recimo za bitstamp jim moraš poslati, se mi zdi, da tisto, kar ima najraje, je, da jim pošleš nek recimo izpisek iz banke ali pa nekaj takega, ali pa ne vem, račun za vodo.
+
+00:48:38.851 --> 00:48:43.180
+<v Mark Bizilj>Pač nekaj, ki ima tvoj imen noter in je vezano na naslov.
+
+00:48:43.180 --> 00:48:44.870
+<v Alan Rener>Ja, neko dokazilo.
+
+00:48:45.700 --> 00:48:46.826
+<v Mark Bizilj>autentikacijo.
+
+00:48:46.826 --> 00:48:54.228
+<v Mark Bizilj>Ja, in pač oni to rabijo, zato ker je pač vezani, je pač to morajo imeti zaradi zakonov, ne?
+
+00:48:54.228 --> 00:48:57.044
+<v Mark Bizilj>Torej, Bitstamp je slovenska firma.
+
+00:48:57.044 --> 00:48:59.619
+<v Mark Bizilj>Naredila sta jo Nejc in Damijan.
+
+00:48:59.619 --> 00:49:00.119
+<v Mark Bizilj>Ka?
+
+00:48:59.860 --> 00:49:01.340
+<v Alan Rener>Pa ne, naš Nejc.
+
+00:49:01.340 --> 00:49:02.276
+<v Mark Bizilj>Ne, drug ne.
+
+00:49:02.276 --> 00:49:12.259
+<v Mark Bizilj>In so pač ena izmed prvih menjalnic, ki pa plus ta menjalnica dejansko zgleda lepo, kar je zanimivo za slovenske spletne strani.
+
+00:49:12.259 --> 00:49:13.273
+<v Mark Bizilj>No ok, dobro.
+
+00:49:13.273 --> 00:49:22.320
+<v Mark Bizilj>Stare slovenske spletne strani zgledajo na en način in novejše so zdaj dost polše, ker je celo kakšen dizajner vmes.
+
+00:49:22.050 --> 00:49:24.030
+<v Alan Rener>Tako, evo, to tako je treba.
+
+00:49:25.280 --> 00:49:32.316
+<v Mark Bizilj>V glavnem, no in pač, plus so pač imeli čez evropsko, evropsko pač ta SEPA sistem, nekogar ga Mt.
+
+00:49:32.316 --> 00:49:45.953
+<v Mark Bizilj>Gox ni imel, in teda in so pač trenutno so na prvem ali pa drugem mestu, kar se tiče volumna transakcij, ki gre čez, v bistvu ali pa med prvih tri, ki so zdaj pač na Kitajskem tudi ratale.
+
+00:49:45.953 --> 00:49:51.175
+<v Mark Bizilj>Pač je ratal Bitcoin dol, ki je popular in gre ful volumna tudi tam čez.
+
+00:49:51.175 --> 00:49:59.009
+<v Mark Bizilj>V glavnem, za Slovenijo je pač Bitstamp najbolj primeren, ker če nič druzga so slovenska firma, v Kranji so.
+
+00:49:59.009 --> 00:50:05.610
+<v Mark Bizilj>In pač ti greš tam čez, se uveriš in potem lahko kupuješ, pač tako da jim pošleš položnico.
+
+00:50:05.610 --> 00:50:16.490
+<v Mark Bizilj>Zdaj, njihova banka je dejansko v Angliji in tudi zaradi spet raznih razlogov so registrirani v Angliji, ampak pač sedež in vsi ljudje so v Sloveniji.
+
+00:50:16.490 --> 00:50:22.728
+<v Mark Bizilj>Čeprav, se mi zdi, imajo neki suport ljudi tudi v Angliji, zaradi zelo učnih razlogov.
+
+00:50:22.728 --> 00:50:23.526
+<v Mark Bizilj>To je bilo.
+
+00:50:23.526 --> 00:50:26.500
+<v Mark Bizilj>Hvala, da ste pripravljeni na naši kanal.
+
+00:50:25.700 --> 00:50:27.940
+<v Alan Rener>Hvala, da ste pripravljeni na naši kanal.
+
+00:50:27.680 --> 00:50:28.189
+<v Mark Bizilj>več.
+
+00:50:28.189 --> 00:50:29.460
+<v Mark Bizilj>Ne, pač...
+
+00:50:29.860 --> 00:50:31.880
+<v Alan Rener>Zdaj, zdaj, zdaj, Hvala.
+
+00:50:31.700 --> 00:50:36.447
+<v Mark Bizilj>Ne vem, pač angliški suport je lažje, če kaj je angliški.
+
+00:50:36.447 --> 00:50:49.439
+<v Mark Bizilj>In oni so, pač, ko bi rekel, en izmed najbolj, pač razen Outfit 7 so verjetno ta drugi najbolj special startup v Sloveniji, za kateri več ima nobeni slišal.
+
+00:50:49.439 --> 00:51:02.099
+<v Mark Bizilj>Pred parimi meseci so od nekega investment za devet dobili tako deset milijonov dolarjev, kar je največji investment v slovensko, pač tak startup firmo.
+
+00:51:02.099 --> 00:51:02.599
+<v Mark Bizilj>sploh.
+
+00:51:02.598 --> 00:51:04.764
+<v Mark Bizilj>To no, glavno je Bitstamp.
+
+00:51:04.764 --> 00:51:15.674
+<v Mark Bizilj>In pač ti greš tja, lahko pač prodaš bitcoine in potem jih daš ven iz njihove pač menjalnice čim prej, zato ker pač tam niso varni.
+
+00:51:15.674 --> 00:51:23.669
+<v Mark Bizilj>Sicer Bitstamp ima zelo dobro, so na zelo dobrom glasu v smislu, da še nikoli niso bili zhekani.
+
+00:51:23.669 --> 00:51:29.166
+<v Mark Bizilj>In kakor zdaj že tako tri leta recimo operirajo, je to zelo dobro.
+
+00:51:29.166 --> 00:51:29.666
+<v Mark Bizilj>Super.
+
+00:51:29.666 --> 00:51:39.160
+<v Mark Bizilj>Ja, to, zdaj še lažji način, kako v Sloveniji dobiš bitcoine, je to, da jih greš na bitcoin bankomat in jih kupiš.
+
+00:51:38.900 --> 00:51:41.280
+<v Alan Rener>Super, to moram enkrat probati.
+
+00:51:41.200 --> 00:51:55.667
+<v Mark Bizilj>Ja, to je Hostel Tresor Čopova 38 v Ljubljani, a je šla na glavna cesta, če je v centru, nekje na polovici, je en tak mali Hostel Tresor in noter imajo avtomat in prideš tja, daš noter evre.
+
+00:51:55.667 --> 00:52:09.372
+<v Mark Bizilj>In ti da ven papirnato denarnico ali pa ti pošle na, pač če imaš denarnico na telefonu, oziroma če imaš spletno denarnico, imaš vse spletne denarnice, imajo aplikacijo za telefone.
+
+00:52:09.372 --> 00:52:19.499
+<v Mark Bizilj>Ok, to je to in če si trgovec, imaš v Sloveniji mojbitcoin.si, kjer ti bo, oni ti lahko zrihtajo integracijo z tvojim POS terminalom.
+
+00:52:19.499 --> 00:52:20.260
+<v Mark Bizilj>Ho, super.
+
+00:52:20.050 --> 00:52:22.056
+<v Alan Rener>Pa jeh je še kaj?
+
+00:52:22.056 --> 00:52:22.556
+<v Alan Rener>Ja.
+
+00:52:22.200 --> 00:52:27.818
+<v Mark Bizilj>Je na strani Coinmap v Sloveniji približno 50 trgovcev, ki sprejme Bitcoin.
+
+00:52:27.818 --> 00:52:41.600
+<v Mark Bizilj>Sicer tako ena polovica od teh je, pač so spletne trgovine, polovica od teh so ta prave trgovina, pač okoli Čopove so tako 3-4 kafiči, ki sprejmejo Bitcoin, pa ena trgovina z oblačili.
+
+00:52:41.700 --> 00:52:48.630
+<v Alan Rener>Ej, toliko so, recimo, vrednost bitcoina raste zelo kaotično, gre gor in dol.
+
+00:52:48.630 --> 00:52:49.800
+<v Alan Rener>Se spreminja.
+
+00:52:49.800 --> 00:52:57.630
+<v Alan Rener>Ja, se spreminja, čeprav gledam tle na tem Bitstampu, je relativno stabilno nekaj časa.
+
+00:52:57.630 --> 00:52:58.130
+<v Alan Rener>Ok.
+
+00:52:57.630 --> 00:53:05.583
+<v Mark Bizilj>Če zelo delč pogledaš, je stabilna, če od blizu pogledaš, se spremenja za 30 evrov gor in dol vsak dan.
+
+00:53:05.583 --> 00:53:20.476
+<v Mark Bizilj>Zdaj, kaj je cena okolj 350, jaz meram v dolarih, gledam, ne vem, večja številka, ampak okoli recimo ojerih, če je cena recimo okolj 350 evrov, pa se spremenja za 30 evrov gor in dol.
+
+00:53:20.476 --> 00:53:41.880
+<v Mark Bizilj>je to dosti bolj kako je bila cena ne vem 70 evrov in se je spremenila za 10 evrov gor in dol večji večji, ki je volumen večji, ki je ljudi, ki to uporabljajo večji, ki je vedro v katerem pač plava plavajo bitkojni menj se bo voda gibala če ga malo streseš Hvala.
+
+00:53:42.200 --> 00:54:06.708
+<v Alan Rener>To sem mislil vprašati, te kafiči in trgovine, ki prodajo za bitcoine kakšne manjše stvari, ne vem, ki pride v, ne vem koliko bi to bilo, ni celo, koliko ničel bitcoinov, recimo neko vrednost za dva evra in cena bitcoina niha zelo visoko, kako, kaj, odvisno v kateri trenutek prideš tam noter, daš.
+
+00:54:06.708 --> 00:54:13.040
+<v Alan Rener>Ti tako vedno daš nič celih nič, nič, nič, nič, ne vem koliko bitcoin, ampak.
+
+00:54:12.700 --> 00:54:14.773
+<v Mark Bizilj>Ja, pač tako je, zelo simple.
+
+00:54:14.773 --> 00:54:21.133
+<v Mark Bizilj>Pač eno, pač to je ta najbolj, ko bi rekel, neoptimalen način, kako uporabljati bitcoine.
+
+00:54:21.133 --> 00:54:21.705
+<v Mark Bizilj>Ja, svi.
+
+00:54:21.705 --> 00:54:28.637
+<v Mark Bizilj>V svetu za mehne stvari je, no, postopek je tak, si tega lahko povem, kako kupiš pivo z bitcoino.
+
+00:54:28.637 --> 00:54:34.426
+<v Mark Bizilj>Pač eno, vse cene so in bojo še kar nekaj cajta vezane na pač lokalno valuto, ne?
+
+00:54:34.426 --> 00:54:38.429
+<v Mark Bizilj>In potem pač njihov POS terminal gre preveriti ceno, ne?
+
+00:54:38.429 --> 00:54:48.291
+<v Mark Bizilj>In ti to ceno pač izpiše, pokaže ti QR kodo, katero slika s telefonom, v tej QR kodi je njihov naslov, plus koliko je pač vrednost nakupa.
+
+00:54:48.291 --> 00:54:56.510
+<v Mark Bizilj>In potem se ti to že vse izpolne na telefonu in samo klikneš plačaj, pomožno s tipinko, odronoto pišeš in to je to.
+
+00:54:56.510 --> 00:55:03.650
+<v Alan Rener>A torej oni postavijo, ja, okej, potem je bilo ono moje vprašanje, niti nimalo toliko vese, to je bolj praktično, ja.
+
+00:55:03.700 --> 00:55:09.580
+<v Mark Bizilj>Pač, dokor Bitcoin ni totalno zavlado v svetu, je vezano na lokalno valuto.
+
+00:55:09.280 --> 00:55:15.929
+<v Alan Rener>Ja, cena je v evrih in potem preden plačaš, preveri koliko je vrednost v bitcoinih, jaz sem tisto daš.
+
+00:55:15.929 --> 00:55:21.600
+<v Alan Rener>Ni, da je cena postavljena v bitcoinih, to ostane toliko bitcoinov, ampak toliko evrov.
+
+00:55:21.860 --> 00:55:29.900
+<v Mark Bizilj>Ja, Bitcoin tukaj uporabljaš samo kot sredstvo transakcije, namest Visa kartice, namest dnarja.
+
+00:55:30.200 --> 00:55:31.872
+<v Alan Rener>Ja, način plačila.
+
+00:55:31.872 --> 00:55:32.372
+<v Alan Rener>Ja.
+
+00:55:32.151 --> 00:55:37.076
+<v Alan Rener>Ok, ima smiselno, vediš, ki jaz nimam pojma v dnarju.
+
+00:55:37.076 --> 00:55:39.120
+<v Alan Rener>Prosto tako vprašanje.
+
+00:55:39.580 --> 00:55:47.040
+<v Mark Bizilj>Vse, ampak ej, verjem, to je ta prva stvar, ki me večino ljudi vprašuje, ko greš kupiti kavo ali pivo z bitko.
+
+00:55:47.700 --> 00:55:52.983
+<v Alan Rener>Ja, veš, praktično, to je Bitcoin je taka ezoterična zadeva na nek način.
+
+00:55:52.983 --> 00:55:53.924
+<v Alan Rener>Ja, ja, itak.
+
+00:55:53.924 --> 00:56:00.220
+<v Alan Rener>In normalno nas zanima praktična uporaba tega, konkretno, tisto z vsakdanjimi zadevami.
+
+00:55:59.920 --> 00:56:08.457
+<v Mark Bizilj>Pa če na telefonu imaš denarnico, pa če na POS terminalu ti pokažejo QR kode, slikaš, klikneš pošli in to je to.
+
+00:56:08.457 --> 00:56:12.878
+<v Mark Bizilj>In čez tri sekunde bo na terminalu pisal plačilo izvedeno.
+
+00:56:12.878 --> 00:56:13.378
+<v Mark Bizilj>Jasno.
+
+00:56:13.336 --> 00:56:14.860
+<v Mark Bizilj>Tudi je zelo simpel.
+
+00:56:14.700 --> 00:56:15.924
+<v Alan Rener>Juhu, jasno.
+
+00:56:15.924 --> 00:56:19.700
+<v Alan Rener>Ok, zdaj, kako pa vse to skupaj dela?
+
+00:56:19.880 --> 00:56:21.000
+<v Mark Bizilj>Ja.
+
+00:56:21.000 --> 00:56:26.050
+<v Alan Rener>Kako vemo, kdo naredi nekaj, kako cel svet ve?
+
+00:56:26.050 --> 00:56:31.540
+<v Alan Rener>Kako tisti v, kako oni v Kaliforniji ve, da sem...
+
+00:56:32.200 --> 00:56:33.997
+<v Mark Bizilj>kupo pivo v Sloveniji.
+
+00:56:33.997 --> 00:56:36.937
+<v Mark Bizilj>Torej, v bistvu so dva omrežja skor.
+
+00:56:36.937 --> 00:56:50.493
+<v Mark Bizilj>En je tako instantan, kjer se v bistvu, kjer se pač vse transakcije v živo dogajajo, pač, kjer gre iz mojega telefona do tvojega POS terminala, to plačilo bo plačeno.
+
+00:56:50.493 --> 00:56:53.515
+<v Mark Bizilj>Mislim, ta transakcija se je izvedla.
+
+00:56:53.515 --> 00:57:00.865
+<v Mark Bizilj>In to se pač, to je dokaj instantno in gre pač čez te node, čez te node se pač Hvala lepa.
+
+00:57:00.865 --> 00:57:14.177
+<v Mark Bizilj>Če se te polne node vrnarence se to razširi, potem vsake deset minut se pa Bitcoin v mreži preveri vse transakcije, ki so se zgodile v teh zadnjih desetih minutah.
+
+00:57:14.177 --> 00:57:15.565
+<v Mark Bizilj>To je rudarjenje.
+
+00:57:15.565 --> 00:57:17.852
+<v Mark Bizilj>Rudarjenje ima dve lasnosti.
+
+00:57:17.852 --> 00:57:23.160
+<v Mark Bizilj>Eno je, da dela bitcoine, dokler bojo novi bitcoini še obstajali.
+
+00:57:24.700 --> 00:57:26.900
+<v Alan Rener>Dokrih bo lahko delal?
+
+00:57:26.900 --> 00:57:35.544
+<v Mark Bizilj>Ja, pač trenutno vsake deset minut je prva transakcija v temu, reče se blok, v temu bloku je gre k rudarju in je 25 bitcoinov.
+
+00:57:35.544 --> 00:57:43.640
+<v Mark Bizilj>In potem so vse, pač v tem bloku so zatem vse druge transakcije, ki so se zgodile v omrežju v zadnjih desetih minutah.
+
+00:57:43.980 --> 00:57:51.340
+<v Alan Rener>Čakaj, da je razumljivo, tih si rekel dva omrežja, torej tisto prvo, ki si rekel, ki gleda vse transakcije.
+
+00:57:51.340 --> 00:57:53.500
+<v Mark Bizilj>To je čisto nevidno uporabniku, da ste dva omrežja.
+
+00:57:53.200 --> 00:57:57.612
+<v Alan Rener>Ja, seveda, to govorimo zdaj v magiji v ozadju.
+
+00:57:57.612 --> 00:57:58.112
+<v Alan Rener>Ja.
+
+00:57:57.894 --> 00:58:04.371
+<v Alan Rener>Kaj, tisto omrežje samo spremlja transakcije in pošilja v tisti blok?
+
+00:58:04.371 --> 00:58:07.000
+<v Alan Rener>To mi namreč ni čisto jasno.
+
+00:58:07.200 --> 00:58:19.460
+<v Mark Bizilj>V omrežju so pač tvoji javni ključ je podpisal moj privatni ključ in zato so se pač stvari, se je lastništvo teh bitcoinov iz mojega računa šlo na tvojega.
+
+00:58:19.460 --> 00:58:27.140
+<v Alan Rener>V bistvu se nobena transakcija zares ne zgodi, ampak je samo informacija.
+
+00:58:27.200 --> 00:58:29.601
+<v Mark Bizilj>Se zgodijo, ampak niso overjene.
+
+00:58:29.601 --> 00:58:39.278
+<v Mark Bizilj>V teh desetih minutah se lahko jaz naredim lažne transakcije, ampak potem, ko ratajo overjene, vse one lažne transakcije zginajo.
+
+00:58:39.278 --> 00:58:41.379
+<v Mark Bizilj>Kako zdaj to overjanje dela?
+
+00:58:41.379 --> 00:58:42.954
+<v Mark Bizilj>To je pač rudarjenje.
+
+00:58:42.954 --> 00:58:56.458
+<v Mark Bizilj>Obstaja nek pač sistem, ki ga je Adam Back izumu za, ne vem, 2000 neki, izumu za v bistvu kot ideja, kako se ustavi spam, ki se imenuje pač proof of work ali pa ne vem, dokaz dela.
+
+00:58:56.458 --> 00:59:03.884
+<v Mark Bizilj>Ideja je bila taka, pač vsakič, ko ti hočeš poslati pošto, more tvoj računalnik rešiti nek problem.
+
+00:59:03.884 --> 00:59:09.961
+<v Mark Bizilj>In zdaj, če ti hočeš poslati eno ali pa deset pošt, je to pač, bo tako rešil, ne?
+
+00:59:09.961 --> 00:59:13.187
+<v Mark Bizilj>Če pa hočeš poslati deset milijonov pošt...
+
+00:59:13.187 --> 00:59:17.763
+<v Mark Bizilj>Potem pa boš mogel neko resno računalniško moč v to usmeriti.
+
+00:59:17.763 --> 00:59:19.188
+<v Mark Bizilj>To je pač ta ideja.
+
+00:59:19.188 --> 00:59:24.665
+<v Mark Bizilj>In za overjanje blok se naredi s tem, da se reši nek matematičen problem.
+
+00:59:24.665 --> 00:59:25.640
+<v Mark Bizilj>Reši se hash.
+
+00:59:25.840 --> 00:59:31.940
+<v Alan Rener>Zdaj govorimo o overjanju bloka ali posamezne transakcije.
+
+00:59:31.700 --> 00:59:41.062
+<v Mark Bizilj>Ok, blok je uverjanje, pač ko so transakcije dane v blok, so uverjene.
+
+00:59:41.062 --> 00:59:44.940
+<v Mark Bizilj>Pač blockchain se to imenuje.
+
+00:59:44.700 --> 00:59:48.020
+<v Alan Rener>Ja, pač veriga, ker je veriga blokov.
+
+00:59:48.020 --> 00:59:50.040
+<v Mark Bizilj>Ja, veriga transakcij.
+
+00:59:49.700 --> 00:59:57.298
+<v Alan Rener>Nekaj, še meni se zdi, da smo malo vrnili nazaj, ampak ima zelo povezano s tem.
+
+00:59:57.298 --> 01:00:05.281
+<v Alan Rener>Mi smo rekli, da bitcoina samega po sebi ni, je samo informacija, da ti nekaj imaš.
+
+01:00:05.281 --> 01:00:12.976
+<v Alan Rener>In zdaj, tisti moj javni ključ pove, da ta denarnica ima toliko bitcoinov noter.
+
+01:00:12.976 --> 01:00:16.823
+<v Alan Rener>In jaz zdaj upravim transakcijo, ki je …
+
+01:00:16.823 --> 01:00:20.766
+<v Alan Rener>Podpisana z mojim privatnim ključem, jaz?
+
+01:00:20.766 --> 01:00:21.266
+<v Alan Rener>Ja.
+
+01:00:21.055 --> 01:00:27.980
+<v Alan Rener>In to recimo tebi pošljem to in ti jo podpišeš za svojim javnim ključem.
+
+01:00:28.920 --> 01:00:29.475
+<v Mark Bizilj>skriješ.
+
+01:00:29.475 --> 01:00:43.842
+<v Mark Bizilj>Ja, ti bom povedal, zato bomo dal link do enega, škoda, ki ti tega še nisem dal do zdaj, pa tudi ga niti le v zapiski ga moram še dodati, pa še link do ene infografike, ki gre korak za korakom, kako to dela.
+
+01:00:43.842 --> 01:00:48.422
+<v Mark Bizilj>Ker je, nažalost je to v glasu zelo težko razložiti, da se razume.
+
+01:00:48.422 --> 01:00:48.977
+<v Mark Bizilj>Aha, ok.
+
+01:00:48.977 --> 01:00:50.088
+<v Mark Bizilj>A pa kje se tem?
+
+01:00:50.088 --> 01:00:57.167
+<v Mark Bizilj>Pač bitkojni so narejeni, ko je blok rešen in je pač recimo originalno bilo 50 kovancev danih rudarju.
+
+01:00:57.167 --> 01:00:59.318
+<v Mark Bizilj>To je ta prvič, če se naredijo.
+
+01:00:59.318 --> 01:01:09.520
+<v Mark Bizilj>In od takrat naprej je veriga transakcij iz ene osebe do druge do naslednje, ki se razteza čez čas od takrat, ko so bili bitcoini narejeni do zdaj.
+
+01:01:09.520 --> 01:01:13.060
+<v Mark Bizilj>Torej vsaka nova transakcija je vezana na prejšnjo.
+
+01:01:13.040 --> 01:01:16.760
+<v Alan Rener>Zato je tako velika ta blok, veriga bloka.
+
+01:01:16.700 --> 01:01:17.285
+<v Mark Bizilj>25 giga.
+
+01:01:17.285 --> 01:01:18.236
+<v Mark Bizilj>Ja, točno to.
+
+01:01:18.236 --> 01:01:28.180
+<v Mark Bizilj>Ker so pač notri vse transakcije in jih ti lahko pač, zato je, da veš, da je ta zadnja transakcija prava, moraš jih overit vse za nazaj.
+
+01:01:28.180 --> 01:01:31.860
+<v Alan Rener>In to vsakič znova, vsakih deset minut.
+
+01:01:31.700 --> 01:01:38.074
+<v Mark Bizilj>Vsem pač, on si shrani, pač trenutno, pač shrani si, kaj vedo zdaj in potem se mu dodaja.
+
+01:01:38.074 --> 01:01:43.373
+<v Mark Bizilj>Ta prvič pa ja, pač, ko ta prvič to nalagaš, bo računalnik mlev neki časa.
+
+01:01:43.373 --> 01:01:47.598
+<v Mark Bizilj>Ne samo, da bo vsa internet poraba, bo tudi mlev neki časa.
+
+01:01:47.598 --> 01:01:50.606
+<v Mark Bizilj>Pač to vsi procesorji na 100%, vidite, da.
+
+01:01:50.606 --> 01:01:58.125
+<v Mark Bizilj>Spet, če imaš ta poln klient, ki je, pač, ni toliko zelo, pač je bolj geekovski, kot kar uporabniški, ne?
+
+01:01:58.125 --> 01:01:58.625
+<v Mark Bizilj>Ja.
+
+01:01:58.200 --> 01:02:00.340
+<v Alan Rener>Ki omogoča rudarjenje, kar si rekel.
+
+01:02:00.340 --> 01:02:05.004
+<v Mark Bizilj>Ne, ne, originalno, originalno je omogočo rudarjenje, zdaj ga ne več.
+
+01:02:05.004 --> 01:02:06.626
+<v Mark Bizilj>Ja, ki tako nima smisla.
+
+01:02:06.626 --> 01:02:07.978
+<v Mark Bizilj>Ker nima smisla, ja.
+
+01:02:07.978 --> 01:02:13.385
+<v Mark Bizilj>Torej, vsake deset minut se naredi ta nov blok, kjer rudar reši ta hash problem.
+
+01:02:13.385 --> 01:02:20.145
+<v Mark Bizilj>ki ga lahko reši samo tako, da vrže pač ob ta problem, pač hash smo rekli, da je enostranska enačba.
+
+01:02:20.145 --> 01:02:26.566
+<v Mark Bizilj>In v bistvu sistem reče, najdi mi hash, ki ima neko karakteristiko, recimo tri nule na začetku.
+
+01:02:26.566 --> 01:02:27.985
+<v Mark Bizilj>In zdaj računalnik...
+
+01:02:27.985 --> 01:02:38.868
+<v Mark Bizilj>Edin način, da najde hash s tri nulami na začetku je, da pač hasha en kup različnih naključnih podatkov, dokler ne najde enega hasha, ki ima tri nule na začetku.
+
+01:02:38.868 --> 01:02:41.571
+<v Mark Bizilj>Edin način je, da brute force-a problem.
+
+01:02:41.571 --> 01:02:45.627
+<v Mark Bizilj>In pač, torej, zato pač vse to šteje se v hashih na sekundo.
+
+01:02:45.627 --> 01:02:49.006
+<v Mark Bizilj>Kolk hashov na sekundo lahko pač sistem proizvede.
+
+01:02:49.006 --> 01:02:55.292
+<v Mark Bizilj>No in ko rešeš ta en problem, tisti, ki ga v teh desetih minutah prvi reši, Tisti pač dobi...
+
+01:02:55.292 --> 01:02:59.010
+<v Mark Bizilj>50, znamo, zdaj 25 bitkonov in pač se on zapakira blok.
+
+01:02:59.010 --> 01:03:06.310
+<v Mark Bizilj>In pač plus njegov software pač uveri, da so vse transakcije pravi in zapakira blok in potem je to uverjeno.
+
+01:03:06.310 --> 01:03:13.110
+<v Alan Rener>A pa kako je uverjeno s tem, da nekaj reče, daj najdi mi heš, ki se začne na tri nule, kako je to?
+
+01:03:13.110 --> 01:03:15.750
+<v Mark Bizilj>Tisti ni del uverjene, tisti je samo zato, da pač...
+
+01:03:15.750 --> 01:03:17.010
+<v Alan Rener>A ja, da nekaj dela.
+
+01:03:16.750 --> 01:03:19.090
+<v Mark Bizilj>Da je časovno, ja, točno to.
+
+01:03:18.790 --> 01:03:20.530
+<v Alan Rener>Da nekaj dela, okej.
+
+01:03:21.200 --> 01:03:21.771
+<v Mark Bizilj>Razumem.
+
+01:03:21.771 --> 01:03:33.480
+<v Mark Bizilj>Pač tisto je tam zato, da moraš neke energije dati v to, da pač ta vložek energije je tisto, kar v bistvu zaščitijo mreži, ker po mojem mnenju da Bitcoinu vrednost.
+
+01:03:33.480 --> 01:03:35.300
+<v Alan Rener>Točno, to je to, samo kot to reči, ja.
+
+01:03:35.200 --> 01:03:43.384
+<v Mark Bizilj>Trenutno, če hočeš pač overiti en blok, moraš dati zelo veliko energije v to omrežje, ker je omrežje rudarjev dejansko ogromno.
+
+01:03:43.384 --> 01:03:54.274
+<v Mark Bizilj>Zato pač tisti, ki, če bi nekdo imel zelo veliko energije, zelo veliko računalniške energije in bi lahko pač, ideja je v tem, da pač ne bo isti rudar večkrat zaporedoma.
+
+01:03:54.274 --> 01:03:55.111
+<v Mark Bizilj>Bloka izbroj.
+
+01:03:55.111 --> 01:04:01.877
+<v Mark Bizilj>Zato, ker če ima nekdo kontrola nad večjimi bloki, zaporedoma potem lahko začne spreminjati zadeve noter.
+
+01:04:01.877 --> 01:04:07.225
+<v Mark Bizilj>Zato, ker pač, ker so pa bloki pač naključno, naključni, če je blok naroben ali en.
+
+01:04:07.225 --> 01:04:13.798
+<v Mark Bizilj>Če ga nasledna oseba, ko najde naslednjega, vidi, da je zanazaj nekaj narobe in zdaj je v bloku vržen.
+
+01:04:13.798 --> 01:04:22.111
+<v Mark Bizilj>Ampak če ima pa nekdo toliko moči, da lahko večjih zaporedoma naredi, potem pa lahko sam ignorira to, da je nekaj narobe z njimi.
+
+01:04:22.111 --> 01:04:37.124
+<v Mark Bizilj>In pač s tem lahko pol dela fejk transakcije oziroma dela, mislim, ne more delati fejk transakcije v smislu, da kar dela, da bi ti ukradl denar, ampak lahko pa eno transakcijo, ki jo on naredi, jo lahko dvakrat ali pa trikrat ponovi.
+
+01:04:37.124 --> 01:04:37.640
+<v Mark Bizilj>No vi...
+
+01:04:37.700 --> 01:04:43.664
+<v Alan Rener>To je bilo to primer z enim rudarjem, ki je prišel kakšen dva meseca nazaj, tri.
+
+01:04:43.664 --> 01:04:46.720
+<v Alan Rener>Ni bilo neki takega, ko je prišel čez 50.
+
+01:04:46.700 --> 01:04:51.630
+<v Mark Bizilj>Nikoli ni bilo še napada, so pa ljudje definitivno prišli čez 51%.
+
+01:04:51.630 --> 01:05:10.378
+<v Mark Bizilj>Zdaj nekako vemo, ko rudarjenje dela, na približno, pač vsak nov blok se poveže z zadnjimi in je pač dolga veriga, ki gre vse od začetka, ko je pač Satoshi prvi blok izkopil in vnoter se zapakirajo in uverijo vse transakcije v zadnjih desetih minutah.
+
+01:05:10.378 --> 01:05:15.831
+<v Mark Bizilj>Ko so enkrat transakcije ta prvič uverjene, so že dokaj zihar, da so res.
+
+01:05:15.831 --> 01:05:24.495
+<v Mark Bizilj>In zdaj večino klientov pač počaka tri transakcije, pač lih iz zara tega, če bi nekdo kaj čudnega delal z njimi, ne.
+
+01:05:24.495 --> 01:05:30.247
+<v Mark Bizilj>Pač preden so bitkonji zares zihar, morajo biti tri bloki rešeni ali pa šest.
+
+01:05:30.247 --> 01:05:32.263
+<v Mark Bizilj>Pač kukor, če boš recimo...
+
+01:05:32.263 --> 01:05:40.330
+<v Mark Bizilj>In kupati kavo, potem za prodajalca, v bistvu ta izguba tega ni tako pomembna, tako da ne boš v neč počakal.
+
+01:05:40.330 --> 01:05:44.962
+<v Mark Bizilj>Če boš odkupati recimo računalnik, bo mogoče počakal 10 minut.
+
+01:05:44.962 --> 01:05:49.817
+<v Mark Bizilj>Zdaj, eno kar moraš razumeti je, če greš ti kupati stvari z Viso.
+
+01:05:49.817 --> 01:05:58.406
+<v Mark Bizilj>prodajalec bo ta denar videl še le čez tedne, plus vmes lahko ti Viso pokličeš in rečeš, da boš obrnil transakcijo.
+
+01:05:58.406 --> 01:06:04.980
+<v Mark Bizilj>In potem pride dolga tožba in ne vem kaj se zgodi, ampak se krega ta kupec in trgovalec.
+
+01:06:04.980 --> 01:06:12.300
+<v Mark Bizilj>Pri bitkojnu, ko ti si edini, ki kupec ne more od tebe dobiti denarja, samo ti mu ga lahko pošleš.
+
+01:06:12.300 --> 01:06:14.466
+<v Mark Bizilj>Transakcije so vse enosmerne.
+
+01:06:14.466 --> 01:06:19.620
+<v Mark Bizilj>Ampak, ko ga enkrat pošleš, ga ne moreš dobiti nazaj, razen če ti ga.
+
+01:06:19.620 --> 01:06:23.130
+<v Mark Bizilj>pač tisti, ki si mu ga poslal, hoče dati nazaj.
+
+01:06:23.130 --> 01:06:26.043
+<v Mark Bizilj>Če ti ga noči dati nazaj, ne moreš nič.
+
+01:06:26.043 --> 01:06:33.513
+<v Mark Bizilj>Ok, v glavnem, torej recimo pač, ne vem, če so uverjene za tri bloke, je to že pač zelo, zelo zihar.
+
+01:06:33.513 --> 01:06:38.219
+<v Mark Bizilj>Ne vem, če boš kupil avto, bo trgovec mogoče počakal tri bloke.
+
+01:06:38.219 --> 01:06:42.327
+<v Mark Bizilj>Prednjega, mislim, ne prednjega, recimo prednjega bodo.
+
+01:06:42.327 --> 01:06:46.360
+<v Mark Bizilj>Če boš kupil letalonosilko, pa bo počakal šest blokov.
+
+01:06:46.360 --> 01:06:51.290
+<v Mark Bizilj>Če nekaj za šest blokov narobe, potem bo šlo celo omrežje k vragu.
+
+01:06:51.410 --> 01:07:01.970
+<v Alan Rener>Torej bo počakal, kaj, šest blokov bo počakal eno uro skoraj, da se preverijo.
+
+01:07:01.970 --> 01:07:03.690
+<v Mark Bizilj>Da se, ja.
+
+01:07:03.690 --> 01:07:04.650
+<v Alan Rener>Ne preverijo.
+
+01:07:05.180 --> 01:07:08.616
+<v Mark Bizilj>Da je tvoja transakcija to globoko že v verigi.
+
+01:07:08.616 --> 01:07:09.128
+<v Mark Bizilj>Ja, no.
+
+01:07:09.128 --> 01:07:12.418
+<v Mark Bizilj>Kaj praviš, bolj kaj globoko, bolj zihar, ne?
+
+01:07:12.418 --> 01:07:12.918
+<v Mark Bizilj>Mhm.
+
+01:07:12.711 --> 01:07:20.753
+<v Mark Bizilj>S tem, ko rudariš, ne, pač tisti, ki zmaga, tisti, ki prvi reši to, ta račun, ne, tisti dobi 25 bitcoinov, no.
+
+01:07:20.753 --> 01:07:29.819
+<v Mark Bizilj>In to je pač ena izmed teh stvari, ki jih je se to še donoter, da pač A, regulira, kako hitro mreži raste in B, pač da neko.
+
+01:07:29.819 --> 01:07:33.840
+<v Mark Bizilj>Pač motivacijo za ljudi da dejansko skrbijo za omrežje.
+
+01:07:35.010 --> 01:07:38.950
+<v Alan Rener>Ampak teh deset minut je vedno deset minut, se pravi, ko se ta...
+
+01:07:38.700 --> 01:07:46.419
+<v Mark Bizilj>V bistvu tako je, vsake dva tedna se omrežje rekalibrira, da je težavnost problema spet traja.
+
+01:07:46.419 --> 01:07:54.138
+<v Mark Bizilj>Zdaj, hec je v tem, da nova oprema na omrežju prehaja na toliko hitro, da je dva tedna premal.
+
+01:07:54.138 --> 01:08:00.625
+<v Mark Bizilj>Tako da na konc teh dveh tednov je v bistvu čas med bloki sedem minut ponavadi.
+
+01:08:00.625 --> 01:08:02.760
+<v Mark Bizilj>Razumeš, to omrežje raste.
+
+01:08:02.660 --> 01:08:04.500
+<v Alan Rener>Ja, toliko računske moči se...
+
+01:08:04.220 --> 01:08:06.620
+<v Mark Bizilj>Nemogoče, nepojemljivo hiter.
+
+01:08:06.700 --> 01:08:14.640
+<v Alan Rener>To sem si uproboval predstavljati, kako mora to biti, ne vem, si ne morem, si uproboval, ma ne morem.
+
+01:08:14.760 --> 01:08:32.800
+<v Mark Bizilj>No sej, torej, pač originalno, kukor si se to že to zamislil, bi pač vsi, je bilo tako, je bil en procesor, ena, pač vsak procesor na, ali pa vsak računalnik, pač vsak fizičen računalnik na omrežju ima isto volilno moč recimo temu, ne?
+
+01:08:33.200 --> 01:08:34.103
+<v Alan Rener>Ja, vse.
+
+01:08:34.103 --> 01:08:37.600
+<v Alan Rener>Vsak je imel možnost to početi.
+
+01:08:37.600 --> 01:08:39.180
+<v Alan Rener>Zdaj nima več.
+
+01:08:39.180 --> 01:08:41.226
+<v Mark Bizilj>To je bila ideja originalna.
+
+01:08:41.226 --> 01:08:51.093
+<v Mark Bizilj>Zdaj, pač malo je bilo, pač oni potem delo izračunajo, če imaš ok, če imaš toliko procesorjev, je to, ki treba, pa kakšen bo približno.
+
+01:08:51.093 --> 01:08:53.212
+<v Mark Bizilj>Zdaj, tu je šlo malo k vragu.
+
+01:08:53.212 --> 01:08:59.132
+<v Mark Bizilj>Pač z najboljšimi procesori lahko dobiš kilo haše na sekundo, torej neki tisoč...
+
+01:08:59.132 --> 01:09:00.813
+<v Mark Bizilj>Tisoč hešev na sekundo.
+
+01:09:00.813 --> 01:09:06.586
+<v Mark Bizilj>To je bilo 2010 do 2011, pač vse v 2009 pa do 2011, zgodne 2011 so tako delali.
+
+01:09:06.586 --> 01:09:10.387
+<v Mark Bizilj>Potem je nekdo pokruntil, da imajo grafične kartice.
+
+01:09:10.387 --> 01:09:15.283
+<v Mark Bizilj>Ful jeder, ki so zelo neumna, ampak za to vrsto izračunov so zakon.
+
+01:09:15.283 --> 01:09:27.196
+<v Mark Bizilj>In potem so ljudje pa začeli delati kište, ki so imeli not po štir grafične ali pa šest grafičnih kartic, pa če vse, ki imajo računalnik, so bili grafične kartice.
+
+01:09:27.196 --> 01:09:41.520
+<v Mark Bizilj>In si imel pač en kup teh kišt in si imel, pač si lahko tako imel več moči, ne, in to pač, grafične kartice so šle na mega haše, ne, pač najboljše grafične kartice so imele, ne vem, 650 mega haše.
+
+01:09:41.520 --> 01:09:44.517
+<v Mark Bizilj>To je bil, to je bil pač naslednji korak.
+
+01:09:44.517 --> 01:09:54.310
+<v Mark Bizilj>In zdaj, omrežje je zmeram raste, pač krivulja je zmeram ista, pač ona, tako na noter ukrivljena krivulja je, no, ni ravna, pa ni, no.
+
+01:09:53.930 --> 01:09:55.530
+<v Alan Rener>Kaj je ta, ta bi bil.
+
+01:09:55.200 --> 01:09:57.572
+<v Mark Bizilj>Ne vem, če se ti reče eksponentna ali...
+
+01:09:57.572 --> 01:10:02.020
+<v Mark Bizilj>Zmeram, hočem reči eksponentna, ampak v večinu ima eksponentna ni ta prava.
+
+01:10:01.700 --> 01:10:04.807
+<v Alan Rener>Ne, eksponentna je bolj strma, pol gor.
+
+01:10:04.807 --> 01:10:07.277
+<v Alan Rener>Sem če poslal, bo logaritmična.
+
+01:10:07.277 --> 01:10:10.065
+<v Alan Rener>Res ne bolj eksponentni je podobna.
+
+01:10:10.065 --> 01:10:15.960
+<v Alan Rener>Čeprav imam, je premalo strma, ampak mogoče se bo potem še dvigala naprej.
+
+01:10:15.960 --> 01:10:18.020
+<v Mark Bizilj>Rast je skoraj eksponentna.
+
+01:10:17.700 --> 01:10:25.740
+<v Alan Rener>Ja, ker to je kot tisto pravilo, ker se pač eksponentno narašča moč teh procesorjev, kaj je že po svetu.
+
+01:10:25.740 --> 01:10:28.079
+<v Mark Bizilj>Verjetno je ista nekako krivulja.
+
+01:10:28.079 --> 01:10:34.246
+<v Mark Bizilj>Če ti to krivuljo gledaš, je vsa leta ista, samo številke na vertikalni osi se menjajo.
+
+01:10:34.246 --> 01:10:38.429
+<v Mark Bizilj>So bile grafične kartice in potem so ljudi pogruntali FPGA.
+
+01:10:38.429 --> 01:10:44.312
+<v Mark Bizilj>FPGA je Field Programmable Gate Array, v bistvu procesor, ki ga lahko sprogramiraš.
+
+01:10:44.312 --> 01:10:48.637
+<v Mark Bizilj>Zato, da dela, da je bolj usmerjen v nekatere točne izračune.
+
+01:10:48.637 --> 01:11:01.042
+<v Mark Bizilj>Zdaj FPGA-ji so v bistvu, so bili v bistvu isto hitro, nekakšen procesor, mislim, kot je GPU, mogoče malo hitrejši, enkakor je en GPU imel, ne vem, 600W uporabe, imel en FPGA.
+
+01:11:01.042 --> 01:11:05.862
+<v Mark Bizilj>30W uporabe, tako da so bili definitivno boljši, kar se z tega tiče.
+
+01:11:05.862 --> 01:11:14.085
+<v Mark Bizilj>In potem, kasnej, to je bilo vse, grafične karti so bile nekako 2013 pa do poletja ali pa do spomladi 2013 v bistvu.
+
+01:11:14.085 --> 01:11:23.230
+<v Mark Bizilj>Poleti 2012 so prišli srčni fpga in prihad in potem smo prišli do zadnjega koraka evolucije, to nekak spomladi lansko leto, ASIC.
+
+01:11:23.230 --> 01:11:30.460
+<v Mark Bizilj>ASIC je Application Specific Integrated Circuit, torej čip, ki je narejen samo za eno točno operacijo.
+
+01:11:30.190 --> 01:11:32.230
+<v Alan Rener>Za reševanje tega problema.
+
+01:11:32.200 --> 01:11:39.974
+<v Mark Bizilj>In pač te procesori so dobri samo za reševanje bitcoinov, nič druzga ne more s njim delati, nič, nič.
+
+01:11:39.974 --> 01:11:53.828
+<v Mark Bizilj>Prvi so imeli en procesor, če ki je imel, ne vem, 100-200 mega hashov, tako da si ena cela enota, ki pač te čipki so bili tudi tudi zelo mejhni, pa zelo manj energije so vzeli, ne.
+
+01:11:53.828 --> 01:12:03.141
+<v Mark Bizilj>Tako da ena, ta prva generacija ASIC-ov je imela ena enota, ne vem, 50 giga hashov, ne, zdaj smo šli že eno potenco više.
+
+01:12:03.141 --> 01:12:08.144
+<v Mark Bizilj>Potem druga generacija ASIC-ov je imela 100, 200, 300 gigahashev.
+
+01:12:08.144 --> 01:12:14.532
+<v Mark Bizilj>In zdaj tretja, četrta generacija, kakor smo zdaj, se začnejo pri enem terahashevu.
+
+01:12:14.532 --> 01:12:18.765
+<v Mark Bizilj>Tako da trenutno moč celega omrežja je kaj, 155 hashev?
+
+01:12:18.765 --> 01:12:21.074
+<v Mark Bizilj>185 hashev je največ narastel.
+
+01:12:21.074 --> 01:12:23.229
+<v Mark Bizilj>In ja, pač rast je nora, ne?
+
+01:12:23.229 --> 01:12:23.729
+<v Mark Bizilj>Ja.
+
+01:12:23.229 --> 01:12:29.980
+<v Alan Rener>Zato smo prej tudi omenili, če nimaš ene hale teh zadev, ne moreš rudariti.
+
+01:12:30.380 --> 01:12:36.858
+<v Mark Bizilj>Ja, mislim lahko, pač vse kar hočeš je pač čim boljšo, čim manj porabe, čim bolj pocen elektriko.
+
+01:12:36.858 --> 01:12:39.863
+<v Mark Bizilj>In pač čim bolj napreden stroj za rudarjenje.
+
+01:12:39.863 --> 01:12:40.732
+<v Mark Bizilj>Ja, ja, samo.
+
+01:12:40.732 --> 01:12:41.733
+<v Mark Bizilj>In so pač te...
+
+01:12:41.733 --> 01:12:49.013
+<v Mark Bizilj>To je 7-8 firm, ki na svetu pač tekmujo med sabo, kdo bo boljši čip izdelal, čip, ki čim manj energije vzame.
+
+01:12:49.013 --> 01:12:59.965
+<v Mark Bizilj>Maš v bistvu dve taktike, ali so ful močni čipi, kjer en čip proizvede recimo 500 GHz, pa vzame ne vem, 300W, to je ena stran, pa rabiš pač vodno hlajenje na njemu.
+
+01:12:59.965 --> 01:13:05.308
+<v Mark Bizilj>Pa so tako dva čipa v ciljem stroju, ali pa imaš ta drugo stran, ki imaš en čip.
+
+01:13:05.308 --> 01:13:10.651
+<v Mark Bizilj>Naredi samo, ne vem, 40 gigahashev in potem imaš ti stroj, ki jih ima noter 200.
+
+01:13:10.651 --> 01:13:17.596
+<v Mark Bizilj>In zato, ker so te mali in praktično ne rabijo, in v bistvu ta z 200 timi, rabi en ventilator, da hladi.
+
+01:13:17.596 --> 01:13:19.800
+<v Mark Bizilj>Ker so pač ful malo neobčutljivi.
+
+01:13:19.800 --> 01:13:29.150
+<v Mark Bizilj>Tako da linki so do ene parih teh firm, ki te delajo, praktično najbolj na kitajskem, pa ene parih v Evropi, pa ene v Ameriki, ki je zelo...
+
+01:13:29.150 --> 01:13:30.419
+<v Mark Bizilj>Ne je toliko dobra.
+
+01:13:30.419 --> 01:13:40.704
+<v Mark Bizilj>Plus pač en kup jih je bilo, pač kato so šli, pač začeli so na 140 nanometrski tehnologiji, potem so šli na 40 nanometrov in zdaj so šli na 20 nanometrov.
+
+01:13:40.704 --> 01:13:44.310
+<v Mark Bizilj>Torej zdaj se že tako približujo Intelu v parih letih.
+
+01:13:44.310 --> 01:13:50.254
+<v Mark Bizilj>In zdaj za 20 nanometrov v bistvu so veliki problemi, ker dejansko rabiš neki znanja tam.
+
+01:13:50.254 --> 01:13:54.795
+<v Mark Bizilj>In pač kar ena par firm mi je šlo v stečaj zarad tega, ker so pač...
+
+01:13:54.795 --> 01:13:59.537
+<v Mark Bizilj>En kup denarja vložil v to in potem nisem mogel dobrega čipa proizvedi.
+
+01:13:59.537 --> 01:14:10.289
+<v Mark Bizilj>No sej, pač jaz to malo spremljam in je ful zanimivo, ker recimo nekateri ljudje naredijo pač, kukor nekateri delajo 28 nanometrski čip, drugi ljudje lahko iz...
+
+01:14:10.289 --> 01:14:22.511
+<v Mark Bizilj>40 nanometrskim čipom naredijo isto učinkovitost, ker so pač boljši v proizvodnji, pač toliko več energije lahko iz enega, toliko več moči lahko iz enega večjega čipa proizvedejo, ne.
+
+01:14:22.511 --> 01:14:37.270
+<v Mark Bizilj>In stikamo v 40 nanometer, pač imamo čip, ki je počasnejši, ampak porab ful menj energije, pač to je ono, kar sem že prej rekel, ne, pač lahko imaš ful močne čipe, ki rajejo veliko elektrike ali pa veliko malih čipov, ne.
+
+01:14:37.200 --> 01:14:53.149
+<v Mark Bizilj>Tako da ok, zdaj imaš te farme, večino rudarjev ima ena, dva ta stroja in vložiš ne vem, par tisoč evrov v to in potem upaš, da če si vse lepo pravilno stempiral, da si dobil stroj ta cajt, ki je še profitabilen.
+
+01:14:53.149 --> 01:14:59.017
+<v Mark Bizilj>Zdaj, zato, ker pač omrežje toliko hitr raste, profitabilnost zelo hiter pada.
+
+01:14:59.017 --> 01:15:11.430
+<v Mark Bizilj>Tako da, če imaš srečo, si dobil stroj, ki je trenutno še profitabilen in upaš, da bo v zelo hitrem času pač povrnil ves denar, plus mogoče, da delo še malo dobička.
+
+01:15:11.430 --> 01:15:12.859
+<v Mark Bizilj>Pač to ljudje dela.
+
+01:15:12.859 --> 01:15:14.514
+<v Mark Bizilj>Potem so pač velike...
+
+01:15:14.514 --> 01:15:32.871
+<v Mark Bizilj>Pač firme, ki to delajo na veliko, pač ene par slik pa video sem dal v zapiske, ki je pač največja se mi zdi trenutno na svetu je na švedskem, ki je pa v bistvu en, pač KnCMiner, ki je ena firma, ki dela te ASIC-e, ne, oni so pač vzel so staro.
+
+01:15:32.871 --> 01:15:33.698
+<v Mark Bizilj>To je noro.
+
+01:15:33.698 --> 01:15:37.234
+<v Mark Bizilj>Halo za helikopterje in so dal notri te stvari.
+
+01:15:37.234 --> 01:15:49.121
+<v Mark Bizilj>In potem jih imaš en kup na kitajskem, ki so vzeli neko kmetijo, več ali menj, pa so tam notri en kup ventilatorjev našopali in ti s tem dela na 60 stopinjah.
+
+01:15:49.121 --> 01:16:00.330
+<v Mark Bizilj>In imaš pravzaprav samo odprte, samo te čipe na ploščah, neč brez kjerihkolih ohišij, pa samo industrijske ventilatorje, ki sam pihajo čez celo halo.
+
+01:16:01.200 --> 01:16:04.280
+<v Alan Rener>Ja, te gledaš te slike, noro.
+
+01:16:04.280 --> 01:16:08.200
+<v Mark Bizilj>v nekem posebnem tekočini.
+
+01:16:08.200 --> 01:16:11.216
+<v Mark Bizilj>V hladilni tekočini.
+
+01:16:11.216 --> 01:16:16.795
+<v Mark Bizilj>Ja, točno to, v hladilni tekočini so.
+
+01:16:16.795 --> 01:16:27.501
+<v Mark Bizilj>In s tem lahko največjo, pač ti kot rudar hočeš imeti največjo gostoto.
+
+01:16:27.501 --> 01:16:38.810
+<v Mark Bizilj>Ker pač njihova ideja je, da boš imel v bistvu te shipping containerje, no?
+
+01:16:38.810 --> 01:16:44.540
+<v Mark Bizilj>Shipping containerje, ok, se poslušal.
+
+01:16:44.210 --> 01:16:49.050
+<v Alan Rener>Ja, containerje, ki se porabljajo za na ladje, one containerje.
+
+01:16:48.700 --> 01:16:51.606
+<v Mark Bizilj>Ja, v ne, pa ki so na vlakih, pa v tehnih.
+
+01:16:51.606 --> 01:16:52.990
+<v Mark Bizilj>Ja, pač kontejnerje.
+
+01:16:52.990 --> 01:16:54.097
+<v Mark Bizilj>Ja, kontejnerje.
+
+01:16:54.097 --> 01:17:04.959
+<v Mark Bizilj>In pač notri boš imel za par megavatov te opreme, ampak ti lahko na velikosti shipping kontejnerja daš notri toliko opreme, koliko bi drugač rabil celo halo.
+
+01:17:04.959 --> 01:17:11.739
+<v Mark Bizilj>Zato, ker so pač plošče, dobesedno eno zraven druge, ker ne rabijo pravčejo nač placa za hlajenje.
+
+01:17:11.739 --> 01:17:13.123
+<v Mark Bizilj>Potopljene tekočino.
+
+01:17:13.123 --> 01:17:19.973
+<v Mark Bizilj>In potem se pa zapelaš do tega, ki imaš najbolj pocene elektriko, vštekaš zadevo in tam lepo kopaš.
+
+01:17:19.973 --> 01:17:22.740
+<v Mark Bizilj>Ja, pač tukaj grejo stvari do okaj noro.
+
+01:17:24.510 --> 01:17:29.258
+<v Alan Rener>In kaj teh smo jih prej omenili, 51%?
+
+01:17:29.258 --> 01:17:33.750
+<v Alan Rener>Ko neka skupina rudarjev ali to je?
+
+01:17:33.700 --> 01:17:41.792
+<v Mark Bizilj>Na začetku, ko si lahko v Bitcoin klientu kliknul rudari z mojim procesorjem, je vsak rudaril za se.
+
+01:17:41.792 --> 01:17:46.162
+<v Mark Bizilj>Zdaj, kar je potem ratalo iz tega so skupine rudarjev.
+
+01:17:46.162 --> 01:17:55.225
+<v Mark Bizilj>Ti pač so spletne strani, kjer se ti prijaviš in potem ti rudarš za njih in potem ti oni nazaj pošljajo kovance.
+
+01:17:55.225 --> 01:18:01.780
+<v Mark Bizilj>To je pač, kako si ti prispeval k omrežju, k tej skupini rudarjev, ki dela skupi.
+
+01:18:01.700 --> 01:18:03.880
+<v Alan Rener>Tolk dobiš potem vrednosti.
+
+01:18:03.840 --> 01:18:07.378
+<v Mark Bizilj>Zdaj pač jih je ene par, ta največji je cex.io.
+
+01:18:07.378 --> 01:18:15.055
+<v Mark Bizilj>Oni so bili tisti, ki so prišli do 50% iz večih razlogov, ker pač eno oni ponujejo hostano rudarjenje.
+
+01:18:15.055 --> 01:18:23.636
+<v Mark Bizilj>V smislu, da ti, oni imajo pač eno halo z temi rudarji in potem ti lahko na njihovi strani kupaš, najemaš rudarje.
+
+01:18:23.636 --> 01:18:27.400
+<v Mark Bizilj>Zato da dela vzate, da ti ni treba imeti nič doma.
+
+01:18:27.200 --> 01:18:35.840
+<v Alan Rener>Zdaj, ker to sem hotel vprašal, te hale, ko so torej, to so, bom rekel tako, posamezni, ki to je en rudar ali so to...
+
+01:18:35.700 --> 01:18:51.599
+<v Mark Bizilj>Ful je različno, pač kakšno so firme, ki pač rentajo svoje stroje različnim ljudem, ki se jim to ne da doma delati, kakšno so pač posamezniki ali pa skupine posameznikov, ki pač naredijo to veliko farmo, pač kukr kaj, ne?
+
+01:18:51.599 --> 01:18:52.822
+<v Mark Bizilj>Ja, ja, različno.
+
+01:18:52.822 --> 01:19:00.951
+<v Mark Bizilj>Zelo, zelo različno, v glavnem in pač oni so eni zmed teh, ki imajo farmo in orientirajo, plus, pol so svoj ta...
+
+01:19:00.951 --> 01:19:26.418
+<v Mark Bizilj>To infrastrukturo, ki smo niso polči odprli za druge in pač njihova stran je najlepša od vseh, plus dela ful dober, plus pač je nekaj, ki se imenuje variabilnost, v smislu bolj, kaj je močno v mreži je večje možnost, da bojo oni dobili naslednji blok, kar sicer ni dober, ne, zakar to je tisto, kar nočimo, ampak pač za rudar je pa to dober, zakar pač...
+
+01:19:26.418 --> 01:19:33.612
+<v Mark Bizilj>Variabilnost je v smislu, da če večje omrežje, ma rudar bolj enoten dotok denarja, kot če je manjši.
+
+01:19:33.612 --> 01:19:36.130
+<v Mark Bizilj>Na hitrce razloženo, brez detajlov.
+
+01:19:36.130 --> 01:19:43.180
+<v Mark Bizilj>In zato gre večina rudarjev k največjemu, tako da zdaj CEX so se omejili, nehajo sprejemati ljudi.
+
+01:19:43.180 --> 01:19:45.122
+<v Mark Bizilj>ko pride čez neko številko.
+
+01:19:45.122 --> 01:19:55.050
+<v Mark Bizilj>In potem je še ena par drugih, potem so eni, ki so privatni, potem je ena osmina je pač neznanih, ki so pač ljudje, ki to delajo sami itd.
+
+01:19:55.050 --> 01:20:08.071
+<v Mark Bizilj>Vglavnem pa je ena omrežja, ki je peer-to-peer omrežje, pač za rudarje je v bistvu tisto najboljše, ker tisto je pač tehnologija, ki delava na Bitcoinu, ki je v bistvu peer-to-peer.
+
+01:20:08.071 --> 01:20:15.769
+<v Mark Bizilj>skupina rudarjev, ki sicer, ki v bistvu imaš ob enem decentraliziranost in tudi pač to, da delaš v skupini.
+
+01:20:15.769 --> 01:20:21.020
+<v Mark Bizilj>Ampak je pač malo težji za setapirati, tako da zelo malo ljudi uporablja.
+
+01:20:21.020 --> 01:20:23.826
+<v Mark Bizilj>Mislim, 72% rudarjev uporabljajo tisto.
+
+01:20:23.826 --> 01:20:29.005
+<v Mark Bizilj>Ampak v community vsi pravimo, petetja rudar, prosim, ne, ne biti v tem.
+
+01:20:29.005 --> 01:20:30.876
+<v Mark Bizilj>Kaj pač, če ti delaš za...
+
+01:20:30.876 --> 01:20:49.940
+<v Mark Bizilj>Pool, se temo reče, za skupino rudarjev, ima pač tista oseba, ki vodi to skupino, ki vodi spletno stran, on v bistvu razpolaga z vso to opremo, ki v bistvu ni njegova, pač za zameno z to, da pošilja rudarjev, pač tem samim posameznikom nazaj, pač to, kar predelajo.
+
+01:20:49.630 --> 01:20:55.050
+<v Mark Bizilj>Ampak spet v nekem decentraliziranem ideološkem bitcoina je to malo tako.
+
+01:20:55.390 --> 01:20:57.770
+<v Alan Rener>Ni več toliko decentralizirano.
+
+01:20:57.700 --> 01:21:04.680
+<v Mark Bizilj>Ja, mislim pač zdaj je, pač CEX je največji, potem zdaj je 5.6, ki se borijo za prvo mesto.
+
+01:21:04.680 --> 01:21:10.416
+<v Alan Rener>Ok, vse prej smo omenili nekaj teh nevarnosti, 51, čez 51 procentov.
+
+01:21:10.416 --> 01:21:25.600
+<v Alan Rener>A je še kakšna, kaj prej smo omenili, podvajo, transakcije, v čem je še problem, zakaj ne smejo imeti toliko moči, razen pač tega normalnega, da če eden ima moč nad vsem, ni dobro.
+
+01:21:25.200 --> 01:21:27.193
+<v Mark Bizilj>To je nekako največji del.
+
+01:21:27.193 --> 01:21:28.036
+<v Mark Bizilj>Ja, ja, to.
+
+01:21:28.036 --> 01:21:36.620
+<v Mark Bizilj>Pač, ker vse druge, nekako pač v Bitcoini je zelo, mislim pač, ni nobenih, oziroma, ko so problemi, se jih peča.
+
+01:21:36.620 --> 01:21:37.923
+<v Mark Bizilj>Ja, še ena stvar.
+
+01:21:37.923 --> 01:21:50.263
+<v Mark Bizilj>Ko je recimo se, pač te glavni programeri Bitcoina hočejo nekaj spremeniti, ne, v samom omrežju, kako potem to, kako se neke, take velike spremembe naredijo, ne.
+
+01:21:50.263 --> 01:21:50.763
+<v Mark Bizilj>Torej.
+
+01:21:50.723 --> 01:22:08.351
+<v Mark Bizilj>Pač oni dajo posodobitev in zdaj, če ljudje inštalirajo to posodobitev, potem, če bo več kot 50% omrežja imelo inštalirano posodobitev, se bo omrežje prekonverteralo na novejšo varianto, če ne bo imelo več kot 50%, potem se ne bo.
+
+01:22:08.351 --> 01:22:10.880
+<v Mark Bizilj>To je več ali manj, kako to dela.
+
+01:22:11.410 --> 01:22:13.590
+<v Alan Rener>Kaj konkretno si naložil?
+
+01:22:13.700 --> 01:22:17.040
+<v Mark Bizilj>Pač ta, Bitcoin, pač infrastrukturni klient.
+
+01:22:17.040 --> 01:22:22.201
+<v Mark Bizilj>Kar se tega tiče je zelo simpel, pač vse dela na sistemu strinjanja.
+
+01:22:22.201 --> 01:22:28.804
+<v Mark Bizilj>V smislu, da mora biti velik del, še omrežja se mora z nečim strinjati, da se to zgodi.
+
+01:22:28.804 --> 01:22:37.988
+<v Mark Bizilj>Torej, pač, programeri Bitcoina ne morajo zdaj reči, ok, rekel smo 21 milijonov, ne, ne, ne, ne, ne, dajmo 360 milijonov.
+
+01:22:37.988 --> 01:22:44.440
+<v Mark Bizilj>Oni, dajo lahko to posodobitev ven, ampak če noben ne uporabi, pač niso nič naredili.
+
+01:22:44.310 --> 01:22:46.261
+<v Alan Rener>Ja, ja, kot ne ne bi.
+
+01:22:46.261 --> 01:22:47.190
+<v Alan Rener>Kot je ok.
+
+01:22:47.200 --> 01:22:47.849
+<v Mark Bizilj>Po mojem.
+
+01:22:47.849 --> 01:23:05.578
+<v Mark Bizilj>To je to, razmišljam, če smo, se mi zdi, da smo šli čez, upam, da je bilo relativno razumljivo, pejte si pogledati slike, pač mining zadev, to je čist, pač infrastruktura, mislim, zato, ker je zdaj, pač toliko infrastrukture je bilo v to vloženo.
+
+01:23:05.578 --> 01:23:20.640
+<v Mark Bizilj>Pač je, ima Bitcoin neko vrednost in tudi ne more, ker pri, ne vem, če bi, ne vem, zadaj hotela uničiti Bitcoin, ne, pač bi mogli vložiti, pač milijone in milijone denarja notri, da bi, pač prišli čez 50%, ne.
+
+01:23:20.640 --> 01:23:26.892
+<v Alan Rener>Da bi lahko imeli sploh kakšen vpliv, da se to dogaja.
+
+01:23:26.892 --> 01:23:38.816
+<v Alan Rener>Ok, že ki so imeli uničiti Bitcoin soba, ker to je tudi nekaj vprašanj in tako, ampak tudi mene zanima.
+
+01:23:38.816 --> 01:23:49.699
+<v Alan Rener>Recimo, da pač neke države v zakonu, ne, to ni dovoljeno plačilno sredstvo ali plačilen način.
+
+01:23:49.699 --> 01:24:03.360
+<v Alan Rener>To je neka resna grožnja Bitcoinu, poleg tega, da je sam sebi, ker se še ni dobro vzpostavil, ni dobro pognal korenin.
+
+01:24:03.430 --> 01:24:09.350
+<v Mark Bizilj>Ja, mislim, definitivno je pač grožnja temu, da bo, kot bi rekel, javno uporaben.
+
+01:24:09.070 --> 01:24:19.690
+<v Alan Rener>Ja, mislim, hočeš reči, ki si rekel, uničiti Bitcoin, pač ne rabi notri neke velike milijone vnest, pač enostavno se ga prepove, oziroma ga ne omogu.
+
+01:24:19.200 --> 01:24:22.480
+<v Mark Bizilj>Ja, v takem primeru bi bil pač sivi črn trg.
+
+01:24:22.480 --> 01:24:28.818
+<v Mark Bizilj>Samo v mreži bi še zmeram delal, samo pač ne bi mogel iti na spletnih straneh kupati.
+
+01:24:28.818 --> 01:24:44.251
+<v Mark Bizilj>To, aja, ok, zdaj da total, pač še eno stvar, da blow a mine je zdaj mine del vseh ljudi, ne, pač torej Bitcoin je odprto koden program, ne, jaz lahko komod copy-pastem Bitcoin, pa rečem to je zdaj MarkCoin.
+
+01:24:44.251 --> 01:24:48.724
+<v Mark Bizilj>In če ga ljudje uporabljajo, bo še ena kriptovaluta nastala.
+
+01:24:48.724 --> 01:24:55.956
+<v Mark Bizilj>Tako da Bitcoin je tista, ki najbolj zna, pa največja, ampak dejansko obstaja tisoče kriptovalut.
+
+01:24:55.956 --> 01:25:07.587
+<v Mark Bizilj>Druga največja je Litecoin, kjer je v bistvu nekdo vzel idejo, malo spremenil sistem za rudarjenje, ni SHA-256 sistem, ampak je scrypt sistem, ki je bolj...
+
+01:25:07.587 --> 01:25:44.120
+<v Mark Bizilj>odporen na pač ideja je bila to da bo odporen na ASIC-e pa na te zadeve da bo delal samo na CPU-ju ne s tem da par mescov nazaj so prišli ASIC-i tako da ja pač niti se ne da mislim vse načine izračunavanja se da optimizirati ne pa glavno to pa imaš ne vem meme coine ki je recimo Dogecoin ki je pač nastal kot meme na Redditu in zdaj ima neko vrednost in pač Tisoč je teh drugih coinov in razno razni poskusi, ne vem, naš coin se da totalno programirati, kar je tisto recimo dogec zanimivo.
+
+01:25:51.580 --> 01:25:58.063
+<v Mark Bizilj>Naš sistem iskanja, mislim pač hašanje, v bistvu je iskanje praštevil.
+
+01:25:58.063 --> 01:26:00.564
+<v Mark Bizilj>Pa pač razno razni poskusi.
+
+01:26:00.564 --> 01:26:07.140
+<v Mark Bizilj>Bitcoin je najstarejši in zato je najbolj vreden in največ uporabnikov.
+
+01:26:07.200 --> 01:26:12.210
+<v Alan Rener>Ja, pa naj bo razširjen, da lahko kaj kupiš ali kaj narediš konkretnega z njim.
+
+01:26:12.210 --> 01:26:12.710
+<v Alan Rener>Ja.
+
+01:26:12.400 --> 01:26:15.000
+<v Alan Rener>Verjetno s temi malimi moraš prav iskati.
+
+01:26:15.100 --> 01:26:16.440
+<v Mark Bizilj>Ja, itak, ja.
+
+01:26:16.600 --> 01:26:18.084
+<v Alan Rener>Kaj lahko kaj z njimi.
+
+01:26:18.084 --> 01:26:22.400
+<v Alan Rener>In tudi število ljudi, ki to uporablja, spet daja vrednost temu.
+
+01:26:22.700 --> 01:26:23.636
+<v Mark Bizilj>Ja, točno to.
+
+01:26:23.636 --> 01:26:24.136
+<v Mark Bizilj>To je.
+
+01:26:24.069 --> 01:26:30.984
+<v Mark Bizilj>Sej pač jaz zmeram, če lahko zmeram kupujem z Bitcoin, recimo Humble Bundle, ma Bitcoin možnost.
+
+01:26:30.984 --> 01:26:35.017
+<v Mark Bizilj>Zdaj Wikipedia se da podpret z Bitcoini od pred kratkim.
+
+01:26:35.017 --> 01:26:39.123
+<v Mark Bizilj>Dell računalnik je preko Dell.com se da kupit z Bitcoini.
+
+01:26:39.123 --> 01:26:41.428
+<v Mark Bizilj>Pač skozi več stvarih uporablja.
+
+01:26:41.428 --> 01:26:43.661
+<v Mark Bizilj>Pač Shopify, ki je sistem za...
+
+01:26:43.661 --> 01:26:53.529
+<v Mark Bizilj>Za delanje spletnih trgovin je pred kratkim začel podpirati Bitcoin, tako da tu je milijone spletnih trgovin, ima zdaj to vgrajeno noter.
+
+01:26:53.529 --> 01:26:56.699
+<v Mark Bizilj>In teda pač raste in gre nekaj, ampak počas.
+
+01:26:56.699 --> 01:27:08.440
+<v Mark Bizilj>Zelo je veliko te infrastrukture treba zdaj narediti, da gre iz tega, pač jaz sem nek klient, ki je downloadal dol 20 GB na moj računalnik do tega, da pač to dela.
+
+01:27:10.200 --> 01:27:17.800
+<v Alan Rener>No sej, to je lih pravi en tak lep segue zdaj lahko v vprašanja.
+
+01:27:17.800 --> 01:27:23.500
+<v Alan Rener>Ali je ta trenutek pravi čas za nakup bitcoinov?
+
+01:27:23.200 --> 01:27:41.422
+<v Mark Bizilj>Ja, cena, ne, pač to, vsa vprašanja s ceni gre v lahko, vejno, pač nimam pojma, odgovor je nimam pojma, a zdaj, tako je, pač kot nekdo, ki je bil tam od takrat, ki je vreden en evro, mislim, en dolar in je v tega.
+
+01:27:41.422 --> 01:27:45.700
+<v Mark Bizilj>Je zelo vesel, da je kupil nekaj Bitcoinov takrat.
+
+01:27:45.700 --> 01:27:47.400
+<v Alan Rener>Jaz bi bil tudi.
+
+01:27:47.300 --> 01:27:51.280
+<v Mark Bizilj>In potem jih večino prodal, ko je išla cena na 14 evrov.
+
+01:27:51.280 --> 01:27:56.185
+<v Mark Bizilj>Pač Bitcoin je tako zelo počas raste, potem mediji opazijo, da začne.
+
+01:27:56.185 --> 01:27:59.241
+<v Mark Bizilj>Vsaj, večinoma je una hitra rast te baloni.
+
+01:27:59.241 --> 01:28:12.959
+<v Mark Bizilj>So povezani s tem, da se mediji obrnejo na bitcoini in začnejo skozi več poročati in potem, ko mediji skozi več poročajo, cena gre skozi gor, ker skozi več zanimajo na odljenji in jih kupujejo.
+
+01:28:12.959 --> 01:28:21.701
+<v Mark Bizilj>In potem pač to vse pride do nekega nivoja, kjer cena preveč zraste in potem pade dol ponovno na polovico te najviše točke.
+
+01:28:21.701 --> 01:28:42.242
+<v Mark Bizilj>In potem se nekaj cajta pač rekuperira, ne vem, par mesecov pač ostane približno isto, gre malo gor, malo dol in potem zaradi nekega razloga spet malo začne rastati, potem nekdo v medijih upazi, da je cena začela spet rastati, potem spet poroča v tem, pač nekako vsako leto je en ta balon.
+
+01:28:42.242 --> 01:28:47.075
+<v Mark Bizilj>Zdaj so se tri, pač en za drugim, ki šla cena iz enega dolarja na...
+
+01:28:47.075 --> 01:29:00.225
+<v Mark Bizilj>Na pet dolarjev ali nekaj tazga, ki je šla cena iz pet na štrnaest, ki je šla cena iz štrnaest na trideset nekaj tazga, ki je šla potem iz trideset na sto, pa ki je šla iz sto na tisoč.
+
+01:29:00.225 --> 01:29:01.575
+<v Mark Bizilj>Pa če to so bili...
+
+01:29:01.575 --> 01:29:13.942
+<v Mark Bizilj>ti ta veliki, ne, tako da zdaj naslednji, pač lahko, ko bo, ko sledeš, če bo naslednji, pač lahko si predvideš, pač gledaš, kam boš, mislim, verjetno boš na 5000, recimo, ne.
+
+01:29:13.942 --> 01:29:30.006
+<v Mark Bizilj>No, ja, no, tako, ampak ta cikl se dok, mislim, se zdaj že tako štirikrat ponovil, no, tako da jaz mislim, da se spet ponovo, s tem da vsakič je večji, ne, vsakič pač del cajta traja, da se cena spet stabilizira, tako da, pač.
+
+01:29:30.006 --> 01:29:36.900
+<v Mark Bizilj>In spet, govorice so, da se bo najverjetne z ne enkrat spet zgodil, ampak jaz, disclaimer, pač...
+
+01:29:37.380 --> 01:29:43.260
+<v Alan Rener>Ja, nisi nisva finančna svetovalca, tako da to vse z...
+
+01:29:45.380 --> 01:29:46.155
+<v Mark Bizilj>V rezervo.
+
+01:29:46.155 --> 01:29:47.239
+<v Mark Bizilj>V rezervo, ja.
+
+01:29:47.239 --> 01:29:51.189
+<v Mark Bizilj>To, ampak mislim, spet cena gre gor in dol ves čas.
+
+01:29:51.189 --> 01:29:56.766
+<v Mark Bizilj>Gor in dol gre iz pač naključnih razlogov, pač, kjer so bitkojni taki...
+
+01:29:56.766 --> 01:30:23.334
+<v Mark Bizilj>je en kup botov, ki pač gleda ceno in trejda, mislim pač, ki pač kupuje in prodaja bitcoine čisto avtomatizirano, ne, teh je tisoče in tisoče, ki se vsi med sabo tepejo celo cajt, potem pač en kup, pač en del, en problem v bistvu rudarjev je to, da so konstantni pritisk na omrežje, zato pač vsakič, kar rudar dobi pač recimo 25 bitcoinov, ne.
+
+01:30:23.334 --> 01:30:28.059
+<v Mark Bizilj>In potem mora nekaj od tega prodati, zato da plača elektriko.
+
+01:30:28.059 --> 01:30:39.213
+<v Mark Bizilj>Kar pomeni, da so pač vsi rudarji se konstantno dol pritisk, pač konstantno nižajo ceno, z neko konstantno ravno skozi prodajajo svoje bitcoine.
+
+01:30:39.213 --> 01:30:40.375
+<v Mark Bizilj>To potem pač...
+
+01:30:40.375 --> 01:30:42.621
+<v Mark Bizilj>En velik kup razlogov je, no.
+
+01:30:42.621 --> 01:30:52.613
+<v Mark Bizilj>Potem, ko pač nekdo, ko se velika sprememba cene zgodi, potem drugi ljudi začnejo paničiti in potem še povečajo to spremembo itd.
+
+01:30:52.613 --> 01:30:57.570
+<v Mark Bizilj>Tukaj pač nekaj te finančne borzne zadeve so pač globok, globok.
+
+01:30:57.570 --> 01:31:02.490
+<v Alan Rener>In potem še metulj zamahne s krili v pekingu in res gre.
+
+01:31:02.200 --> 01:31:07.476
+<v Mark Bizilj>Zasej, ker je pač ta sistem totalno prosti trg, je zelo kaotičen.
+
+01:31:07.476 --> 01:31:13.159
+<v Mark Bizilj>In največ, v bistvu, po mojem mnenju, največ na njega vplivajo mediji.
+
+01:31:13.159 --> 01:31:21.520
+<v Mark Bizilj>Če gledaš, kako je Google Trends, kako Google Search je za Bitcoin, pa gledaš, cena je praktično enaka.
+
+01:31:22.200 --> 01:31:23.023
+<v Alan Rener>Zanimivo.
+
+01:31:23.023 --> 01:31:26.224
+<v Alan Rener>Ja, pa prihodnost te valute jo ima.
+
+01:31:26.224 --> 01:31:29.883
+<v Alan Rener>Zdaj, neko jo sigurno ima, ampak dok je.
+
+01:31:29.883 --> 01:31:35.462
+<v Alan Rener>Se zna zgodit, obstaja realna možnost, da to pade v nulo vse.
+
+01:31:35.462 --> 01:31:45.980
+<v Alan Rener>Ali je vseeno preveč vse skupaj že vloženo in ne nekako laufa, da je to težko, da bi prišlo do takega padca, ne na.
+
+01:31:45.700 --> 01:31:48.969
+<v Mark Bizilj>Kaj je bilo vse okolo 500?
+
+01:31:48.969 --> 01:32:11.477
+<v Mark Bizilj>Tako da pač, ko je ta najbolj znana firma, ki se ukvarjala z Bitcoinji, propadla na najbolj grozen način možen in zgubila okolo 300 ali 400 tisoč Bitcoinov, pač ni stvar propadla.
+
+01:32:11.477 --> 01:32:23.674
+<v Mark Bizilj>Vsakič, ko gre neki grozno narobe, omrežje postane bolj močno, zato pač ta šibke firme propadejo.
+
+01:32:23.674 --> 01:32:29.459
+<v Mark Bizilj>Tako da jaz imam počutek, da pač tako je zdaj.
+
+01:32:29.459 --> 01:32:35.243
+<v Mark Bizilj>Trenutno je neki milijon uporabnikov Bitcoina.
+
+01:32:35.243 --> 01:32:46.685
+<v Mark Bizilj>Če bo to kdajkoli ratala svetovna stvar, bo pač cena mogla biti tisočkrat več, kot je zdaj.
+
+01:32:46.685 --> 01:32:51.212
+<v Mark Bizilj>ne, zato ker jih je omejeno število.
+
+01:32:51.212 --> 01:32:56.996
+<v Mark Bizilj>Zdaj, da bo prišlo do tega, je možnost majhna.
+
+01:32:56.996 --> 01:33:13.720
+<v Mark Bizilj>Tako da ne znam ti reči, ja ali ne, jaz sem pozitiven, ampak pač jaz nikoli ne bi vložil več, kot sem pripravljen zgubiti, tako reku.
+
+01:33:16.700 --> 01:33:30.220
+<v Alan Rener>Sej, jaz sem povedal na začetku, da teh stvari nimam pojma, ampak nekako ta Bitcoin mi deluje, da bi znal živeti, da bi nekaj še bilo od tega.
+
+01:33:31.320 --> 01:33:43.407
+<v Mark Bizilj>Ja, mislim, je en kup pač teh stvari, kot so pač en trg, ki je super za Bitcoin, ne, so pač države z zelo slabimi valutami, ne, recimo Kenija ali pa Kitajska.
+
+01:33:43.407 --> 01:33:59.932
+<v Mark Bizilj>In pač tudi, če si nekdo, ki recimo ima družino ali pa, ne vem, na Kitajska ali pa v Indiji, ki dela recimo nekje v Evropi in ima družino v Indiji recimo, ne, in hočeš pač ti nek dnar nazaj poslati svoji družini, ne.
+
+01:33:59.932 --> 01:34:09.188
+<v Mark Bizilj>Če to delaš preko Western Uniona, pač bolj, kaj je boga država, večji so davki, večji so provizije, ki jih hodno vzamejo.
+
+01:34:09.188 --> 01:34:18.828
+<v Mark Bizilj>Pač to je tako zelo zlobno, pač tisti, ki so najbolj redni, tisti se najbolj izkorišča in pač s Bitcoinom se tega vsega ogneš.
+
+01:34:18.828 --> 01:34:22.423
+<v Mark Bizilj>Tako da za take trge je to zelo zanimiva stvar.
+
+01:34:22.423 --> 01:34:28.620
+<v Mark Bizilj>Bitcoin ni ne vem kako močna valuta, ampak je bolj močna kot ta najslabša valuta.
+
+01:34:28.340 --> 01:34:29.332
+<v Alan Rener>Ja, vse.
+
+01:34:29.332 --> 01:34:29.832
+<v Alan Rener>Ej.
+
+01:34:29.705 --> 01:34:31.318
+<v Alan Rener>Kako se reče?
+
+01:34:31.318 --> 01:34:36.280
+<v Alan Rener>Če mora zapakirati ali je ostalo še kaj?
+
+01:34:36.760 --> 01:34:46.560
+<v Mark Bizilj>Se mi zdi, da smo vse drugače bomo pa nadaljevali, pa itak je tako, pač zdaj Bitcoin je postala malo redna stvar na podcastu, če je vse ok, pa imamo zgodilo v tem svetu, ki zdaj vemo, približno če in govorimo.
+
+01:34:46.200 --> 01:34:51.650
+<v Alan Rener>Meni je, še tako za eno zaključno misel, mi je malo bolj jasno.
+
+01:34:51.650 --> 01:34:58.658
+<v Alan Rener>Ker sem še na hitro poslušal še tisto epizodo z Glennom Fleishmanom in Gruberjem.
+
+01:34:58.658 --> 01:35:12.500
+<v Alan Rener>Tisto sem danes tako priskočil na hitro še enkrat, ker sem še prej poslušal, pa še danes in celo bi mogoče komu, ki zna manj kot jaz, znal razložiti, kaj je to.
+
+01:35:14.060 --> 01:35:31.380
+<v Mark Bizilj>To pa kaj še, jaz sem celo bil na enem drugem slovenskem podcastu, Brlog, nekaj kasnega, zdaj sem govoril o Bitcoinih, za njih, tako da mogoče to, če bolo, smo šli dokaj čez isto v tej epizodi, tako da načeloma, ne vem, kako boste znova ga zvedli.
+
+01:35:31.800 --> 01:35:40.440
+<v Alan Rener>Sej ne, mogoče pa je, moraš večkrat slišati eno in isto, v različnih okoliščinah, ponovljeno, malo drugače.
+
+01:35:40.200 --> 01:35:57.480
+<v Mark Bizilj>Pač bitcoin.org strani je prevedena dosti v slovenščino, torej če imaš tudi bitcoin.si, to pa wiki, pa vse te zadeve, tako da če koga zanima več, en kup krajev, ki lahko več veš, pa tudi spet, če nočiš res vedeti točno, kako tehnično dela, v bistvu ni toliko težko razumeti.
+
+01:35:57.700 --> 01:36:01.332
+<v Alan Rener>Potem pa zapakiramo, če je to vse.
+
+01:36:01.332 --> 01:36:06.461
+<v Alan Rener>Ok, Mark, hvala za to izčrpno razlago bitkojnih.
+
+01:36:06.461 --> 01:36:14.580
+<v Alan Rener>Kje te lahko najdemo na internetu, da te še kaj vprašamo, če nismo razumeli?
+
+01:36:14.700 --> 01:36:22.150
+<v Mark Bizilj>Ja, v svojo najljubšo iskalno škatlo lahko upišete Mark Bizilj ali Bizmar in boste prišli do mene.
+
+01:36:22.150 --> 01:36:30.360
+<v Mark Bizilj>Zdaj lahko mi, če vas kaj tega zanima, mi lahko pišete po Twitterju AfnaBizmar ali pošljate mail (e-naslov).
+
+01:36:31.200 --> 01:36:37.204
+<v Alan Rener>Na moje ime pa je Alan Rener, na Twitterju me najdete pod vzdevkom areneran.
+
+01:36:37.204 --> 01:36:53.240
+<v Alan Rener>Vse, kar smo danes omenili, najdete na bitnipogovori.si poševnica sedem nič, na Twitterju smo bitnipogovori, e-pošta je bitnipogovori pri gmail.com in če ste slučajno v iTunesih, nam postite kašno oceno.
+
+01:36:53.240 --> 01:36:54.800
+<v Mark Bizilj>Dajte zvezdico v Overcastu.
+
+01:36:54.700 --> 01:37:07.780
+<v Alan Rener>Drugače, sicer, kakorkoli, se pa lepo imejte, hvala še enkrat vsem, ki ste nas poslušali v živo in tisti, ki ste nekaj časa vztrajali v četu, lepo se imejte do naslednjič in lep pozdrav.
+
+01:37:07.780 --> 01:37:10.120
+<v Mark Bizilj>Adio.
+
+01:37:21.660 --> 01:37:23.700
+<v Alan Rener>to je spet ena rekordna epizoda.
+
+01:37:23.680 --> 01:37:26.840
+<v Mark Bizilj>Ja, se jaz upam, da bom vse dve smirbeni zrezel.
+
+01:37:27.300 --> 01:37:33.393
+<v Alan Rener>Ja, čeprav kaj zvem, mogoče pa ne boš imel kaj dosti za zrezat.
+
+01:37:33.393 --> 01:37:34.940
+<v Alan Rener>Smo bomo videli.
+
+01:37:34.940 --> 01:37:36.360
+<v Mark Bizilj>Daj se pojezim.
+
+01:37:38.400 --> 01:37:41.352
+<v Alan Rener>Ok, dve uri snemanja.
+
+01:37:41.352 --> 01:37:43.180
+<v Alan Rener>Je to rekord?
+
+01:37:43.380 --> 01:37:45.200
+<v Mark Bizilj>Ja, se mi zdi, da je.
+
+01:37:45.200 --> 01:37:47.380
+<v Alan Rener>Smo tudi poletno prehiteli.
+
+01:37:51.680 --> 01:37:56.183
+<v Mark Bizilj>To bo zdaj seveda v enem kosu, ker to je logično.
+
+01:37:56.183 --> 01:37:59.031
+<v Mark Bizilj>Poletna je bila uro 36, skupaj.
+
+01:37:59.031 --> 01:37:59.950
+<v Mark Bizilj>Editirana?
+
+01:37:59.950 --> 01:38:01.880
+<v Mark Bizilj>Zmontirana verza, ja.
+
+01:38:01.880 --> 01:38:03.680
+<v Alan Rener>A, zmontirana, bomo videli koliko.
