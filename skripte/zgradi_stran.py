@@ -27,6 +27,8 @@ CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 PODCAST = "{https://podcastindex.org/namespace/1.0}"
 SPLET = os.path.join(KOREN, "splet")
 PREPISI = False  # vklopi jih `prepisi_na_strani` v nastavitve.json ali --prepisi (predogled)
+IZJAVA_EN = ("The recordings and transcripts may not be used to train AI models or to clone voices without the written "
+             "consent of the speakers. Text and data mining rights are reserved.")
 OPIS = "Podcast o Applu, tehnologijah, gadgetih, produktivnosti in sploh vsem."
 
 
@@ -110,6 +112,7 @@ def glava_html(naslov, opis, pot, n):
 <html lang="sl">
 <head>
 <meta charset="utf-8">
+<meta name="tdm-reservation" content="1">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(naslov)}</title>
 <meta name="description" content="{escape(opis)}">
@@ -165,6 +168,7 @@ def noga(n):
 </div>
 <p class="izjava">Epizode so na voljo pod licenco <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sl">CC BY-NC-SA 4.0</a>: deljenje in predelava z navedbo avtorjev, nekomercialno, pod enakimi pogoji.</p>
 <p class="izjava">Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.</p>
+<p class="izjava prevod" lang="en">{IZJAVA_EN}</p>
 </div>
 </footer>
 <script src="/stran.js" defer></script>
@@ -457,12 +461,32 @@ def main():
            # Začasni naslov naj ne pride v iskalnike; prava domena lahko.
            + (f"{n['zacasni_naslov']}/*\n  X-Robots-Tag: noindex\n" if n.get("zacasni_naslov") else ""))
     # Pajki za učenje modelov niso dobrodošli; iskalniki in podcast aplikacije so.
+    # Navadni »Applebot« mora ostati dovoljen (Apple Podcasts).
     pajki = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "anthropic-ai", "Google-Extended",
              "CCBot", "Bytespider", "meta-externalagent", "FacebookBot", "Applebot-Extended", "PerplexityBot",
-             "Amazonbot", "cohere-ai", "Diffbot", "ImagesiftBot", "Omgilibot", "AI2Bot", "Timpibot"]
+             "Amazonbot", "cohere-ai", "Diffbot", "ImagesiftBot", "Omgilibot", "AI2Bot", "Timpibot",
+             "cohere-training-data-crawler", "ElevenlabsBot", "ElevenlabsCrawler", "MistralAI-Training",
+             "DeepSeekBot", "QwenBot", "PanguBot", "LAIONDownloader", "Webzio-Extended"]
+    signal = "Content-Signal: search=yes, ai-train=no\n"
     zapisi("robots.txt", "# Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena\n"
-           "# brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.\n\n"
-           + "".join(f"User-agent: {p}\n" for p in pajki) + "Disallow: /\n\nUser-agent: *\nAllow: /\n")
+           "# brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.\n#\n"
+           "# " + IZJAVA_EN.replace(" without", "\n# without") + "\n\n"
+           + "".join(f"User-agent: {p}\n" for p in pajki) + "Disallow: /\n\n"
+           "User-agent: *\n" + signal + "Allow: /\n\n"
+           f"License: {n['domena']}/license.xml\n")
+    # Ista izjava za stroje: TDMRep (W3C, pridržek po evropski direktivi) in RSL 1.0.
+    os.makedirs(os.path.join(SPLET, ".well-known"))
+    zapisi(".well-known/tdmrep.json", '[\n  {"location": "/", "tdm-reservation": 1}\n]\n')
+    zapisi("license.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
+<!-- {IZJAVA_EN} -->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="/">
+    <license>
+      <prohibits type="usage">ai-train</prohibits>
+    </license>
+  </content>
+</rsl>
+""")
     zapisi(".nojekyll", "")
 
     if PREPISI:

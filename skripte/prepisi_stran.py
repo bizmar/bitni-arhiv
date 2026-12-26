@@ -134,7 +134,7 @@ def zgradi(splet, epizode):
         with open(os.path.join(cilj, f"{e['oznaka']}.vtt"), "w", encoding="utf-8") as f:
             f.write(vtt(p))
         for i, o in enumerate(p["odstavki"]):
-            for b in set(besede(o["t"])):
+            for b in sorted(set(besede(o["t"]))):  # sorted: ista vsebina da isto datoteko
                 kazalo.setdefault(b, {}).setdefault(st, []).append(i)
 
     kosi = {}

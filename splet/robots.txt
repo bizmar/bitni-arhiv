@@ -1,5 +1,8 @@
 # Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena
 # brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.
+#
+# The recordings and transcripts may not be used to train AI models or to clone voices
+# without the written consent of the speakers. Text and data mining rights are reserved.
 
 User-agent: GPTBot
 User-agent: ChatGPT-User
@@ -20,7 +23,19 @@ User-agent: ImagesiftBot
 User-agent: Omgilibot
 User-agent: AI2Bot
 User-agent: Timpibot
+User-agent: cohere-training-data-crawler
+User-agent: ElevenlabsBot
+User-agent: ElevenlabsCrawler
+User-agent: MistralAI-Training
+User-agent: DeepSeekBot
+User-agent: QwenBot
+User-agent: PanguBot
+User-agent: LAIONDownloader
+User-agent: Webzio-Extended
 Disallow: /
 
 User-agent: *
+Content-Signal: search=yes, ai-train=no
 Allow: /
+
+License: https://www.bitnipogovori.si/license.xml

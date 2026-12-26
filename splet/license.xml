@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The recordings and transcripts may not be used to train AI models or to clone voices without the written consent of the speakers. Text and data mining rights are reserved. -->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="/">
+    <license>
+      <prohibits type="usage">ai-train</prohibits>
+    </license>
+  </content>
+</rsl>

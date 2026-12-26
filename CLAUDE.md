@@ -658,7 +658,10 @@ YouTubovi dokumentaciji; niso bila preverjena.
   prekrivata). Izjava v nogi in `robots.txt` omenja tudi prepise in učenje
   umetne inteligence.
 - **26. 12. objavljeno** na začasnem naslovu, lastnik potrdil objavo in
-  izjavo v nogi. Po novih popravkih prepisov: `git pull`,
+  izjavo v nogi. Izjava je tudi v angleščini; za stroje v `robots.txt`
+  (seznam pajkov, `Content-Signal`, `License`), `/.well-known/tdmrep.json`,
+  `<meta name="tdm-reservation">` in `/license.xml` (RSL 1.0). IETF AIPREF
+  (`Content-Usage`) je še osnutek, zato izpuščen. Po novih popravkih prepisov: `git pull`,
   `python3 skripte/zgradi_stran.py`, commit, push. Feed je nespremenjen.
 
 ## Dokumenta zunaj repozitorija
