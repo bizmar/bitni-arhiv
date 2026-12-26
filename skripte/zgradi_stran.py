@@ -452,7 +452,8 @@ def main():
     zapisi("_redirects", "\n".join(preusmeritve) + "\n")
     zapisi("_headers", "/rss\n  Content-Type: application/rss+xml; charset=utf-8\n\n/*\n  tdm-reservation: 1\n\n"
            # Isto besedilo je na strani epizode; iskalniki naj kažejo tja, ne na VTT in JSON.
-           + ("/prepisi/*\n  X-Robots-Tag: noindex\n\n" if PREPISI else "")
+           + ("/prepisi/*\n  X-Robots-Tag: noindex\n\n"
+              "/prepisi/*.vtt\n  Content-Type: text/vtt; charset=utf-8\n\n" if PREPISI else "")
            # Začasni naslov naj ne pride v iskalnike; prava domena lahko.
            + (f"{n['zacasni_naslov']}/*\n  X-Robots-Tag: noindex\n" if n.get("zacasni_naslov") else ""))
     # Pajki za učenje modelov niso dobrodošli; iskalniki in podcast aplikacije so.
