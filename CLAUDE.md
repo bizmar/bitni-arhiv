@@ -135,75 +135,58 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   popravkov je pravilnih. Datum v uvodu se lahko razlikuje od datuma v
   feedu (posneto prej kot objavljeno); to ni napaka, podagentom ne javljati.
   Nato serije po 10–20.
-- **19. 11.: prva serija 10 epizod** (5 30 45 70 90 120 135 165 185 210),
-  po koncu govorcev za vse epizode. Podagent zdaj sam zapiše tudi
-  `popravki-negotovo.json`. 420 popravkov, vsi uporabljeni. Popravke
-  številk, ki popravljajo dejstvo namesto slišanega (npr. 15,3 → 12,5),
-  premakni med negotove. Poraba: okoli 100–135 tisoč žetonov na epizodo
-  (Sonnet high, povprečno 111 tisoč, po poročilu Claude Code), 1–2,5 min
-  na epizodo, 10 vzporedno v okoli 2,5 min.
-- **19. 11.: druga serija 20 epizod** (1 12 24 35 46 58 69 81 92 103 114
-  125 136 147 158 170 180 191 202 resnicno-preprosta). Navodila za
-  podagenta so zdaj v `skripte/popravki_navodila.md` (podagent dobi le
-  oznako). Povprečno 110 tisoč žetonov na epizodo (83–147 tisoč), skupaj
-  2,2 milijona. Po 2. seriji 35 epizod, 1518 popravkov, vsi uporabljeni.
-  Izbira naslednjih: enakomerno po še nenarejenih (brez cryptoparty).
-- **19. 11.: tretja serija 20 epizod** (2 13 25 36 47 59 71 80 93 104 113
-  124 137 146 157 169 179 190 201 204-1). Povprečno 106 tisoč žetonov
-  (69–124 tisoč), skupaj 2,1 milijona, 20 vzporedno v okoli 2,5 min.
-  Skupaj 55 epizod, 2191 popravkov, vsi uporabljeni. Še 158 epizod.
-- **20.–22. 11.: četrta serija 20 epizod** (3 14 26 37 48 57 72 82 91 102
-  115 126 134 145 159 168 178 189 200 68b). Povprečno 111 tisoč žetonov
-  (92–137 tisoč), skupaj 2,2 milijona. Popravki številk so bili vsi prave
-  napake prepoznave (npr. »2.11« → »2011«), nobeden ni premaknjen.
-  Skupaj 75 epizod, 3087 popravkov, vsi uporabljeni.
-- **22. 11.: peta serija 20 epizod** (4 15 23 38 49 60 67 79 94 105 112
-  123 138 148 156 167 177 192 199 68a). Povprečno 117 tisoč žetonov
-  (97–156 tisoč), skupaj 2,3 milijona. Med negotove premaknjena: 67
-  »Google One« → »Android One« (6×, morda je govorec res rekel tako) in
-  177 »940« → »240«. »Marko« → »Marco« (povsod) pri 68a je pravilno
-  (vedno Marco Arment). **Skupaj 95 epizod, 4079 popravkov, vsi
-  uporabljeni. Ostane 118 epizod** (okoli 6 serij po 20, okoli 13
-  milijonov žetonov).
-- **24. 11.: šesta serija 20 epizod** (8 19 29 40 51 62 74 84 95 106
-  111 122 132 143 154 164 175 186 196 207). Povprečno 115 tisoč žetonov
-  (100–126 tisoč), skupaj 2,3 milijona, 20 vzporedno v okoli 3 min. Med
-  negotove premaknjena: 40 »preenacija 3 GHz« → »pri 1,3 GHz« (dejstvo)
-  in 122 »SP3« → »Shopi« (ugibanje). **Skupaj 115 epizod, 5032 popravkov,
-  vsi uporabljeni. Ostane 98 epizod** (okoli 5 serij).
-- **28. 11.: sedma serija 20 epizod** (9 20 31 41 52 61 73 83 89 101
-  116 127 133 144 155 163 174 184 195 206). Povprečno 114 tisoč žetonov
-  (93–141 tisoč), skupaj 2,3 milijona. Popravki številk so bili vsi prave
-  napake prepoznave (npr. »2.13« → »2013«, »2000. 25« → CR2025), nobeden
-  ni premaknjen. **Skupaj 135 epizod, 5901 popravek, vsi uporabljeni.
-  Ostane 78 epizod** (4 serije). Lastnik nadaljuje s »naslednjih 20«.
-- **28. 11.: osma serija 20 epizod** (7 18 28 39 50 63 75 85 96 107
-  110 121 131 142 153 166 176 187 197 208). Sredi serije je poteklo
-  5-urno okno; podagenti so po ponastavitvi nadaljevali (SendMessage).
-  Povprečno 119 tisoč žetonov (97–140 tisoč), skupaj 2,4 milijona. Med
-  negotove premaknjen: 7 »iBook Strip iKnič« → »iBooks 3.0« (ugibanje).
-  **Skupaj 155 epizod, 6774 popravkov, vsi uporabljeni. Ostane 58
-  epizod** (3 serije). Pri `--preveri` oznake podaj kot ločene argumente
-  (`xargs`); v zsh se `$O` ne razbije in poročilo pokaže 0.
-- **28. 11.: deveta serija 20 epizod** (10 21 32 42 53 56 66 78 88 99
-  117 128 139 149 160 162 173 183 194 204). Povprečno 120 tisoč žetonov
-  (105–136 tisoč), skupaj 2,4 milijona. Med negotove premaknjen: 88
-  »PTSD« → »5S« (ugibanje). **Skupaj 175 epizod, 7830 popravkov, vsi
-  uporabljeni. Ostane 38 epizod** (2 seriji).
-- **29. 11.: deseta serija 20 epizod** (6 16 27 34 44 64 76 86 97 108
-  109 119 130 141 152 171 181 188 198 209). Povprečno 116 tisoč žetonov
-  (94–160 tisoč), skupaj 2,3 milijona. Med negotove premaknjen: 76
-  »118 giga« → »128 giga« (dejstvo). **Skupaj 195 epizod, 8650
-  popravkov, vsi uporabljeni. Ostane 18 epizod** (zadnja serija).
-  Ena 5-urna omejitev zadošča za okoli dve seriji po 20.
-- **29. 11.: enajsta, zadnja serija 18 epizod** (11 22 33 43 55 65 77
-  87 98 118 129 140 151 161 172 182 193 203). Povprečno 113 tisoč
-  žetonov (97–121 tisoč), skupaj 2,0 milijona. Med negotove
-  premaknjeni: 129 »iPhone 6/7«, »4S« → »SE« (5×, dejstvo po opombah)
-  in 77 »ASO« → »iOS 8« (ugibanje). **Popravki s podagenti so končani
-  za vseh 213 epizod (brez cryptoparty): 9300 popravkov, vsi
-  uporabljeni.** Ostane lastnikov pregled na `localhost:8001/popravki`
-  in negotova mesta po sluhu (`popravki-negotovo.json`).
+- **19. 11.: prva serija 10 epizod** (5 30 45 70 90 120 135 165 185 210), po
+  koncu govorcev za vse epizode. Podagent zdaj sam zapiše tudi
+  `popravki-negotovo.json`. 420 popravkov, vsi uporabljeni. Popravke številk,
+  ki popravljajo dejstvo namesto slišanega (npr. 15,3 → 12,5), premakni med
+  negotove.
+- **19. 11.: druga serija 20 epizod** (1 12 24 35 46 58 69 81 92 103 114 125
+  136 147 158 170 180 191 202 resnicno-preprosta). Navodila za podagenta so
+  zdaj v `skripte/popravki_navodila.md` (podagent dobi le oznako). Po 2.
+  seriji 35 epizod, 1518 popravkov, vsi uporabljeni. Izbira naslednjih:
+  enakomerno po še nenarejenih (brez cryptoparty).
+- **19. 11.: tretja serija 20 epizod** (2 13 25 36 47 59 71 80 93 104 113 124
+  137 146 157 169 179 190 201 204-1). Skupaj 55 epizod, 2191 popravkov, vsi
+  uporabljeni. Še 158 epizod.
+- **20.–22. 11.: četrta serija 20 epizod** (3 14 26 37 48 57 72 82 91 102 115
+  126 134 145 159 168 178 189 200 68b). Popravki številk so bili vsi prave
+  napake prepoznave (npr. »2.11« → »2011«), nobeden ni premaknjen. Skupaj 75
+  epizod, 3087 popravkov, vsi uporabljeni.
+- **22. 11.: peta serija 20 epizod** (4 15 23 38 49 60 67 79 94 105 112 123
+  138 148 156 167 177 192 199 68a). Med negotove premaknjena: 67 »Google One«
+  → »Android One« (6×, morda je govorec res rekel tako) in 177 »940« → »240«.
+  »Marko« → »Marco« (povsod) pri 68a je pravilno (vedno Marco Arment).
+  **Skupaj 95 epizod, 4079 popravkov, vsi uporabljeni. Ostane 118 epizod**.
+- **24. 11.: šesta serija 20 epizod** (8 19 29 40 51 62 74 84 95 106 111 122
+  132 143 154 164 175 186 196 207). Med negotove premaknjena: 40 »preenacija 3
+  GHz« → »pri 1,3 GHz« (dejstvo) in 122 »SP3« → »Shopi« (ugibanje). **Skupaj
+  115 epizod, 5032 popravkov, vsi uporabljeni. Ostane 98 epizod** (okoli 5
+  serij).
+- **28. 11.: sedma serija 20 epizod** (9 20 31 41 52 61 73 83 89 101 116 127
+  133 144 155 163 174 184 195 206). Popravki številk so bili vsi prave napake
+  prepoznave (npr. »2.13« → »2013«, »2000. 25« → CR2025), nobeden ni
+  premaknjen. **Skupaj 135 epizod, 5901 popravek, vsi uporabljeni. Ostane 78
+  epizod** (4 serije). Lastnik nadaljuje s »naslednjih 20«.
+- **28. 11.: osma serija 20 epizod** (7 18 28 39 50 63 75 85 96 107 110 121
+  131 142 153 166 176 187 197 208). Med negotove premaknjen: 7 »iBook Strip
+  iKnič« → »iBooks 3.0« (ugibanje). **Skupaj 155 epizod, 6774 popravkov, vsi
+  uporabljeni. Ostane 58 epizod** (3 serije). Pri `--preveri` oznake podaj kot
+  ločene argumente (`xargs`); v zsh se `$O` ne razbije in poročilo pokaže 0.
+- **28. 11.: deveta serija 20 epizod** (10 21 32 42 53 56 66 78 88 99 117 128
+  139 149 160 162 173 183 194 204). Med negotove premaknjen: 88 »PTSD« → »5S«
+  (ugibanje). **Skupaj 175 epizod, 7830 popravkov, vsi uporabljeni. Ostane 38
+  epizod** (2 seriji).
+- **29. 11.: deseta serija 20 epizod** (6 16 27 34 44 64 76 86 97 108 109 119
+  130 141 152 171 181 188 198 209). Med negotove premaknjen: 76 »118 giga« →
+  »128 giga« (dejstvo). **Skupaj 195 epizod, 8650 popravkov, vsi uporabljeni.
+  Ostane 18 epizod** (zadnja serija).
+- **29. 11.: enajsta, zadnja serija 18 epizod** (11 22 33 43 55 65 77 87 98
+  118 129 140 151 161 172 182 193 203). Med negotove premaknjeni: 129 »iPhone
+  6/7«, »4S« → »SE« (5×, dejstvo po opombah) in 77 »ASO« → »iOS 8« (ugibanje).
+  **Popravki s podagenti so končani za vseh 213 epizod (brez cryptoparty):
+  9300 popravkov, vsi uporabljeni.** Ostane lastnikov pregled na
+  `localhost:8001/popravki` in negotova mesta po sluhu
+  (`popravki-negotovo.json`).
 - **10. 12.: preizkus samodejnega »ušesa« ni uspel.** Ideja: Whisper na
   zvoku presodi, ali je popravek bolj verjeten od izvirnika (prisiljeno
   dekodiranje, tudi z namigom obeh različic) ali ga ob namigu sam zapiše.
@@ -213,20 +196,19 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   (namerno napačni popravki) je sicer zavrnil vse. Skripta je
   odstranjena; ne ponavljati. Lastnik v 3 pregledanih epizodah (205
   popravkov) ni zavrnil nobenega, zato je natančnost popravkov visoka.
-- **10. 12.: ponavljajoče se napake med epizodami.** 317 preslikav
-  (staro → novo) se pojavi v vsaj 2 epizodah; stari zapisi so v končnih
-  prepisih ostali še 2119-krat (159 preslikav), ker je podagent popravil
-  le svojo epizodo (npr. »za ston« 120×, »nec« 96×, »mac os« 51×,
-  »vzdelkom« 48×). Nekatere so odvisne od obdobja (»mac os« → »macOS«
-  šele od 2016, »OS 10« je lahko iOS 10), zato vsako pojavitev potrdi
-  podagent v sobesedilu. **Narejeno:** `skripte/prepisi_slovar.py`
-  (`--pripravi` → 2069 mest v 12 kosih, `prepisi-preizkus/slovar/`;
-  podagenti Sonnet high po `skripte/slovar_navodila.md`, okoli 107 tisoč
-  žetonov na kos; `--uporabi` doda potrjene na konec `popravki.json` z
-  `"vir": "slovar"`, ponovni zagon jih najprej odstrani). Potrjenih 1575,
-  zavrnjenih 494 (npr. »kino« je večinoma pravi kino, »koda« beseda,
-  »serija« TV-serija, »Marko« voditelj, »Mac OS« pred 2016), uporabljenih
-  1563 (12 prekrivajočih se mest preskočenih) + 2 ročna (`"vir":
+- **10. 12.: ponavljajoče se napake med epizodami.** 317 preslikav (staro →
+  novo) se pojavi v vsaj 2 epizodah; stari zapisi so v končnih prepisih ostali
+  še 2119-krat (159 preslikav), ker je podagent popravil le svojo epizodo
+  (npr. »za ston« 120×, »nec« 96×, »mac os« 51×, »vzdelkom« 48×). Nekatere so
+  odvisne od obdobja (»mac os« → »macOS« šele od 2016, »OS 10« je lahko iOS
+  10), zato vsako pojavitev potrdi podagent v sobesedilu. **Narejeno:**
+  `skripte/prepisi_slovar.py` (`--pripravi` → 2069 mest v 12 kosih,
+  `prepisi-preizkus/slovar/`; podagenti Sonnet high po
+  `skripte/slovar_navodila.md`; `--uporabi` doda potrjene na konec
+  `popravki.json` z `"vir": "slovar"`, ponovni zagon jih najprej odstrani).
+  Potrjenih 1575, zavrnjenih 494 (npr. »kino« je večinoma pravi kino, »koda«
+  beseda, »serija« TV-serija, »Marko« voditelj, »Mac OS« pred 2016),
+  uporabljenih 1563 (12 prekrivajočih se mest preskočenih) + 2 ročna (`"vir":
   "pregled"`). Skupaj 10865 popravkov, vsi uporabljeni.
 - **10. 12.: preizkus Parakeet (NVIDIA parakeet-tdt-0.6b-v3, parakeet-mlx,
   okolje `~/.cache/bitni-prepisi/.venv-parakeet`) ni uporaben.** Jezik
@@ -251,120 +233,102 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   gitu) in niso pravilni zapisi iz popravkov ali opomb: 51.630 besed. Obdelane
   besede, ki se pojavijo v 2–19 epizodah (10.752 besed, 47 tisoč mest);
   podagent Sonnet high odloči po besedi (domača / pravilna / napaka → X /
-  odvisno od mesta / nejasno), 108 kosov po 100 besed, okoli 140 tisoč
-  žetonov na kos (skupaj okoli 15 milijonov, 5 oken, okoli 30 % tedenske
-  porabe na Pro). Preizkus na 300 besedah: lastnik ni zavrnil nobenega od 225
-  predlogov (3 drugače). Pogovorne besede (glih, zihar, tazga, narjen …)
-  ostanejo, kot so izgovorjene. **Uporabljenih 8064 popravkov** (`"vir":
-  "neznane"`); srednje gotove zamenjave, ki besedo le odrežejo, izpuščene
-  (137). Moje zavrnitve in prepisi predlogov so v
-  `prepisi-preizkus/neznane/rocno.json` (npr. »rečimo«, »čimprej« sta prava
-  besede; »stavitve« → »nastavitve« bi dal »na nastavitve«; Alanov vzdevek je
-  »areneran«). Za lastnika: `localhost:8001/neznane` (naključni vzorec 200
-  popravkov, ✗ zavrne) in `localhost:8001/neznane-zavrnjene` (143 mest mojih
-  zavrnitev, ✓ »podagent ima prav«). Po pregledu: odstrani `"vir": "neznane"`,
-  izvozi, `--uporabi`, izvozi (mesta so odmiki v prepisih brez teh popravkov).
-  **12. 12. lastnik pregledal `/neznane-zavrnjene`:** potrdil predloge
-  podagentov (`lastnik-zavrnjene.json`), razen dveh, kjer sta narobe oba:
-  »ena z medboljših« → »ena izmed najboljših« in »po ševnica <številka epizode>« →
-  »poševnica <številka epizode>« (vse pojavitve; popravek čez dve besedi, opombe v
-  `prepisi-preizkus/neznane/lastnik-opombe.md`). **14. 12. uporabljeno:**
-  fraze čez več besed so v `rocno.json` pod `"_fraze"` (9 mest); neznanih
-  zdaj 8111 popravkov. Skupaj 18.976 popravkov, vsi uporabljeni. Ostane: enkratne neznane
-  besede (40 tisoč, večinoma popačene) in napake čez dve besedi
-  (»samo dejno« → samodejno), ki jih ta postopek ne zna.
-  **14. 12. preizkus enkratnih besed** (`--pripravi --od 1 --do 1 --vzorec
-  300 --ime e1`, 3 podagenti, okoli 98 tisoč žetonov na kos): 49 napak
-  (16 %), okoli 60 % nejasnih (preveč popačene), ostalo domače ali pravilne.
-  Ni uporabljeno (`--uporabi` bere samo glavne kose in `00`); za lastnika
+  odvisno od mesta / nejasno), 108 kosov po 100 besed. Preizkus na 300
+  besedah: lastnik ni zavrnil nobenega od 225 predlogov (3 drugače). Pogovorne
+  besede (glih, zihar, tazga, narjen …) ostanejo, kot so izgovorjene.
+  **Uporabljenih 8064 popravkov** (`"vir": "neznane"`); srednje gotove
+  zamenjave, ki besedo le odrežejo, izpuščene (137). Moje zavrnitve in prepisi
+  predlogov so v `prepisi-preizkus/neznane/rocno.json` (npr. »rečimo«,
+  »čimprej« sta prava besede; »stavitve« → »nastavitve« bi dal »na
+  nastavitve«; Alanov vzdevek je »areneran«). Za lastnika:
+  `localhost:8001/neznane` (naključni vzorec 200 popravkov, ✗ zavrne) in
+  `localhost:8001/neznane-zavrnjene` (143 mest mojih zavrnitev, ✓ »podagent
+  ima prav«). Po pregledu: odstrani `"vir": "neznane"`, izvozi, `--uporabi`,
+  izvozi (mesta so odmiki v prepisih brez teh popravkov). **12. 12. lastnik
+  pregledal `/neznane-zavrnjene`:** potrdil predloge podagentov
+  (`lastnik-zavrnjene.json`), razen dveh, kjer sta narobe oba: »ena z
+  medboljših« → »ena izmed najboljših« in »po ševnica <številka epizode>« →
+  »poševnica <številka epizode>« (vse pojavitve; popravek čez dve besedi,
+  opombe v `prepisi-preizkus/neznane/lastnik-opombe.md`). **14. 12.
+  uporabljeno:** fraze čez več besed so v `rocno.json` pod `"_fraze"` (9
+  mest); neznanih zdaj 8111 popravkov. Skupaj 18.976 popravkov, vsi
+  uporabljeni. Ostane: enkratne neznane besede (40 tisoč, večinoma popačene)
+  in napake čez dve besedi (»samo dejno« → samodejno), ki jih ta postopek ne
+  zna. **14. 12. preizkus enkratnih besed** (`--pripravi --od 1 --do 1
+  --vzorec 300 --ime e1`, 3 podagenti): 49 napak (16 %), okoli 60 % nejasnih
+  (preveč popačene), ostalo domače ali pravilne. Ni uporabljeno (`--uporabi`
+  bere samo glavne kose in `00`); za lastnika
   `localhost:8001/neznane-enkratne` (51 mest). Lastnik je pregledal: 1
-  zavrnjen, 2 drugače (okoli 94 % pravilnih), in rekel »nadaljuj«.
-  **14. 12. enkratne besede, vse:** `--pripravi --od 1 --do 1 --ime 1 --kos
-  150` → `vhod-1-001` … `vhod-1-268` (40.144 besed, 42.587 mest; mesta so
-  odmiki v prepisih brez »neznane«, enako kot glavni kosi). Narejeni kosi
-  001–011 (okoli 110 tisoč žetonov na kos, okoli 0,5 % tedenske in 3 %
-  5-urne porabe na Pro); preizkus e1 je zdaj uporabljen. Neznanih skupaj
-  8513 popravkov, vseh 19.378, vsi uporabljeni.
-  **21. 12.: kosi 012–035** (24 vzporedno v okoli 3 min, povprečno 112
-  tisoč žetonov; skupaj okoli 9 % tedenske in 68 % 5-urne porabe, torej
-  okoli 0,4 % in 3 % na kos): 630 napak, 52 % nejasnih. Neznanih skupaj
-  9169, vseh 20.034 popravkov, vsi uporabljeni.
-  **21. 12. zvečer: kosi 036–071** (celo 5-urno okno: 36 kosov, 93 %
-  okna in 13 % tedna). Neznanih skupaj 10.226, vseh 21.091 popravkov, vsi
-  uporabljeni.
-  **23. 12.: kosi 072–135** (64 kosov; do 3. 1. dvojno 5-urno okno: okoli
-  1,2 % okna in 0,16 % tedna na kos). Novi model podagentov predlaga
-  dvakrat več popravkov (okoli 40 na 100 besed, prej 19): visoko gotovi so v
-  vzorcu dobri; srednje gotovi so bili do lastnikovega pregleda zadržani.
-  Lastnik (23. 12. popoldne) vzorec 150 potrdil brez zavrnitve (»predlogi
-  ok«), zato so uporabljeni vsi (`SREDNJE_DO_KOSA = 999`).
-  **23. 12. popoldne: kosi 136–189** (54 kosov, 79 % dvojnega okna, 11 %
-  tedna). Neznanih skupaj 17.698, vseh **28.563 popravkov, vsi
-  uporabljeni**. Popravljeno: `uporabi_popravke` (prepisi.py) za vir
-  »neznane« išče do 400 s naprej, ker je »z« začetek združenega odstavka.
-  **24. 12.: kosi 190–268** (79 kosov, okoli 113 tisoč žetonov na kos; 86 %
-  dvojnega okna, 11 % tedna): 4329 napak, 44 % nejasnih. **Enkratne besede so
-  končane (268/268).** Neznanih skupaj 22.262 (340 srednje gotovih, ki besedo
-  le odrežejo, izpuščenih), vseh **33.127 popravkov, vsi uporabljeni** (213
-  epizod z »neuporabljenih 0«). Novi kosi (190–268) so pregledani le na
-  vzorcu besed, ne po sluhu. Ponovna uporaba po lastnikovih odločitvah:
-  `sh skripte/neznane_uporabi.sh`. Poziv podagentom je v
-  `prepisi-preizkus/neznane/poziv-enkratne.md`.
-  Strani za pregled: `/neznane-enkratne` (vzorec 150 enkratnih), `/neznane`
-  (vzorec 200 vseh), `/neznane-zavrnjene`; lastnikove odločitve v
-  `lastnik.json` upošteva `--uporabi`. Ostanejo nejasne besede
-  (okoli polovica enkratnih).
-- **24. 12.: napake čez dve besedi, preizkus** (`skripte/prepisi_dvobesedne.py`,
-  navodila `skripte/dvobesedne_navodila.md`, podatki v
-  `prepisi-preizkus/dvobesedne/`, ni v gitu). Kandidati so pari sosednjih
-  besed, ki skupaj ali s premaknjeno mejo dajo znano besedo (»za slona« →
-  »zaslona«): 1739 parov, 3099 mest, 18 kosov po 100 parov; `vhod-00-01/02`
-  je naključni preizkus. Podagenti: Sonnet high, poziv »NAME = vhod-NN. Read
-  and follow exactly <repo>/skripte/dvobesedne_navodila.md«. `--stanje`
-  preveri odgovore, `--stran` naredi `/dvobesedne`, `--uporabi` doda popravke.
-  **25. 12. ponoči: vseh 18 kosov narejenih** (okoli 125 tisoč žetonov na kos,
-  30 % dvojnega okna, 4 % tedna): 664 parov napaka, 92 odvisno, 558 ok, 425
-  nejasno → 1433 predlaganih popravkov (980 visoko, 453 srednje gotovih), brez
-  prekrivanj. **Lastnik (25. 12. zjutraj): »uporabi vse«**; »ko benem« → »ob
-  enem« (v `prepisi-preizkus/dvobesedne/lastnik.json`), »prez da« in »ti ste«
-  po predlogih. Uporabljenih vseh 1433 (vir »dvobesedne«; preverjeno, da se je
-  spremenilo točno teh 1433 mest), skupaj **34.560 popravkov, vsi uporabljeni**.
-  Ponovna uporaba vsega: `sh skripte/neznane_uporabi.sh` (okoli 90 s; pravi
-  vrstni red neznane → dvobesedne). Ostanejo nejasne besede (okoli polovica
-  enkratnih) in 425 nejasnih parov; ti brez poslušanja niso rešljivi.
-- **25. 12. dopoldne: drugo branje celih epizod** (`skripte/prepisi_branje.py`,
-  navodila `skripte/branje_navodila.md`, podatki `prepisi-preizkus/branje/`, ni
-  v gitu). Podagent (Sonnet high, poziv »<O> = N. Read and follow exactly
-  <repo>/skripte/branje_navodila.md«) prebere cel že popravljen prepis in najde
-  prave besede na napačnem mestu in popačene izraze, ki jih razjasni pogovor
-  (»naredil dobro račun« → »naredil Adobe račun«). Narejenih 65 od 213 epizod
-  (vsaka tretja; 90–210 tisoč žetonov, okoli 1,4 % dvojnega okna na epizodo),
-  okoli 11 tisoč predlogov (57 % visoko gotovih). Pregled za
-  lastnika: `localhost:8001/branje` (vzorec 200, po gradnji predogleda znova
-  `--stran --vzorec 200`). Predlogi
-  veljajo za `branje/osnova/`; `--uporabi` jih doda z virom »branje«, za
-  »dvobesedne«.
-  **25. 12.: drugi del, 66 epizod narejenih** (zagnal jih je en podagent
-  koordinator, da glavna seja porabi manj; okno se je izteklo tik pred koncem,
-  samo 134 je bila narejena zvečer posebej). Lastnik je o vzorcu
-  rekel, da je v redu, zato so predlogi uporabljeni: **131 epizod, 23.560
-  popravkov (vir »branje«), skupaj 58.120, vsi uporabljeni.** Preverjeno:
-  vseh 48.719 odstavkov je natanko enakih »prej + predlogi«. Izločenih 29
-  neveljavnih predlogov (`branje/izloceno/`) in 10 takih, ki popravljajo
-  dejstvo ali ugibajo (cene, »PTSD« → »5S« …, `branje/negotovo.json`).
-  **25.–26. 12. ponoči: tretji del, 60 epizod** (44 v enem oknu, 16
-  prekinjenih nadaljevanih po ponastavitvi). Uporabljeno in enako preverjeno:
-  **191 epizod, 35.270 popravkov (vir »branje«), skupaj 69.830, vsi
-  uporabljeni.** Poraba je bila višja kot prej: okoli 2 % dvojnega okna na
-  epizodo, pri nadaljevanih prekinjenih okoli 2,6 %; v eno okno gre okoli 40.
+  zavrnjen, 2 drugače (okoli 94 % pravilnih), in rekel »nadaljuj«. **14. 12.
+  enkratne besede, vse:** `--pripravi --od 1 --do 1 --ime 1 --kos 150` →
+  `vhod-1-001` … `vhod-1-268` (40.144 besed, 42.587 mest; mesta so odmiki v
+  prepisih brez »neznane«, enako kot glavni kosi). Narejeni kosi 001–011;
+  preizkus e1 je zdaj uporabljen. Neznanih skupaj 8513 popravkov, vseh 19.378,
+  vsi uporabljeni. **21. 12.: kosi 012–035**: 630 napak, 52 % nejasnih.
+  Neznanih skupaj 9169, vseh 20.034 popravkov, vsi uporabljeni. **21. 12.
+  zvečer: kosi 036–071**. Neznanih skupaj 10.226, vseh 21.091 popravkov, vsi
+  uporabljeni. **23. 12.: kosi 072–135** (64 kosov). Novi model podagentov
+  predlaga dvakrat več popravkov (okoli 40 na 100 besed, prej 19): visoko
+  gotovi so v vzorcu dobri; srednje gotovi so bili do lastnikovega pregleda
+  zadržani. Lastnik (23. 12. popoldne) vzorec 150 potrdil brez zavrnitve
+  (»predlogi ok«), zato so uporabljeni vsi (`SREDNJE_DO_KOSA = 999`). **23.
+  12. popoldne: kosi 136–189** (54 kosov). Neznanih skupaj 17.698, vseh
+  **28.563 popravkov, vsi uporabljeni**. Popravljeno: `uporabi_popravke`
+  (prepisi.py) za vir »neznane« išče do 400 s naprej, ker je »z« začetek
+  združenega odstavka. **24. 12.: kosi 190–268** (79 kosov): 4329 napak, 44 %
+  nejasnih. **Enkratne besede so končane (268/268).** Neznanih skupaj 22.262
+  (340 srednje gotovih, ki besedo le odrežejo, izpuščenih), vseh **33.127
+  popravkov, vsi uporabljeni** (213 epizod z »neuporabljenih 0«). Novi kosi
+  (190–268) so pregledani le na vzorcu besed, ne po sluhu. Ponovna uporaba po
+  lastnikovih odločitvah: `sh skripte/neznane_uporabi.sh`. Poziv podagentom je
+  v `prepisi-preizkus/neznane/poziv-enkratne.md`. Strani za pregled:
+  `/neznane-enkratne` (vzorec 150 enkratnih), `/neznane` (vzorec 200 vseh),
+  `/neznane-zavrnjene`; lastnikove odločitve v `lastnik.json` upošteva
+  `--uporabi`. Ostanejo nejasne besede (okoli polovica enkratnih).
+- **24. 12.: napake čez dve besedi, preizkus**
+  (`skripte/prepisi_dvobesedne.py`, navodila `skripte/dvobesedne_navodila.md`,
+  podatki v `prepisi-preizkus/dvobesedne/`, ni v gitu). Kandidati so pari
+  sosednjih besed, ki skupaj ali s premaknjeno mejo dajo znano besedo (»za
+  slona« → »zaslona«): 1739 parov, 3099 mest, 18 kosov po 100 parov;
+  `vhod-00-01/02` je naključni preizkus. Podagenti: Sonnet high, poziv »NAME =
+  vhod-NN. Read and follow exactly <repo>/skripte/dvobesedne_navodila.md«.
+  `--stanje` preveri odgovore, `--stran` naredi `/dvobesedne`, `--uporabi`
+  doda popravke. **25. 12. ponoči: vseh 18 kosov narejenih**: 664 parov
+  napaka, 92 odvisno, 558 ok, 425 nejasno → 1433 predlaganih popravkov (980
+  visoko, 453 srednje gotovih), brez prekrivanj. **Lastnik (25. 12. zjutraj):
+  »uporabi vse«**; »ko benem« → »ob enem« (v
+  `prepisi-preizkus/dvobesedne/lastnik.json`), »prez da« in »ti ste« po
+  predlogih. Uporabljenih vseh 1433 (vir »dvobesedne«; preverjeno, da se je
+  spremenilo točno teh 1433 mest), skupaj **34.560 popravkov, vsi
+  uporabljeni**. Ponovna uporaba vsega: `sh skripte/neznane_uporabi.sh` (okoli
+  90 s; pravi vrstni red neznane → dvobesedne). Ostanejo nejasne besede (okoli
+  polovica enkratnih) in 425 nejasnih parov; ti brez poslušanja niso rešljivi.
+- **25. 12. dopoldne: drugo branje celih epizod**
+  (`skripte/prepisi_branje.py`, navodila `skripte/branje_navodila.md`, podatki
+  `prepisi-preizkus/branje/`, ni v gitu). Podagent (Sonnet high, poziv »<O> =
+  N. Read and follow exactly <repo>/skripte/branje_navodila.md«) prebere cel
+  že popravljen prepis in najde prave besede na napačnem mestu in popačene
+  izraze, ki jih razjasni pogovor (»naredil dobro račun« → »naredil Adobe
+  račun«). Narejenih 65 od 213 epizod (vsaka tretja), okoli 11 tisoč predlogov
+  (57 % visoko gotovih). Pregled za lastnika: `localhost:8001/branje` (vzorec
+  200, po gradnji predogleda znova `--stran --vzorec 200`). Predlogi veljajo
+  za `branje/osnova/`; `--uporabi` jih doda z virom »branje«, za »dvobesedne«.
+  **25. 12.: drugi del, 66 epizod narejenih**. Lastnik je o vzorcu rekel, da
+  je v redu, zato so predlogi uporabljeni: **131 epizod, 23.560 popravkov (vir
+  »branje«), skupaj 58.120, vsi uporabljeni.** Preverjeno: vseh 48.719
+  odstavkov je natanko enakih »prej + predlogi«. Izločenih 29 neveljavnih
+  predlogov (`branje/izloceno/`) in 10 takih, ki popravljajo dejstvo ali
+  ugibajo (cene, »PTSD« → »5S« …, `branje/negotovo.json`). **25.–26. 12.
+  ponoči: tretji del, 60 epizod**. Uporabljeno in enako preverjeno: **191
+  epizod, 35.270 popravkov (vir »branje«), skupaj 69.830, vsi uporabljeni.**
   **26. 12. dopoldne: zadnjih 22 epizod.** **Drugo branje je končano za vseh
   213 epizod (brez cryptoparty): 39.382 popravkov (vir »branje«), skupaj
   73.942, vsi uporabljeni.** Primerjava pred/po: vseh 48.719 odstavkov je
   natanko »prej + predlogi«. V `branje/negotovo.json` je 16 predlogov, ki
   popravljajo dejstvo ali ugibajo (niso uporabljeni). Po sluhu ni preverjeno
   nič; 41 % predlogov je srednje gotovih. Po lastnikovih odločitvah na
-  `/branje` (`branje/lastnik.json`): `sh skripte/neznane_uporabi.sh` (okoli
-  2 min). `prepisi_popravki.py --preveri` od 25. 12. meri na isti podlagi kot
+  `/branje` (`branje/lastnik.json`): `sh skripte/neznane_uporabi.sh` (okoli 2
+  min). `prepisi_popravki.py --preveri` od 25. 12. meri na isti podlagi kot
   izvoz (prej na starem vhodu, kar je pri 100 in 150 lažno javilo
   neuporabljene).
 - **26. 12.: objava na gostovano stran.** Lastnik jo želi; naredi jo druga
@@ -374,12 +338,11 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   razdelek »Round 2« v `slovar_navodila.md`, podatki
   `prepisi-preizkus/slovar2/`, vir »slovar2«, uporabi se zadnji). Zapisi, ki
   jih je drugo branje popravilo v vsaj 2 epizodah, a so ostali v drugih: 588
-  oblik, 4688 mest, 27 kosov (okoli 128 tisoč žetonov na kos, 35 % dvojnega
-  okna). Uporabljenih 3489; zavrnjenih 1127, dodatno 72 »možeš« → »moreš«
-  (domača oblika ostane). 23 pravih besed (»dokaj«, »razne« …) je bilo
-  izpuščenih, ker jih je drugo branje skoraj vedno pustilo. Preverjeno:
-  spremenilo se je točno teh 3489 mest. **Skupaj 77.431 popravkov, vsi
-  uporabljeni. Samodejno izboljševanje prepisov je s tem zaključeno**
+  oblik, 4688 mest, 27 kosov. Uporabljenih 3489; zavrnjenih 1127, dodatno 72
+  »možeš« → »moreš« (domača oblika ostane). 23 pravih besed (»dokaj«, »razne«
+  …) je bilo izpuščenih, ker jih je drugo branje skoraj vedno pustilo.
+  Preverjeno: spremenilo se je točno teh 3489 mest. **Skupaj 77.431 popravkov,
+  vsi uporabljeni. Samodejno izboljševanje prepisov je s tem zaključeno**
   (lastnik, 26. 12.); naprej samo še lastnikovi popravki in objava.
 - **26. 12.: prepisi javni na GitHubu** (lastnik: »prepisi bodo javni, lahko
   tudi na githubu«, z izjavo, da niso za učenje modelov). `prepisi/` ostane
@@ -390,18 +353,16 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   lastnika, izjema od pravila o e-naslovih). Cryptoparty ni vključen. Na strani
   so od istega dne (oblačna seja).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
-  nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
-  brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
-  oznako podagent Sonnet high s pozivom »Read and follow exactly the
-  instructions in skripte/popravki_navodila.md for episode <O> = X«, v
-  ozadju, vseh 20 hkrati; porabo (subagent_tokens iz obvestila) beleži v
-  scratchpad. Po koncu: izpiši popravke, ki spremenijo števke ali dodajo
-  »AI«; tiste, ki popravljajo dejstvo, premakni v `popravki-negotovo.json`;
-  shrani `splet/govorci-*.html` v `prepisi-preizkus/govorci-strani/`,
-  `prepisi.py --izvozi`, `zgradi_stran.py --prepisi --izhod
-  prepisi-preizkus/splet`, vrni manjkajoče strani govorcev,
-  `prepisi_popravki.py --preveri <vse z popravki.json>`; v poročilu mora
-  biti »neuporabljenih 0« povsod.
+  nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka), brez
+  cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako oznako
+  podagent Sonnet high s pozivom »Read and follow exactly the instructions in
+  skripte/popravki_navodila.md for episode <O> = X«, v ozadju, vseh 20 hkrati.
+  Po koncu: izpiši popravke, ki spremenijo števke ali dodajo »AI«; tiste, ki
+  popravljajo dejstvo, premakni v `popravki-negotovo.json`; shrani
+  `splet/govorci-*.html` v `prepisi-preizkus/govorci-strani/`, `prepisi.py
+  --izvozi`, `zgradi_stran.py --prepisi --izhod prepisi-preizkus/splet`, vrni
+  manjkajoče strani govorcev, `prepisi_popravki.py --preveri <vse z
+  popravki.json>`; v poročilu mora biti »neuporabljenih 0« povsod.
 - **18. 11.: govorci po stavkih** (`skripte/govorci_stavki.py <oznaka>`):
   obstoječe besedilo se poravna z zvokom (Whisper forced alignment), stavke,
   ki jih je stara delitev presekala, združi, vsak stavek ≥1,2 s in ≥3
@@ -464,6 +425,8 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   nogi strani, v opisu na Internet Archive, v `robots.txt` (zavrne pajke za
   učenje) in z glavo `tdm-reservation: 1`.
 - E-naslova v novem feedu ni.
+- Skripte za izdelavo prepisov ostanejo javne (lastnik, 26. 12.). Porabe
+  naročnine Claude in mest zasebnih dokumentov v zapiske ne pišemo.
 - Repozitorij je javen kot del arhiva. Pravila, kaj sme vanj, so v `README.md`.
 
 ## Odprta vprašanja
@@ -561,22 +524,11 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   naslov, datum, povezava ali velikost.
 - `splet/` se ne ureja ročno; vedno jo zgradi skripta in se commita.
 
-## Zasebni viri (samo kazalo, vsebina se ne objavlja)
+## Zasebni viri
 
-Lastnik ima zasebne priprave na epizode. Morda bodo pozneje dodane k opisom
-epizod, a šele po izrecni odobritvi. Do takrat se njihova vsebina ne bere v
-repozitorij in se ne objavlja.
-
-- **Google Docs** (iskanje po naslovu »ep NN« ali »Bitni«): priprave za
-  epizode 69 do 111 (brez 107) in 179; predloga priprav; dokumenti za kviz;
-  prvi skupni dokument iz leta 2012.
-- **Dropbox, mapa preseljenih dokumentov Paper »Bitni Pogovori«:** priprave
-  za epizode 110 (predloga), 114 in 160 do 166.
-- **Dropbox, mapa z grafičnimi materiali:** izvorne datoteke logotipov (PSD,
-  AI, EPS), barvne različice, pasice, favicon, majice. Štiri naslovnice so že
-  v `logotipi/`.
-- **Dropbox, mapa podcasta:** zvočni učinki, uvodna glasba, nastavitve
-  snemanja. Epizod tam ni.
+Lastnik ima zasebne priprave na epizode. Njihova vsebina in mesto ne sodita v
+ta repozitorij; za objavo je potrebna njegova izrecna odobritev. Kazalo ima
+lastnik lokalno v `CLAUDE.local.md` (v `.gitignore`).
 
 ## Ideje za naprej
 
@@ -588,8 +540,7 @@ Pri prepisih so odprti kakovost slovenščine, pregled pred objavo in soglasje
 gostov.
 
 Easter egg »imenovalnik«: lastnik je na začetku vsake epizode izbral eno ime
-in pozdravil tega poslušalca. Seznam okoli 400 imen ima v Dropboxu (mapa
-nastavitev Alfreda, `imena.txt`). Zamisel: pozdrav z naključnim imenom na
+in pozdravil tega poslušalca. Seznam okoli 400 imen ima lastnik. Zamisel: pozdrav z naključnim imenom na
 vstopni strani (klik izbere novo) in pravo ime iz prepisa na strani epizode.
 Točen stavek pozdrava se določi, ko bodo prepisi. Lastnik prepise dela
 lokalno na Macu v ločeni seji.
@@ -672,9 +623,3 @@ YouTubovi dokumentaciji; niso bila preverjena.
   (`Content-Usage`) je še osnutek, zato izpuščen. AI-iskalniki
   (ChatGPT, Perplexity) so dovoljeni, učenje ne (lastnik, 26. 12.). Po novih popravkih prepisov: `git pull`,
   `python3 skripte/zgradi_stran.py`, commit, push. Feed je nespremenjen.
-
-## Dokumenta zunaj repozitorija
-
-Načrt selitve in osnutek oblikovanja sta zasebna artefakta na claude.ai v
-lastnikovem računu (»Bitni pogovori: načrt selitve arhiva« in »Bitni pogovori:
-osnutek strani«). Odpreta se s seznama artefaktov.
