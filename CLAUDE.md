@@ -669,7 +669,8 @@ YouTubovi dokumentaciji; niso bila preverjena.
   izjavo v nogi. Izjava je tudi v angleščini; za stroje v `robots.txt`
   (seznam pajkov, `Content-Signal`, `License`), `/.well-known/tdmrep.json`,
   `<meta name="tdm-reservation">` in `/license.xml` (RSL 1.0). IETF AIPREF
-  (`Content-Usage`) je še osnutek, zato izpuščen. Po novih popravkih prepisov: `git pull`,
+  (`Content-Usage`) je še osnutek, zato izpuščen. AI-iskalniki
+  (ChatGPT, Perplexity) so dovoljeni, učenje ne (lastnik, 26. 12.). Po novih popravkih prepisov: `git pull`,
   `python3 skripte/zgradi_stran.py`, commit, push. Feed je nespremenjen.
 
 ## Dokumenta zunaj repozitorija

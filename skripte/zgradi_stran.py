@@ -460,14 +460,15 @@ def main():
               "/prepisi/*.vtt\n  Content-Type: text/vtt; charset=utf-8\n\n" if PREPISI else "")
            # Začasni naslov naj ne pride v iskalnike; prava domena lahko.
            + (f"{n['zacasni_naslov']}/*\n  X-Robots-Tag: noindex\n" if n.get("zacasni_naslov") else ""))
-    # Pajki za učenje modelov niso dobrodošli; iskalniki in podcast aplikacije so.
+    # Pajki za učenje modelov niso dobrodošli; iskalniki (tudi AI-iskalniki, ki navedejo vir)
+    # in podcast aplikacije so.
     # Navadni »Applebot« mora ostati dovoljen (Apple Podcasts).
-    pajki = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "anthropic-ai", "Google-Extended",
-             "CCBot", "Bytespider", "meta-externalagent", "FacebookBot", "Applebot-Extended", "PerplexityBot",
+    pajki = ["GPTBot", "ClaudeBot", "anthropic-ai", "Google-Extended",
+             "CCBot", "Bytespider", "meta-externalagent", "FacebookBot", "Applebot-Extended",
              "Amazonbot", "cohere-ai", "Diffbot", "ImagesiftBot", "Omgilibot", "AI2Bot", "Timpibot",
              "cohere-training-data-crawler", "ElevenlabsBot", "ElevenlabsCrawler", "MistralAI-Training",
              "DeepSeekBot", "QwenBot", "PanguBot", "LAIONDownloader", "Webzio-Extended"]
-    signal = "Content-Signal: search=yes, ai-train=no\n"
+    signal = "Content-Signal: search=yes, ai-input=yes, ai-train=no\n"
     zapisi("robots.txt", "# Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena\n"
            "# brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.\n#\n"
            "# " + IZJAVA_EN.replace(" without", "\n# without") + "\n\n"
