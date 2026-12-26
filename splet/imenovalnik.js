@@ -65,12 +65,17 @@
 	var zadnje = "", vrti = false, zrebov = 0, paket = [];
 	var kupa = [{ vir: IMENA, vrsta: [] }, { vir: NEIZRECENA, vrsta: [] }];
 	function sirina(besedilo) {
-		var m = element("span", "", besedilo);
-		m.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;font:" + getComputedStyle(zreb).font;
+		var m = element("span", "zreb-ime", besedilo);
+		m.style.cssText = "position:absolute;visibility:hidden";
 		document.body.appendChild(m);
 		var w = m.offsetWidth;
 		m.remove();
 		return w + 25;
+	}
+	function vrstica(ime) {
+		var v = element("span");
+		v.appendChild(element("span", "zreb-ime", ime));
+		return v;
 	}
 	function premesaj(a) {
 		a = a.slice();
@@ -118,7 +123,7 @@
 		trak.push(ime);
 		zreb.setAttribute("aria-label", ime + ". Izžrebaj novo ime");
 		function pristani() {
-			kolut.replaceChildren(element("span", "", ime));
+			kolut.replaceChildren(vrstica(ime));
 			zreb.style.width = sirina(ime) + "px";
 			sprozi(zreb, "pristal");
 			if (izbrano[2]) {
@@ -134,7 +139,7 @@
 			if (!novo.parentNode) prikazi();
 			return;
 		}
-		kolut.replaceChildren.apply(kolut, trak.map(function (t) { return element("span", "", t); }));
+		kolut.replaceChildren.apply(kolut, trak.map(vrstica));
 		zreb.style.width = Math.max.apply(null, trak.map(sirina)) + "px";
 		if (!novo.parentNode) prikazi();
 		kolut.animate([{ transform: "translateY(0)" }, { transform: "translateY(" + -VISINA * (trak.length - 1) + "px)" }],

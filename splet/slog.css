@@ -250,15 +250,19 @@ main.ovoj, main .ovoj { display: flex; flex-direction: column; gap: 40px; }
 .pozdrav { font-weight: 600; line-height: 38px; padding-block: 6px; }
 .zreb {
 	appearance: none; position: relative; box-sizing: border-box; height: 34px; margin: 0 0 0 4px; padding: 0 12px;
-	border: 0; border-radius: 17px; background: var(--oranzna); color: #FFFFFF; font: 600 18px/34px var(--naslovi);
+	border: 0; border-radius: 17px; background: var(--oranzna); color: #FFFFFF; font: 600 16px/34px var(--telo);
 	text-align: left; vertical-align: baseline; overflow: hidden; overflow: clip; cursor: pointer;
 }
-/* Nevidna črka drži ime na osnovni črti stavka, tudi ko se kolut vrti. */
+/* Kapsula ima mere pisave stavka (nevidna črka), zato je v oblaček vedno
+   vložena enako; ime v pisavi naslovov stoji na isti osnovni črti. */
 .zreb::before { content: "X"; visibility: hidden; }
 .zreb:hover { filter: brightness(0.94); }
 .kolut { position: absolute; left: 12px; top: 0; }
-@media (min-width: 901px) { .pozdrav { padding-right: 9px; } }
-.kolut span { display: block; height: 34px; white-space: nowrap; }
+/* Koncentrično: polmer oblačka 25 = polmer kapsule 17 + razmik 8. */
+.pozdrav { border-radius: 25px 25px 25px 6px; }
+@media (min-width: 901px) { .pozdrav { padding-right: 8px; } }
+.kolut > span { display: block; height: 34px; white-space: nowrap; }
+.zreb-ime { font: 600 18px/0 var(--naslovi); white-space: nowrap; }
 .dokaz { margin: 8px 0 0 4px; min-height: 24px; font-size: 15px; color: #FFFFFF; }
 .dokaz a { color: #FFFFFF; font-weight: 600; }
 @media (prefers-reduced-motion: no-preference) {
