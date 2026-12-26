@@ -579,7 +579,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    varno doda v aplikacijo, z zvokom prek R2 in brez `itunes:new-feed-url`
    na domeno; preveriti tudi v validatorju.
 2. Prepisi so objavljeni (26. 12.), glej »Objava prepisov«. Imenovalnik čaka
-   na lastnikov da, glej »Imenovalnik«.
+   na čase imen iz seje za prepise, objava je že odobrena, glej »Imenovalnik«.
 3. December z Nejcem: koraki 7–9 (navodila v načrtu selitve). Pred
    preklopom domene vprašati Fireside podporo o preusmeritvi po odpovedi.
 4. Po selitvi: predavanji CryptoParty lahko v `izpusti_v_feedu`; nova
@@ -619,10 +619,13 @@ YouTubovi dokumentaciji; niso bila preverjena.
 ## Imenovalnik (seja, ki dela stran, 26. 12. 2026)
 
 **Stanje: koda je v gitu, stikalo `imenovalnik` v `nastavitve.json` je `false`,
-na strani ga ni.** Lastnik je objavo ustavil, da najprej uredimo seznam imen;
-seznam je urejen, na vprašanje »Vgradim in objavim?« še ni odgovoril. Ko
-potrdi: stikalo na `true`, `python3 skripte/zgradi_stran.py`, preveriti, da so
-`splet/rss*` nespremenjeni, commit, push, preizkus na gostovani strani.
+na strani ga ni.** Lastnik je prototip potrdil in **objavo vnaprej odobril**
+(26. 12.): ko seja, ki dela prepise, doda čase (`IMENOVALNIK-CASI.md`), imenovalnik
+vgradi in objavi brez dodatnega vprašanja. Koraki: `git pull`, pregled `casi` v
+`viri/imenovalnik.json`, stikalo na `true`, `python3 skripte/zgradi_stran.py`,
+`splet/rss*` morajo ostati nespremenjeni, commit, push, preizkus na gostovani
+strani, izbris `IMENOVALNIK-CASI.md`. Vnosi brez `casi` ne ovirajo objave (samo
+poudarka v prepisu nimajo); lastniku povej, kateri so.
 
 Potrjen videz in obnašanje (zasebni prototip »Imenovalnik, prototip« na
 claude.ai):
