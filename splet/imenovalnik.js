@@ -129,7 +129,7 @@
 			if (izbrano[2]) {
 				var a = element("a", "", "v epizodi " + izbrano[2]);
 				a.href = "/" + izbrano[2] + "?t=" + izbrano[3];
-				dokaz.replaceChildren("Res pozdravljen" + (z ? "a " : " "), a);
+				dokaz.replaceChildren("Pozdravljen" + (z ? "a " : " "), a);
 			}
 			zadnje = ime;
 			vrti = false;

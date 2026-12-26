@@ -651,7 +651,7 @@ claude.ai):
   vrhnji izgine. Glava obdrži višino, vsebina strani se ne sme premakniti
   (lastnik, 26. 12.).
 - Po 3 minutah vidne strani se pokaže sam (počaka, da je glava na zaslonu).
-- Izrečeno ime: spodaj »Res pozdravljena v epizodi N« s povezavo. Neizrečeno:
+- Izrečeno ime: spodaj »Pozdravljena v epizodi N« s povezavo. Neizrečeno:
   spodaj ne piše nič.
 - Žreb: najprej skupina, nato ime. 1. klik vedno izrečeno, 2.–5. klik 10, 20, 30,
   40 % za neizrečeno, od 6. klika paketi po štiri (dve in dve). V obisku se ime
