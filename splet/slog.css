@@ -244,6 +244,9 @@ main.ovoj, main .ovoj { display: flex; flex-direction: column; gap: 40px; }
 /* Imenovalnik: skriti pozdrav na vstopni strani (imenovalnik.js) */
 .logo-gumb { appearance: none; border: 0; padding: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .logo-gumb img { display: block; width: 100%; height: auto; }
+.sporocila { position: relative; align-self: stretch; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.sporocila .novo { position: absolute; left: 0; right: 0; bottom: -12px; display: flex; flex-direction: column; align-items: flex-start; }
+.sporocila .mimo { opacity: 0; pointer-events: none; }
 .pozdrav { font-weight: 600; line-height: 38px; padding-block: 6px; }
 .zreb {
 	appearance: none; position: relative; box-sizing: border-box; height: 34px; margin: 2px 0; padding: 0 12px;
@@ -253,14 +256,17 @@ main.ovoj, main .ovoj { display: flex; flex-direction: column; gap: 40px; }
 .zreb:hover { filter: brightness(0.94); }
 .kolut { display: block; }
 .kolut span { display: block; height: 34px; white-space: nowrap; }
-.dokaz { margin: -4px 0 0 4px; min-height: 24px; font-size: 15px; color: #FFFFFF; }
+.dokaz { margin: 8px 0 0 4px; min-height: 24px; font-size: 15px; color: #FFFFFF; }
 .dokaz a { color: #FFFFFF; font-weight: 600; }
 @media (prefers-reduced-motion: no-preference) {
 	.zreb { transition: width 0.3s; }
 	.logo-gumb.govori img { animation: govori 0.45s ease-out; transform-origin: 20% 100%; }
-	.pozdrav { animation: pride 0.35s cubic-bezier(0.3, 1.5, 0.5, 1); transform-origin: 0 100%; }
+	.sporocila > .oblacek { transition: transform 0.5s cubic-bezier(0.25, 1.25, 0.4, 1), opacity 0.2s; }
+	.sporocila > .oblacek:nth-child(2) { transition-delay: 0.03s; }
+	.sporocila > .oblacek:nth-child(3) { transition-delay: 0.06s; }
+	.pozdrav { animation: pride 0.5s cubic-bezier(0.25, 1.25, 0.4, 1) 0.08s backwards; transform-origin: 0 100%; }
 	.zreb.pristal { animation: pristal 0.35s ease-out; }
 }
 @keyframes govori { 30% { transform: scale(1.05) rotate(-2deg); } 65% { transform: scale(0.98) rotate(1deg); } }
-@keyframes pride { 0% { transform: scale(0.6); opacity: 0; } }
+@keyframes pride { 0% { transform: translateY(64px) scale(0.7); opacity: 0; } 50% { opacity: 1; } }
 @keyframes pristal { 40% { transform: scale(1.12); } }

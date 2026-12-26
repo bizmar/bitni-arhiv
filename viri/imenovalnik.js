@@ -40,6 +40,28 @@
 	pozdrav.append(uvod, " ", zreb);
 	dokaz.setAttribute("aria-live", "polite");
 
+	// Kot v iMessage: pozdrav pride od spodaj na mesto zadnjega oblačka, prejšnji
+	// se umaknejo navzgor za njegovo višino, vrhnji izgine. Ovoj obdrži svojo
+	// višino, zato se vsebina strani ne premakne.
+	var stari = [].slice.call(temen.parentNode.querySelectorAll(".oblacek"));
+	var sporocila = element("div", "sporocila"), novo = element("div", "novo");
+	temen.parentNode.insertBefore(sporocila, stari[0]);
+	sporocila.append.apply(sporocila, stari);
+	novo.append(pozdrav, dokaz);
+	function umakni() {
+		var visina = novo.offsetHeight;
+		stari.forEach(function (o) {
+			o.style.transform = "translateY(" + -visina + "px)";
+			o.classList.toggle("mimo", o.offsetTop - visina < -24);
+		});
+	}
+	function prikazi() {
+		sporocila.appendChild(novo);
+		umakni();
+		// Pozdrav se lahko prelomi v dve vrstici (daljše ime, obrnjen telefon).
+		if (window.ResizeObserver) new ResizeObserver(umakni).observe(novo);
+	}
+
 	var zadnje = "", vrti = false, zrebov = 0, paket = [];
 	var kupa = [{ vir: IMENA, vrsta: [] }, { vir: NEIZRECENA, vrsta: [] }];
 	function sirina(besedilo) {
@@ -86,7 +108,6 @@
 	function zrebaj() {
 		if (vrti) return;
 		vrti = true;
-		if (!pozdrav.parentNode) temen.after(pozdrav, dokaz);
 		sprozi(gumb, "govori");
 		dokaz.textContent = "";
 		var izbrano = naslednje(), ime = izbrano[0], z = izbrano[1] === "f";
@@ -108,9 +129,14 @@
 			zadnje = ime;
 			vrti = false;
 		}
-		if (mirno) return pristani();
+		if (mirno) {
+			pristani();
+			if (!novo.parentNode) prikazi();
+			return;
+		}
 		kolut.replaceChildren.apply(kolut, trak.map(function (t) { return element("span", "", t); }));
 		zreb.style.width = Math.max.apply(null, trak.map(sirina)) + "px";
+		if (!novo.parentNode) prikazi();
 		kolut.animate([{ transform: "translateY(0)" }, { transform: "translateY(" + -VISINA * (trak.length - 1) + "px)" }],
 			{ duration: 1500, easing: "cubic-bezier(.12,.7,.1,1)" }).onfinish = pristani;
 	}
@@ -121,7 +147,7 @@
 	// počaka, da je glava na zaslonu, da se med branjem nič ne premakne.
 	var sekund = 0;
 	var ura = setInterval(function () {
-		if (pozdrav.parentNode) return clearInterval(ura);
+		if (novo.parentNode) return clearInterval(ura);
 		if (document.hidden) return;
 		sekund += 1;
 		if (sekund >= PO_SEKUNDAH && document.querySelector(".glava-velika").getBoundingClientRect().bottom > 200) zrebaj();

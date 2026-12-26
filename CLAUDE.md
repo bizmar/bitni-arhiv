@@ -636,6 +636,9 @@ claude.ai):
 - Vstopna stran je na začetku nespremenjena. Klik na logotip (kazalec roka je
   edini namig) pokaže oblaček »Živjo! Pozdravljena tudi naša navidezna
   poslušalka <ime>«, imena se zavrtijo. Klik na logotip ali ime izbere novo.
+- Oblaček pride kot novo sporočilo v iMessage: prejšnji se premaknejo navzgor,
+  vrhnji izgine. Glava obdrži višino, vsebina strani se ne sme premakniti
+  (lastnik, 26. 12.).
 - Po 3 minutah vidne strani se pokaže sam (počaka, da je glava na zaslonu).
 - Izrečeno ime: spodaj »Res pozdravljena v epizodi N« s povezavo. Neizrečeno:
   spodaj ne piše nič.
