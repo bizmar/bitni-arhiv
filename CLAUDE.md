@@ -341,8 +341,7 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   (vsaka tretja; 90–210 tisoč žetonov, okoli 1,4 % dvojnega okna na epizodo),
   okoli 11 tisoč predlogov (57 % visoko gotovih). Pregled za
   lastnika: `localhost:8001/branje` (vzorec 200, po gradnji predogleda znova
-  `--stran --vzorec 200`). Nadaljevanje samo na lastnikov znak: `--izbor N` da
-  naslednje epizode, največ 64 podagentov hkrati, nato `--preveri`. Predlogi
+  `--stran --vzorec 200`). Predlogi
   veljajo za `branje/osnova/`; `--uporabi` jih doda z virom »branje«, za
   »dvobesedne«.
   **25. 12.: drugi del, 66 epizod narejenih** (zagnal jih je en podagent
@@ -358,14 +357,16 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   **191 epizod, 35.270 popravkov (vir »branje«), skupaj 69.830, vsi
   uporabljeni.** Poraba je bila višja kot prej: okoli 2 % dvojnega okna na
   epizodo, pri nadaljevanih prekinjenih okoli 2,6 %; v eno okno gre okoli 40.
-  **Nadaljevanje (samo na lastnikov znak):** ostane 22 epizod: 10 20 31 43 53
-  64 76 86 98 110 119 130 140 151 162 172 183 195 202 207 68a
-  resnicno-preprosta (okoli 45 % dvojnega okna). `--izbor N`, podagenti (največ
-  64 hkrati), `--preveri`, izloči neveljavne, preglej predloge, ki
-  spreminjajo števke, kopija `prepisi/` v scratchpad, `sh
-  skripte/neznane_uporabi.sh` (okoli 2 min), primerjava, zapiski, commit.
-  `prepisi_popravki.py --preveri` od 25. 12. meri na isti podlagi kot izvoz
-  (prej na starem vhodu, kar je pri 100 in 150 lažno javilo neuporabljene).
+  **26. 12. dopoldne: zadnjih 22 epizod.** **Drugo branje je končano za vseh
+  213 epizod (brez cryptoparty): 39.382 popravkov (vir »branje«), skupaj
+  73.942, vsi uporabljeni.** Primerjava pred/po: vseh 48.719 odstavkov je
+  natanko »prej + predlogi«. V `branje/negotovo.json` je 16 predlogov, ki
+  popravljajo dejstvo ali ugibajo (niso uporabljeni). Po sluhu ni preverjeno
+  nič; 41 % predlogov je srednje gotovih. Po lastnikovih odločitvah na
+  `/branje` (`branje/lastnik.json`): `sh skripte/neznane_uporabi.sh` (okoli
+  2 min). `prepisi_popravki.py --preveri` od 25. 12. meri na isti podlagi kot
+  izvoz (prej na starem vhodu, kar je pri 100 in 150 lažno javilo
+  neuporabljene).
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -599,7 +600,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi in 35.270 iz drugega branja, skupaj 69.830), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi 26. 12. še 39.382 iz drugega branja vseh epizod, skupaj 73.942), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
