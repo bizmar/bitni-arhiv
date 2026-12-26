@@ -192,7 +192,7 @@ main.ovoj, main .ovoj { display: flex; flex-direction: column; gap: 40px; }
 .prenos a:first-of-type { border-radius: 18px 18px 6px 6px; }
 .prenos a:last-of-type { border-radius: 6px 6px 18px 18px; }
 .prenos a:hover { background: var(--rob); color: #FFFFFF; }
-.prenos svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--povezava); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.prenos svg { width: 16px; height: 16px; flex: none; fill: none; color: var(--povezava); stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .opombe { overflow-wrap: anywhere; }
 .opombe p { margin: 0 0 14px; }
 .opombe pre { white-space: pre-wrap; }

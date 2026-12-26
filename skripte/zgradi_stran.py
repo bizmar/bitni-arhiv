@@ -96,6 +96,10 @@ def preberi_epizode():
 
 # ---------- deli strani ----------
 
+ZNAK_PRENESI = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.2M4.2 7 8 10.8 11.8 7M3 14h10"/></svg>'
+ZNAK_PREDVAJAJ = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4.5 3v10l8-5z"/></svg>'
+
+
 def naslov_zvoka(n, e):
     """Dokler kopije zvoka niso postavljene, stran predvaja z izvirnega naslova."""
     if not kopije_so_postavljene(n):
@@ -323,13 +327,16 @@ def stran_epizode(n, e, prejsnja, naslednja):
         vrste = "\n".join(f'<li><a href="?t={int(p["startTime"])}" data-cas="{int(p["startTime"])}"><span class="tiho stevilke">{cas(p["startTime"])}</span>{escape(p["title"])}</a></li>' for p in seznam)
         poglavja = f'<section class="razdelek"><h2 style="font-size: 26px">Poglavja</h2><ul class="poglavja">\n{vrste}\n</ul></section>'
 
-    # Prenos: tri enakovredne kopije iste datoteke, vsaka enkrat.
+    # Prenos: tri enakovredne kopije iste datoteke, vsaka enkrat. `shrani` v
+    # nastavitvah pove, da kopija datoteko res prenese (Content-Disposition);
+    # ostale jo odprejo v brskalniku, zato imajo znak za predvajanje.
     velikost = f"{e['bajti'] / 1e6:.0f} MB"
     if kopije_so_postavljene(n):
-        puscica = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.2M4.2 7 8 10.8 11.8 7M3 14h10"/></svg>'
+        znak = lambda k: ZNAK_PRENESI if k.get("shrani") else ZNAK_PREDVAJAJ
+        namig = lambda k: ' download title="Prenese datoteko"' if k.get("shrani") else ' title="Predvaja v brskalniku"'
         prenos = (f'<div class="prenos">\n<h3>Prenesi MP3 <span class="tiho">{velikost}</span></h3>\n' + "\n".join(
-            f'<a href="{escape(k["zvok"].format(oznaka=e["oznaka"]))}" download>{escape(k.get("ime_kratko", k["ime"]))}{puscica}</a>'
-            for k in n["kopije"].values()) + "\n</div>")
+            f'<a href="{escape(k["zvok"].format(oznaka=e["oznaka"]))}"{namig(k)}>{escape(k.get("ime_kratko", k["ime"]))}{znak(k)}</a>'
+            for k in (n["kopije"][i] for i in n["prenos_vrstni_red"])) + "\n</div>")
     else:
         prenos = f'<a class="gumb moder" href="{escape(naslov_zvoka(n, e))}" download>Prenesi MP3 ({velikost})</a>'
     narocnina = "\n".join(f'<a href="{escape(g["url"])}">{escape(g["ime"])}</a>' for g in n["narocnina"])

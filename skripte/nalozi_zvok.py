@@ -5,9 +5,15 @@ Uporaba:
   python3 skripte/nalozi_zvok.py r2      [--poskus]
   python3 skripte/nalozi_zvok.py ia      [--poskus]
   python3 skripte/nalozi_zvok.py github  [--poskus]
+  python3 skripte/nalozi_zvok.py r2-prenos [--samo 150]
 
 --poskus samo izpiše, kaj bi naložil. Datoteke, ki so na cilju že v pravi
 velikosti, preskoči, zato se nalaganje lahko prekine in nadaljuje.
+
+r2-prenos zvoka ne nalaga: datotekam, ki so že na R2, doda glavo
+»Content-Disposition: attachment«, da jih povezava prenese, namesto da bi jih
+brskalnik predvajal. Predvajalnik na strani in aplikacije to glavo prezrejo.
+Ključa vpraša sam (vpis ni viden). Vsebina datotek se ne spremeni.
 
 Ključi se berejo iz okolja in se NIKOLI ne zapišejo v repozitorij:
 
@@ -21,6 +27,7 @@ Potrebuje samo Python 3, brez dodatnih paketov.
 
 import argparse
 import datetime
+import getpass
 import hashlib
 import hmac
 import http.client
@@ -122,6 +129,7 @@ def r2(datoteke, poskus):
         stanje, _, telo = zahtevek(
             "PUT", ime,
             {"content-type": "audio/mpeg", "content-length": str(os.path.getsize(pot)),
+             "content-disposition": f'attachment; filename="bitni-pogovori-{ime}"',
              "cache-control": "public, max-age=31536000, immutable"},
             pot, "UNSIGNED-PAYLOAD",
         )
@@ -129,6 +137,56 @@ def r2(datoteke, poskus):
             raise IOError(f"{stanje} {telo[:200]!r}")
 
     zanka(datoteke, velikost, nalozi, poskus)
+
+
+def r2_prenos(samo):
+    """Datotekam na R2 doda glavo za prenos (kopija nase, brez prenosa zvoka)."""
+    def vprasaj(ime, napis, skrito=False):
+        return os.environ.get(ime) or (getpass.getpass if skrito else input)(napis + ": ").strip()
+
+    racun = vprasaj("R2_ACCOUNT_ID", "Account ID")
+    kljuc_id = vprasaj("R2_ACCESS_KEY_ID", "Access Key ID")
+    skrivnost = vprasaj("R2_SECRET_ACCESS_KEY", "Secret Access Key (vpis ni viden)", True)
+    vedro = os.environ.get("R2_BUCKET") or "bitni-pogovori-zvok"
+    gostitelj = f"{racun}.r2.cloudflarestorage.com"
+
+    def zahtevek(metoda, ime, dodatno=None):
+        pot = f"/{vedro}/{ime}"
+        cas = datetime.datetime.now(datetime.timezone.utc)
+        return poslji(gostitelj, metoda, pot, podpisi(
+            metoda, gostitelj, pot, dodatno or {}, kljuc_id, skrivnost, "auto", cas, PRAZNO))
+
+    def stanje_datoteke(ime):
+        stanje, glave, _ = zahtevek("HEAD", ime)
+        if stanje != 200:
+            sys.exit(f"{ime}: R2 je zavrnil preverjanje ({stanje}). Preveri ključa in Account ID.")
+        g = {k.lower(): v for k, v in glave.items()}
+        return int(g.get("content-length", -1)), g.get("etag"), g.get("content-disposition")
+
+    izbrane = [e for e in epizode() if not samo or e["oznaka"] == samo]
+    if not izbrane:
+        sys.exit(f"Epizode {samo} ni.")
+    for i, e in enumerate(izbrane, 1):
+        ime = e["oznaka"] + ".mp3"
+        glava = f'attachment; filename="bitni-pogovori-{ime}"'
+        velikost, odtis, zdaj = stanje_datoteke(ime)
+        if velikost != e["bajti_feed"]:
+            sys.exit(f"{ime}: velikost na R2 se ne ujema s feedom. Ustavljeno, nič ni spremenjeno.")
+        if zdaj == glava:
+            print(f"[{i}/{len(izbrane)}] {ime} že urejeno")
+            continue
+        stanje, _, telo = zahtevek("PUT", ime, {
+            "content-length": "0", "content-type": "audio/mpeg", "content-disposition": glava,
+            "cache-control": "public, max-age=31536000, immutable",
+            "x-amz-copy-source": f"/{vedro}/{ime}", "x-amz-copy-source-if-match": odtis,
+            "x-amz-metadata-directive": "REPLACE",
+        })
+        if stanje != 200 or b"<Error" in telo:
+            sys.exit(f"{ime}: ni uspelo ({stanje}) {telo[:300]!r}")
+        if stanje_datoteke(ime) != (velikost, odtis, glava):
+            sys.exit(f"{ime}: po spremembi se podatki ne ujemajo. Ustavljeno, sporoči Claudu.")
+        print(f"[{i}/{len(izbrane)}] {ime} urejeno")
+    print("Končano.")
 
 
 # ---------- Internet Archive ----------
@@ -241,10 +299,13 @@ def zanka(datoteke, velikost_na_cilju, nalozi, poskus):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("kopija", choices=["r2", "ia", "github"])
+    p.add_argument("kopija", choices=["r2", "ia", "github", "r2-prenos"])
     p.add_argument("--poskus", action="store_true", help="samo izpiši, nič ne nalagaj")
     p.add_argument("--mapa", default=os.path.join(KOREN, "zvok"))
+    p.add_argument("--samo", metavar="OZNAKA", help="r2-prenos: samo ena epizoda, za preizkus")
     args = p.parse_args()
+    if args.kopija == "r2-prenos":
+        return r2_prenos(args.samo)
 
     datoteke, manjka = [], []
     for e in epizode():

@@ -16,9 +16,11 @@
     },
     "github": {
       "ime": "GitHub",
+      "shrani": true,
       "zvok": "https://github.com/bizmar/bitni-arhiv/releases/download/zvok/{oznaka}.mp3"
     }
   },
+  "prenos_vrstni_red": ["github", "r2", "ia"],
   "narocnina": [
     {
       "ime": "Apple Podcasts",

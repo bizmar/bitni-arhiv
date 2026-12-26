@@ -567,8 +567,14 @@ YouTubovi dokumentaciji; niso bila preverjena.
   se predvaja: samo svetlejše ozadje (lastnik izbral predlog A; brez proge na
   levi, ki deluje »AI-generirano«; nikjer ne uporabljati levih prog).
 - Prenos na strani epizode: naslov »Prenesi MP3« z velikostjo in tri enakovredne
-  vrstice (Cloudflare, Internet Archive, GitHub), brez velikega gumba (lastnik
-  izbral predlog B, 26. 12.).
+  vrstice, brez velikega gumba (lastnik izbral predlog B, 26. 12.). GitHub je
+  na vrhu (`prenos_vrstni_red`), ker datoteko res prenese; kopije brez
+  `"shrani": true` jo odprejo v brskalniku in imajo znak za predvajanje.
+- Cloudflare R2, odprto: lastnik na Macu požene `nalozi_zvok.py r2-prenos
+  --samo 150`, preveri prenos in predvajalnik (tudi Safari), nato brez `--samo`.
+  Potem pri `r2` v `nastavitve.json` dodaj `"shrani": true`, zgradi in objavi.
+  Preveri glavo: `curl -sI <r2>/150.mp3`. Skripta na strani, ki bi prenesla z
+  `fetch`, je zavrnjena: cela datoteka v pomnilniku, brez prikaza napredka.
 - Seznami: številka epizode je povezava; epizode brez številke imajo tri
   črtice po meri števk (`.st.brez`).
 - Varnostni pregled 10. 12.: ključev in zasebnih e-naslovov ni v drevesu ne
