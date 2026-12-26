@@ -44,7 +44,6 @@
 	.prepis p { grid-template-columns: 42px 1fr; padding-left: 2px; padding-right: 4px; }
 }
 
-.prepisi-zadetki { margin: 0 0 24px; }
 .prepisi-zadetki h2 { font-size: 22px; margin-bottom: 4px; }
 .prepisi-zadetki > ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 14px; }
 .prepisi-zadetki .naslov { font-weight: 600; }

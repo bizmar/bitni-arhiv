@@ -105,7 +105,8 @@
 	izid.className = "prepisi-zadetki";
 	izid.hidden = true;
 	var seznam = document.querySelector("[data-seznam-epizod]");
-	seznam.parentNode.insertBefore(izid, seznam);
+	// Pod iskalnim poljem in filtri, nad seznamom po letih.
+	seznam.insertBefore(izid, seznam.firstElementChild.nextSibling);
 
 	var epizode = null, kosi = {}, besedila = {}, cakam = null;
 	function nalozi(pot) {

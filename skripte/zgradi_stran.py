@@ -164,7 +164,7 @@ def noga(n):
 </div>
 </div>
 <p class="izjava">Epizode so na voljo pod licenco <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sl">CC BY-NC-SA 4.0</a>: deljenje in predelava z navedbo avtorjev, nekomercialno, pod enakimi pogoji.</p>
-<p class="izjava">Uporaba posnetkov za učenje sinteze govora ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.</p>
+<p class="izjava">Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.</p>
 </div>
 </footer>
 <script src="/stran.js" defer></script>
@@ -459,7 +459,7 @@ def main():
     pajki = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "anthropic-ai", "Google-Extended",
              "CCBot", "Bytespider", "meta-externalagent", "FacebookBot", "Applebot-Extended", "PerplexityBot",
              "Amazonbot", "cohere-ai", "Diffbot", "ImagesiftBot", "Omgilibot", "AI2Bot", "Timpibot"]
-    zapisi("robots.txt", "# Uporaba posnetkov za učenje sinteze govora ali posnemanje glasov ni dovoljena\n"
+    zapisi("robots.txt", "# Uporaba posnetkov in prepisov za učenje umetne inteligence ali posnemanje glasov ni dovoljena\n"
            "# brez pisnega soglasja govorcev. Pravice do besedilnega in podatkovnega rudarjenja so pridržane.\n\n"
            + "".join(f"User-agent: {p}\n" for p in pajki) + "Disallow: /\n\nUser-agent: *\nAllow: /\n")
     zapisi(".nojekyll", "")

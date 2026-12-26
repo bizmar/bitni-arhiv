@@ -651,8 +651,15 @@ YouTubovi dokumentaciji; niso bila preverjena.
   se gradnja ustavi, če kateri od 213 prepisov manjka ali vsebuje osebni
   e-naslov.
 - `--prepisi --izhod <mapa>` ostane predogled s surovim izvozom (samo Mac).
-- Čaka: predogled, besedilo izjave v nogi, nato lastnikov izrecen da za objavo
-  na strani. Koraki so v `PREPISI-OBJAVA.md`.
+- **26. 12. preizkušeno s pravimi prepisi** (računalnik, telefon; 1, 54, 100,
+  210, 68a, resnicno-preprosta): klik na čas, sledenje, `?t=`, iskanje, VTT.
+  Popravljeno: zadetki v prepisih so pod iskalnim poljem (prej nad celo
+  vsebino, brez robov); začetki v VTT se ne vračajo nazaj (govorca se ponekod
+  prekrivata). Izjava v nogi in `robots.txt` omenja tudi prepise in učenje
+  umetne inteligence.
+- Čaka samo lastnikov da za izjavo in objavo. Nato: `prepisi_na_strani` na
+  `true`, gradnja, `git diff` za `splet/rss*` prazen, commit, push, pregled
+  na gostovanem naslovu, README.
 
 ## Dokumenta zunaj repozitorija
 
