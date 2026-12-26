@@ -38,9 +38,9 @@ Na domeni in na Fireside se še ni nič spremenilo; preklop čaka na december.
 - [ ] 8. Preusmeritev feeda v Fireside, Apple Podcasts in Spotify (december 2026)
 - [ ] 9. Odpoved Fireside po 3 mesecih
 
-**Prepisi (dodatno):** strojni prepisi vseh epizod so narejeni lokalno in se
-še izboljšujejo (popravki izrazov in imen). Na stran še niso objavljeni;
-objava čaka na odločitev obeh voditeljev.
+**Prepisi (dodatno):** strojni prepisi vseh epizod so narejeni lokalno in so
+samodejno popravljeni. Na stran še niso objavljeni; objava čaka na odločitev
+obeh voditeljev. Navodila za objavo: `PREPISI-OBJAVA.md`.
 
 ## Kaj je kje
 

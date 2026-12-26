@@ -59,7 +59,7 @@ def vtt(prepis):
         t = o["z"]
         for s in stavki:
             konec = t + (o["k"] - o["z"]) * len(s) / skupaj
-            vrstice += [f"{vtt_cas(t)} --> {vtt_cas(max(konec, t + 0.5))}", f"<v {o['ime']}>{s}", ""]
+            vrstice += [f"{vtt_cas(t)} --> {vtt_cas(max(konec, t + 0.5))}", f"<v {o['ime']}>{escape(s, quote=False)}", ""]
             t = konec
     return "\n".join(vrstice)
 

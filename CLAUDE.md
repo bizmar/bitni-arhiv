@@ -367,6 +367,13 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   2 min). `prepisi_popravki.py --preveri` od 25. 12. meri na isti podlagi kot
   izvoz (prej na starem vhodu, kar je pri 100 in 150 lažno javilo
   neuporabljene).
+- **26. 12.: objava na gostovano stran.** Lastnik jo želi; naredi jo druga
+  seja po navodilih v `PREPISI-OBJAVA.md` (pred pushem lastnikov izrecen da
+  in Nejc). Predlagana še ena izboljšava, čaka na lastnika: ponavljajoče se
+  napake iz drugega branja (560 zapisov, okoli 5700 mest v drugih epizodah,
+  npr. »spohaj« → »sploh«, »predvsej« → »precej«, »nijam« → »nimam«), enak
+  postopek kot `prepisi_slovar.py` 10. 12.; pogoste prave besede (»dokaj«,
+  »možeš«) mora podagent potrditi v sobesedilu.
 - **Postopek serije (za nadaljevanje):** izbira 20 enakomerno po še
   nenarejenih (oznake brez `popravki.json`, urejeno po (dolžina, oznaka),
   brez cryptoparty); `prepisi_popravki.py --pripravi <oznake>`; za vsako
@@ -600,7 +607,7 @@ YouTubovi dokumentaciji; niso bila preverjena.
    verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
    epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
    ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi 26. 12. še 39.382 iz drugega branja vseh epizod, skupaj 73.942), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
+   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi, 26. 12. še 39.382 iz drugega branja vseh epizod, skupaj 73.942), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
    samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
    Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
    `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
