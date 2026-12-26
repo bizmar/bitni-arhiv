@@ -53,3 +53,24 @@ Watch out:
 Check before finishing: the output parses as JSON and has one entry per input
 id (use a short Python script). Reply in Slovenian with counts (ok / not ok)
 and the most notable rejections.
+
+## Round 2 (`slovar2`)
+
+If your prompt says "round 2", everything above applies with these changes:
+
+- Paths: input `prepisi-preizkus/slovar2/vhod-<NN>.json`, output
+  `prepisi-preizkus/slovar2/odgovor-<NN>.json`.
+- The suggestions come from a second careful reading. Many are ordinary or
+  colloquial Slovenian words that Whisper garbled ("spohaj" → "sploh",
+  "predvsej" → "precej", "nijam" → "nimam", "jano" → "ja no").
+- Keep colloquial speech as spoken: never turn a correct colloquial form into
+  standard Slovenian (lih, lihkar, tko, sej, zihar, drgač, ful, tazga, pol).
+  Only garbled forms are corrected, into the colloquial form that was said.
+- Many marked words are also real words that may be right here ("možeš",
+  "vredno", "upisal", "razno", "v hiši", "z iPhone", "zahar"). For these decide
+  strictly from the sentence: `ok: true` only if the text as it stands makes no
+  sense or is ungrammatical AND the replacement clearly fits.
+- The replacement must fit the whole sentence: check the words right before and
+  after the marked text, so nothing is doubled ("v v ozadju") or lost.
+- Do not decide with a word list or a script: read each place.
+- Reply with one line only: counts (ok / not ok).

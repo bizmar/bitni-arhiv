@@ -80,7 +80,8 @@ je javen. Zato:
 
 ## Kasnejši popravki prepisov
 
-Prepisi se lahko še izboljšajo (seja, ki dela prepise, popravi
+Samodejno izboljševanje je zaključeno (26. 12. 2026), mogoči so le še
+lastnikovi popravki (seja, ki dela prepise, popravi
 `prepisi-preizkus/delo/` in požene `prepisi.py --izvozi`). `prepisi/*.json`
 ne popravljaj ročno, naslednji izvoz bi spremembe povozil. Po novem izvozu je
 treba samo znova zgraditi stran in objaviti. Vsaka taka objava poveča
@@ -88,6 +89,6 @@ repozitorij za nekaj MB do okoli 15 MB, zato popravke objavljaj združeno.
 
 ## Kakovost, ki jo stran lahko obljubi
 
-Strojni prepis (Whisper large-v3) s 73.942 samodejnimi popravki, po sluhu
+Strojni prepis (Whisper large-v3) s 77.431 samodejnimi popravki, po sluhu
 nepreverjen. Opozorilo »Lahko vsebuje napake, za točen citat poslušaj.« mora
 ostati.

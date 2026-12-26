@@ -2,8 +2,8 @@
 # Uporabi odgovore podagentov o neznanih besedah (prepisi_neznane.py) in napakah
 # čez dve besedi (prepisi_dvobesedne.py) ter predloge drugega branja
 # (prepisi_branje.py) v prepisih: preveri odgovore, odstrani
-# stare popravke z virom "neznane", "dvobesedne" in "branje", izvozi, doda neznane, izvozi,
-# doda dvobesedne, izvozi, doda branje, znova izvozi, zgradi predogled, vrne strani govorcev, zgradi strani za pregled
+# stare popravke z virom "neznane", "dvobesedne", "branje" in "slovar2", izvozi, doda neznane, izvozi,
+# doda dvobesedne, izvozi, doda branje, izvozi, doda slovar2 (ponavljajoče se napake), znova izvozi, zgradi predogled, vrne strani govorcev, zgradi strani za pregled
 # in preveri, da so uporabljeni vsi popravki. Ustavi se ob prvi napaki.
 #   sh skripte/neznane_uporabi.sh
 set -e
@@ -20,7 +20,7 @@ assert not slabi, f"nepopolni odgovori: {slabi}"
 n = 0
 for p in glob.glob("prepisi-preizkus/delo/*/popravki.json"):
     s = json.load(open(p))
-    t = [x for x in s if x.get("vir") not in ("neznane", "dvobesedne", "branje")]
+    t = [x for x in s if x.get("vir") not in ("neznane", "dvobesedne", "branje", "slovar2")]
     n += len(s) - len(t)
     with open(p + ".tmp", "w") as f:
         json.dump(t, f, ensure_ascii=False, indent=1)
@@ -33,6 +33,8 @@ $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 $PY skripte/prepisi_dvobesedne.py --uporabi
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 $PY skripte/prepisi_branje.py --uporabi
+$PY skripte/prepisi.py --izvozi 2>&1 | tail -1
+$PY skripte/prepisi_slovar.py --krog 2 --uporabi
 $PY skripte/prepisi.py --izvozi 2>&1 | tail -1
 mkdir -p prepisi-preizkus/govorci-strani
 cp $S/govorci*.html prepisi-preizkus/govorci-strani/
