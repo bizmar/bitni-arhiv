@@ -323,10 +323,15 @@ def stran_epizode(n, e, prejsnja, naslednja):
         vrste = "\n".join(f'<li><a href="?t={int(p["startTime"])}" data-cas="{int(p["startTime"])}"><span class="tiho stevilke">{cas(p["startTime"])}</span>{escape(p["title"])}</a></li>' for p in seznam)
         poglavja = f'<section class="razdelek"><h2 style="font-size: 26px">Poglavja</h2><ul class="poglavja">\n{vrste}\n</ul></section>'
 
-    drugi_viri = ""
+    # Prenos: tri enakovredne kopije iste datoteke, vsaka enkrat.
+    velikost = f"{e['bajti'] / 1e6:.0f} MB"
     if kopije_so_postavljene(n):
-        drugi_viri = '<span class="tiho" style="margin-top: 6px">Ista datoteka, drugi viri:</span>\n' + "\n".join(
-            f'<a href="{escape(k["zvok"].format(oznaka=e["oznaka"]))}">{escape(k["ime"])}</a>' for k in n["kopije"].values())
+        puscica = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.2M4.2 7 8 10.8 11.8 7M3 14h10"/></svg>'
+        prenos = (f'<div class="prenos">\n<h3>Prenesi MP3 <span class="tiho">{velikost}</span></h3>\n' + "\n".join(
+            f'<a href="{escape(k["zvok"].format(oznaka=e["oznaka"]))}" download>{escape(k.get("ime_kratko", k["ime"]))}{puscica}</a>'
+            for k in n["kopije"].values()) + "\n</div>")
+    else:
+        prenos = f'<a class="gumb moder" href="{escape(naslov_zvoka(n, e))}" download>Prenesi MP3 ({velikost})</a>'
     narocnina = "\n".join(f'<a href="{escape(g["url"])}">{escape(g["ime"])}</a>' for g in n["narocnina"])
     sosednje = ""
     sosednje += f'<a href="/{escape(prejsnja["oznaka"])}">← {escape((prejsnja["stevilka"] + ": ") if prejsnja["stevilka"] else "")}{escape(prejsnja["naslov"])}</a>' if prejsnja else "<span></span>"
@@ -361,8 +366,7 @@ def stran_epizode(n, e, prejsnja, naslednja):
 <div class="kartica">
 <h2 style="color: var(--sinja)">Epizoda</h2>
 {ljudje}
-<a class="gumb moder" href="{escape(naslov_zvoka(n, e))}" download>Prenesi MP3 ({e['bajti'] / 1e6:.0f} MB)</a>
-{drugi_viri}
+{prenos}
 </div>
 <div class="kartica">
 <h2 style="color: var(--oranzna)">Naroči se</h2>

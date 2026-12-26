@@ -67,3 +67,5 @@
 	.ime-dneva.zdaj-ime { transition: none; animation: poskok 0.6s cubic-bezier(0.3, 1.6, 0.5, 1); }
 }
 @keyframes poskok { 0% { transform: scale(0.8); } 35% { transform: scale(1.35) rotate(-3deg); } 65% { transform: scale(0.95) rotate(1deg); } 100% { transform: none; } }
+/* Zelo dolg smeh brez presledkov (»hihihi…«) ne sme razširiti strani. */
+.prepis .t { overflow-wrap: anywhere; }

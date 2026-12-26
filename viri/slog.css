@@ -181,8 +181,21 @@ main.ovoj, main .ovoj { display: flex; flex-direction: column; gap: 40px; }
 .naslov-epizode .naslovnica { display: none; flex: none; width: 110px; height: 110px; border-radius: 22%; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35); }
 .epizoda aside .kartica { padding: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
 .epizoda aside h2 { font-size: 18px; }
+/* Prenos: vrstice so en sklop, zunanji vogali zaobljeni, notranji skoraj ravni */
+.prenos { display: flex; flex-direction: column; gap: 3px; margin-top: 6px; }
+.prenos h3 { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; font-weight: 600; font-size: 17px; }
+.prenos h3 .tiho { font-family: var(--telo); font-weight: 400; }
+.prenos a {
+	display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px;
+	background: var(--crta); color: var(--besedilo); font-weight: 600; text-decoration: none; border-radius: 6px;
+}
+.prenos a:first-of-type { border-radius: 18px 18px 6px 6px; }
+.prenos a:last-of-type { border-radius: 6px 6px 18px 18px; }
+.prenos a:hover { background: var(--rob); color: #FFFFFF; }
+.prenos svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--povezava); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .opombe { overflow-wrap: anywhere; }
 .opombe p { margin: 0 0 14px; }
+.opombe pre { white-space: pre-wrap; }
 .opombe ul, .opombe ol { margin: 0 0 14px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .opombe li { padding-left: 22px; position: relative; }
 .opombe li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 10px; height: 10px; border-radius: 3px; background: var(--oranzna); }
