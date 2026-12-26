@@ -78,13 +78,52 @@ def vtt(prepis):
     return "\n".join(vrstice)
 
 
-def razdelek(oznaka, netocno=False):
+def imenovalnik():
+    """Imena iz uvodov epizod (viri/imenovalnik.json). `casi` so sekunde, ko je
+    ime izgovorjeno, po vrsti za vsako omembo; brez njih poudarka v prepisu ni."""
+    with open(os.path.join(KOREN, "viri", "imenovalnik.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def imenovalnik_js():
+    """imenovalnik.js z vpisanimi izrečenimi in neizrečenimi imeni."""
+    viri = os.path.join(KOREN, "viri")
+    with open(os.path.join(viri, "imenovalnik.js"), encoding="utf-8") as f:
+        js = f.read()
+    with open(os.path.join(viri, "imena.json"), encoding="utf-8") as f:
+        neizrecena = json.load(f)
+    izrecena = [[x["ime"], x["spol"], x["epizoda"], x["s"]] for x in imenovalnik()]
+    for znak, seznam in (("/*IMENA*/[]", izrecena), ("/*NEIZRECENA*/[]", neizrecena)):
+        js = js.replace(znak, json.dumps(seznam, ensure_ascii=False, separators=(",", ":")), 1)
+    return js
+
+
+def z_imenom(odstavki, vnos):
+    """HTML besedila odstavkov (po zaporedju), z oznako okoli omemb imena v uvodu.
+
+    Čas pripade prvi še neoznačeni omembi v odstavku, ki ga pokriva (±1,5 s),
+    zato omembe iste besede drugje (»Moje ime je Nejc«) ne motijo."""
+    casi = list(vnos["casi"]) if vnos else []
+    vzorec = re.compile(rf"\b(?:{'|'.join(map(re.escape, vnos.get('oblike', [vnos['ime']])))})\b") if vnos else None
+    for o in odstavki:
+        def oznaci(m):
+            if casi and o["z"] - 1.5 <= casi[0] <= o["k"] + 1.5:
+                return f'<span class="ime-dneva" data-t="{casi.pop(0)}">{m.group(0)}</span>'
+            return m.group(0)
+        t = escape(o["t"])
+        yield vzorec.sub(oznaci, t) if casi else t
+    if casi:
+        raise SystemExit(f"Imenovalnik: {vnos['ime']} v epizodi {vnos['epizoda']}: časa {casi[0]} ni pri nobeni omembi.")
+
+
+def razdelek(oznaka, netocno=False, poudari_ime=False):
     """HTML razdelek s prepisom za stran epizode (prazen niz, če prepisa ni)."""
     p = nalozi(oznaka)
     if not p:
         return ""
     vrstice, govorci = [], {}
-    for o in p["odstavki"]:
+    vnos = next((x for x in imenovalnik() if poudari_ime and x["epizoda"] == oznaka and x.get("casi")), None)
+    for o, besedilo in zip(p["odstavki"], z_imenom(p["odstavki"], vnos)):
         # Vsak govorec dobi svojo barvo imena, po vrstnem redu, kot se oglasi.
         g = govorci.setdefault(o["ime"], len(govorci) % 4)
         jezik = ' lang="en"' if o.get("j") == "en" else ""
@@ -92,7 +131,7 @@ def razdelek(oznaka, netocno=False):
         vrstice.append(
             f'<p data-z="{o["z"]}"{jezik} class="g{g}{dvom}">'
             f'<a class="cas" href="?t={int(o["z"])}" data-cas="{int(o["z"])}">{cas(o["z"])}</a>'
-            f'<span><b>{escape(o["ime"])}</b> <span class="t">{escape(o["t"])}</span></span></p>')
+            f'<span><b>{escape(o["ime"])}</b> <span class="t">{besedilo}</span></span></p>')
     return f"""<link rel="stylesheet" href="/prepis.css">
 <details class="razdelek prepis-ovoj" open>
 <summary><span class="gumb oranzen prepis-gumb">Strojni prepis<span class="prepis-puscica" aria-hidden="true"></span></span>

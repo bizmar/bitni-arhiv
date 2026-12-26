@@ -25,6 +25,10 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
 - Po vsaki spremembi commit in push na `main`.
 - Nič se ne objavi na splet in nič se ne spremeni na Fireside ali domeni brez
   izrecne odobritve.
+- **Compact proži lastnik ročno.** Claude sam predlaga dober trenutek: med
+  nalogami, ko pogovor doseže okoli 400 tisoč žetonov. Nalogo raje dokonča
+  (lahko vse do okoli 1 milijona), kot da bi se compact zgodil na sredini. Pred
+  predlogom v te zapiske zapiše vse, kar je potrebno za nadaljevanje.
 - Lastnik repozitorija je sodelavec na Fireside, ne lastnik računa. Lastnik
   računa Fireside (in verjetno domene) je sovoditelj Nejc.
 
@@ -478,7 +482,7 @@ MP3) s Fireside na brezplačno statično gostovanje. Cilji po pomembnosti:
   (`sovoditelji` v `nastavitve.json`); feed ostane nespremenjen.
 - Stran epizode: predvajalnik je lepljiv (`.kartica.plava`), prepis teče v
   strani brez notranjega drsnika, na vrhu prepisa je jasno opozorilo, da ni
-  natančen. Prepisi še niso objavljeni (čaka odobritev).
+  natančen.
 
 ## Omejitve oblačne seje
 
@@ -539,11 +543,7 @@ strani, GitHub Pages kot rezerva. Lastnik: najprej MP3, to je za pozneje.
 Pri prepisih so odprti kakovost slovenščine, pregled pred objavo in soglasje
 gostov.
 
-Easter egg »imenovalnik«: lastnik je na začetku vsake epizode izbral eno ime
-in pozdravil tega poslušalca. Seznam okoli 400 imen ima lastnik. Zamisel: pozdrav z naključnim imenom na
-vstopni strani (klik izbere novo) in pravo ime iz prepisa na strani epizode.
-Točen stavek pozdrava se določi, ko bodo prepisi. Lastnik prepise dela
-lokalno na Macu v ločeni seji.
+Easter egg »imenovalnik«: narejen, glej razdelek »Imenovalnik«.
 
 YouTube (lastnik želi v načrtu, 15. 11. 2026): vseh 215 epizod kot podcast
 na YouTubu s preneseno vsebino opisov, poglavij (časi v opisu) in prepisov
@@ -578,16 +578,8 @@ YouTubovi dokumentaciji; niso bila preverjena.
 1. Preizkusni feed za aplikacije (korak 6): feed, ki ga lastnik lahko
    varno doda v aplikacijo, z zvokom prek R2 in brez `itunes:new-feed-url`
    na domeno; preveriti tudi v validatorju.
-2. Objava prepisov na stran: čaka na lastnika in Nejca (obveščanje gostov
-   verjetno ne). Stanje 10. 12.: popravki s podagenti končani za vseh 213
-   epizod (10865 popravkov, vsi uporabljeni, vključno s slovarjem
-   ponavljajočih se napak); 12. 12. še 8064 popravkov neznanih besed
-   (24. 12. z vsemi enkratnimi 22.262; 25. 12. še 1433 čez dve besedi, 26. 12. še 39.382 iz drugega branja vseh epizod in 3489 ponavljajočih se, skupaj 77.431), pregled na `/neznane` in `/neznane-zavrnjene`. Ročni pregled vseh je za lastnika preobsežen;
-   samodejno uho (Whisper) in Parakeet sta preizkušena in zavrnjena.
-   Stran `/popravki` ima predvajanje ▶ ob vsakem mestu (strežnik
-   `predogled.py 8001 prepisi-preizkus/splet` zaženi ločeno, glej zgoraj).
-   Ko bo objava odobrena: odstraniti zaporo v `zgradi_stran.py`
-   (`--prepisi` brez `--izhod`), prepise dodati v git.
+2. Prepisi so objavljeni (26. 12.), glej »Objava prepisov«. Imenovalnik čaka
+   na lastnikov da, glej »Imenovalnik«.
 3. December z Nejcem: koraki 7–9 (navodila v načrtu selitve). Pred
    preklopom domene vprašati Fireside podporo o preusmeritvi po odpovedi.
 4. Po selitvi: predavanji CryptoParty lahko v `izpusti_v_feedu`; nova
@@ -623,3 +615,35 @@ YouTubovi dokumentaciji; niso bila preverjena.
   (`Content-Usage`) je še osnutek, zato izpuščen. AI-iskalniki
   (ChatGPT, Perplexity) so dovoljeni, učenje ne (lastnik, 26. 12.). Po novih popravkih prepisov: `git pull`,
   `python3 skripte/zgradi_stran.py`, commit, push. Feed je nespremenjen.
+
+## Imenovalnik (seja, ki dela stran, 26. 12. 2026)
+
+**Stanje: koda je v gitu, stikalo `imenovalnik` v `nastavitve.json` je `false`,
+na strani ga ni.** Lastnik je objavo ustavil, da najprej uredimo seznam imen;
+seznam je urejen, na vprašanje »Vgradim in objavim?« še ni odgovoril. Ko
+potrdi: stikalo na `true`, `python3 skripte/zgradi_stran.py`, preveriti, da so
+`splet/rss*` nespremenjeni, commit, push, preizkus na gostovani strani.
+
+Potrjen videz in obnašanje (zasebni prototip »Imenovalnik, prototip« na
+claude.ai):
+- Vstopna stran je na začetku nespremenjena. Klik na logotip (kazalec roka je
+  edini namig) pokaže oblaček »Živjo! Pozdravljena tudi naša navidezna
+  poslušalka <ime>«, imena se zavrtijo. Klik na logotip ali ime izbere novo.
+- Po 3 minutah vidne strani se pokaže sam (počaka, da je glava na zaslonu).
+- Izrečeno ime: spodaj »Res pozdravljena v epizodi N« s povezavo. Neizrečeno:
+  spodaj ne piše nič.
+- Žreb: najprej skupina, nato ime. 1. klik vedno izrečeno, 2.–5. klik 10, 20, 30,
+  40 % za neizrečeno, od 6. klika paketi po štiri (dve in dve). V obisku se ime
+  ne ponovi, dokler skupina ni izčrpana.
+- V prepisu ime ob izgovorjavi poskoči v oranžni kapsuli, nato ostane nežno
+  označeno. Čase imajo le 83, 97 in 100.
+
+Datoteke: `viri/imenovalnik.js`, `viri/imenovalnik.json` (81 izrečenih, z
+epizodo in sekundo), `viri/imena.json` (322 neizrečenih, iz lastnikovega
+seznama 400 imen), slogi v `slog.css` in `prepis.css`, `imenovalnik_js()` in
+`z_imenom()` v `prepisi_stran.py`. Izrečena imena ostanejo vsa, tudi če niso na
+seznamu (odločil lastnik; prva imena je izbiral ročno s spletne strani).
+Odprto: 118 Jožka (spol; morda pravi poslušalec), ime v 42. Manjkajoče čase
+naredi seja, ki dela prepise, po `IMENOVALNIK-CASI.md`; po njenem pushu znova
+zgraditi stran. Zamisel, ne potrjena: skriti zaključek iz epizode 143 (»zdaj si
+bil imenovalnik, Mark«), ko nekdo izžreba vsa imena.

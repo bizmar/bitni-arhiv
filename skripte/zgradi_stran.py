@@ -256,7 +256,7 @@ def vstopna(n, epizode):
 {po_letih}</div>
 </section>
 </main>
-""" + noga(n)
+""" + noga(n).replace("</body>", ('<script src="/imenovalnik.js" defer></script>\n' if n.get("imenovalnik") else "") + "</body>", 1)
 
 
 def seznam_epizod(n, epizode):
@@ -351,7 +351,7 @@ def stran_epizode(n, e, prejsnja, naslednja):
 <div class="opombe">
 {e['opombe']}
 </div>
-{poglavja}{(chr(10) + prepisi_stran.razdelek(e["oznaka"], e["oznaka"] in n.get("netocno_preskakanje", []))) if PREPISI else ""}
+{poglavja}{(chr(10) + prepisi_stran.razdelek(e["oznaka"], e["oznaka"] in n.get("netocno_preskakanje", []), n.get("imenovalnik", False))) if PREPISI else ""}
 <nav class="sosednje" aria-label="Sosednji epizodi">
 {sosednje}
 </nav>
@@ -422,6 +422,9 @@ def main():
     shutil.copytree(os.path.join(viri, "slike"), os.path.join(SPLET, "slike"))
     shutil.copytree(os.path.join(viri, "pisave"), os.path.join(SPLET, "pisave"))
     shutil.copytree(os.path.join(KOREN, "izvor", "poglavja"), os.path.join(SPLET, "poglavja"))
+    # Imenovalnik: skripta z vpisanim seznamom imen.
+    if n.get("imenovalnik"):
+        zapisi("imenovalnik.js", prepisi_stran.imenovalnik_js())
     # Naslovnici, na kateri kažejo feedi.
     for ime in ("naslovnica.jpg", "naslovnica-epizoda-1e0b8d16.jpg"):
         shutil.copy(os.path.join(KOREN, "izvor", "slike", ime), os.path.join(SPLET, "slike"))

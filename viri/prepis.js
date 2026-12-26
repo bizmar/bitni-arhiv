@@ -63,6 +63,24 @@
 			}
 		});
 
+		// Imenovalnik: ime zasije, ko ga izgovorijo, nato ostane nežno označeno.
+		// timeupdate pride le 4-krat na sekundo, zato med predvajanjem gleda vsako sličico.
+		if (prepis.querySelector(".ime-dneva")) {
+			var imena = function () {
+				prepis.querySelectorAll(".ime-dneva").forEach(function (i) {
+					var d = zvok.currentTime - Number(i.dataset.t);
+					i.classList.toggle("zdaj-ime", d >= 0 && d < 2.2);
+					i.classList.toggle("bilo", d >= 2.2);
+				});
+			};
+			var zanka = function () {
+				imena();
+				if (!zvok.paused) requestAnimationFrame(zanka);
+			};
+			zvok.addEventListener("play", zanka);
+			zvok.addEventListener("seeked", imena);
+		}
+
 		// Iskanje znotraj prepisa: skrije neujemajoče odstavke in označi zadetke.
 		var polje = prepis.querySelector(".prepis-iskanje");
 		var stevec = prepis.querySelector(".prepis-stevec");

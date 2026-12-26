@@ -57,3 +57,13 @@
 	.prepis-ovoj summary { flex-direction: column; align-items: flex-start; }
 	.prepis-opozorilo { margin: -21px 0 0; padding: 27px 14px 8px; border-radius: 0 16px 16px 16px; }
 }
+
+/* Imenovalnik: ime pozdravljenega poslušalca zasije, ko ga izgovorijo. */
+.ime-dneva { border-radius: 12px; padding: 1px 0; }
+.ime-dneva.bilo { background: rgba(255, 138, 36, 0.2); padding: 1px 7px; }
+.ime-dneva.zdaj-ime { display: inline-block; background: var(--oranzna); color: #FFFFFF; padding: 1px 9px; font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+	.ime-dneva { transition: background 0.8s, color 0.8s, padding 0.25s; }
+	.ime-dneva.zdaj-ime { transition: none; animation: poskok 0.6s cubic-bezier(0.3, 1.6, 0.5, 1); }
+}
+@keyframes poskok { 0% { transform: scale(0.8); } 35% { transform: scale(1.35) rotate(-3deg); } 65% { transform: scale(0.95) rotate(1deg); } 100% { transform: none; } }
